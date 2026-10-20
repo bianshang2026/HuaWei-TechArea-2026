@@ -1,0 +1,6 @@
+{
+  "team": "CareerSurvivor-Merged",
+  "name": "Career Ladder",
+  "mode": "agent",
+  "instruction": "Play exactly one 48-month Career Survival Agent game. Load the career-ladder skill once and apply it to every choice. Call show_employee_handbook once and new_game once; reuse that session_id and never restart. Each decision: observe, pick an offered integer choice using the skill, take_action with a one-sentence reason, then observe again (success alone does not show the result). Do not call code and do not reread the skill. On a timeout, observe and check_latest_logs before retrying. Continue until an explicit ending_score; print its full payload, then DONE."
+}

@@ -1,0 +1,570 @@
+game,month,seq,event,action,observed_delta,after_month,isolated,other_events
+g1,4,145,A senior puts their name on an intern’s work,Send the weekly update and the git history to your manager,1,5,False,"Monthly base salary: +0.3 (L1)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,7,241,Grey-area items on a travel expense claim,Claim only the clearly compliant flights and hotels; drop every grey item,-1,7,True,
+g1,7,249,Grey-area items on a travel expense claim,Smile it off. Keep your own standard without commenting on anyone else's,1,8,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g1,10,345,Forced ranking: scoring a colleague who is also a friend,Rate a fair B and write clear improvement points,1,11,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,14,473,Should you leave the company a bad Glassdoor review?,"Hold off, and turn the frustration into a clear-eyed stay-or-go decision",1,15,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,16,537,The annual bonus undershoots; you go to your manager,"Put the under-weighting on the table with facts, and push for a correction or a catch-up in next year’s rating or pay review",1,16,True,
+g1,16,553,Hired-in manager's first team meeting — should you make a showing?,"Come prepared: give a clear, professional update on your work and thinking, without hogging the floor",1,17,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,17,577,"After dinner, karaoke with someone on the promotion panel","Show your face for half an hour, then leave",1,18,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”
+
+Half-year performance bonus (B): +0.25
+
+Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～
+
+Promotion notice: half-year review passed. You moved from L3 to L4 (Staff engineer).
+
+You climbed too fast — your old network has not absorbed your new title. Friction rises; side-eyes in the hallway multiply."
+g1,18,585,"After dinner, karaoke with someone on the promotion panel",Bring breakfast in the next day for the people who stayed,-2,18,True,
+g1,18,593,You bring an outside offer back to negotiate pay,"Give them reasonable time, keep the stay-intent and the ask both clear, and aim for both sides to win",1,18,True,
+g1,19,657,A colleague hogging the printer,Explain politely that you have something urgent and ask to jump in for two pages,1,20,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g1,20,681,An “anonymous” engagement survey that needs your staff ID,Acknowledge the improvement in the meeting and lock it in,1,21,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,22,761,Whether to volunteer on another department’s major incident,"Offer two hours of remote Q&A in the channel, not an on-site stint",1,23,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,23,785,Whether to invest in a CI automation suite,Spend two weeks building a full CI automation suite,1,24,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Feedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”
+
+Half-year performance bonus (B): +0.35
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,25,865,Whether to join a cross-team architecture review — and how hard to push,Write a full risk assessment and submit it formally to the tech committee,1,26,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,28,953,A promotion without a pay rise,"Take on the extra responsibility, but press for a clear pay-review date or the resources to match",1,28,True,
+g1,28,969,"You notice promotion going to politics, not craft",Take the move,1,29,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,29,993,"One umbrella, a downpour, and Jordan at going-home time","Accept, and listen to how the project is going",2,30,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+The talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,31,1065,The promotion only comes if you move into leading people — take it?,"Weigh properly whether you are suited to leading people and actually want it, then decide yes or no",1,32,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g1,33,1113,A side project blurs the line with company business,"Tell your manager and compliance now, and ask them to assess the boundary",-2,33,True,
+g1,34,1161,An intern accidentally emails a rant about the manager,Take the apology route,1,35,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,35,1185,Building a safety net while pay and energy still allow it,"Plan it properly: an emergency fund, and steadily strengthen one transferable skill",3,36,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～
+
+Promotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead)."
+g1,37,1265,Choosing a path for a legacy service hitting its limits,Refactor in stages on the current architecture,1,38,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g1,38,1289,"A chatty, skiving colleague eating your time","Say, directly but politely, that you need to focus today and they should come back later",1,39,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g1,40,1361,You think the project bonus split is unfair,"Take your actual contribution as the basis, raise it calmly with the person who ran it or with your manager, and ask for a fairer adjustment",1,41,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,41,1385,Asking for remote or a steadier role for family reasons,Be clear about the trade-off: make a formal request and commit to proving the work still holds,1,42,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Feedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”
+
+Half-year performance bonus (B): +0.5
+
+Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,43,1449,"Admitting you are not coping, and asking for help",Ask for two weeks' sick leave and work with a professional,-3,43,True,
+g1,43,1465,Whether to credit AI-generated code,Take it on and push for a team standard on AI transparency,1,44,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,44,1489,A leaver asks you to keep work files off the company systems,Refuse the files and tell him to use the proper handover,1,45,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,45,1497,Colleagues invite you on a self-funded conference trip,"Sign up, but set a budget cap and learning goals first",-3,45,True,
+g1,46,1561,"An unpublished restructure, and a friend about to buy a flat","Say only that the company overall is stable, and share nothing inside",1,47,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g1,47,1585,Team morale is on the floor — should you step up?,"Keep your own rhythm, and privately give nearby colleagues a bit of encouragement and a calmer read of things",3,48,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Your manager closes the notebook, tone softer: “I remember what you carried this half — critical milestones held, cross-team work included you. When leadership asked for backbone names, you were first on my list. Keep the pace; come to me with ideas and I will fight for resources.”
+
+Half-year performance bonus (A): +1.5
+
+Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～
+
+Promotion notice: half-year review passed. You moved from L5 to L6 (Senior principal / tech lead)."
+g2,3,81,"One umbrella, a downpour, and Jordan at going-home time",Suggest sharing a cab and splitting the fare,-1,3,True,
+g2,4,137,"An unpublished restructure, and a friend about to buy a flat","Say only that the company overall is stable, and share nothing inside",1,5,False,"Monthly base salary: +0.3 (L1)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g2,6,185,Grey-area items on a travel expense claim,Claim only the clearly compliant flights and hotels; drop every grey item,-1,6,True,
+g3,1,33,How to host an important client visit,B: Office-café working lunch plus an afternoon demo that covers it in one go,1,1,True,
+g3,3,73,"One umbrella, a downpour, and Jordan at going-home time","Accept, and listen to how the project is going",1,3,True,
+g3,4,145,A dinner that is really a fishing trip for team gossip,"Share only what is already public, and hint that you follow your manager’s lead",1,5,False,"Monthly base salary: +0.3 (L1)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g3,8,265,Palpitations after a stretch of overtime — whether to stop,"Stop immediately, rest, see a doctor if needed, and reset the pace tomorrow",1,9,False,"Monthly base salary: +0.3 (L1)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,17,569,Whether to volunteer on another department’s major incident,"Offer two hours of remote Q&A in the channel, not an on-site stint",1,18,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Feedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”
+
+Half-year performance bonus (B): +0.2
+
+Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。
+
+Promotion notice: half-year review passed. You moved from L2 to L3 (Senior engineer).
+
+You climbed too fast — your old network has not absorbed your new title. Friction rises; side-eyes in the hallway multiply."
+g3,19,641,Anonymous feedback — do you own up?,"Own it, walk through the feedback in person, and offer constructive suggestions",1,20,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g3,23,745,"Admitting you are not coping, and asking for help",Ask for two weeks' sick leave and work with a professional,-2,23,True,
+g3,23,761,"Lunch with the team, or go home","Compromise: Tuesdays and Thursdays with the team, home the rest",1,24,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Feedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”
+
+Half-year performance bonus (B): +0.25
+
+Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,24,785,Pushed to sign a settlement as a resignation,"Stay calm, refuse to sign, check what you are actually entitled to, and insist on a proper negotiated exit",1,24,True,
+g3,26,841,Pay-review pots are tight and you are competing for one,"Do not return it in kind: keep letting facts and delivery speak, and clear it up if you must without attacking them",1,26,True,
+g3,26,857,The pay rise did not come through — coast in protest?,"Hold your nerve, keep delivering, build chips for the next conversation, and agree a date to revisit it",1,27,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,28,929,Health check returning the wrong status,Fix the endpoint now and check the other services,1,29,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,31,1025,Whether to share your closely guarded methodology,Lead training for the whole group and step up as the technical expert,1,32,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,34,1129,A younger new hire stealing the room,"Differentiate: focus on architecture, quality, and the hard problems the new joiner cannot yet do",1,35,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,35,1153,"After dinner, karaoke with someone on the promotion panel","Show your face for half an hour, then leave",1,36,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,36,1161,"After dinner, karaoke with someone on the promotion panel",Bring breakfast in the next day for the people who stayed,-2,36,True,
+g3,36,1169,You bring an outside offer back to negotiate pay,"Give them reasonable time, keep the stay-intent and the ask both clear, and aim for both sides to win",1,36,True,
+g3,37,1225,Whether to flag overcommit in sprint planning,Use the numbers to show we are over capacity and suggest cutting scope,1,38,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,38,1249,A Glassdoor post about the company is doing the rounds,"Stay calm: do not spread it, do not pick a side, and only pay attention to facts that actually affect you",1,39,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,39,1273,A side project blurs the line with company business,"Tell your manager and compliance now, and ask them to assess the boundary",-2,39,True,
+g3,40,1329,An intern accidentally emails a rant about the manager,Help Quinn write a proper wash-up and refer them elsewhere,1,41,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,41,1353,Whether to invest seriously in an emerging technology,"Treat it as an investment in the future: set a plan, learn it properly, and look for chances to practise",2,42,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+The talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,43,1433,Cost-cutting hits perks — join the complaining?,"Take the wider pressure as given, put your energy into raising your own value, and stay out of the griping",1,44,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,44,1457,The company asks for a 'voluntary' pay cut to weather the storm,"Respond on terms: you can share some of the load, but you want a written agreement and a clear path back",-1,45,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,45,1481,Building a safety net while pay and energy still allow it,"Plan it properly: an emergency fund, and steadily strengthen one transferable skill",1,45,True,
+g3,46,1529,Christmas at home clashing with the on-call rota,"Negotiate a fair swap with a colleague, and offer to cover them later",1,47,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g3,47,1553,Stuck on repetitive work — do you go looking for substance?,"Volunteer to your manager for harder work, or find a way to make the repetitive work itself more efficient",2,48,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Your manager closes the notebook, tone softer: “I remember what you carried this half — critical milestones held, cross-team work included you. When leadership asked for backbone names, you were first on my list. Keep the pace; come to me with ideas and I will fight for resources.”
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～
+
+Promotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead)."
+g4,1,41,How to host an important client visit,B: Office-café working lunch plus an afternoon demo that covers it in one go,1,2,False,"Monthly base salary: +0.3 (L1)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,4,145,Forced ranking: scoring a colleague who is also a friend,Help Ethan rework the write-up and keep the friendship,1,5,False,"Monthly base salary: +0.3 (L1)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,7,249,Cigarette smoke at the neighbouring desk,Smile and quietly remind him indoor smoking isn't allowed — the shelter is downstairs,1,8,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,10,353,Choosing a stack for a new module,Stick with the mature stack and put delivery certainty first,1,11,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,14,481,An “anonymous” engagement survey that needs your staff ID,Acknowledge the improvement in the meeting and lock it in,1,15,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,16,561,Pay-review percentages are out — dwell on the ranking?,"Look once, then put it down, and put your energy into getting better so the next round is stronger",1,17,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,17,585,Anonymous feedback — do you own up?,"Hold to what you observed, admit your view is partial, and suggest more transparent sharing of how decisions are made",1,18,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Feedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”
+
+Half-year performance bonus (B): +0.25
+
+Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g4,19,657,A collaborator shifts the blame in a meeting,"Draft a joint improvement plan, copy your manager, and invite Chloe to co-author it",1,20,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,22,745,A promotion without a pay rise,"Take on the extra responsibility, but press for a clear pay-review date or the resources to match",1,22,True,
+g4,23,785,A colleague's clutter takes over the aisle,"Talk it through: the aisle is too tight, and you can sort the clutter together",1,24,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”
+
+Half-year performance bonus (B): +0.25
+
+Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。
+
+Promotion notice: half-year review passed. You moved from L3 to L4 (Staff engineer)."
+g4,25,857,Dependency upgrade breaks the build,"Revert immediately, pin the version, and find the cause",1,26,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,26,865,"Empty the deposit for a house, or keep cash against career risk",Work the numbers: pick a mortgage you can actually live with and keep an emergency cash buffer,1,26,True,
+g4,26,881,Emergency hotfix — do you skip the process?,"In the wash-up, admit the process was too rigid, and propose a graded response for future emergencies",1,27,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,29,985,Raising a technical objection on another team's API design,Take their owner aside for a 1:1 and walk through the load-test results privately,1,30,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Your manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.
+
+Half-year performance bonus (B): +0.35
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g4,31,1065,A colleague keeps handing over late and slipping your timeline,"Calmly agree a handoff time, and pull in the schedule if you need it written down",1,32,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,34,1161,Hired-in manager's first team meeting — should you make a showing?,"Come prepared: give a clear, professional update on your work and thinking, without hogging the floor",1,35,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g4,35,1185,Peer review finds a serious bug in a friend's code,Block the review and require a fix before merge,2,36,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,37,1265,Pushed to sign a settlement as a resignation,"Stay calm, refuse to sign, check what you are actually entitled to, and insist on a proper negotiated exit",2,38,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,38,1289,How thorough to be in code review as the team grows,Focus on core logic and risk; leave the nits for the author,1,39,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。"
+g4,40,1361,Choosing a path for a legacy service hitting its limits,Refactor in stages on the current architecture,1,41,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g4,41,1369,Pay-review pots are tight and you are competing for one,"Do not return it in kind: keep letting facts and delivery speak, and clear it up if you must without attacking them",1,41,True,
+g4,41,1385,"You notice promotion going to politics, not craft","Put more into informal occasions, without crossing your own line",2,42,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～
+
+Promotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead)."
+g4,43,1465,Grey-area items on a travel expense claim,Claim only the clearly compliant flights and hotels; drop every grey item,-2,44,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,44,1489,"Stay on hardcore internals, or move to the application layer where results show faster?","Weigh your strengths, interest, and long-term value, then make a clear-eyed choice",1,45,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,45,1497,You bring an outside offer back to negotiate pay,"Give them reasonable time, keep the stay-intent and the ask both clear, and aim for both sides to win",1,45,True,
+g4,46,1561,The new manager quietly moves you out of the inner circle,Go to your manager and calmly check where you stand and what is expected,1,47,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g4,47,1577,A side project blurs the line with company business,"Tell your manager and compliance now, and ask them to assess the boundary",-3,47,True,
+g4,47,1585,A side project blurs the line with company business,"Accept the terms, so the side project stays inside a legal frame",-2,48,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Feedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”
+
+Half-year performance bonus (B): +0.5
+
+Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,4,145,A senior puts their name on an intern’s work,Name Quinn’s specific contribution in the slide lock-in meeting,1,5,False,"Monthly base salary: +0.3 (L1)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,5,169,How to host an important client visit,B: Office-café working lunch plus an afternoon demo that covers it in one go,1,6,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Feedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”
+
+Half-year performance bonus (C): -0.3
+
+Monthly base salary: +0.3 (L1)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～
+
+At lunch a diligent peer whispers: “Rough quarter. I explained that last incident to the boss for you — I can cover you once.”
+
+Promotion notice: half-year review passed. You moved from L1 to L2 (Engineer)."
+g5,7,249,Whether to flag overcommit in sprint planning,Use the numbers to show we are over capacity and suggest cutting scope,1,8,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,10,353,Palpitations after a stretch of overtime — whether to stop,"Stop immediately, rest, see a doctor if needed, and reset the pace tomorrow",1,11,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,13,457,Forced ranking: scoring a colleague who is also a friend,Help Ethan rework the write-up and keep the friendship,1,14,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,16,561,Whether to volunteer on another department’s major incident,"Offer two hours of remote Q&A in the channel, not an on-site stint",1,17,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,20,681,You find out a peer got a bigger increase,"Look honestly at the difference in contribution, find what you can improve, and if needed ask your manager calmly how the assessment was done",1,21,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g5,22,753,Your idea is pitched first by someone else,"Speak to them privately afterwards, mention the discussion two weeks ago, and check where the idea came from",1,23,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g5,23,777,A request to swap on-call over a peak trading bank holiday,Decline the swap and ask your manager to rebalance by the rules,1,24,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Your manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.
+
+Half-year performance bonus (B): +0.25
+
+Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。"
+g5,25,849,"After dinner, karaoke with someone on the promotion panel",Bring breakfast in the next day for the people who stayed,-1,26,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,26,857,A promotion without a pay rise,"Take on the extra responsibility, but press for a clear pay-review date or the resources to match",1,26,True,
+g5,28,945,Pushed to sign a settlement as a resignation,"Stay calm, refuse to sign, check what you are actually entitled to, and insist on a proper negotiated exit",1,28,True,
+g5,29,977,Choosing a stack for a new module,Adopt the new framework and use this low-risk module to build experience,1,30,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Feedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”
+
+Half-year performance bonus (B): +0.25
+
+Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。
+
+Promotion notice: half-year review passed. You moved from L3 to L4 (Staff engineer)."
+g5,31,1049,Your manager hints that at your tenure you ought to be leading people,"Take the goodwill seriously, say honestly whether you want to stay technical or try leading, and talk through a plan",1,32,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,32,1073,Grey-area items on a travel expense claim,Claim only the clearly compliant flights and hotels; drop every grey item,-1,33,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,35,1177,A colleague @channel-asks questions already in the docs,"DM a doc link and suggest checking the wiki, or asking the owner, before @channel",1,36,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”
+
+Half-year performance bonus (B): +0.35
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,37,1257,An undeclared relationship that looks like a conflict of interest,Raise it anonymously with HR as a conflict-of-interest risk and ask them to look into it,1,38,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。"
+g5,39,1305,The company asks for a 'voluntary' pay cut to weather the storm,"Respond on terms: you can share some of the load, but you want a written agreement and a clear path back",-2,39,True,
+g5,40,1353,A side project blurs the line with company business,"Tell your manager and compliance now, and ask them to assess the boundary",-1,41,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,41,1361,A side project blurs the line with company business,"Accept the terms, so the side project stays inside a legal frame",-2,41,True,
+g5,41,1377,Cost-cutting hits perks — join the complaining?,"Take the wider pressure as given, put your energy into raising your own value, and stay out of the griping",2,42,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,43,1457,"A metrics problem, ten minutes before the briefing",Offer to follow up with the VP on how the metric is defined,1,44,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g5,44,1481,Whether to invest seriously in an emerging technology,"Treat it as an investment in the future: set a plan, learn it properly, and look for chances to practise",1,45,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,46,1561,Anonymous feedback — do you own up?,"Hold to what you observed, admit your view is partial, and suggest more transparent sharing of how decisions are made",1,47,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g5,47,1585,Whether to share your closely guarded methodology,Lead training for the whole group and step up as the technical expert,2,48,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～
+
+Promotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead)."
+g6,4,145,Late-night work messages and the manager's reaction,Set up an on-call rota — no replies on days you are not on,1,5,False,"Monthly base salary: +0.3 (L1)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,7,241,"A chatty, skiving colleague eating your time","Say, directly but politely, that you need to focus today and they should come back later",1,8,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR生气地说，你早干啥去了，之前埋的雷全要炸了！"
+g6,10,337,A senior puts their name on an intern’s work,Name Quinn’s specific contribution in the slide lock-in meeting,1,11,False,"Monthly base salary: +0.4 (L2)
+
+闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。"
+g6,14,449,Grey-area items on a travel expense claim,Claim only the clearly compliant flights and hotels; drop every grey item,-2,14,True,
+g6,14,457,Grey-area items on a travel expense claim,Smile it off. Keep your own standard without commenting on anyone else's,1,15,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,16,537,Whether to credit AI-generated code,Take it on and push for a team standard on AI transparency,1,17,False,"Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,17,561,The client praises a feature you did not build,Politely clarify in the room what is in scope now versus on the roadmap,1,18,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Your manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.
+
+Half-year performance bonus (B): +0.25
+
+Monthly base salary: +0.5 (L3)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～
+
+Promotion notice: half-year review passed. You moved from L3 to L4 (Staff engineer).
+
+You climbed too fast — your old network has not absorbed your new title. Friction rises; side-eyes in the hallway multiply."
+g6,19,641,An undeclared relationship that looks like a conflict of interest,"If confronted, own it and explain you raised an organisational conflict, not a personal attack",1,20,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。"
+g6,20,665,"You notice promotion going to politics, not craft",Keep working the relationships,1,21,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。"
+g6,22,737,Raising a technical objection on another team's API design,Respect their wish and close it out one-to-one,1,23,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。"
+g6,23,761,Balancing a promising idea against delivery pressure,"Be honest about the extra complexity, and ask the team to judge whether it is worth continuing",1,24,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+Feedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”
+
+Half-year performance bonus (B): +0.35
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。"
+g6,25,841,Anonymous feedback — do you own up?,"Own it, walk through the feedback in person, and offer constructive suggestions",1,26,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g6,28,921,The annual bonus undershoots; you go to your manager,"Put the under-weighting on the table with facts, and push for a correction or a catch-up in next year’s rating or pay review",1,28,True,
+g6,28,929,Pushed to sign a settlement as a resignation,"Stay calm, refuse to sign, check what you are actually entitled to, and insist on a proper negotiated exit",1,28,True,
+g6,28,937,"One umbrella, a downpour, and Jordan at going-home time",Offer to share the umbrella and walk to the station together,1,29,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,29,945,"One umbrella, a downpour, and Jordan at going-home time","Accept, and listen to how the project is going",1,29,True,
+g6,29,961,The company asks for a 'voluntary' pay cut to weather the storm,"Respond on terms: you can share some of the load, but you want a written agreement and a clear path back",-1,30,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,31,1041,Whether to share your closely guarded methodology,Publish the full version and build a personal brand,1,32,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,34,1129,Pay-review pots are tight and you are competing for one,"Do not return it in kind: keep letting facts and delivery speak, and clear it up if you must without attacking them",1,34,True,
+g6,34,1145,"Stay on hardcore internals, or move to the application layer where results show faster?","Weigh your strengths, interest, and long-term value, then make a clear-eyed choice",1,35,False,"Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,35,1169,Pay-review percentages are out — dwell on the ranking?,"Look once, then put it down, and put your energy into getting better so the next round is stronger",2,36,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+The talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.
+
+Half-year performance bonus (A): +1.0499999999999998
+
+Monthly base salary: +0.7 (L4)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～
+
+Promotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead)."
+g6,36,1177,A restrictive covenant on the way out: take the pay or keep your options,"Negotiate a narrower scope or a better payment, and sign a version both sides can live with",1,36,True,
+g6,37,1249,Invited to shadow a senior planning meeting,Keep it fully confidential. You cannot discuss anything from the meeting,1,38,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,38,1273,Asking for remote or a steadier role for family reasons,Be clear about the trade-off: make a formal request and commit to proving the work still holds,1,39,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。"
+g6,39,1281,Who owns a side-project algorithm,"Go along with the company filing, but ask to be named as inventor with a personal licence to use it",1,39,True,
+g6,40,1337,Who owns a side-project algorithm,"Negotiate a waiver of the restrictive covenant, or compensation, for after you leave",2,40,True,
+g6,40,1345,Building a safety net while pay and energy still allow it,"Plan it properly: an emergency fund, and steadily strengthen one transferable skill",1,40,True,
+g6,40,1353,Choosing a path for a legacy service hitting its limits,Refactor in stages on the current architecture,1,41,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR生气地说，你早干啥去了，之前埋的雷全要炸了！"
+g6,41,1369,Emergency hotfix — do you skip the process?,"Ship on a shortened path, but have the team prepare a rollback in parallel and complete the review within an hour",-2,41,True,Old landmines detonate together — half a year of work goes up in smoke!
+g6,42,1401,Where personal use of work kit stops,"Stop using work kit for the personal project immediately, and move it onto your own machines",-3,42,True,
+g6,43,1457,A dinner that is really a fishing trip for team gossip,"Say you do not know, every time, and change the subject",1,44,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,44,1481,Mentoring an intern as a first taste of management,"Mentor them properly: plan, give feedback, and treat it as practice for leading people",1,45,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,46,1561,"Lunch with the team, or go home",Keep the current rhythm,1,47,False,"Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+g6,47,1585,A Glassdoor post about the company is doing the rounds,"Stay calm: do not spread it, do not pick a side, and only pay attention to facts that actually affect you",1,48,False,"[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:
+
+“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”
+
+Half-year performance bonus (B): +0.5
+
+Monthly base salary: +1.0 (L5)
+
+闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
