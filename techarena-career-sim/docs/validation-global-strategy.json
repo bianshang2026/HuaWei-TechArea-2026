@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-10-15T21:23:50.638906+00:00",
+  "strategy_digest": "24c891a1fe581eb6e2b139b4e66bff7c412e04603c1943a4dab42f99a3d733fe",
+  "tests_passed": 75,
+  "official_validation_overall_ok": true,
+  "static_checks": "passed",
+  "paid_model_calls_started": 0,
+  "historical_public_event_audit": {
+    "zero_visible_gain_actions": 6,
+    "repeated_stall_actions": 4
+  },
+  "unverified": [
+    "new full-game score",
+    "official agent helper invocation coverage",
+    "L10 and survival"
+  ]
+}

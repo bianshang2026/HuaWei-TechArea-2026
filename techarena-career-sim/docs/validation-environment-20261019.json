@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-10-19T21:38:13.377146+00:00",
+  "tests_passed": 77,
+  "web_http_status": 200,
+  "dashboard_jobs": [
+    {
+      "kind": "validate",
+      "status": "passed",
+      "job_id": "07d248a227f445f28f955ba37ba9bb45"
+    },
+    {
+      "kind": "smoke",
+      "status": "passed",
+      "job_id": "c38dd3129ee245b9af2f81bd4a5c5e5a"
+    }
+  ],
+  "model_calls_started": 0,
+  "versions": {
+    "career-emulator-engine": "1.0.5",
+    "career-emulator-techarena": "1.0.5"
+  },
+  "note": "Smoke is a protocol check in a temporary database, not a full-agent score benchmark."
+}
