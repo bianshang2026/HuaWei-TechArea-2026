@@ -26,7 +26,7 @@ async def main():
         os.environ["CAREER_EMULATOR_LOG_DIR"] = str(Path(directory) / "logs")
         from fastmcp import Client
         from career_emulator.server import mcp_server
-        spec = importlib.util.spec_from_file_location("agent_loop", root / "solution/skills/decision/scripts/agent_loop.py")
+        spec = importlib.util.spec_from_file_location("agent_loop", root / "scripts/agent_loop.py")
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
         async with Client(mcp_server) as client:

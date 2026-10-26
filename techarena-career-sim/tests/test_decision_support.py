@@ -117,14 +117,28 @@ def test_cli_persists_public_ledger_without_model(tmp_path):
     import json
     import subprocess
     import sys
-    state = tmp_path / 'memory/one.json'
+    state = tmp_path / 'memory/career-one.json'
     for request in [{'observation': observation()},
                     {'observation': observation(), 'executed_action': {'choice': 7, 'success': True}},
                     {'candidates': [candidate(7, [1, 2]), candidate(9, [0.5, 1])]}]:
-        result = subprocess.run([sys.executable, str(path), '--state', str(state)],
+        result = subprocess.run([sys.executable, str(path), '--state', str(state)], cwd=tmp_path,
                                 input=json.dumps(request), text=True, capture_output=True, check=True)
     assert json.loads(result.stdout)['recommended_choice'] == 9
     assert json.loads(state.read_text(encoding='utf-8'))['last_result']['zero_visible_gain']
+
+
+def test_cli_refuses_state_outside_workspace_or_misnamed(tmp_path):
+    import subprocess
+    import sys
+    (tmp_path / 'memory').mkdir()
+    (tmp_path / 'memory/career-link.json').symlink_to(tmp_path.parent / 'escape.json')
+    for state in [tmp_path.parent / 'career-x.json', 'memory/other.json', '../career-x.json',
+                  'memory/career-link.json']:
+        result = subprocess.run([sys.executable, str(path), '--state', str(state)], cwd=tmp_path,
+                                input='{}', text=True, capture_output=True)
+        assert result.returncode == 2, state
+    assert not (tmp_path.parent / 'career-x.json').exists()
+    assert not (tmp_path.parent / 'escape.json').exists()
 
 
 def test_replay_ignores_skill_text_and_detects_actual_zero_gain(tmp_path):

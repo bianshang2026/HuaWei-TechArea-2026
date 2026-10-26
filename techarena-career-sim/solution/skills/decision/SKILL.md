@@ -15,4 +15,4 @@ Submit take_action(session_id, exact offered integer choice, concise notes targe
 
 On timeout the action may have committed: re-observe and inspect recent public logs, never blind replay. After two failed recovery attempts report infrastructure failure; never restart a weak game. Only explicit ending_score ends play: print its full payload and DONE. Mark completed=false/eliminated as a failed career outcome even if the runner exited normally.
 
-scripts/agent_loop.py remains an injectable offline protocol adapter, not the live strategy. The helper supplies deterministic checks and advisory comparison; the official model still chooses and invokes MCP. No code here can guarantee survival, L10, or compliance by every future model decision.
+The helper supplies deterministic checks and advisory comparison; the official model still chooses and invokes MCP. No code here can guarantee survival, L10, or compliance by every future model decision.

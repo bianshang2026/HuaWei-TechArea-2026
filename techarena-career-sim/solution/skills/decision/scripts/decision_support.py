@@ -17,7 +17,8 @@ TARGETS = {
     'Network maintenance': ['network'],
     'Health recovery': ['health'],
     'Mental recovery': ['dignity'],
-    'Intensive work': ['output'],
+    'High-intensity work': ['output'],
+    'Intensive work': ['output'],  # label used by older handbook versions
     'Skill learning': ['skill'],
     'Apply for a key project': ['output', 'skill', 'network'],
     'Report results to your manager': ['output', 'network', 'dignity'],
@@ -155,8 +156,17 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--state', type=Path, required=True)
     args = parser.parse_args()
+    # Only this helper's own ledger, inside the working directory, may be written.
+    # resolve() follows existing symlinks before the check; update() also refuses
+    # a ledger that belongs to a different session.
+    state = args.state.resolve()
+    if not state.is_relative_to(Path.cwd().resolve()) or not re.fullmatch(r'career-[\w-]+\.json', state.name):
+        parser.error('--state must be a career-<session>.json file inside the working directory')
+    args.state = state
     request = json.load(sys.stdin)
     ledger = json.loads(args.state.read_text(encoding='utf-8')) if args.state.exists() else {}
+    if not isinstance(ledger, dict) or (ledger and 'session_id' not in ledger):
+        parser.error('--state exists but is not a decision ledger')
     if 'observation' in request:
         ledger = update(ledger, request['observation'], request.get('executed_action'))
     result = compare(ledger, request['candidates']) if 'candidates' in request else {

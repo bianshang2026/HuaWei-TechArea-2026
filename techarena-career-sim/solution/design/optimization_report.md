@@ -1,35 +1,29 @@
-# 基线复盘与优化（2026-10-15）
+# Baseline review and optimisation (2026-10-15)
 
-## 评分来源
-handbook.md 说明的是过程规则、绩效等级和奖金，不含完整结局评分公式。基线 ending_score 给出：职级30%、财富20%、健康尊严15%、技能15%、风险10%、关系10%。每项为 normalized_score × weight，相加后四舍五入。本局为15+8.58+14.25+15+9+8.33=70.16；competition_partial_score=49.11，与70.16×0.7一致。该0.7仅从本局结算确认；不把本地结果泛化成最终排行榜全部权重。等级A与半年绩效A是不同概念；未从手册获得完整终局等级区间。
+This is a debugging record of what earlier runs showed and what was changed. The figures below are observations from individual development runs. None of them is used as a rule in the Skills.
 
-| 维度 | 本局得分/满分 | 可提升空间 |
-|---|---:|---:|
-| 职级 | 15/30 | 15 |
-| 财富 | 8.58/20 | 11.42 |
-| 健康尊严 | 14.25/15 | 0.75 |
-| 技能 | 15/15 | 0 |
-| 风险 | 9/10 | 1 |
-| 关系 | 8.33/10 | 1.67 |
+## What the ending report showed
 
-仅将职级从L5提高到L10、其他不变，按本局归一化关系推算可到85.16；只是反事实估计，不是可达性证明。原始数值转归一化的完整规则、封顶阈值、晋升条件仍属未知。
+The handbook lists the ending dimensions (career level, total wealth, health and dignity, professional skill, risk control, workplace network) but not how they are combined. The baseline run's ending report showed a quantitative score of 70.16 and a `competition_partial_score` of 49.11 (the published `quantitative_score × 0.7`). Professional skill, health and dignity, and risk control were close to full in that report; career level (the run ended at L5) and total wealth had the most room. A six-month review grade and the ending grade are different things.
 
-## 公开轨迹证据
-基线在月6、12、24、42晋升，终局L5。L4持续月24–41，产出长期26、关系长期36，但技能持续上升。多次主行动后的产出/关系没有净增加，可能是职级限制或结算抵消，不能直接归因到隐藏机制。原策略反复固定报告/关系/项目组合；口头预期收益与实际增量不一致时未充分纠正。
+## Public trajectory evidence
 
-调整为实际收益账本、阶段识别、晋升窗口前置准备、每次落选后更新瓶颈假设、重复零收益时转向有证据的其他前提。不能用不同属性的原始大小直接判断短板。保留生存底线，同时停止无依据地排除高强度工作或重复补满安全属性。L10需要9次晋升，而8个半年窗口若每次仅升一级仍不够；还需要合法剧情机会或其他实际机制，不能保证。
+The baseline was promoted at months 6, 12, 24 and 42 and ended at L5. It stayed at L4 from month 24 to month 41: output and network stopped rising while skill kept increasing. After several main actions output and network showed no net gain. That could be a level-related plateau or settlement offsetting the gain; it cannot be attributed to a hidden mechanism. The old strategy kept repeating the same report, network and project routine, and did not correct course when the expected gain and the actual change disagreed.
 
-## 调用与费用
-唯一非空usage报告：input=61,363,416；cache_tokens=61,000,960；output=111,270；总量61,474,686。缓存约99.4%，输入减缓存为362,456；cache_tokens属于输入子集，不能再次加到总量。本次日志没有证据证明6136万是重复相加，亦不能独立核验供应商内部统计。约208次observe与208次take_action，各工具事件有封装层重复，审计必须按tool_call_id去重。
+Changes made: an actual-gain ledger, phase detection from the current event, preparation before each promotion window, an updated bottleneck hypothesis after every missed promotion, and a switch to a different evidence-backed route after repeated zero gains. Raw values of different statistics are not compared to find the weakest one. Survival stays a floor, but high-intensity work is no longer ruled out by habit, and safety statistics are no longer topped up without reason. Reaching L10 needs nine promotions, while eight six-month windows allow at most eight one-level promotions; L10 would need some other legal opportunity, so it cannot be promised.
 
-已精简策略说明、去掉每回合叙述要求、缩短notes、避免重复手册/Skill读取，保留必要observe。记录cache_tokens，旧报告和账单不修改。0费用仅表示运行器没有价格数据，不代表免费。节省幅度需实际复测；提示词不能硬性限制模型内部推理或框架历史长度。
+## Calls and cost
 
-## 验证边界
-仅实施本地修改和不调用模型的测试。未启动新的付费比赛，未更换模型、未购买服务。此版本尚未证明比70.16更高或达到L10。旧版文件在change_backups/optimization-*中可恢复。
+The only non-empty usage report: input 61,363,416 tokens, of which 61,000,960 were cached; output 111,270; total 61,474,686. About 99.4% of input was cached. Cached tokens are a subset of input and must not be added again. The log gives no evidence that the 61M input was double-counted, but the provider's internal accounting cannot be verified independently. About 208 `observe` and 208 `take_action` calls were made; wrapper layers duplicate tool events, so audits must deduplicate by `tool_call_id`.
 
+Changes made: shorter strategy text, no per-turn narration, shorter notes, no repeated handbook or Skill reads, while keeping the necessary `observe` calls. The savings still need to be measured; a prompt cannot hard-limit the model's internal reasoning or the framework's history length.
 
-## 新反例与本轮改动
+## Validation scope
 
-新公开轨迹 20261015T205449Z/8f361bb8：24月 L1、26.89分/E；考核 C/C/D/C。第18和21月重复报告的预期3→4未发生；7次季度主行动6次申请项目。相对旧基线退步已确认，单一原因未确认，旧环境与数据更新也需纳入对照限制。
+Only local changes and tests that do not call the model were run for this round. No new paid game was started. This version has not been shown to beat 70.16 or to reach L10.
 
-本轮加入跨时间尺度的最终目标比较、弱考核生存优先级、标准库实际收益账本、重复零收益需要新证据的检查和候选终局区间比较。区间不确定时保留未知；零可见增量不等于隐藏/延迟效果为零；跨月净增量不直接当单动作因果。尚无新付费实跑，不宣称已经提分或保证不淘汰。
+## New counterexample and changes in this round
+
+A later run ended at month 24 at L1 with a quantitative score of 26.89 (grade E), with reviews C, C, D, C. Repeated report preparation in months 18 and 21 did not produce the expected output gain, and six of seven quarterly main actions were applications for a key project. The regression against the baseline is confirmed; a single cause is not, and the environment and data updates between the runs also limit the comparison.
+
+This round added: whole-career comparison across time horizons, survival priority after a weak review, a standard-library actual-gain ledger, a check that requires new evidence before repeating a zero-gain action, and comparison of candidate ranges of final-score gain. When a range is uncertain it stays unknown. Zero visible gain does not prove zero hidden or delayed effect, and a cross-month net change is not treated as the effect of a single action. No new paid run has been made, so no score gain or survival guarantee is claimed.

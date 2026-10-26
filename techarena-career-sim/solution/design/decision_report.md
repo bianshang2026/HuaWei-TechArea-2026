@@ -1,12 +1,33 @@
-# 决策报告
+# Decision report
 
-## 目标与方法
-先防止出局，再争取长期职级和财富，兼顾健康、尊严、技能、关系与产出。候选只能来自最新 observe；逐项判断资源可行性、即时影响、延迟风险、剩余时间收益。对未知后果保留不确定性，不写成零风险。
+## Objective and method
 
-## 典型决策（设计示例，非实测轨迹）
-健康显著偏低且提供 Health recovery 时，优先恢复，避免高强度工作；季度仍有 3 点能量时，逐次观察后分配恢复、关系或报告，不预写固定编号。出现历史隐患反馈时比较 2 点排雷与其他生存需求。半年评审前补最薄弱的技能/关系/产出，不保证一定晋升。接近第 48 月时减少跨越游戏终点才能收效的投资。
+Avoid elimination first; then pursue long-term level and wealth while keeping health, dignity, skill, network and output in balance. Candidates come only from the latest `observe`. Each one is judged on feasibility, immediate effect, delayed risk and value over the remaining months. Unknown consequences are kept as uncertainty and never treated as zero risk.
 
-## 验证口径
-单元测试检查会话复用、非法 choice 拒绝、超时恢复、明确终止及步数耗尽。真实 MCP 离线 smoke 用临时库验证五个工具和一个直到结局的协议循环。最低公开能量消耗选项不是最终策略，不将其结局解释为 Skill 策略成绩。
+## Public information and in-run feedback relied on
 
-完整 JiuwenSwarm 策略、真实 token 成本、模型适应性、48 月生存率及排行榜成绩需有效模型配置后实测。不得将通过静态验证等同于具备完整策略性能。
+- The public handbook: the ten levels, the visible statistics and their ranges, the published Energy costs and action effects, the salary schedule, the review grade meanings and the general failure directions.
+- In-run feedback: review grades and manager feedback, warnings, the actual change in statistics after each action, and the recent logs.
+
+No threshold, formula or event outcome from the development dataset is used as a rule.
+
+## Typical decisions (design examples, not recorded trajectories)
+
+When health is clearly low and Health recovery is offered, recovery comes first and high-intensity work is avoided. With 3 Energy left in a quarter, the agent spends it one action at a time, observing after each, across recovery, network or report preparation; no choice IDs are fixed in advance. When feedback points to legacy hidden risk, the 2-Energy Defuse legacy risk action is weighed against other survival needs. Before a six-month review the agent strengthens whichever of skill, network or output the feedback points to, without assuming promotion is guaranteed. Near month 48 it reduces investments that would only pay off after the run ends.
+
+## Principal risks
+
+- Repeated weak reviews: a C or D grade triggers a recovery plan before the next window, even when health is high.
+- Accumulated hidden risk: warnings are acted on when they appear, even if no visible statistic changes.
+- Finances and isolation: optional costs and choices that cut relationships are avoided when savings or network are low.
+- Model behaviour: the agent may skip the helper or misread an outcome; notes and the ledger make this visible, but cannot prevent it.
+
+## Generalisation beyond the development dataset
+
+Every rule is stated in terms of public statistics, grades and warnings, not event names, wording or order. The helper compares actual observed changes rather than expected ones, so it adapts when action effects differ from earlier runs. When the evaluation data changes, the same checks still apply: legality of the offered choice, survival evidence, review recovery and avoidance of repeated zero-gain actions.
+
+## Validation scope
+
+Unit tests cover session reuse, rejection of unoffered choices, timeout recovery, explicit termination and step exhaustion. An offline smoke test runs the five tools against a real MCP server with a temporary database until the run ends. Its trivial lowest-cost policy is not the final strategy, and its ending says nothing about the Skills' score.
+
+The full JiuwenSwarm strategy, its real token cost, its adaptability, its 48-month survival rate and its score all need live runs with a valid model configuration. Passing static validation does not establish strategic performance.
