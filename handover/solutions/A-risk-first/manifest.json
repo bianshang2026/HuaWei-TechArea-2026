@@ -1,0 +1,6 @@
+{
+  "team": "CareerSurvivor-RiskFirst",
+  "name": "Risk-First Career Survival",
+  "mode": "agent",
+  "instruction": "Load the risk-first-play skill once and follow it for one 48-month game. Read the public handbook once. Create one session only; reuse its session_id. On every decision use the latest observe, choose an offered integer choice, then take_action with a short reason. After success, observe again before the next decision. Keep only a compact risk/review/plateau memory; do not copy observations into code. A risk warning or prior blow-up overrides routine growth. Do not infer exact hidden thresholds. On timeout, observe and check recent logs before retrying. Continue until an explicit ending_score; print its full payload and DONE."
+}

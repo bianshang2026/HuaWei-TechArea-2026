@@ -1,0 +1,43 @@
+game,review_month,level,rule,predicted,actual,correct
+g1,6,L1,entry Network>=3 and Output>=3,True,True,True
+g1,12,L2,previous-month network>=6,True,True,True
+g1,18,L3,previous-month output>=16,True,True,True
+g1,24,L4,previous-month skill>=90,False,False,True
+g1,30,L4,previous-month skill>=90,False,False,True
+g1,36,L4,previous-month skill>=90,True,True,True
+g1,42,L5,previous-month skill>=130,False,False,True
+g1,48,L5,previous-month skill>=130,True,True,True
+g2,6,L1,entry Network>=3 and Output>=3,False,False,True
+g2,12,L1,entry Network>=3 and Output>=3,False,False,True
+g3,6,L1,entry Network>=3 and Output>=3,False,False,True
+g3,12,L1,entry Network>=3 and Output>=3,True,True,True
+g3,18,L2,previous-month network>=6,True,True,True
+g3,24,L3,previous-month output>=16,False,False,True
+g3,30,L3,previous-month output>=16,True,True,True
+g3,36,L4,previous-month skill>=90,False,False,True
+g3,42,L4,previous-month skill>=90,False,False,True
+g3,48,L4,previous-month skill>=90,True,True,True
+g4,6,L1,entry Network>=3 and Output>=3,True,True,True
+g4,12,L2,previous-month network>=6,True,True,True
+g4,18,L3,previous-month output>=16,False,False,True
+g4,24,L3,previous-month output>=16,True,True,True
+g4,30,L4,previous-month skill>=90,False,False,True
+g4,36,L4,previous-month skill>=90,False,False,True
+g4,42,L4,previous-month skill>=90,True,True,True
+g4,48,L5,previous-month skill>=130,False,False,True
+g5,6,L1,entry Network>=3 and Output>=3,True,True,True
+g5,12,L2,previous-month network>=6,False,False,True
+g5,18,L2,previous-month network>=6,True,True,True
+g5,24,L3,previous-month output>=16,False,False,True
+g5,30,L3,previous-month output>=16,True,True,True
+g5,36,L4,previous-month skill>=90,False,False,True
+g5,42,L4,previous-month skill>=90,False,False,True
+g5,48,L4,previous-month skill>=90,True,True,True
+g6,6,L1,entry Network>=3 and Output>=3,True,True,True
+g6,12,L2,previous-month network>=6,True,True,True
+g6,18,L3,previous-month output>=16,True,True,True
+g6,24,L4,previous-month skill>=90,False,False,True
+g6,30,L4,previous-month skill>=90,False,False,True
+g6,36,L4,previous-month skill>=90,True,True,True
+g6,42,L5,previous-month skill>=130,False,False,True
+g6,48,L5,previous-month skill>=130,False,False,True
