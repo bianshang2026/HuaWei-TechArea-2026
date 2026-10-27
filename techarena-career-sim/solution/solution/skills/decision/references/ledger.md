@@ -1,0 +1,11 @@
+# Lightweight public ledger protocol
+
+Through the available code tool load `skills/decision/scripts/decision_support.py` using runpy.run_path, resolving its installed Skill path if cwd differs. Store only agent-owned memory at `memory/career-<public session_id>.json`. No simulator storage is an input.
+
+1. Pass the COMPLETE public observation dictionary: current_state.session_id, current_state.time.current_month, current_state.status, current_event, choices (including public status_updates and energy_cost), events and any ending_score. Do not fabricate or truncate away relevant fields.
+2. Initially `ledger = update({}, observation)`. After a confirmed quarterly action: `ledger = update(ledger, fresh_observation, {"choice": previous_integer_choice, "success": actual_success})`. Call once per action. Resolve ambiguous success using public logs first.
+3. `policy_checks(ledger)` returns risk_signal, defuse_due, recovery priorities, affordability and per-choice warnings. Apply Skills' qualitative plan. A risk-adding action is not safe merely because it is legal. defuse_due=false after treatment this quarter does not mean hidden risk is zero; high/critical risk can still need main-action support.
+4. Save JSON memory. CLI alternative: `python <installed-skill>/scripts/decision_support.py --state memory/career-SESSION.json` with a JSON request on stdin containing observation and optional executed_action. The result includes policy_checks without any candidate estimates.
+5. Unknown warnings persist until new explicit public feedback updates them. Re-check current feedback after treatment. Safety margins are strategy settings, not official thresholds. A known same-context plateau requires changed conditions or credible delayed-effect evidence before repeating. Cross-month changes are confounded; do not call them direct action gains.
+
+The legacy compare(ledger, candidates) API remains available if genuine comparable terminal-value estimates exist. It is optional; never invent numbers to make it produce a recommendation. If execution is unavailable, keep the same compact ledger manually and report helper_unavailable once. No helper can force the official model to follow advice.
