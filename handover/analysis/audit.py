@@ -8,7 +8,11 @@ import csv
 import io
 import json
 import re
+import sys
 from pathlib import Path
+
+# timeline.py lives in the sibling tools/ directory.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 import timeline
 
 

@@ -77,6 +77,8 @@ def ranges(ms):
 
 def main():
     games = {p.name.split('-')[0]: parse(p) for p in sorted(Path('runs').glob('*.events.jsonl'))}
+    if not games:
+        raise SystemExit('no runs/*.events.jsonl found; nothing written')
     Path('analysis_data.json').write_text(json.dumps(games, ensure_ascii=False, indent=2))
     monthly, actions, reviews, maxima, plateaus, wealth, risk_rises, fit, out = ([] for _ in range(9))
     for g, data in games.items():

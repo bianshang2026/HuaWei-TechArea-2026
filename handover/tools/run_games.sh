@@ -9,6 +9,8 @@ n=$(( $(wc -l < "$RESULTS") - 1 ))
 failed=0
 for sub in "$@"; do
   n=$((n+1)); log="game-$n.log"; start=$(date '+%H:%M:%S')
+  # A fresh RESULTS file restarts numbering; never overwrite an earlier game's log.
+  if [ -e "$log" ]; then echo "refusing to overwrite $log; move it or use another directory" >&2; exit 2; fi
   # UV_NO_SYNC keeps engine 1.0.5; plain `uv run` re-syncs to the delisted 1.0.2 in uv.lock.
   UV_NO_SYNC=1 uv run python -m career_sim_runner play --submission "$sub" > "$log" 2>&1
   rc=$?
