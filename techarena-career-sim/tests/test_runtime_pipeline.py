@@ -25,7 +25,10 @@ def test_preparation_stops_on_first_failure(monkeypatch):
     with pytest.raises(subprocess.CalledProcessError):
         prep.main()
     assert len(calls) == 1
-    assert 'pip' in calls[0] and '-U' in calls[0]
+    assert 'pip' in calls[0] and '-U' not in calls[0]
+    assert 'career-emulator-engine[mcp]==1.0.6' in calls[0]
+    assert 'career-emulator-techarena==1.0.8' in calls[0]
+    assert 'jiuwenswarm==0.2.4.beta3' in calls[0]
 
 
 @pytest.mark.asyncio

@@ -222,7 +222,15 @@ __marimo__/
 
 # Output & submission for TechArena Career Survival Agent
 .career_sim_runner/
-solution/
 
 # Compatible local runtime
 .venv311/
+
+# Share source and active solution; keep local state and credentials private.
+.env.*
+!.env.example
+.venv*/
+*.sqlite3*
+*.db
+*.db-*
+**/instance_backups/

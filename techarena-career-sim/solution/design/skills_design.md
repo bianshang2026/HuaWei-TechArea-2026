@@ -1,32 +1,42 @@
-# Skill and agent design
+# Skill design and scoring alignment
 
-## Structure
+## Objective
 
-The official entry point is `python -m career_sim_runner play --submission solution`; there is no custom model loop. JiuwenSwarm loads the manifest instruction into the agent identity and then loads four Skills: observer, risk, planner and decision. A single agent applies them in sequence and submits one action at a time to the same session, so no two writes can race.
+The automated version score published on 26 October 2026 is:
 
-- **observer** produces the visible state and the exact offered choices.
-- **risk** produces feasibility, the risk evidence and what is still unknown.
-- **planner** produces the quarterly goal and the preparation for the next six-month review.
-- **decision** combines these into one choice with short notes, then calls the MCP tool.
+`0.80 * mean(three quantitative scores) + 0.10 * mean(Skill instruction quality) + 0.10 * mean(three token-efficiency scores)`.
 
-After every action the agent observes again. Whether the current step is a story event, a quarterly Energy phase or a main action is read from the current event and choices, not from the month number.
+The live-play term uses `quantitative_score`, not `competition_partial_score`. Each weight applies once. For advancing top-ten teams, the final competition score combines 70% Stage 1 and 30% expert review. Documents under `design/` support that expert review; they are not the automated Skill-quality term. No expert sub-weights are assumed.
 
-## Constraints
+Our primary decision objective is a strong complete career across varied runs. Early defensible progression and income have a long remaining horizon, but losing employment, financial stability or wellbeing can destroy that benefit. Capability, delivery and relationships develop together; none has an assumed private promotion threshold. Exact dimension weights and failure formulas are not reconstructed from old runs.
 
-The public MCP tools `new_game`, `observe`, `take_action`, `show_employee_handbook` and `check_latest_logs` are the only sources of state for the strategy. An active game is never restarted. Datasets, hidden counters and the simulator database are never read.
+## Architecture
 
-The published structure is used as given: 3 Energy per quarter with no carry-over, at most one main action per quarter, a review and promotion window every six months, and 48 months in total. Health, dignity, skill, network, output and wealth all need to stay balanced; pushing a single statistic does not replace long-term survival. Treating Health or Dignity at 3 or below as an alert is this design's own safety margin, not a published failure threshold.
+There is one `decision` Skill and one JiuwenSwarm agent. Its description identifies the full-run use case, and the manifest loads it once. It contains the operational loop, priority comparisons, review correction, failure recovery and memory discipline in one place. This avoids redundant or conflicting Skill instructions and extra reviewer-model calls. One Skill is a design choice, not a claim that fewer Skills automatically earn a better quality score.
 
-## Recovery and audit
+All simulation access uses the original five official MCP tools. The policy needs no `decision_support`, additional status tool, interceptor or hidden memory service. Read-only observation follows each accepted action. An uncertain dispatch is investigated before retry, and explicit official endings stop play. We do not change the simulator, data, public results or model configuration.
 
-When a call fails or times out, the agent first observes and reads the recent logs. A timed-out action may already have been committed, so it is never blindly replayed. After two failed recovery attempts the agent reports an infrastructure problem. Only an explicit `ending_score` confirms the end of a run; the agent then prints the full result and DONE.
+An optional standard-library helper compares two supplied public observations. It accepts JSON through standard input and emits JSON through standard output, without file, network or simulator access. It reports net changes, role/month changes and unverified causality. The agent can omit it when Python is unavailable or direct comparison is sufficient. It cannot issue an action, validate a hidden promotion criterion or enforce model compliance.
 
-## Sources and discrepancies
+## Published scoring criteria and design choices
 
-The strategy relies on the public employee handbook, which gives the 0–10 range for Health and Dignity, the quarterly budget and the boundary of hidden information. Bonus values are not hard-coded; the agent checks them at run time against the MCP handbook and the feedback it receives.
+| Component | Design response | Evidence and limits |
+| --- | --- | --- |
+| Live play, 80% | Protect survival and solvency; compare productive progression, future income and balanced development; correct after feedback. | New-version live outcomes require three authorised runs of the same design and environment. No new result is claimed. |
+| Skill quality, 10% | Discoverable front matter, actionable priorities, uncertainty handling, horizon-aware decisions and wording-independent guidance. | Structure checks are necessary; the organiser determines the actual quality score. No local self-awarded score. |
+| Token efficiency, 10% | Load once, concise notes, bounded working memory, selective helper/log use and one verified action loop. | Report total tokens per survived month. Cached input remains counted; provider bills are separate. |
+| Expert review, top ten | Explain decisions, debugging evidence, code boundaries, generality and limitations consistently across Skill, documents and the required video. | No expert score or eligibility is assumed. The video remains to be produced. |
 
-## Whole-career objective and executable gain checks
+Efficiency is 100 at up to 500,000 tokens/month, zero at 3,000,000 or more, and linear between. A run ending before month 48 is capped at 50; missing token/month evidence earns zero under the published calculation. Wall-clock time is not scored. These public thresholds guide overhead reduction, not in-game risk or promotion decisions. A five-point live-play improvement contributes four automated points; a ten-point efficiency improvement contributes one. These comparisons do not justify neglecting survival or the other components.
 
-Survival is a constraint; within it, the agent compares the net value of each option over the rest of the career. High health does not mean the agent can absorb weak reviews, and a promotion window should not be sacrificed for full health or a single statistic gain. Each comparison covers three horizons (now, the next review, the ending) and includes salary after promotion, opportunity cost, reversibility and uncertainty. Without credible numbers the agent does not invent probabilities, hidden weights or thresholds.
+## Generality and evaluation
 
-`skills/decision/scripts/decision_support.py` is a standard-library helper submitted with the Skill and called through the official agent's code tool. It stores a session ledger built only from public observations, computes the actual change after each action, marks cross-month changes as confounded, records weak reviews, and checks each candidate for legality, survival evidence and earlier zero-gain history. It can rank evidence-backed ranges of net final-score gain, but those ranges are the model's hypotheses, not an official formula. It does not intercept MCP calls. If the code tool is unavailable, the agent says so and keeps the same ledger by hand, without claiming that the checks were enforced. How often the helper is actually used, and its effect on scores, must be measured in new runs.
+Decisions depend on offered actions, public costs, current-run warnings, actual changes and review feedback. The policy has no named-event answer map, fixed role ceiling, unpublished safety band or promised promotion route. Changed events, ordering and parameter values should therefore trigger reassessment rather than a remembered answer. Whether the model consistently follows this policy remains an empirical question.
+
+Validate format, helper isolation, score boundary cases, missing data and version matching without model calls. Retain original run evidence and version fingerprints. Include every authorised evaluation, including early elimination; do not cherry-pick strong runs or combine versions. Local estimates remain labelled as development references. Structural validation does not check all semantics or establish submission compliance.
+
+Official source: https://techarena-career-sim.readthedocs.io/en/latest/competition-rules.html
+
+## Current delivery status
+
+This revision replaces the active policy and English design documents; earlier controllers and evidence are preserved in a local archive outside this submission. It has no newly measured game outcome or billed-token improvement. A genuine English `presentation.mp4` is still absent, so the final package is not ready for official submission.

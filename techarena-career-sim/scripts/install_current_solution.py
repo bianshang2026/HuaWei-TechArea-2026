@@ -1,12 +1,9 @@
-"""Back up the named instance, install the current skills and reload without chat."""
+"""Install and verify the current policy, then reload config without a model request."""
 import asyncio
-import hashlib
 import json
 import os
 from pathlib import Path
-import shutil
 import sys
-from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -14,29 +11,23 @@ os.environ['PATH'] = str(Path(sys.executable).parent) + os.pathsep + os.environ.
 
 
 def main():
+    import portalocker
+    from career_sim_runner.harness import atomic_json
     from career_sim_runner.install import install_submission
-    from career_sim_runner.paths import instance_root, jiuwenswarm_skills_dir
-    from career_sim_runner.ws_client import reload_agent_config
+    from career_sim_runner.installed_policy import verify_installed_submission
+    from career_sim_runner.paths import default_db_path
     from career_sim_runner.setup import resolve_instance_ws_url
-    stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
-    backup = ROOT / '.career_sim_runner/dashboard/instance_backups' / ('load-' + stamp)
-    shutil.copytree(instance_root(), backup)
-    record = install_submission(ROOT / 'solution')
-    checks = []
-    for source in sorted((ROOT / 'solution/skills').rglob('*')):
-        if source.is_file() and '__pycache__' not in source.parts and source.suffix != '.pyc':
-            relative = source.relative_to(ROOT / 'solution/skills')
-            target = jiuwenswarm_skills_dir() / relative
-            matched = target.is_file() and hashlib.sha256(source.read_bytes()).digest() == hashlib.sha256(target.read_bytes()).digest()
-            checks.append({'file': str(relative), 'matches': matched})
-    reloaded = asyncio.run(reload_agent_config(resolve_instance_ws_url()))
-    result = {'installed': record.manifest['participant_skill_names'], 'files': checks, 'reloaded': reloaded,
-              'backup': str(backup), 'model_calls': 0}
-    destination = ROOT / '.career_sim_runner/dashboard/current_install_verification.json'
-    destination.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
-    print(json.dumps(result,ensure_ascii=False,indent=2))
-    if not reloaded or not checks or not all(c['matches'] for c in checks):
-        raise RuntimeError('Installation or reload verification failed')
+    from career_sim_runner.ws_client import reload_agent_config
+    with portalocker.Lock(default_db_path().parent / 'agent-run.lock', timeout=0):
+        record = install_submission(ROOT / 'solution')
+        verify_installed_submission(record)
+        reloaded = asyncio.run(reload_agent_config(resolve_instance_ws_url()))
+        if not reloaded:
+            raise RuntimeError('Configuration reload was not acknowledged; no model request was sent')
+        proof = verify_installed_submission(record)
+        result = {**proof, 'reloaded': True, 'backup': record.manifest.get('local_install_backup'), 'model_calls': 0}
+        atomic_json(ROOT / '.career_sim_runner/dashboard/current_install_verification.json', result)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
 
 
 if __name__ == '__main__':

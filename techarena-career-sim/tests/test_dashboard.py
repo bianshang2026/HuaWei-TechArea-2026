@@ -15,6 +15,7 @@ def client(tmp_path, monkeypatch):
     monkeypatch.setattr(server, 'DATA', tmp_path / '.career_sim_runner/dashboard')
     monkeypatch.setattr(server, 'JOBS', {})
     monkeypatch.setattr(server, 'SESSIONS', {'ours'})
+    monkeypatch.setattr(server, 'DELIVERED_OBSERVATIONS', {})
     # No lifespan needed for mocked public tool calls.
     return TestClient(server.app)
 
@@ -70,3 +71,60 @@ def test_valid_action_uses_public_tools(client, monkeypatch):
 def test_unknown_session_and_command(client):
     assert client.get('/api/games/other').status_code == 404
     assert client.post('/api/jobs', headers={'x-console-token': server.TOKEN}, json={'kind': 'arbitrary'}).status_code == 400
+
+
+@pytest.mark.parametrize('old_status', ['running', 'stopping'])
+def test_orphaned_job_exposes_uncertain_status_and_actual_checkpoint(client, old_status):
+    import json
+    job_id = 'a' * 32
+    path = server.DATA / 'jobs' / (job_id + '.json')
+    path.parent.mkdir(parents=True)
+    original = json.dumps({'id': job_id, 'kind': 'agent', 'status': old_status, 'log': ''})
+    path.write_text(original, encoding='utf-8')
+    control = server.DATA / 'controls' / job_id
+    control.mkdir(parents=True)
+    (control / 'progress.json').write_text(json.dumps({'last_month': 26, 'status': 'waiting_model'}))
+    item = client.get('/api/jobs').json()['jobs'][0]
+    assert item['status'] == 'needs_attention'
+    assert item['progress']['last_month'] == 26 and 'state_notice' in item
+    assert path.read_text(encoding='utf-8') == original
+
+
+def test_owned_running_job_is_not_mislabelled_as_orphan(client):
+    server.JOBS['ours'] = {'id': 'ours', 'kind': 'agent', 'status': 'running', 'log': ''}
+    item = client.get('/api/jobs').json()['jobs'][0]
+    assert item['status'] == 'running' and 'state_notice' not in item
+
+
+def test_finished_elimination_remains_official_result(client):
+    import json
+    path = server.DATA / 'jobs/ended.json'
+    path.parent.mkdir(parents=True)
+    result = {'id': 'ended', 'kind': 'agent', 'status': 'passed',
+              'progress': {'ending_score': {'outcome': 'eliminated', 'quantitative_score': 22.37}}}
+    path.write_text(json.dumps(result), encoding='utf-8')
+    item = client.get('/api/jobs').json()['jobs'][0]
+    assert item['progress']['ending_score']['outcome'] == 'eliminated'
+    assert 'state_notice' not in item
+
+
+
+def test_scoring_rules_do_not_self_award_quality_or_total(client):
+    result = client.get('/api/scoring').json()
+    assert result['rules']['automated_weights'] == {'live_play': .8, 'skill_quality': .1, 'token_efficiency': .1}
+    assert result['skill_quality_score'] is None and result['official_version_score'] is None
+
+
+def test_report_reference_preserves_original_and_counts_cached_tokens(client, tmp_path):
+    import json
+    path = tmp_path / '.career_sim_runner/career_emu/outputs/team/run/score_report.json'
+    path.parent.mkdir(parents=True)
+    payload = {'ending_score': {'quantitative_score': 70, 'competition_partial_score': 49, 'survival_months': 48},
+               'token_usage': {'total_tokens': 48000000, 'cache_tokens': 47000000}}
+    path.write_text(json.dumps(payload), encoding='utf-8')
+    original = path.read_bytes()
+    item = client.get('/api/reports').json()['reports'][0]
+    assert item['scoring_reference']['quantitative_score'] == 70
+    assert item['scoring_reference']['token_efficiency_score'] == 80
+    assert item['scoring_reference']['automated_version_score'] is None
+    assert item['ending_score'] == payload['ending_score'] and path.read_bytes() == original

@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11, <4"
 resolution-markers = [
     "python_full_version >= '3.15' and sys_platform == 'win32'",
@@ -192,9 +192,9 @@ name = "aiologic"
 version = "0.17.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "sniffio", marker = "python_full_version < '3.13'" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
-    { name = "wrapt", marker = "python_full_version < '3.13'" },
+    { name = "sniffio" },
+    { name = "typing-extensions" },
+    { name = "wrapt" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/53/a7/809482759f40079f4c4328c7318bf569ae25d457f5017aad30a1b9aafedc/aiologic-0.17.0.tar.gz", hash = "sha256:65aa058e858c94cd208badb188e7f00b54dcabb3ba85b34f794db98074d108b9", size = 251625, upload-time = "2026-06-14T12:24:35.367Z" }
 wheels = [
@@ -555,7 +555,7 @@ wheels = [
 
 [[package]]
 name = "career-emulator-engine"
-version = "1.0.2"
+version = "1.0.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
@@ -563,9 +563,9 @@ dependencies = [
     { name = "career-emulator-techarena" },
     { name = "msgpack" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d6/9e/507cda7179b7aa20bd05019d7a8efa2aa43d23bf5fa7abe2f413b50003a8/career_emulator_engine-1.0.2.tar.gz", hash = "sha256:b23328722f78339c33af8486ec77bacb7500df931983d9eb2b83cb008fdcfd5d", size = 50573, upload-time = "2026-10-12T20:59:32.857Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/22/2d/6842a0e58f1fa0d371a626275b6aab9d1052ee1dcde8c5b62398e41e8991/career_emulator_engine-1.0.6.tar.gz", hash = "sha256:5de2936cdc27d1e6de76120adf9ff93e15fe939d0e87aefb19eed6187bb7657b", size = 68590, upload-time = "2026-10-23T15:55:00.363Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/04/43/f02aa22bc08c7dbe68dbf97544997ea7cff45956d40e2e3cf07f943070a8/career_emulator_engine-1.0.2-py3-none-any.whl", hash = "sha256:e0c15fa1ba5287acbe6b574f9d7fe2e30bb40f712eb2cf1eaebdec7d9d92375e", size = 58178, upload-time = "2026-10-12T20:59:31.418Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/e8/8c0ffdec2bd7fb56c963ffef5f2fda62504afdf7af7a473676c87910ca51/career_emulator_engine-1.0.6-py3-none-any.whl", hash = "sha256:dfcef20a13b5b2e9806d68bf4f8342b5ae3aafc1955be6160e9d1b12bd0e666d", size = 58012, upload-time = "2026-10-23T15:54:59.026Z" },
 ]
 
 [package.optional-dependencies]
@@ -575,11 +575,11 @@ mcp = [
 
 [[package]]
 name = "career-emulator-techarena"
-version = "1.0.2"
+version = "1.0.8"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/0f/b9/43829afcf8d633ac1f2d1e279ef7e1c46a6e681499f5e8a2fc9b38e5649c/career_emulator_techarena-1.0.2.tar.gz", hash = "sha256:fbdb61bb322b4ccca10b9ee050ed6875069a72ffb9e3ad779480de49c7a4400d", size = 240050, upload-time = "2026-10-12T21:01:17.16Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e4/5a/b1fe6fe83b72c282080db616a7bffb167b1d646bdb60de018ba562b8b2a6/career_emulator_techarena-1.0.8.tar.gz", hash = "sha256:e08daac4e173c036409f28cc86269b856d940cf1edc6b345623005a0990f6e4a", size = 238932, upload-time = "2026-10-25T16:15:03.932Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/0d/c160936e592c071e86bb8a7ced100157f99674f22af19994bba3423fdcbe/career_emulator_techarena-1.0.2-py3-none-any.whl", hash = "sha256:5386ff3c365f6bc25633d7e763ed90e928460d73f0ec0469bb5a0a888295b8d0", size = 282802, upload-time = "2026-10-12T21:01:15.486Z" },
+    { url = "https://files.pythonhosted.org/packages/51/8e/9e7f9090b30d4a88bc4c0a35a75ba42c048f40bb848ddb0345004e6251df/career_emulator_techarena-1.0.8-py3-none-any.whl", hash = "sha256:46f0d7dc9600a8153eb6df1d9f85135d39b65d64dab403c7e0a0893ae5869619", size = 281192, upload-time = "2026-10-25T16:15:02.353Z" },
 ]
 
 [[package]]
@@ -622,8 +622,8 @@ test = [
 
 [package.metadata]
 requires-dist = [
-    { name = "career-emulator-engine", extras = ["mcp"], specifier = "==1.0.2" },
-    { name = "career-emulator-techarena", specifier = "==1.0.2" },
+    { name = "career-emulator-engine", extras = ["mcp"], specifier = "==1.0.6" },
+    { name = "career-emulator-techarena", specifier = "==1.0.8" },
     { name = "fastmcp", specifier = ">=2,<3" },
     { name = "jiuwenswarm", specifier = "==0.2.4b3" },
     { name = "pip" },
@@ -1011,8 +1011,8 @@ name = "culsans"
 version = "0.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "aiologic", marker = "python_full_version < '3.13'" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
+    { name = "aiologic" },
+    { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d9/e3/49afa1bc180e0d28008ec6bcdf82a4072d1c7a41032b5b759b60814ca4b0/culsans-0.11.0.tar.gz", hash = "sha256:0b43d0d05dce6106293d114c86e3fb4bfc63088cfe8ff08ed3fe36891447fe33", size = 107546, upload-time = "2025-12-31T23:15:38.196Z" }
 wheels = [
@@ -1826,7 +1826,7 @@ name = "importlib-metadata"
 version = "9.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "zipp", marker = "python_full_version < '3.13'" },
+    { name = "zipp" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/a9/01/15bb152d77b21318514a96f43af312635eb2500c96b55398d020c93d86ea/importlib_metadata-9.0.0.tar.gz", hash = "sha256:a4f57ab599e6a2e3016d7595cfd72eb4661a5106e787a95bcc90c7105b831efc", size = 56405, upload-time = "2026-03-20T06:42:56.999Z" }
 wheels = [
@@ -5006,8 +5006,8 @@ name = "secretstorage"
 version = "3.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cryptography", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "jeepney", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
+    { name = "cryptography" },
+    { name = "jeepney" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/1c/03/e834bcd866f2f8a49a85eaff47340affa3bfa391ee9912a952a1faa68c7b/secretstorage-3.5.0.tar.gz", hash = "sha256:f04b8e4689cbce351744d5537bf6b1329c6fc68f91fa666f60a380edddcd11be", size = 19884, upload-time = "2025-11-23T19:02:53.191Z" }
 wheels = [

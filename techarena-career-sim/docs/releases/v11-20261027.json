@@ -1,0 +1,15 @@
+{
+  "published_date": "2026-10-27",
+  "version": "CareerSurvivor v11",
+  "local_runtime_tests_passed": 258,
+  "publish_bundle_tests_passed": 259,
+  "official_public_protocol_check": "passed_without_model_calls",
+  "official_final_submission_validation": "missing_presentation.mp4",
+  "model_calls_during_update": 0,
+  "private_credentials_and_runtime_data_included": false,
+  "pinned_official_reference": "00b084a88732d81e595db88b26dde90d44e72d87",
+  "base_commit": "bba3f12b463d01ec4ebddc4d9c1ad57067d971e4",
+  "collaborator_handover_preserved": true,
+  "previous_active_solution_archived": true,
+  "notes": "Source update only; no new model-driven performance result."
+}

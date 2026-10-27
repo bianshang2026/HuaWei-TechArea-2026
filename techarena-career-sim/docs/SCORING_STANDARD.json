@@ -1,0 +1,16 @@
+{
+  "published_date": "2026-10-26",
+  "source": "https://techarena-career-sim.readthedocs.io/en/latest/competition-rules.html",
+  "automated_weights": {
+    "live_play": 0.8,
+    "skill_quality": 0.1,
+    "token_efficiency": 0.1
+  },
+  "three_distinct_same_version_runs_required": true,
+  "quality_not_self_awarded": true,
+  "legacy_partial_not_used": true,
+  "old_evidence_preserved": true,
+  "active_policy": "CareerSurvivor v11: Current-run evidence and score efficiency",
+  "legacy_archive": "strategy_candidates/legacy-v9.1-before-score-standard-20261026",
+  "paid_validation": "not_authorised_or_run"
+}

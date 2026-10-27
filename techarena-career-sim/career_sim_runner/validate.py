@@ -1,7 +1,6 @@
 """Preflight validation for the standalone participant runner."""
 
 import asyncio
-import inspect
 from pathlib import Path
 from typing import cast
 
@@ -47,17 +46,14 @@ def _check_db_writable(db_path: Path) -> tuple[bool, str]:
 
 
 def _check_dataset_ready() -> tuple[bool, str]:
-    """Return whether the installed Career Emulator dataset is present."""
-    import career_emulator.failure_conditions  # pylint: disable=import-outside-toplevel
-
-    package_root = Path(inspect.getfile(career_emulator.failure_conditions)).resolve().parent
-    condition_dir = package_root / "data" / "dataset" / "failure_conditions"
-    if list(condition_dir.glob("*.json")) + list(condition_dir.glob("*.data")):
-        return True, f"Installed {EMULATOR_CLI} dataset is available at {condition_dir}"
-    return False, (
-        f"Installed {EMULATOR_CLI} dataset is missing under {condition_dir}. "
-        f"Run `uv run {EMULATOR_CLI} update --source distribution`."
-    )
+    """Inspect installed metadata only; the public stdio smoke verifies data loading."""
+    from importlib.metadata import PackageNotFoundError, version
+    try:
+        engine = version('career-emulator-engine')
+        dataset = version('career-emulator-techarena')
+    except PackageNotFoundError:
+        return False, 'Official simulator packages are not installed'
+    return True, f'Installed engine={engine}, data={dataset}; public MCP smoke separately verifies dataset loading'
 
 
 async def validate_environment(ws_url: str | None = None, db_path: Path | None = None) -> ValidationReport:

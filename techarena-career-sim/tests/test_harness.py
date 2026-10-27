@@ -75,17 +75,15 @@ def test_resume_requires_exact_strategy_environment_and_acknowledgement(tmp_path
 
 @pytest.mark.asyncio
 async def test_score_never_uses_latest_session_or_narrative(tmp_path,monkeypatch):
-    reads=[]
-    async def read(db,sid):
-        reads.append(sid)
-        return {}
-    monkeypatch.setattr(score,'read_ending_score',read)
+    from career_sim_runner import db
+    async def forbidden(*args):
+        raise AssertionError('A score report must never read a simulator database')
+    monkeypatch.setattr(db, 'read_ending_score', forbidden)
     narrative=tmp_path/'fake.log'
     narrative.write_text('```json\n{"outcome":"completed","competition_partial_score":100}\n```')
     record=SimpleNamespace(submission_name='x',submission_dir='x',skill_name='s')
     from career_sim_runner.models import TokenUsage
     report=await score.build_score_report(record,tmp_path/'db',tmp_path,TokenUsage(),0,None,narrative,None)
-    assert reads==[]
     assert report.ending_score=={}
     assert report.play_exit_code==1
 
@@ -105,6 +103,7 @@ async def test_resume_does_not_install_or_send_unknown_session(tmp_path,monkeypa
     monkeypatch.setattr(headless_play,'load_last_output_dir',lambda:out)
     record=SimpleNamespace(submission_dir=str(tmp_path/'solution'),manifest={'mode':'agent'})
     monkeypatch.setattr(headless_play,'load_active_install',lambda:record)
+    monkeypatch.setattr(headless_play,'verify_installed_submission',lambda record:{'verified':True})
     def forbid_install(**kwargs):
         raise AssertionError('Resume must not install')
     monkeypatch.setattr(headless_play,'install_submission',forbid_install)

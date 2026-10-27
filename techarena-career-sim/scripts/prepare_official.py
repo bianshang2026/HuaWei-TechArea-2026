@@ -4,14 +4,17 @@ import os
 import subprocess
 import sys
 import socket
+import tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def commands():
+    dependencies = tomllib.loads((ROOT / 'pyproject.toml').read_text(encoding='utf-8'))['project']['dependencies']
+    pinned = [item for item in dependencies if item.startswith(('career-emulator-', 'jiuwenswarm==', 'fastmcp'))]
     return [
-        [sys.executable, '-m', 'pip', 'install', '-U', 'career-emulator-engine', 'career-emulator-techarena'],
-        [str(Path(sys.executable).parent / 'career-emulator-engine.exe'), 'update', '--source', 'distribution'],
+        [sys.executable, '-m', 'pip', 'install', *pinned],
+        [str(Path(sys.executable).parent / 'career-emulator-engine.exe'), 'update', '--source', 'distribution', '--split', 'dev'],
         [sys.executable, '-m', 'career_sim_runner', 'setup'],
     ]
 

@@ -56,7 +56,7 @@ def ensure_instance_configured() -> Path:
         raise RuntimeError(
             f"\033[41mcareer-emulator-engine[mcp]\033[0m is not installed in the same environment as JiuwenSwarm: {cwd}"
         )
-    mcp["servers"] = [
+    servers = [
         {
             "name": EMULATOR_MCP_SERVER_NAME,
             "enabled": True,
@@ -73,6 +73,10 @@ def ensure_instance_configured() -> Path:
             },
         }
     ]
+    from career_sim_runner.guard_config import wrap_entry
+    servers[0] = wrap_entry(servers[0])
+    mcp['servers'] = [entry for entry in mcp.get('servers', [])
+                      if entry.get('name') != EMULATOR_MCP_SERVER_NAME] + servers
     with config_path.open("w", encoding="utf-8") as handle:
         yaml.dump(data, handle)
     ensure_instance_env_overlay()

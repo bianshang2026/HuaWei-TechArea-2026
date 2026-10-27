@@ -1,3 +1,32 @@
+# CareerSurvivor v11 - current project snapshot (27 October 2026)
+
+This directory contains the current single-agent policy, Windows console, public-tool runner and regression tests. The original upstream guide follows below.
+
+- Scoring target: 80% three-run mean quantitative outcome, 10% Skill instruction quality, 10% token efficiency. Local scores are development references.
+- Runtime repairs: public MCP event-based ending scores, configured database identity for resume, installed-policy verification, feedback-safe manual choices, and agent-only execution.
+- Verification: 258 tests passed before publication; official temporary-database protocol check passed with no model calls. This is not evidence of a new model-driven score.
+- The final submission is still missing `solution/presentation.mp4`. No final-submission success or improved strategy score is claimed.
+- API keys, virtual environments, simulator databases, local backups and raw game records are not included. Copy `.env.example` to a private `.env` and use your own authorised configuration. Never commit it.
+- `strategy_candidates/` contains inactive development material required by historical regression tests. It is outside the active `solution/` and is not the final competition submission.
+- The pinned official participant-side validator is preserved under `vendor/official_runner/`; a fresh clone can validate without a hidden local cache. Simulator code and datasets are obtained through the pinned package dependencies, not copied into this repository.
+
+Windows/Python 3.11 setup, from this directory:
+
+```powershell
+$env:UV_PROJECT_ENVIRONMENT = ".venv311"
+uv sync --python 3.11
+# Create .env from .env.example only if it does not exist, then edit it privately.
+.\.venv311\Scripts\python.exe -m career_sim_runner setup
+.\.venv311\Scripts\python.exe -m pytest -q -p no:cacheprovider
+.\.venv311\Scripts\python.exe -m career_sim_runner validate --submission solution
+```
+
+The final validation command currently reports the missing video. Local-run structure and final submission readiness are different checks. Start JiuwenSwarm with `start-jiuwen.cmd`, then the console with `start-console.cmd`. Loading a policy requires no model request; starting a full Agent game does.
+
+See `docs/设计标准与评分口径_20261026.md` and `docs/runtime-fixes-20261027/五项运行问题修复报告.md`. Historical documentation may contain machine-local paths and references to records retained only on the original computer.
+
+---
+
 # TechArena: Career Survival Agent
 
 [![Documentation](https://img.shields.io/badge/Docs-blue?style=for-the-badge&logo=readthedocs&link=https%3A%2F%2Ftecharena-career-sim.readthedocs.io%2Fen%2Flatest%2Findex.html)](https://techarena-career-sim.readthedocs.io/en/latest/) [![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=GitHub)](https://github.com/RAI-Internal/techarena-career-sim)

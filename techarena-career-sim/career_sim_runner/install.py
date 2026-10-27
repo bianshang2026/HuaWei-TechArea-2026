@@ -17,13 +17,14 @@ from career_sim_runner.paths import (
     jiuwenswarm_skills_state_path,
 )
 from career_sim_runner.setup import ensure_instance_initialized
+from career_sim_runner.paths import repo_root
 from career_sim_runner.skill_contract import (
     list_bundle_skill_ids,
     load_manifest,
     resolve_skills_root,
     validate_submission_contract,
 )
-from career_sim_runner.utils import normalize_text
+from career_sim_runner.installed_policy import identity_content, verify_installed_submission
 
 
 def install_submission(
@@ -40,15 +41,32 @@ def install_submission(
     label = str(details["submission_name"])
     resolved_skills_dir = skills_dir or jiuwenswarm_skills_dir()
 
+    # Preserve the real instance before the official installer resets its workspace.
+    install_backup = None
+    if resolved_skills_dir.resolve() == jiuwenswarm_skills_dir().resolve():
+        from datetime import datetime, timezone
+        import uuid
+        agent = (jiuwenswarm_data_dir() / 'agent').resolve()
+        if not resolved_skills_dir.resolve().is_relative_to(agent):
+            raise RuntimeError('Skills reset path must stay inside the named agent workspace')
+        if agent.is_dir():
+            install_backup = (repo_root() / '.career_sim_runner/dashboard/instance_backups' /
+                              ('verified-install-' + datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ') + '-' + uuid.uuid4().hex[:8])).resolve()
+            if not install_backup.is_relative_to(repo_root().resolve() / '.career_sim_runner/dashboard/instance_backups'):
+                raise RuntimeError('Instance backup path is outside the managed backup directory')
+            shutil.copytree(agent, install_backup, ignore=shutil.ignore_patterns('.env', '.env.*'))
+
     # Clean up
     todo_dir = resolved_skills_dir.with_name("todo")
     hist_dir = resolved_skills_dir.with_name(".agent_history")
     session_dir = resolved_skills_dir.parent.with_name("sessions")
-    team_dir = session_dir.parent.with_name(".agent_teams")
     mem_dir = resolved_skills_dir.with_name("memory")
     for file in chain(
-        todo_dir.glob("*"), hist_dir.glob("*"), session_dir.glob("*"), team_dir.glob("*"), mem_dir.glob("*.md")
+        todo_dir.glob("*"), hist_dir.glob("*"), session_dir.glob("*"), mem_dir.glob("*.md")
     ):
+        allowed_roots = (todo_dir.resolve(), hist_dir.resolve(), session_dir.resolve(), mem_dir.resolve())
+        if not any(file.resolve().is_relative_to(root) for root in allowed_roots):
+            raise RuntimeError('Cleanup target resolves outside the selected agent directories')
         if file.is_file():
             os.remove(file)
         elif file.is_dir():
@@ -70,6 +88,7 @@ def install_submission(
             **manifest,
             "submission_mode": mode,
             "participant_skill_names": participant_skill_names,
+            "local_install_backup": str(install_backup) if install_backup else None,
         },
     )
     _write_skills_state(
@@ -80,6 +99,7 @@ def install_submission(
         }
     )
     _write_identity_md(participant_skill_names, manifest)
+    verify_installed_submission(record)
     active_install_path().write_text(json.dumps(record.to_dict(), ensure_ascii=False, indent=2), encoding="utf-8")
     return record
 
@@ -99,6 +119,8 @@ def _reset_skills_workspace(skills_dir: Path) -> None:
     for child in skills_dir.iterdir():
         if child.name == "skills_state.json":
             continue
+        if not child.resolve().is_relative_to(skills_dir.resolve()):
+            raise RuntimeError('Skill reset target resolves outside the selected workspace')
         if child.is_dir():
             shutil.rmtree(child)
         else:
@@ -140,15 +162,7 @@ def _write_identity_md(participant_skill_names: list[str], manifest: dict[str, A
     The content persists in the system prompt on every model call via
     ContextAssembleRail, surviving context compression.
     """
-    template_path = Path(__file__).resolve().parent / "prompts" / "identity.md"
-    template = template_path.read_text(encoding="utf-8")
-    skills_text = "- " + "\n- ".join(normalize_text(str(name)) for name in participant_skill_names)
-    raw_instruction = str(manifest.get("instruction") or "").strip()
-    instruction = normalize_text(raw_instruction) if raw_instruction else "(no extra strategy instructions provided)"
-    content = template.format(
-        participant_skills=skills_text,
-        instruction=instruction,
-    )
+    content = identity_content(participant_skill_names, manifest)
     dest = jiuwenswarm_data_dir() / "agent" / "workspace" / "IDENTITY.md"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(content, encoding="utf-8")

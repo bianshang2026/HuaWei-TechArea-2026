@@ -14,12 +14,15 @@ import uuid
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import HTMLResponse, JSONResponse, Response
 from pydantic import BaseModel, Field
+from dashboard.observations import delivered, fingerprint as stable_fingerprint, new_feedback
+from career_sim_runner.paths import default_db_path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / '.career_sim_runner' / 'dashboard'
 TOKEN = secrets.token_urlsafe(32)
 JOBS = {}
 SESSIONS = set()
+DELIVERED_OBSERVATIONS = {}
 GAME_LOCK = asyncio.Lock()
 JOB_LOCK = asyncio.Lock()
 
@@ -50,11 +53,15 @@ def settings_status():
 @asynccontextmanager
 async def lifespan(app):
     DATA.mkdir(parents=True, exist_ok=True)
-    os.environ['CAREER_EMULATOR_DB'] = str(DATA / 'manual.sqlite3')
-    os.environ['CAREER_EMULATOR_LOG_DIR'] = str(DATA / 'logs')
     from fastmcp import Client
-    from career_emulator.server import mcp_server
-    async with Client(mcp_server) as client:
+    from fastmcp.client.transports import StdioTransport
+    engine = Path(sys.executable).parent / ('career-emulator-engine-mcp.exe' if os.name == 'nt' else 'career-emulator-engine-mcp')
+    environment = dict(os.environ)
+    environment.update(PYTHONUTF8='1', CAREER_EMULATOR_DB=str(DATA / 'manual_20261026.sqlite3'),
+                       CAREER_EMULATOR_LOG_DIR=str(DATA / 'logs_20261026'))
+    transport = StdioTransport(command=str(engine), args=['--update', 'skip'], env=environment,
+                               cwd=str(ROOT), keep_alive=False)
+    async with Client(transport) as client:
         app.state.mcp = client
         yield
     for job in JOBS.values():
@@ -109,10 +116,26 @@ def resume_status():
             raise ValueError('Output path is not owned by this project')
         active = json.loads((runtime / 'active_install.json').read_text(encoding='utf-8'))
         drive_id = (runtime / 'last_drive_session.txt').read_text(encoding='utf-8').strip()
-        validate_resume(output, Path(active['submission_dir']), drive_id, runtime / 'career_emulator.sqlite3')
+        validate_resume(output, Path(active['submission_dir']), drive_id, default_db_path())
         return {'available': True, 'message': '可恢复原实验；不会重新安装或更新环境。'}
     except (OSError, ValueError, KeyError):
         return {'available': False, 'message': '当前没有停止已确认、策略及环境一致的可续跑实验。旧记录不能自动续跑。'}
+
+
+def installation_status():
+    from career_sim_runner.installed_policy import verify_installed_submission
+    from career_sim_runner.models import InstallRecord
+    try:
+        source = json.loads((ROOT / 'solution/manifest.json').read_text(encoding='utf-8'))
+        payload = json.loads((ROOT / '.career_sim_runner/career_emu/active_install.json').read_text(encoding='utf-8'))
+        try:
+            proof = verify_installed_submission(InstallRecord(**payload))
+            return {**proof, 'source_name': source.get('name'), 'installed_name': payload['manifest'].get('name')}
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            return {'verified': False, 'source_name': source.get('name'),
+                    'installed_name': payload.get('manifest', {}).get('name'), 'message': str(exc)}
+    except (OSError, ValueError, KeyError, TypeError):
+        return {'verified': False, 'message': '当前策略尚无完整安装验证；新局会先安装并核对。'}
 
 
 @app.get('/api/status')
@@ -127,7 +150,8 @@ async def status():
         pass
     return {'settings': settings_status(), 'backend': reachable, 'resume': resume_status(),
             'project': str(ROOT), 'python': sys.version.split()[0],
-            'runtime_note': 'Python 环境兼容。' if (3, 11) <= sys.version_info[:2] < (3, 14) else '请使用 .venv311 启动控制台。',
+            'runtime_note': '已升级官方环境：engine 1.0.6 / data 1.0.8 / JiuwenSwarm 0.2.4b3；原始官方 MCP。旧局须在原环境恢复，提交文档和视频仍需完善。' if (3, 11) <= sys.version_info[:2] < (3, 14) else '请使用 .venv311 启动控制台。',
+            'installation': installation_status(),
             'skills': [p.parent.name for p in sorted((ROOT / 'solution/skills').glob('*/SKILL.md'))]}
 
 
@@ -184,7 +208,7 @@ async def new_game():
             raise HTTPException(502, '模拟器未返回会话编号')
         sid = created['session_id']
         SESSIONS.add(sid)
-        return {'session_id': sid, 'observation': await tool('observe', {'session_id': sid})}
+        return delivered(sid, await tool('observe', {'session_id': sid}), DELIVERED_OBSERVATIONS)
 
 
 def own_session(sid):
@@ -196,8 +220,9 @@ def own_session(sid):
 async def observe(sid: str):
     own_session(sid)
     async with GAME_LOCK:
-        return {'session_id': sid, 'observation': await tool('observe', {'session_id': sid}),
-                'logs': await tool('check_latest_logs', {'session_id': sid, 'count': 10})}
+        response = delivered(sid, await tool('observe', {'session_id': sid}), DELIVERED_OBSERVATIONS)
+        response['logs'] = await tool('check_latest_logs', {'session_id': sid, 'count': 10})
+        return response
 
 
 class Action(BaseModel):
@@ -207,8 +232,7 @@ class Action(BaseModel):
 
 
 def observation_id(observation):
-    import hashlib
-    return hashlib.sha256(json.dumps(observation, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+    return stable_fingerprint(observation)
 
 
 @app.post('/api/games/{sid}/actions')
@@ -216,8 +240,9 @@ async def action(sid: str, body: Action):
     own_session(sid)
     async with GAME_LOCK:
         before = await tool('observe', {'session_id': sid})
-        if observation_id(before) != body.observation_id:
-            raise HTTPException(409, '状态已变化，请刷新后重新选择')
+        if observation_id(before) != body.observation_id or new_feedback(sid, before, DELIVERED_OBSERVATIONS):
+            latest = delivered(sid, before, DELIVERED_OBSERVATIONS)
+            raise HTTPException(409, {'message': '状态或反馈已变化，请阅读最新内容后重新选择', **latest})
         if before.get('ending_score') is not None:
             raise HTTPException(409, '本局已结束')
         if body.choice not in {item['choice'] for item in before.get('choices', [])}:
@@ -225,7 +250,7 @@ async def action(sid: str, body: Action):
         result = await tool('take_action', {'session_id': sid, 'choice': body.choice, 'notes': body.notes})
         if not result.get('success'):
             raise HTTPException(400, redact(result.get('error', '动作失败，请刷新状态')))
-        return {'session_id': sid, 'observation': await tool('observe', {'session_id': sid})}
+        return delivered(sid, await tool('observe', {'session_id': sid}), DELIVERED_OBSERVATIONS)
 
 
 @app.get('/api/handbook')
@@ -238,7 +263,7 @@ async def fingerprint(sid: str):
     own_session(sid)
     async with GAME_LOCK:
         obs = await tool('observe', {'session_id': sid})
-        return {'session_id': sid, 'observation': obs, 'observation_id': observation_id(obs)}
+        return delivered(sid, obs, DELIVERED_OBSERVATIONS)
 
 
 class StartJob(BaseModel):
@@ -254,7 +279,7 @@ class StartJob(BaseModel):
 
 
 COMMANDS = {
-    'validate': ['-m', 'career_sim_runner', 'validate', '--submission', 'solution', '--ws-url', 'ws://127.0.0.1:19092'],
+    'validate': ['scripts/validate_current_official.py', '--submission', 'solution'],
     'prepare': ['scripts/prepare_official.py'],
     'load': ['scripts/install_current_solution.py'],
     'tests': ['-m', 'pytest', '-q', '-p', 'no:cacheprovider'],
@@ -332,6 +357,8 @@ async def execute_job(job):
                     job.update(status='needs_attention', stop_status='unconfirmed')
             except (OSError, ValueError):
                 pass
+        if job['kind'] in ('agent', 'resume') and job.get('status') == 'passed':
+            job['status'] = 'finished'  # Execution ended; the official score determines success.
         job['finished_at'] = datetime.now(timezone.utc).isoformat()
         (DATA / 'jobs').mkdir(exist_ok=True)
         (DATA / 'jobs' / (job['id'] + '.json')).write_text(json.dumps(public_job(job), ensure_ascii=False, indent=2), encoding='utf-8')
@@ -385,20 +412,32 @@ async def jobs():
         try:
             item = json.loads(p.read_text(encoding='utf-8'))
             if item['id'] not in JOBS:
+                item = public_job(item)
+                if item.get('status') in ('running', 'stopping'):
+                    item = {**item, 'status': 'needs_attention',
+                            'state_notice': '此任务不由当前网页进程管理，保存的运行状态可能已过期；需核对后端后才能续跑。'}
                 stored.append(item)
         except (OSError, ValueError, KeyError):
             continue
     return {'jobs': [public_job(j) for j in reversed(list(JOBS.values()))] + stored}
 
 
+@app.get('/api/scoring')
+async def scoring_standard():
+    from career_sim_runner.competition_scoring import RULES
+    return {'rules': RULES, 'skill_quality_score': None, 'official_version_score': None}
+
+
 @app.get('/api/reports')
 async def reports():
+    from career_sim_runner.competition_scoring import run_components
     output = []
     for path in sorted((ROOT / '.career_sim_runner/career_emu/outputs').rglob('score_report.json'), key=lambda p: p.stat().st_mtime, reverse=True)[:20]:
         try:
             report = json.loads(path.read_text(encoding='utf-8'))
             output.append({'name': report.get('submission_name', path.parent.parent.name), 'time': report.get('scored_at', path.parent.name),
                            'ending_score': report.get('ending_score'), 'token_usage': report.get('token_usage'),
+                           'scoring_reference': run_components(report.get('ending_score'), report.get('token_usage')),
                            'termination_reason': redact(report.get('termination_reason') or '')})
         except (ValueError, OSError):
             continue

@@ -3,7 +3,7 @@ import importlib.util
 from pathlib import Path
 import pytest
 
-path = Path(__file__).resolve().parents[1] / "scripts/agent_loop.py"
+path = Path(__file__).resolve().parents[1] / "strategy_candidates/legacy-v9.1-before-score-standard-20261026/skills/decision/scripts/agent_loop.py"
 spec = importlib.util.spec_from_file_location("agent_loop", path)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)

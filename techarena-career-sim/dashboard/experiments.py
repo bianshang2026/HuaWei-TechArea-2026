@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from career_sim_runner.harness import analyze_events
+from career_sim_runner.competition_scoring import run_components
 
 
 def load_experiments(root: Path) -> list[dict]:
@@ -33,5 +34,7 @@ def load_experiments(root: Path) -> list[dict]:
                         'stop_status': checkpoint.get('stop_status'),
                         'termination_reason': report.get('termination_reason') or checkpoint.get('termination_reason'),
                         'analysis': analysis, 'billing': read('billing.json'),
+                        'scoring_reference': run_components(report.get('ending_score') or checkpoint.get('ending_score'),
+                                                            report.get('token_usage') or checkpoint.get('usage')),
                         'score_source': 'bound_simulator_session' if manifest and report.get('session_id') else 'legacy_report_not_reverified'})
     return entries

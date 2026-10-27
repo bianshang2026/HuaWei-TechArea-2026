@@ -5,6 +5,7 @@ import asyncio
 import json
 import os
 import sys
+import subprocess
 from pathlib import Path
 from typing import TextIO
 
@@ -24,15 +25,14 @@ from career_sim_runner.paths import (
 )
 from career_sim_runner.replay import build_replay_report, print_replay_rich, write_replay_report
 from career_sim_runner.replay.live import LiveReplayObserver
-from career_sim_runner.report import format_score_report, format_validation_report, print_termination_error
-from career_sim_runner.score import build_score_report, write_score_report
+from career_sim_runner.report import format_score_report, print_termination_error
+from career_sim_runner.score import build_score_report
 from career_sim_runner.setup import (
     ensure_instance_configured,
     resolve_instance_ws_url,
     setup_summary,
     tool_availability,
 )
-from career_sim_runner.validate import validate_all
 
 
 def configure_stdio(stream: TextIO, encoding: str = "utf-8") -> None:
@@ -165,20 +165,22 @@ def main() -> int:
         return 0
 
     if args.command == "validate":
-        resolved_ws_url = args.ws_url or resolve_instance_ws_url()
-        validation_report = validate_all(Path(args.submission), ws_url=resolved_ws_url, db_path=Path(args.db))
-        print(format_validation_report(validation_report))
-        return 0 if validation_report.ok else 1
+        wrapper = Path(__file__).resolve().parents[1] / 'scripts/validate_current_official.py'
+        return subprocess.run([sys.executable, '-X', 'utf8', str(wrapper),
+                               '--submission', str(Path(args.submission).resolve())]).returncode
 
     if args.command == "install":
-        record = install_submission(Path(args.submission))
+        import portalocker
+        ensure_runtime_dirs()
+        with portalocker.Lock(default_db_path().parent / 'agent-run.lock', timeout=0):
+            record = install_submission(Path(args.submission))
         _print_json(record.to_dict())
         return 0
 
     if args.command == "play":
         limits = {key: getattr(args, key) for key in ('max_actions', 'max_tool_calls', 'max_reported_tokens', 'idle_timeout_s', 'no_progress_timeout_s')}
         os.environ['CAREER_RUN_LIMITS'] = json.dumps(limits)
-        submission = Path(args.submission) if args.submission else None
+        submission = Path(args.submission) if args.submission else (None if args.continue_run else Path(__file__).resolve().parents[1] / 'solution')
         resolved_ws_url = args.ws_url or resolve_instance_ws_url()
         observer: LiveReplayObserver | None = None
         if not args.quiet:
@@ -232,10 +234,12 @@ def main() -> int:
                 session_id=bound["session_id"],
             )
         )
-        report_path = write_score_report(score_report, output_dir)
+        from career_sim_runner.harness import atomic_json
+        report_path = output_dir / 'score_recheck_public.json'
+        atomic_json(report_path, score_report.to_dict())
         print(format_score_report(score_report))
         print(f"report_path: {report_path}")
-        return 0
+        return 0 if score_report.play_exit_code == 0 else 1
 
     if args.command == "replay":
         if args.events:

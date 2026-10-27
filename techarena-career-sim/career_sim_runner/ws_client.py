@@ -151,7 +151,9 @@ def resolve_run_mode(install_record: InstallRecord) -> str:
 
 
 def _build_envelope(prompt: str, session_id: str, mode: str) -> dict[str, Any]:
-    """Build one E2A-like WebSocket envelope."""
+    """Build one E2A-like WebSocket envelope in the competition's agent mode only."""
+    if mode not in SUPPORTED_RUN_MODES:
+        raise SubmissionError('Only agent mode is permitted for this competition')
     return {
         "request_id": f"ws_{uuid.uuid4().hex[:12]}",
         "session_id": session_id,
@@ -176,14 +178,56 @@ async def check_backend(ws_url: str, timeout_s: float = 5.0) -> bool:
         return False
 
 
+async def check_guard_backend(ws_url: str, timeout_s: float = 30) -> bool:
+    """Ask the backend for registered MCP tools; never send a model prompt."""
+    from career_sim_runner.guard_config import profile
+    revision = profile().get('implementation_sha256')
+    rid = 'guard_preflight_' + uuid.uuid4().hex[:12]
+    request = {'request_id': rid, 'session_id': '', 'channel': 'web', 'method': 'command.mcp',
+               'params': {'action': 'list_tools', 'name': 'career-emulator-engine'}}
+    try:
+        async with websockets.connect(ws_url, max_size=4*1024*1024, open_timeout=5, close_timeout=1) as ws:
+            await ws.send(json.dumps(request))
+            loop = asyncio.get_running_loop()
+            deadline = loop.time() + timeout_s
+            while loop.time() < deadline:
+                frame = json.loads(await asyncio.wait_for(ws.recv(), max(.01, deadline-loop.time())))
+                if frame.get('request_id') != rid:
+                    continue
+                for node in _walk(frame):
+                    if any(str(tool.get('name', '')).endswith('execution_guard_status')
+                            and (not revision or revision in str(tool.get('description', '')))
+                           for tool in node.get('tools', []) if isinstance(tool, dict)):
+                        return True
+                return False
+    except Exception:
+        return False
+    return False
+
+
 async def reload_agent_config(ws_url: str, timeout_s: float = 15.0) -> bool:
     """Send agent.reload_config to trigger skill hot-reload on the running instance."""
+    from career_sim_runner.guard_config import profile
+    from career_sim_runner.paths import jiuwenswarm_config_path, last_drive_session_path
+    from ruamel.yaml import YAML
+    params = {}
+    if profile().get('enabled'):
+        # JiuwenSwarm deduplicates reloads using its cached config. Supply the saved
+        # snapshot explicitly so a changed MCP command cannot be mistaken for a no-op.
+        params['config'] = YAML(typ='safe').load(jiuwenswarm_config_path().read_text(encoding='utf-8'))
+        prior = last_drive_session_path()
+        if prior.is_file():
+            target = prior.read_text(encoding='utf-8').strip()
+            if re.fullmatch(r'career-sim-runner-[A-Za-z0-9_-]+', target):
+                # Root adapters defer session reloads. Eagerly refresh the last idle
+                # runner adapter so registered MCP tools are updated before preflight.
+                params.update(target_session_id=target, target_channel_id='web', reload_scopes=['agent_runtime'])
     envelope = {
         "request_id": f"reload_{uuid.uuid4().hex[:12]}",
         "session_id": "",
         "channel": "web",
         "method": "agent.reload_config",
-        "params": {},
+        "params": params,
     }
     try:
         async with websockets.connect(ws_url, max_size=None, open_timeout=10) as ws:
@@ -259,6 +303,8 @@ async def drive(
     checkpoint: dict | None = None,
 ) -> DriveResult:
     """Drive a bound experiment with durable progress and observable limits."""
+    if mode not in SUPPORTED_RUN_MODES:
+        raise SubmissionError('Only agent mode is permitted for this competition')
     from career_sim_runner.harness import RunLimits, RunTracker
 
     limits = RunLimits.from_env()
@@ -273,25 +319,78 @@ async def drive(
     sent = False
     continuations = 0
     skip_next_e2a_complete = False
+    feedback = None
+    feedback_prompt = ''
+    guard_stop_reason = None
+    wrong_tool_names = tracker.data.get('wrong_tool_names', 0)
+    try:
+        from career_sim_runner.live_guard import LiveGuard
+        feedback = LiveGuard(log_dir)
+        feedback_prompt = feedback.prompt
+    except Exception as exc:  # Optional diagnostics never interrupt official gameplay.
+        try:
+            from career_sim_runner.harness import atomic_json
+            atomic_json(log_dir / 'guard_status.json', {'status': 'failed', 'error_type': type(exc).__name__})
+        except OSError:
+            pass
 
     def feed(record):
-        nonlocal last_progress
+        nonlocal last_progress, guard_stop_reason, wrong_tool_names
         tracker.event(record)
+        node = record.get('payload', {})
+        node = node.get('delta', node)
+        if record.get('kind') == 'tool_call':
+            tool_name = str(node.get('tool_call', {}).get('name', ''))
+            if tool_name in ('mcp-career-emulator-engine_take_action', 'mcp__career-emulator-engine_take_action'):
+                wrong_tool_names += 1
+                tracker.data['wrong_tool_names'] = wrong_tool_names
+                if wrong_tool_names >= 3:
+                    guard_stop_reason = 'execution_guard_tool_name_limit'
+        if record.get('kind') == 'tool_result':
+            parsed = _parse_tool_result_payload(node.get('raw_output') or {})
+            guard = (parsed or {}).get('execution_guard')
+            if isinstance(guard, dict) and guard.get('version') == 'execution-guard-1':
+                previous = tracker.data.get('execution_guard', {})
+                tracker.data['execution_guard'] = {
+                    'version': guard['version'], 'active': True,
+                    'blocked_count': previous.get('blocked_count', 0) + int(bool(guard.get('blocked'))),
+                    'last_code': guard.get('code') or previous.get('last_code'),
+                    'last_reason': guard.get('reason') or previous.get('last_reason'),
+                    'terminal': bool(guard.get('terminal')),
+                    'decision_contract': guard.get('decision_contract') or previous.get('decision_contract'),
+                }
+                support = (parsed or {}).get('decision_support')
+                if isinstance(support, dict):
+                    tracker.data['decision_context'] = {key: support.get(key) for key in
+                        ('next_review', 'last_review', 'missed_reviews_at_current_level')}
+                if guard.get('terminal'):
+                    guard_stop_reason = 'execution_guard:' + str(guard.get('code', 'stopped'))
+        if feedback is not None:
+            feedback.feed(record)
         if tracker.progress_changed:
             last_progress = loop.time()
         if on_event is not None:
             on_event(record)
 
     collector = StreamCollector(log_dir=log_dir, on_event=feed)
+    from career_sim_runner.guard_config import profile
+    if profile().get('enabled'):
+        feedback_prompt += ('\nA local execution guard checks before official actions. A blocked response means no '
+                            'official action was forwarded unless explicitly marked unknown. Read its reason, observe '
+                            'current options and choose again. Do not retry the same rejected proposal. A terminal '
+                              'guard response requires stopping for inspection, not inventing an ending_score. '
+                              'For Quarterly phases, notes must be compact JSON with goal, reason, alternative, why; '
+                              'copy an offered reason from decision_support.action_reasons for your chosen action. '
+                              'Do not rank Skill, Network and Output by raw numbers. Terminal goals require final review48.')
     try:
         async with websockets.connect(ws_url, max_size=16 * 1024 * 1024, open_timeout=10, close_timeout=1) as ws:
             if timeout_s <= 0:
                 raise ValueError('timeout_s must be positive')
             sent = True  # A failed send may still have delivered the request.
-            await ws.send(json.dumps(_build_envelope(prompt, session_id, mode), ensure_ascii=False))
+            await ws.send(json.dumps(_build_envelope(prompt + feedback_prompt, session_id, mode), ensure_ascii=False))
             while True:
                 now = loop.time()
-                reason = tracker.reason(limits, idle_seconds=now-last_frame, no_progress_seconds=now-last_progress)
+                reason = guard_stop_reason or tracker.reason(limits, idle_seconds=now-last_frame, no_progress_seconds=now-last_progress)
                 if now-started >= timeout_s:
                     reason = 'wall_time_limit'
                 if reason:
@@ -328,7 +427,7 @@ async def drive(
                         reason = 'max_continuations'
                         break
                     continuations += 1
-                    await ws.send(json.dumps(_build_envelope(build_continue_prompt(game), session_id, mode), ensure_ascii=False))
+                    await ws.send(json.dumps(_build_envelope(build_continue_prompt(game) + feedback_prompt, session_id, mode), ensure_ascii=False))
                     skip_next_e2a_complete = True
                 else:
                     skip_next_e2a_complete = False

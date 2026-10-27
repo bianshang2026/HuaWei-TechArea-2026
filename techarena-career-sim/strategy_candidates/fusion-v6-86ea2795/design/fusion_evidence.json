@@ -1,0 +1,49 @@
+{
+  "version": "fusion-v3",
+  "created_at_utc": "2026-10-20T21:47:22.375771+00:00",
+  "active_skills": [
+    "decision"
+  ],
+  "skill_sha256": "798688e9b2b3151dd2fd7f0362ca3bf2b7e69b38570f56ab70955f4812296e80",
+  "sources": [
+    {
+      "name": "fusion-v2",
+      "score": 70.67,
+      "level": 5,
+      "months": 48,
+      "report": "20261020T195634Z/28b6be7c/score_report.json"
+    },
+    {
+      "name": "fusion-v1",
+      "score": 58.48,
+      "level": 4,
+      "months": 48,
+      "report": "20261020T192048Z/b46ee80b/score_report.json"
+    },
+    {
+      "name": "historical-local-baseline",
+      "score": 70.16,
+      "level": 5
+    },
+    {
+      "name": "A-risk-first",
+      "scores": [
+        72.46,
+        69.34
+      ]
+    }
+  ],
+  "new_version_game_scores": [],
+  "paid_runs_started": 0,
+  "old_solution_backup": "D:\\比赛\\techarena-career-sim\\.career_sim_runner\\change_backups\\fusion-v3-20261020T214722Z",
+  "limits": [
+    "policy bands are not official safety thresholds",
+    "hidden promotion rules",
+    "no proven score improvement"
+  ],
+  "validation": {
+    "tests_passed": 89,
+    "official_validation": "passed",
+    "full_game_score": null
+  }
+}

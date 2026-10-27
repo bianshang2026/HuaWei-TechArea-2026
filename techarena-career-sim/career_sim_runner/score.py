@@ -4,7 +4,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-from career_sim_runner.db import read_ending_score
+from career_sim_runner.public_results import ending_from_public_events
 from career_sim_runner.models import InstallRecord, ScoreReport, TokenUsage
 
 
@@ -22,11 +22,13 @@ async def build_score_report(
 ) -> ScoreReport:
     """Build the final run report."""
     resolved_session_id = session_id.strip()
-    # Never substitute another game's latest session or agent-authored score text.
+    # db_path is retained only for caller compatibility. Never open simulator storage.
     try:
-        ending_score = await read_ending_score(db_path, resolved_session_id) if resolved_session_id else {}
-    except Exception:  # Preserve the run report even when result storage is unavailable.
+        ending_score = ending_from_public_events(events_path, resolved_session_id)
+    except (OSError, ValueError, TypeError):
         ending_score = {}
+        play_exit_code = 1
+        termination_reason = termination_reason or 'invalid_public_ending_evidence' 
     if not ending_score and play_exit_code == 0:
         play_exit_code = 1
         termination_reason = termination_reason or 'verified_ending_score_missing' 
@@ -48,7 +50,7 @@ async def build_score_report(
 
 
 def extract_ending_score_from_transcript(transcript_path: Path) -> dict[str, object]:
-    """Extract the final ``ending_score`` JSON block from a transcript."""
+    """Legacy unverified narrative parser; never a source for scored run reports."""
     text = transcript_path.read_text(encoding="utf-8")
     for candidate in reversed(text.split("```json")):
         block = candidate.split("```", 1)[0].strip()

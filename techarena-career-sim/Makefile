@@ -13,8 +13,7 @@ setup:
 
 # Play a game with current solution
 play:
-	@uv run python -m pip install -U career-emulator-engine career-emulator-techarena
-	@uv run career-emulator-engine update --source distribution
+	@uv run career-emulator-engine update --source distribution --split dev
 	uv run python -m career_sim_runner play --submission solution
 
 # Check last run's score

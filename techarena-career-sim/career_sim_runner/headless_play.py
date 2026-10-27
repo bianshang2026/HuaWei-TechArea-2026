@@ -10,6 +10,7 @@ from pathlib import Path
 from career_sim_runner.constants import DEFAULT_TIMEOUT_S, DRIVE_SESSION_PREFIX
 from career_sim_runner.install import install_submission, load_active_install
 from career_sim_runner.models import ScoreReport
+from career_sim_runner.installed_policy import verify_installed_submission
 from career_sim_runner.paths import (
     default_db_path,
     ensure_runtime_dirs,
@@ -27,6 +28,7 @@ from career_sim_runner.ws_client import (
     build_play_prompt,
     drive,
     reload_agent_config,
+    check_guard_backend,
     resolve_run_mode,
     _GameState,
 )
@@ -99,15 +101,16 @@ async def _play_headless(
     resolved_ws_url = ws_url or resolve_instance_ws_url()
     resolved_db_path = db_path or default_db_path()
     drive_session_id = resolve_drive_session_id(continue_run=continue_run)
-    store_last_drive_session_id(drive_session_id)
 
     if submission_dir is not None and not continue_run:
+        # New runs must reload the validated action boundary, not a stale direct MCP config.
+        from career_sim_runner.setup import ensure_instance_configured
+        ensure_instance_configured()
         submission_report = validate_submission(submission_dir)
         if not submission_report.ok:
             details = "; ".join(check.detail for check in submission_report.checks if not check.ok)
             raise RuntimeError(details)
         install_record = install_submission(submission_dir=submission_dir, skills_dir=jiuwenswarm_skills_dir())
-        assert await reload_agent_config(resolved_ws_url), "Failed to reload JiuwenSwarm agent config!"
     else:
         loaded_install = load_active_install()
         if loaded_install is None:
@@ -119,6 +122,17 @@ async def _play_headless(
     backend_failures = [check.detail for check in environment_report.checks if not check.ok]
     if backend_failures:
         raise RuntimeError(backend_failures[0])
+    from career_sim_runner.guard_config import profile
+    if profile().get('enabled') and not await check_guard_backend(resolved_ws_url):
+        raise RuntimeError('Execution guard is not registered in JiuwenSwarm; stopped before any model prompt')
+    # Every entry path checks actual installed bytes and identity before a model prompt.
+    verify_installed_submission(install_record)
+    mode = resolve_run_mode(install_record)
+    if not continue_run:
+        if not await reload_agent_config(resolved_ws_url):
+            raise RuntimeError('Failed to reload verified JiuwenSwarm config before model execution')
+        verify_installed_submission(install_record)
+    store_last_drive_session_id(drive_session_id)
 
     if continue_run:
         output_dir = load_last_output_dir()
@@ -137,7 +151,6 @@ async def _play_headless(
         prompt = build_play_prompt()
 
     store_last_output_dir(output_dir)
-    mode = resolve_run_mode(install_record)
     drive_result = await drive(
         ws_url=resolved_ws_url,
         prompt=prompt,
@@ -167,6 +180,14 @@ async def _play_headless(
     experiment = json.loads(manifest_path.read_text(encoding='utf-8'))
     experiment.update(status='finished' if report.play_exit_code == 0 else 'interrupted',
                       session_id=drive_result.session_id, termination_reason=drive_result.termination_reason)
+    if drive_result.events_path.exists():
+        try:
+            from career_sim_runner.strategy_audit import audit_public_events
+            atomic_json(output_dir / 'strategy_audit.json', audit_public_events(drive_result.events_path))
+            experiment['strategy_audit_status'] = 'written'
+        except Exception as exc:  # The diagnostic boundary must not break scoring.
+            # Diagnostics never invalidate or replace the official result.
+            experiment['strategy_audit_status'] = 'failed:' + type(exc).__name__
     atomic_json(manifest_path, experiment)
     # Documentation is derived evidence; failure must not invalidate a scored run.
     try:

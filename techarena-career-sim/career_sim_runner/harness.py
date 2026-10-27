@@ -69,6 +69,25 @@ def strategy_digest(submission: Path) -> str:
     return digest.hexdigest()
 
 
+def submission_artifact_digest(submission: Path) -> str:
+    """Fingerprint declared submission content, never credentials or simulator files."""
+    digest = hashlib.sha256()
+    for name in ('manifest.json', 'README.md', 'design', 'skills', 'presentation.mp4'):
+        source = submission / name
+        paths = sorted(source.rglob('*')) if source.is_dir() else [source]
+        for path in paths:
+            if (not path.is_file() or '__pycache__' in path.parts or path.suffix == '.pyc'
+                    or path.name == '.env' or path.name.startswith('.env.')):
+                continue
+            digest.update(path.relative_to(submission).as_posix().encode())
+            digest.update(b'\x00')
+            with path.open('rb') as handle:
+                for block in iter(lambda: handle.read(1024 * 1024), b''):
+                    digest.update(block)
+            digest.update(b'\x00')
+    return digest.hexdigest()
+
+
 def environment_versions() -> dict:
     import platform
     packages = {}
@@ -78,11 +97,14 @@ def environment_versions() -> dict:
 
 
 def create_manifest(output: Path, submission: Path, drive_id: str, db_path: Path) -> dict:
+    from career_sim_runner.guard_config import profile
     payload = {'schema_version': 1, 'created_at': utc_now(), 'drive_session_id': drive_id,
                'submission_dir': str(submission.resolve()), 'strategy_digest': strategy_digest(submission),
+               'submission_artifact_digest': submission_artifact_digest(submission),
                'db_path': str(db_path.resolve()), 'environment': environment_versions(),
                'limits': asdict(RunLimits.from_env()), 'model': os.getenv('MODEL_NAME', ''),
                'sampling_parameters_verified': False, 'random_seed_controlled': False}
+    payload['execution_guard'] = profile()
     # Only the model name is read from the dotenv; endpoints/credentials are never snapshotted.
     from dotenv import dotenv_values
     values = dotenv_values(submission.parent / '.env')
@@ -90,6 +112,24 @@ def create_manifest(output: Path, submission: Path, drive_id: str, db_path: Path
     from career_sim_runner.paths import active_install_path
     installed = active_install_path()
     payload['installation_generation'] = installed.stat().st_mtime_ns if installed.exists() else None
+    if payload['execution_guard'].get('enabled'):
+        from career_sim_runner.guard_config import RUNTIME_FILES, bundled_runtime_sources
+        import shutil
+        runtime = output / 'runtime_snapshot' / 'career_sim_runner'
+        runtime.mkdir(parents=True, exist_ok=False)
+        payload['runtime_snapshot_files'] = {}
+        for name in RUNTIME_FILES:
+            source = Path(__file__).parent / name
+            shutil.copy2(source, runtime / name)
+            payload['runtime_snapshot_files'][name] = hashlib.sha256((runtime / name).read_bytes()).hexdigest()
+        payload['bundled_runtime_snapshot_files'] = {}
+        for name, source in bundled_runtime_sources().items():
+            target = output / 'runtime_snapshot' / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
+            payload['bundled_runtime_snapshot_files'][name] = hashlib.sha256(target.read_bytes()).hexdigest()
+        if profile() != payload['execution_guard']:
+            raise RuntimeError('Runtime changed while creating the experiment snapshot')
     atomic_json(output / 'run_manifest.json', payload)
     snapshot = output / 'strategy_snapshot'
     import shutil
@@ -107,6 +147,16 @@ def create_manifest(output: Path, submission: Path, drive_id: str, db_path: Path
 def validate_resume(output: Path, submission: Path, drive_id: str, db_path: Path) -> dict:
     manifest = json.loads((output / 'run_manifest.json').read_text(encoding='utf-8'))
     checkpoint = json.loads((output / 'checkpoint.json').read_text(encoding='utf-8'))
+    from career_sim_runner.guard_config import profile
+    if manifest.get('execution_guard', {'enabled': False}) != profile():
+        raise ValueError('Execution guard changed since this experiment; start a new run instead of mixing versions')
+    from dotenv import dotenv_values
+    current_model = dotenv_values(submission.parent / '.env').get('MODEL_NAME', '')
+    if manifest.get('model', '') != current_model:
+        raise ValueError('Model changed since this experiment; start a new run instead of mixing models')
+    # Check new artifact identities when present; never backfill old run evidence.
+    if manifest.get('submission_artifact_digest') and manifest['submission_artifact_digest'] != submission_artifact_digest(submission):
+        raise ValueError('Resume binding mismatch: submitted design content changed')
     expected = (drive_id, str(db_path.resolve()), strategy_digest(submission), environment_versions())
     actual = (manifest['drive_session_id'], manifest['db_path'], manifest['strategy_digest'], manifest['environment'])
     from career_sim_runner.paths import active_install_path
@@ -167,6 +217,13 @@ class RunTracker:
                         args = {}
                 self.data['last_choice'] = args.get('choice')
                 self.data['last_note'] = str(args.get('notes', ''))[:300]
+                self.data['last_decision_review'] = None
+                try:
+                    review = json.loads(args.get('notes', ''))
+                    if isinstance(review, dict) and all(key in review for key in ('goal', 'reason', 'alternative', 'why')):
+                        self.data['last_decision_review'] = {key: review[key] for key in ('goal', 'reason', 'alternative', 'why')}
+                except (ValueError, TypeError):
+                    pass
         elif kind == 'tool_result':
             self.data['status'] = 'waiting_model'
             raw = node.get('raw_output', {}).get('result')

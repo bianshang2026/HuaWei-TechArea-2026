@@ -8,8 +8,8 @@ DEFAULT_INSTANCE_NAME: str = "career_emu"
 INSTANCES_ROOT: Path = Path.home() / ".jiuwenswarm-instances"
 INSTANCE_ROOT: Path = INSTANCES_ROOT / DEFAULT_INSTANCE_NAME
 RUNTIME_ROOT: Path = REPO_ROOT / ".career_sim_runner" / DEFAULT_INSTANCE_NAME
-DEFAULT_DB_PATH: Path = RUNTIME_ROOT / "career_emulator.sqlite3"
-DEFAULT_EMULATOR_LOG_DIR: Path = RUNTIME_ROOT / "emulator_logs"
+DEFAULT_DB_PATH: Path = RUNTIME_ROOT / "career_emulator_20261026.sqlite3"
+DEFAULT_EMULATOR_LOG_DIR: Path = RUNTIME_ROOT / "emulator_logs_20261026"
 DEFAULT_RUNS_DIR: Path = RUNTIME_ROOT / "runs"
 DEFAULT_OUTPUT_ROOT: Path = RUNTIME_ROOT / "outputs"
 DRIVE_SESSION_PREFIX: str = "career-sim-runner"
@@ -29,7 +29,7 @@ CAREER_EMULATOR_ACTIVE_LONG_CHAIN_LIMIT: int = 1
 CAREER_EMULATOR_MONTHLY_EVENT_LIMIT: int = 3
 CAREER_EMULATOR_MAX_NOTE_LENGTH: int = 1000
 SUBMISSION_MODE_SKILL_BUNDLE: str = "skill_bundle"
-SUPPORTED_RUN_MODES: frozenset[str] = frozenset({"agent", "team"})
+SUPPORTED_RUN_MODES: frozenset[str] = frozenset({"agent"})
 
 MEMORY_MD_CONTENT = """
 ### Long-term memory
