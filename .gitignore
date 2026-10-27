@@ -1,0 +1,15 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Large or personal media; the submitted video stays out of the repository
+*.mp4
+*.mov
+*.MOV
+*.MP4
+
+# Generated files
+__pycache__/
+*.pyc
+.DS_Store
