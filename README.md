@@ -11,6 +11,7 @@ files, raw game outputs or videos.
 | `candidates/bianshang2026/` | bianshang2026's inactive versions | bianshang2026 |
 | `candidates/Mikaela0127/` | Mikaela0127's other versions, log analysis and tools (game runner, video builder) | Mikaela0127 |
 | `candidates/qyaomiuk-debug/` | qyaomiuk-debug's versions | qyaomiuk-debug |
+| `data/` | Local game results, one folder per member who ran them: `games.csv` (one row per game) and cleaned score reports, plus selected event logs. Add games with `data/ingest.py` | team |
 | `techarena-career-sim/` | Local runtime based on the official kit, with bianshang2026's additions. `solution/` inside it is that runtime's working copy, not the submitted version | bianshang2026 |
 
 ## Conventions

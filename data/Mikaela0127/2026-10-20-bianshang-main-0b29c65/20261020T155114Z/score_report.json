@@ -1,0 +1,86 @@
+{
+  "submission_name": "CareerSurvivor",
+  "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/222/techarena-career-sim/solution",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-60c4689fc182",
+  "session_id": "3f32d19ccf0d48aba356ac241787b814",
+  "play_exit_code": 0,
+  "termination_reason": null,
+  "token_usage": {
+    "input_tokens": 9515022,
+    "output_tokens": 51481,
+    "total_tokens": 9566503,
+    "total_cost": 0.0,
+    "by_model": {
+      "deepseek-flash": {
+        "input_tokens": 9515022,
+        "output_tokens": 51481,
+        "total_tokens": 9566503,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {
+    "competition_partial_score": 11.29,
+    "completed": false,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 10.0,
+        "raw_value": 1.0,
+        "weight": 0.3,
+        "weighted_score": 3.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 1.25,
+        "raw_value": 1.0,
+        "weight": 0.2,
+        "weighted_score": 0.25
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 75.0,
+        "raw_value": 15.0,
+        "weight": 0.15,
+        "weighted_score": 11.25
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 7.5,
+        "raw_value": 9.0,
+        "weight": 0.15,
+        "weighted_score": 1.12
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 0.0,
+        "raw_value": 10.0,
+        "weight": 0.1,
+        "weighted_score": 0.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 5.0,
+        "raw_value": 3.0,
+        "weight": 0.1,
+        "weighted_score": 0.5
+      }
+    ],
+    "grade": "E",
+    "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+    "outcome": "eliminated",
+    "quantitative_score": 16.12,
+    "survival_months": 13
+  },
+  "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor/20261020T155114Z",
+  "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor/20261020T155114Z/events-20261020T155114Z.jsonl",
+  "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor/20261020T155114Z/transcript-20261020T155114Z.log",
+  "scored_at": "2026-10-20T15:57:16.403483+00:00"
+}

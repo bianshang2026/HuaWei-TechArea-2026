@@ -1,0 +1,24 @@
+owner,version,run_id,date,kit,engine,data,model,outcome,months,score,level,grades,input_tokens,output_tokens,events,note
+Mikaela0127,bianshang-main-0b29c65,20261020T155114Z,2026-10-20,042e5a0,1.0.5,unknown,DeepSeek V4.1 Flash (team's own key),eliminated,13,16.12,L1,C C,9515022,51481,yes,
+Mikaela0127,A-risk-first,20261020T163144Z,2026-10-20,042e5a0,1.0.5,unknown,DeepSeek V4.1 Flash (team's own key),completed,48,72.46,L6,C B B B A A B A,38194104,51982,yes,
+Mikaela0127,codex-B,20261020T164546Z,2026-10-20,042e5a0,1.0.5,unknown,DeepSeek V4.1 Flash (team's own key),eliminated,12,28.3,L1,C C,4984874,13598,yes,candidate not kept in the repository
+Mikaela0127,codex-C,20261020T164837Z,2026-10-20,042e5a0,1.0.5,unknown,DeepSeek V4.1 Flash (team's own key),completed,48,65.74,L5,C C B B B A A A,37465495,54134,no,candidate not kept in the repository
+Mikaela0127,A-risk-first,20261020T170157Z,2026-10-20,042e5a0,1.0.5,unknown,DeepSeek V4.1 Flash (team's own key),completed,48,69.34,L5,C B B B B A A B,38164932,52990,no,
+Mikaela0127,codex-B,20261020T171553Z,2026-10-20,042e5a0,1.0.5,unknown,DeepSeek V4.1 Flash (team's own key),completed,48,64.3,L5,C C B B B B A A,38176973,52554,no,candidate not kept in the repository
+Mikaela0127,codex-C,20261020T172944Z,2026-10-20,042e5a0,1.0.5,unknown,DeepSeek V4.1 Flash (team's own key),completed,48,67.88,L5,C B B B A A C B,37288705,60840,no,candidate not kept in the repository
+Mikaela0127,merged-v1,20261020T174930Z,2026-10-20,042e5a0,1.0.5,unknown,DeepSeek V4.1 Flash (team's own key),completed,48,64.86,L5,C B B B B B A B,37289446,60485,no,
+Mikaela0127,merged-v2,20261020T180827Z,2026-10-20,042e5a0,1.0.5,unknown,DeepSeek V4.1 Flash (team's own key),completed,48,63.53,L4,C C B B B B B A,37450415,58172,no,
+Mikaela0127,career-survival-v1,20261027T132112Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),eliminated,24,24.73,L1,C C D D,17834571,37950,no,event log withheld: the agent ran shell commands that listed local files
+Mikaela0127,career-survival-v1,20261027T133007Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,66.42,L5,C C B B B A A A,38007732,57360,no,
+Mikaela0127,career-survival-v2,20261027T134805Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,67.87,L5,C B B B B A B B,37895961,58661,no,before two review edits to the Skill wording
+Mikaela0127,career-survival-v2,20261027T140352Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,68.41,L5,C B B B B A B B,37667128,56144,no,before two review edits to the Skill wording
+Mikaela0127,career-survival-v3,20261027T175857Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,65.34,L5,C B B A A A B B,37428933,57765,no,
+Mikaela0127,career-survival-v3,20261027T181305Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,55.48,L4,C C C C B B B B,37106882,59253,no,
+Mikaela0127,career-survival-v4,20261027T182929Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,61.99,L5,C C B B B B B A,38122774,54521,no,
+Mikaela0127,career-survival-v4,20261027T184300Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,65.55,L5,C C B B B B B A,37534555,54257,no,
+Mikaela0127,career-survival-v2,20261027T191146Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,53.73,L4,C C C B B B B B,37330534,59414,yes,exact submitted ZIP
+Mikaela0127,career-survival-v2,20261027T192624Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,66.91,L5,C C B B B A A A,37353586,58889,no,exact submitted ZIP
+Mikaela0127,bianshang-v11-ecf91df,20261027T201829Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),eliminated,23,17.41,L1,C C D,14070061,29977,yes,
+Mikaela0127,bianshang-v11-ecf91df,20261027T202507Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),eliminated,20,17.23,L1,C C D,11385032,27699,yes,
+Mikaela0127,career-survival-v2,20261027T205113Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,71.96,L5,C C B B B A A B,37979008,56753,yes,exact submitted ZIP
+Mikaela0127,career-survival-v2,20261027T210518Z,2026-10-27,00b084a,1.0.6,1.0.8,DeepSeek V4.1 Flash (team's own key),completed,48,60.92,L4,C C C B B B A A,42268519,66349,no,exact submitted ZIP

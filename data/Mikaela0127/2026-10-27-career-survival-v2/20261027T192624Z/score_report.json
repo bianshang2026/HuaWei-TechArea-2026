@@ -1,0 +1,84 @@
+{
+  "submission_name": "Hachimi Mambo",
+  "submission_dir": "<tmp>",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-9af63cc91c3a",
+  "session_id": "f3aa669fe78a4bc8b16ed9ff4a570323",
+  "play_exit_code": 0,
+  "termination_reason": null,
+  "token_usage": {
+    "input_tokens": 37353586,
+    "output_tokens": 58889,
+    "total_tokens": 37412475,
+    "total_cost": 0.0,
+    "by_model": {
+      "deepseek-flash": {
+        "input_tokens": 37353586,
+        "output_tokens": 58889,
+        "total_tokens": 37412475,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {
+    "competition_partial_score": 46.84,
+    "completed": true,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 50.0,
+        "raw_value": 5.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 47.25,
+        "raw_value": 37.8,
+        "weight": 0.2,
+        "weighted_score": 9.45
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 95.0,
+        "raw_value": 19.0,
+        "weight": 0.15,
+        "weighted_score": 14.25
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 85.83,
+        "raw_value": 103.0,
+        "weight": 0.15,
+        "weighted_score": 12.87
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 90.0,
+        "raw_value": 1.0,
+        "weight": 0.1,
+        "weighted_score": 9.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 63.33,
+        "raw_value": 38.0,
+        "weight": 0.1,
+        "weighted_score": 6.33
+      }
+    ],
+    "outcome": "completed",
+    "quantitative_score": 66.91,
+    "survival_months": 48
+  },
+  "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T192624Z",
+  "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T192624Z/events-20261027T192624Z.jsonl",
+  "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T192624Z/transcript-20261027T192624Z.log",
+  "scored_at": "2026-10-27T19:41:00.734029+00:00"
+}
