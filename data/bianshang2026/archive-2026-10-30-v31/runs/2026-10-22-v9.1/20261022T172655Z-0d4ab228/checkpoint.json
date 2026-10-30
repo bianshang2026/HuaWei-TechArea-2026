@@ -1,0 +1,77 @@
+{
+  "drive_session_id": "career-sim-runner-3fe1843a7d26",
+  "session_id": "5ee2fb8267e249388b9784db279c194d",
+  "status": "stopped",
+  "action_calls": 108,
+  "tool_calls": 220,
+  "successful_actions": 107,
+  "last_month": 26,
+  "last_year": 3,
+  "stats": {
+    "health": 6,
+    "dignity": 10,
+    "skill": 42,
+    "network": 21,
+    "level": "L3",
+    "duration_in_level": 9,
+    "output": 15,
+    "wealth": 8,
+    "energy": 0
+  },
+  "phase": "Grey-area items on a travel expense claim",
+  "ending_score": null,
+  "stop_status": "acknowledged",
+  "updated_at": "2026-10-22T17:35:26.836031+00:00",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "total_cost": 0.0,
+    "cache_tokens": 0,
+    "by_model": {}
+  },
+  "usage_available": false,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-22T17:35:26.832025+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "",
+  "execution_guard": {
+    "version": "execution-guard-1",
+    "active": true,
+    "blocked_count": 1,
+    "last_code": "corroborated_output_plateau",
+    "last_reason": "当前角色/产出已有本局零增长证据，并与历史平台一致；禁止用高强度继续碰平台。",
+    "terminal": false,
+    "decision_contract": "quarterly-review-1"
+  },
+  "decision_context": {
+    "next_review": 30,
+    "last_review": {
+      "month": 24,
+      "grade": "B",
+      "level": "L3",
+      "promoted": false,
+      "post_review_status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 35,
+        "network": 15,
+        "level": "L3",
+        "duration_in_level": 7,
+        "output": 10,
+        "wealth": 8,
+        "energy": 0
+      }
+    },
+    "missed_reviews_at_current_level": [
+      24
+    ]
+  },
+  "last_choice": 1,
+  "last_note": "Claim only the clearly compliant flights and hotels and drop the grey items: HR is at 'self-preservation' level risk wording, so no expense ambiguity is worth a compliance file.",
+  "last_decision_review": null,
+  "termination_reason": "transport_disconnected",
+  "stop_verified_at": "2026-10-22T17:46:23.097910+00:00"
+}

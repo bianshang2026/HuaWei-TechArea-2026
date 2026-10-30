@@ -1,0 +1,11 @@
+# Contribution grounded in current problems
+
+Decision proposes a choice by identifying who needs what result, the actual commitment, why the problem matters and what prevents resolution. All offered choices are screened before comparing feasible mechanisms, prerequisites, costs and displaced work. Delivery/customer outcomes, reliability, team effectiveness and relevant capability are separate lenses, not a private value formula or checklist to maximise.
+
+Recognition is tied to genuine work; a report may coordinate or explain a result but does not automatically create one. Learning and broader responsibility need credible application. Prevention, appropriate scope, support requests and sustainable boundaries can protect useful results. A short-term loss may support relevant growth, while an impressive label or invented business case proves nothing.
+
+Follow-through reviews the plausible value mechanism as well as due obligations, actual phase/budget and current evidence. It rejects a justification based only on nominal gains, unlike stat comparison, invented ROI/praise/completion or generic company value. Protective commitments cannot be cancelled by aspirational value alone. Existing notes retain a compact FT label, real problem/result, urgent open obligation and next evidence; no new tool fields are added.
+
+Accepted actions are verified through subsequent public feedback, distinguishing completion, recognition, promotion, partial or confounded changes. Failed benefits are removed from future justifications unless a changed condition supports reconsideration. At each real review window the plan reconciles deliverable work, relevant development and protection before the review settles. No fixed dates for choices or official thresholds are inferred.
+
+Both Skills are installed in one official agent. Manifest instructions persist through the official identity mechanism; local prompts mirror them. Three pure helper algorithms, SDK, loop and MCP remain unchanged. The review is model-dependent and supplies no independent interception or measured compliance guarantee. Static verification cannot establish better judgement or score. The required final video remains absent.

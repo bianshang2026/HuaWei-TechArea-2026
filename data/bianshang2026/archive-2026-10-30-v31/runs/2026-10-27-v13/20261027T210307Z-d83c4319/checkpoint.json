@@ -1,0 +1,107 @@
+{
+  "drive_session_id": "career-sim-runner-1f7e8b0d111e",
+  "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+  "status": "stopped",
+  "action_calls": 11,
+  "tool_calls": 25,
+  "successful_actions": 8,
+  "last_month": 3,
+  "last_year": 1,
+  "stats": {
+    "health": 3,
+    "dignity": 10,
+    "skill": 7,
+    "network": 3,
+    "level": "L1",
+    "duration_in_level": 3,
+    "output": 1,
+    "wealth": 1,
+    "energy": 3
+  },
+  "phase": "A senior puts their name on an intern’s work",
+  "ending_score": null,
+  "stop_status": "acknowledged",
+  "updated_at": "2026-10-27T21:03:57.516579+00:00",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "total_cost": 0,
+    "cache_tokens": 0,
+    "by_model": {}
+  },
+  "usage_available": false,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-27T21:03:57.448657+00:00",
+  "last_tool": "mcp-career-emulator-engine_take_action",
+  "feedback_is_fresh": false,
+  "public_memory": {
+    "baseline": {
+      "month": 1,
+      "role": "L1",
+      "stats": {
+        "health": 5,
+        "dignity": 5,
+        "skill": 1,
+        "network": 1,
+        "output": 0,
+        "wealth": 1,
+        "energy": 3
+      }
+    },
+    "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+    "month": 3,
+    "role": "L1",
+    "stats": {
+      "health": 3,
+      "dignity": 10,
+      "skill": 7,
+      "network": 3,
+      "output": 1,
+      "wealth": 1,
+      "energy": 3
+    },
+    "feedback": [
+      {
+        "month": 2,
+        "role": "L1",
+        "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+        "truncated": false
+      },
+      {
+        "month": 3,
+        "role": "L1",
+        "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      }
+    ],
+    "event": "A senior puts their name on an intern’s work",
+    "last_net_change": {
+      "energy": 0,
+      "wealth": 0,
+      "output": 0,
+      "health": -1,
+      "network": 0,
+      "skill": 0,
+      "dignity": 0
+    },
+    "month_changed": false,
+    "role_changed": false,
+    "attribution": "Net change only; action causation and review confirmation are unverified"
+  },
+  "last_action": {
+    "call_id": "call_00_ZCqJ410WIbTrn3d9HQ7D1656",
+    "choice": 2,
+    "notes": "Health now 3 (low) — flag for Q1 energy. Credit issue: private ask to Rowan fixes the cause before slides finalise without a public fight with someone close to my manager; option 1",
+    "pending": true,
+    "accepted": null
+  },
+  "last_choice": 2,
+  "last_note": "Health now 3 (low) — flag for Q1 energy. Credit issue: private ask to Rowan fixes the cause before slides finalise without a public fight with someone close to my manager; option 1 risks lasting friction, 3 dumps it on the intern, 4 costs dignity/trust.",
+  "last_decision_review": null,
+  "feedback": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+  "wrong_tool_names": 3,
+  "termination_reason": "execution_guard_tool_name_limit"
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "folder": "fusion-v6-86ea2795",
+    "name": "CareerSurvivor Fusion v6: Level-aware Development",
+    "digest": "86ea2795f0ef3eb0a61e94fe10c13dc50f0fbb310b52366b3ecff193bf7f6ddc",
+    "source": "strategy_candidates/fusion-v6-86ea2795",
+    "exported_strategy_digest": "86ea2795f0ef3eb0a61e94fe10c13dc50f0fbb310b52366b3ecff193bf7f6ddc",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "legacy-v9.1-before-score-standard-20261026",
+    "name": "CareerSurvivor v9.1: Executable Evidence Core",
+    "digest": "0e31c7e39a6ba50dd87d65f5c1a479ec554f91a69f44906638389ce3e04b52c5",
+    "source": "strategy_candidates/legacy-v9.1-before-score-standard-20261026",
+    "exported_strategy_digest": "0e31c7e39a6ba50dd87d65f5c1a479ec554f91a69f44906638389ce3e04b52c5",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v12-v11-20261027",
+    "name": "CareerSurvivor v11: Current-run evidence and score efficiency",
+    "digest": "5d8e6d629e98fc99a3b1b6cd783c455a1cfc4abbd237ed2d2b9adb2fdecd6b93",
+    "source": "strategy_candidates/pre-v12-v11-20261027",
+    "exported_strategy_digest": "5d8e6d629e98fc99a3b1b6cd783c455a1cfc4abbd237ed2d2b9adb2fdecd6b93",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v13-v12-20261027T205651Z",
+    "name": "CareerSurvivor v12: Review budgets and verified continuation",
+    "digest": "550d5d765100c41cf77ac2f363aa77c804a0b15320df94f39d9763da1e1e949d",
+    "source": "strategy_candidates/pre-v13-v12-20261027T205651Z",
+    "exported_strategy_digest": "550d5d765100c41cf77ac2f363aa77c804a0b15320df94f39d9763da1e1e949d",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v13.1-v13-20261027T211309Z",
+    "name": "CareerSurvivor v13: Evidence-based risk recovery",
+    "digest": "53f234b6f36efff56e6513835d048e1c5ecf16822c58bef47598c802ac402c40",
+    "source": "strategy_candidates/pre-v13.1-v13-20261027T211309Z",
+    "exported_strategy_digest": "53f234b6f36efff56e6513835d048e1c5ecf16822c58bef47598c802ac402c40",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v14-v13.1-20261027T215529Z",
+    "name": "CareerSurvivor v13.1: Risk recovery and exact tool calls",
+    "digest": "96189bd6b485b3de7f875d9f2cc9acec55e81239274ea6bd147419bf16128052",
+    "source": "strategy_candidates/pre-v14-v13.1-20261027T215529Z",
+    "exported_strategy_digest": "96189bd6b485b3de7f875d9f2cc9acec55e81239274ea6bd147419bf16128052",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v15-v14-20261027T223317Z",
+    "name": "CareerSurvivor v14: Observed gains and dispatch diagnosis",
+    "digest": "bc8602a9b1695b041727d453fdde875251a1571401524db85b57610c5108fe9c",
+    "source": "strategy_candidates/pre-v15-v14-20261027T223317Z",
+    "exported_strategy_digest": "bc8602a9b1695b041727d453fdde875251a1571401524db85b57610c5108fe9c",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v16-v15-20261027T231839Z",
+    "name": "CareerSurvivor v15: Quarterly checkpoints and execution evidence",
+    "digest": "79e4b4845f0fe8d082827fb7e6d3bf9b74ebbf7ad8dd85869b3a53a992753b15",
+    "source": "strategy_candidates/pre-v16-v15-20261027T231839Z",
+    "exported_strategy_digest": "79e4b4845f0fe8d082827fb7e6d3bf9b74ebbf7ad8dd85869b3a53a992753b15",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v17-v16-20261027T235248Z",
+    "name": "CareerSurvivor v16: Literal reviews and bounded interpretation",
+    "digest": "6dd5ade93f370b4f6b998ee26924e17e07cc7cbfaac6535045822cea4b527faf",
+    "source": "strategy_candidates/pre-v17-v16-20261027T235248Z",
+    "exported_strategy_digest": "6dd5ade93f370b4f6b998ee26924e17e07cc7cbfaac6535045822cea4b527faf",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v18-v17-20261028T012645Z",
+    "name": "CareerSurvivor v17: Performance and advancement with a working health buffer",
+    "digest": "c397872d5eac33e65cc7093be374a3e0432d3186d211f7bc00670cb378a171ae",
+    "source": "strategy_candidates/pre-v18-v17-20261028T012645Z",
+    "exported_strategy_digest": "c397872d5eac33e65cc7093be374a3e0432d3186d211f7bc00670cb378a171ae",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v19-1-v19-20261028T161322Z",
+    "name": "CareerSurvivor v19: Understand, compare, verify and revise",
+    "digest": "7590c9fb57597326243cfd0d87698433387b90f00c9f0c66c0a7804749036b6d",
+    "source": "strategy_candidates/pre-v19-1-v19-20261028T161322Z",
+    "exported_strategy_digest": "7590c9fb57597326243cfd0d87698433387b90f00c9f0c66c0a7804749036b6d",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v19-v18-20261028T020545Z",
+    "name": "CareerSurvivor v18: Feedback-driven resource allocation",
+    "digest": "9467fde24f312bdf505d57b76187a31ef5aa1713b17586197342475048b0713c",
+    "source": "strategy_candidates/pre-v19-v18-20261028T020545Z",
+    "exported_strategy_digest": "9467fde24f312bdf505d57b76187a31ef5aa1713b17586197342475048b0713c",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v20-v19-1-20261028T174639Z",
+    "name": "CareerSurvivor v19.1: Growth with risk and health buffers",
+    "digest": "9fe1c2d964371f9c470bf5d4314fcdb2b788b09bb9104b458236cbc86c672286",
+    "source": "strategy_candidates/pre-v20-v19-1-20261028T174639Z",
+    "exported_strategy_digest": "9fe1c2d964371f9c470bf5d4314fcdb2b788b09bb9104b458236cbc86c672286",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v21-v20-20261028T184139Z",
+    "name": "CareerSurvivor v20: Situational judgement and feedback",
+    "digest": "fb709cb56c874bdab8dbd9826df5a40cd1f4e474b67253417584cae2c0058309",
+    "source": "strategy_candidates/pre-v21-v20-20261028T184139Z",
+    "exported_strategy_digest": "fb709cb56c874bdab8dbd9826df5a40cd1f4e474b67253417584cae2c0058309",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v22-v21-20261028T202729Z",
+    "name": "CareerSurvivor v21: Action follow-through review",
+    "digest": "af8dd2890110ade20eaa6347b3269335e595daa90e819ef72124789a2d0781a2",
+    "source": "strategy_candidates/pre-v22-v21-20261028T202729Z",
+    "exported_strategy_digest": "af8dd2890110ade20eaa6347b3269335e595daa90e819ef72124789a2d0781a2",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v23-v22-20261029T155016Z",
+    "name": "CareerSurvivor v22: Useful contribution and follow-through",
+    "digest": "1a40a4fbabb4ef88cc1eb83f05f696675dd60b33e48cc19f89c35bd59823e53e",
+    "source": "strategy_candidates/pre-v23-v22-20261029T155016Z",
+    "exported_strategy_digest": "1a40a4fbabb4ef88cc1eb83f05f696675dd60b33e48cc19f89c35bd59823e53e",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v24-v23-20261029T185139Z",
+    "name": "CareerSurvivor v23: Cumulative growth and review readiness",
+    "digest": "be17369475f877f30cefb616fabe401d8b39fa3d320e4177a397d79cf1fc281b",
+    "source": "strategy_candidates/pre-v24-v23-20261029T185139Z",
+    "exported_strategy_digest": "be17369475f877f30cefb616fabe401d8b39fa3d320e4177a397d79cf1fc281b",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v25-v24-20261029T203118Z",
+    "name": "CareerSurvivor v24: Evidence checkpoints and balanced development",
+    "digest": "230f5603f74911152fd12c6ef0dd1b84a0df45201d081fd165f8e48a36da916b",
+    "source": "strategy_candidates/pre-v25-v24-20261029T203118Z",
+    "exported_strategy_digest": "230f5603f74911152fd12c6ef0dd1b84a0df45201d081fd165f8e48a36da916b",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v26-v25-20261029T213036Z",
+    "name": "CareerSurvivor v25: L4-to-L6 progression planning",
+    "digest": "b43231df4d9dd16ad9ed59b9e1ba4ea10833974755e53c65696f7c0972f28885",
+    "source": "strategy_candidates/pre-v26-v25-20261029T213036Z",
+    "exported_strategy_digest": "b43231df4d9dd16ad9ed59b9e1ba4ea10833974755e53c65696f7c0972f28885",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v27-v26-20261029T223327Z",
+    "name": "CareerSurvivor v26: Individual planning for L1 through L10",
+    "digest": "c4b551fd26591dc450987014640e1729d5fe58b57f204f5e28e78c0bb1d54b59",
+    "source": "strategy_candidates/pre-v27-v26-20261029T223327Z",
+    "exported_strategy_digest": "c4b551fd26591dc450987014640e1729d5fe58b57f204f5e28e78c0bb1d54b59",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "pre-v28-v27-20261029T233008Z",
+    "name": "CareerSurvivor v27: Persistent current-run review plans",
+    "digest": "25d229fe504b3bbf27f6af40a8833ebde628fd94aab7e8a45aa80fda385b77b0",
+    "source": "strategy_candidates/pre-v28-v27-20261029T233008Z",
+    "exported_strategy_digest": "25d229fe504b3bbf27f6af40a8833ebde628fd94aab7e8a45aa80fda385b77b0",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "project-v8-bcf17d6c-failed",
+    "name": "CareerSurvivor v8: Projects, Visibility and Verified Growth",
+    "digest": "bcf17d6cbe83d079a0e47b29257e1344d154dfa4754ca530c1c326e2384a8e30",
+    "source": "strategy_candidates/project-v8-bcf17d6c-failed",
+    "exported_strategy_digest": "bcf17d6cbe83d079a0e47b29257e1344d154dfa4754ca530c1c326e2384a8e30",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "review-cycle-v10",
+    "name": "CareerSurvivor v10 candidate: Six-month Promotion Cycles",
+    "digest": "14bbad3da9b5cc2af70920d4fa9951968eb975d5e7285f2a677d72dae970411e",
+    "source": "strategy_candidates/review-cycle-v10",
+    "exported_strategy_digest": "14bbad3da9b5cc2af70920d4fa9951968eb975d5e7285f2a677d72dae970411e",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "v29-execution-first-20261030",
+    "name": "CareerSurvivor v29 candidate: Activate, observe, verify, act once",
+    "digest": "bbc41518f2fcc4f03356204d40fcd40d0bf47e701ed7056cc299f2ef8cd0fbdc",
+    "source": "strategy_candidates/v29-execution-first-20261030",
+    "exported_strategy_digest": "bbc41518f2fcc4f03356204d40fcd40d0bf47e701ed7056cc299f2ef8cd0fbdc",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "v30-ownership-window-20261030",
+    "name": "CareerSurvivor v30 candidate: Ownership, follow-through and review windows",
+    "digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+    "source": "strategy_candidates/v30-ownership-window-20261030",
+    "exported_strategy_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "v31-grounded-ownership-20261030",
+    "name": "CareerSurvivor v31: Grounded judgement, tact and project ownership",
+    "digest": "add556279a1735c201d3da3f05d257fd1b3a68f770d556511e4a3951b9785146",
+    "source": "strategy_candidates/v31-grounded-ownership-20261030",
+    "exported_strategy_digest": "add556279a1735c201d3da3f05d257fd1b3a68f770d556511e4a3951b9785146",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "v28-preserved-before-v30",
+    "name": "CareerSurvivor v28: Outcome-led choices and bounded feedback",
+    "digest": "17a4fc484a51ef2b8632fb8f787a28839243921bd9d25cd96453e7cdcae5ba69",
+    "source": ".career_sim_runner/change_backups/activate-v30-20261030T035124Z/solution-before",
+    "exported_strategy_digest": "17a4fc484a51ef2b8632fb8f787a28839243921bd9d25cd96453e7cdcae5ba69",
+    "exact_strategy_preserved": true
+  },
+  {
+    "folder": "../current-v31",
+    "name": "CareerSurvivor v31: Grounded judgement, tact and project ownership",
+    "digest": "add556279a1735c201d3da3f05d257fd1b3a68f770d556511e4a3951b9785146",
+    "source": "solution",
+    "exported_strategy_digest": "add556279a1735c201d3da3f05d257fd1b3a68f770d556511e4a3951b9785146",
+    "exact_strategy_preserved": true
+  }
+]

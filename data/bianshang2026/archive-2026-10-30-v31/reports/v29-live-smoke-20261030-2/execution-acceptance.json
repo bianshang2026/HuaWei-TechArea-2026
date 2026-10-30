@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "status": "minimum_evidence_present",
+  "checks": {
+    "visible_skill_read_requests_before_game": true,
+    "current_state_before_each_action": true,
+    "no_nominal_budget_or_phase_conflict": true,
+    "plan_write_request_observed": true,
+    "quarterly_main_scope_observed": true,
+    "matching_main_checkpoints": true,
+    "formal_review_scope_observed": true,
+    "review_check_returns_cover_observed_reviews": true,
+    "prior_window_feedback_observed": true
+  },
+  "action_requests": 26,
+  "malformed_records": 0,
+  "skill_read_requests_observed": [
+    "decision",
+    "follow-through"
+  ],
+  "skill_read_requests_before_game": [
+    "decision",
+    "follow-through"
+  ],
+  "action_requests_without_new_state": [],
+  "action_requests_without_any_state": [],
+  "nominal_budget_or_phase_conflicts": [],
+  "main_requests_by_last_visible_phase": 2,
+  "main_requests_with_exact_or_core_checkpoint": 2,
+  "formal_reviews_observed": 1,
+  "helper_returns": {
+    "transition": 0,
+    "dispatch": 0,
+    "batch": 0,
+    "review": 1,
+    "compact": 0,
+    "resource": 4
+  },
+  "plan_write_requests": 3,
+  "window_history_required": true,
+  "window_history_returns": 3,
+  "adherence_guaranteed": false,
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "notice": "Visible requests do not prove successful reading, persistence, understanding or good choices. State freshness and old-menu budget conflicts are execution diagnostics, not confirmed later server actions. Missing calls do not prove tools were unavailable. Minimum evidence is not full-run validation, official approval, survival, promotion, score or billing verification.",
+  "run_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261030T023025Z\\15655b33",
+  "strategy_name": "CareerSurvivor v29 candidate: Activate, observe, verify, act once",
+  "source_sha256": {
+    "events-20261030T023025Z-aefa8a0f.jsonl": "b9f25ac7b7e1f518ac928289d333f6c39a84bc52b3327bb1bb1016f63276aeaf"
+  },
+  "event_files_read": 1,
+  "files_written": 0,
+  "audit_source_sha256": {
+    "execution_acceptance.py": "559f58cffe2c28b0fb64106cfc7dc1346c39740ad30b0e09d15ff534e0fb45ec",
+    "execution_evidence.py": "dddb9e259d9bb5a6dfcda6ec95dcf03c2ece6fc1f10ee7595780007a8b580da4",
+    "plan_evidence.py": "75c1bcfd06565aac7db03b72f532d5b0271cfa505356d8288a5d79ef7c3f696c"
+  }
+}

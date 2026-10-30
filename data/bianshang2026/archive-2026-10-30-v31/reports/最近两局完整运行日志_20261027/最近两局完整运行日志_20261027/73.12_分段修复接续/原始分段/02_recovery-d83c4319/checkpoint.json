@@ -1,0 +1,143 @@
+{
+  "drive_session_id": "career-sim-runner-1f7e8b0d111e",
+  "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+  "status": "stopped",
+  "action_calls": 67,
+  "tool_calls": 137,
+  "successful_actions": 40,
+  "last_month": 9,
+  "last_year": 1,
+  "stats": {
+    "health": 9,
+    "dignity": 10,
+    "skill": 21,
+    "network": 7,
+    "level": "L2",
+    "duration_in_level": 4,
+    "output": 6,
+    "wealth": 3,
+    "energy": 0
+  },
+  "phase": "Quarterly main action",
+  "ending_score": null,
+  "stop_status": "acknowledged",
+  "updated_at": "2026-10-27T21:18:00.276549+00:00",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "total_cost": 0,
+    "cache_tokens": 0,
+    "by_model": {}
+  },
+  "usage_available": false,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-27T21:17:59.244753+00:00",
+  "last_tool": "mcp_career-emulator-engine_take_action",
+  "feedback_is_fresh": false,
+  "public_memory": {
+    "baseline": {
+      "month": 6,
+      "role": "L2",
+      "stats": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      }
+    },
+    "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+    "month": 9,
+    "role": "L2",
+    "stats": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "output": 6,
+      "wealth": 3,
+      "energy": 0
+    },
+    "feedback": [
+      {
+        "month": 4,
+        "role": "L1",
+        "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 5,
+        "role": "L1",
+        "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 6,
+        "role": "L2",
+        "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in sil",
+        "truncated": true
+      },
+      {
+        "month": 7,
+        "role": "L2",
+        "text": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 8,
+        "role": "L2",
+        "text": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 9,
+        "role": "L2",
+        "text": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      }
+    ],
+    "event": "Quarterly main action",
+    "last_net_change": {
+      "energy": 0,
+      "output": 0,
+      "dignity": 0,
+      "skill": 0,
+      "health": 0,
+      "wealth": 0,
+      "network": 0
+    },
+    "month_changed": false,
+    "role_changed": false,
+    "attribution": "Net change only; action causation and review confirmation are unverified"
+  },
+  "last_action": {
+    "call_id": "call_00_Kxm7t1nWJLMTIW6dAtey4517",
+    "choice": 1,
+    "notes": "Fresh observe confirms Q3 main-action state unchanged (H9 D10 S21 N7 O6, 9 choices) after the infra dispatch error, so nothing applied. Retry choice 1: key project is the only opti",
+    "pending": false,
+    "accepted": true
+  },
+  "last_choice": 1,
+  "last_note": "Fresh observe confirms Q3 main-action state unchanged (H9 D10 S21 N7 O6, 9 choices) after the infra dispatch error, so nothing applied. Retry choice 1: key project is the only option that lifts Output (+2) while also adding Skill and Network, hedging a possible L2 Output cap before the month-12 revi",
+  "last_decision_review": null,
+  "feedback": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+  "wrong_tool_names": 27,
+  "termination_reason": "user_stop",
+  "consecutive_wrong_tool_names": 0,
+  "recovery_lineage": {
+    "parent_output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T210307Z\\d83c4319",
+    "parent_manifest_sha256": "c749b0049fb638413b653f8db300490ee19abcb26bd2b11f09ad136f45221142",
+    "parent_strategy_digest": "53f234b6f36efff56e6513835d048e1c5ecf16822c58bef47598c802ac402c40",
+    "parent_runner_revision": "bda0fecbe2fc03eb14b3b042569c0eaa9dcdea81832ca0573ec0262946c4fca5",
+    "continued_simulator_session": "6960db0b9b044b268eb0060f28c0c87e",
+    "reason": "User-authorised repair and continuation after repeated wrong tool names",
+    "mixed_strategy_and_runner_versions": true,
+    "prior_usage_unreported": true
+  },
+  "prior_usage_unreported": true
+}

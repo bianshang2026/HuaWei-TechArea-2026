@@ -1,0 +1,23 @@
+{
+  "time_utc": "2026-10-21T15:57:02.703803+00:00",
+  "terminal_records": 19,
+  "unique_sessions": 19,
+  "local": 10,
+  "collaborator": 9,
+  "interrupted_separate": 1,
+  "public_ending_equals_report": 19,
+  "L4_reviews": 43,
+  "L4_promotions": 11,
+  "L5_reviews": 9,
+  "L5_promotions": 1,
+  "L4_promoted_waits": {
+    "18_months": 10,
+    "24_months": 1
+  },
+  "model_calls": 0,
+  "policy_modified": false,
+  "score_or_private_formula_inferred": false,
+  "saved_at_utc": "2026-10-21T15:58:01.128382+00:00",
+  "active_strategy_unchanged": "fddb69c58da6a45de825594470ac6ef3f41f77b8e8cb1398b80bd4c5dcdf0e01",
+  "saved_gzip_reopened": true
+}

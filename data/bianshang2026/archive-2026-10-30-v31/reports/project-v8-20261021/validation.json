@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-10-21T17:28:50.393839+00:00",
+  "existing_regression_tests_passed": 118,
+  "includes_archived_v6_checker_tests": true,
+  "official_overall_ok": true,
+  "skill_format_valid": true,
+  "preserved_existing_python_helpers": [
+    "skills/decision/scripts/agent_loop.py",
+    "skills/decision/scripts/decision_support.py"
+  ],
+  "paid_model_calls_started": 0,
+  "model_adherence_evaluated": false,
+  "new_version_game_score": null,
+  "scope": "policy/docs changed; no new runtime code or simulator change"
+}

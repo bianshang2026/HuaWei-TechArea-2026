@@ -1,0 +1,50 @@
+{
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z",
+  "changed_files": [
+    "career_sim_runner/decision_review.py",
+    "career_sim_runner/guard_config.py",
+    "career_sim_runner/harness.py",
+    "solution/design/decision_report.md",
+    "solution/design/skills_design.md",
+    "solution/manifest.json",
+    "solution/README.md",
+    "solution/skills/decision/references/executable.md",
+    "solution/skills/decision/scripts/controller.py",
+    "solution/skills/decision/scripts/decision_core.py",
+    "solution/skills/decision/SKILL.md",
+    "tests/test_executable_skill.py"
+  ],
+  "new_model_calls": 0,
+  "official_engine_changed": false,
+  "new_paid_score": null,
+  "historical_hashes": {
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\events-20261022T142428Z.jsonl": "00aa953754a3a3bdeae17b9f0c4e1eb6c2932ec8c2303cd4dbd97510af47fdb1",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\score_report.json": "b7c0c6402d9efdb09c32d77680fdb24ca18538dc2418c77533234dd7eff8b4e7"
+  },
+  "bundled_core_actually_loaded": "<PROJECT>\\solution\\skills\\decision\\scripts\\decision_core.py",
+  "bundled_core_sha256": "cf0dd798d1064d2176eef643623ea7c66dc7c265cc76cb16a69f75062d65dcd2",
+  "original_history_unchanged": true,
+  "configuration_activated": true,
+  "backend_current_revision_registered": true,
+  "execution_guard": {
+    "enabled": true,
+    "version": "execution-guard-1",
+    "implementation_sha256": "1cb87d26e545b875089f0ae81498ef3a58a83121b3e829663c30e0196c289a44",
+    "scope": "local_mcp_boundary",
+    "cloud_deployment_verified": false,
+    "decision_contract": "quarterly-review-1",
+    "skill_code": "submitted-decision-core-1"
+  },
+  "installed_skill_files_match": true,
+  "instance_backup": "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\activation",
+  "env_files_unchanged": true,
+  "installed_name": "CareerSurvivor v9.1: Executable Evidence Core",
+  "new_strategy_digest": "0e31c7e39a6ba50dd87d65f5c1a479ec554f91a69f44906638389ce3e04b52c5",
+  "web_serves_updated_ui": true,
+  "javascript_syntax_ok": true,
+  "official_overall_ok": true,
+  "finalized_at": "2026-10-22T17:03:35.164350+00:00",
+  "passed_tests": 187,
+  "core_policy_text_unchanged": true,
+  "legacy_scripts_unchanged": true
+}

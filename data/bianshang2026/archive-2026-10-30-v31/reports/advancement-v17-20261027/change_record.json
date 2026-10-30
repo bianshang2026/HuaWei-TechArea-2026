@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\advancement-v17-20261027T235248Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v17-v16-20261027T235248Z",
+  "active_version": "v17",
+  "tests": 369,
+  "new_tests": 8,
+  "completed_at_utc": "2026-10-27T23:53:00.761574+00:00",
+  "strategy_digest": "c397872d5eac33e65cc7093be374a3e0432d3186d211f7bc00670cb378a171ae",
+  "runner_revision": "b7f13897200f2a4101bfc2ebe18a0916d6565677e9719d411226759509001234",
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v17: Performance and advancement with a working health buffer",
+    "strategy_digest": "c397872d5eac33e65cc7093be374a3e0432d3186d211f7bc00670cb378a171ae",
+    "files_verified": 5,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\advancement-v17-20261027T235248Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "source_files": [
+    "solution/skills/decision/SKILL.md",
+    "solution/skills/decision/scripts/review_memory.py",
+    "solution/manifest.json",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "solution/skills/decision/reference/audit_inputs.md",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md",
+    "tests/test_advancement_v17.py",
+    "tests/fixtures/v16_month18_public_review.json"
+  ],
+  "original_run_files": 349,
+  "original_run_files_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "web_available": true,
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "policy_performance_measured": false,
+  "final_submission_validation": "missing_video",
+  "official_runtime_interception": false,
+  "source_of_main_changes": "submitted_manifest_skill_and_pure_helper",
+  "historical_review_replay": {
+    "months": [
+      6,
+      12,
+      18,
+      24
+    ],
+    "grades": [
+      "C",
+      "C",
+      "D",
+      "D"
+    ],
+    "first_d_focus": {
+      "public_health": 7,
+      "primary_objective": "performance_and_advancement",
+      "review_attention": "performance_recovery",
+      "last_verified_review": {
+        "observed_month": 18,
+        "grade": "D"
+      },
+      "health_objective": "adequate_working_buffer",
+      "health_recovery_proves_performance_repair": false,
+      "official_failure_count_inferred": false,
+      "promotion_readiness_proven": false,
+      "notice": "Agent policy attention only: link actions to exact feedback; assess physical threats separately; no health threshold or automatic action selection"
+    }
+  },
+  "local_observer_does_not_intercept": true
+}

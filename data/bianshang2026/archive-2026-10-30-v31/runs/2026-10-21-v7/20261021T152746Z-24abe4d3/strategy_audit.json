@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 203,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 6,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L1",
+      "note": "Network/Output picks showed no visible gain this quarter (possible L1 cap); use the last point on Health for a durable buffer.",
+      "call_id": "call_00_ZSMNsvQdOEfw7JCUB6Pb8936"
+    },
+    {
+      "month": 15,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L2",
+      "note": "Output (6) and Network (7) both failed to move, so those are capped at L2; use the last point on Health, which demonstrably applies.",
+      "call_id": "call_00_g3yetl5erZatNOlK4CUB8367"
+    },
+    {
+      "month": 33,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L4",
+      "note": "Health is 7 after two heavy quarters; one recovery block before the month-36 review protects the blackout route that has already twice shown warning signs.",
+      "call_id": "call_00_Vw8H7ELwuhmyREWUICVg5469"
+    },
+    {
+      "month": 42,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Six months left: Health 8 is the nearest failure route (blackout), so restore it before the final review at month 48.",
+      "call_id": "call_00_dvzw3pHyNWXVjVv26noH5937"
+    }
+  ],
+  "tool_name_mismatches": [],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

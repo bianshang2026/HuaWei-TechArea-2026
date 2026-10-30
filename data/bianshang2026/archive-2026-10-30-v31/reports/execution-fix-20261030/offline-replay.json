@@ -1,0 +1,46 @@
+{
+  "model_calls": 0,
+  "new_paid_runs": 0,
+  "limit": "Counterfactual detector replay over existing public events; not proof of real interruption latency or model compliance.",
+  "reports": {
+    "v27": {
+      "status": "offline_counterfactual_detection",
+      "first_reason": "execution_smoke:fresh_state_missing",
+      "source_event_line": 61,
+      "watch": {
+        "enabled": true,
+        "kind": "local_smoke_observer",
+        "target_observed_month": 7,
+        "reason": "execution_smoke:fresh_state_missing",
+        "skill_read_requests": [
+          "decision",
+          "follow-through"
+        ],
+        "pending_review": null,
+        "fresh_state": false,
+        "notice": "Requests stop after observed issues; cannot prevent or undo already-dispatched tools, prove reading/understanding, enforce official evaluation, or cap provider billing."
+      },
+      "source_path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "source_sha256": "71630ae482adec0113186717d7a61c2731d4c3a48c099b50e286d3f0bef3f1f9",
+      "official_tools_executed": 0
+    },
+    "v28": {
+      "status": "offline_counterfactual_detection",
+      "first_reason": "execution_smoke:activation_not_observed",
+      "source_event_line": 3,
+      "watch": {
+        "enabled": true,
+        "kind": "local_smoke_observer",
+        "target_observed_month": 7,
+        "reason": "execution_smoke:activation_not_observed",
+        "skill_read_requests": [],
+        "pending_review": null,
+        "fresh_state": false,
+        "notice": "Requests stop after observed issues; cannot prevent or undo already-dispatched tools, prove reading/understanding, enforce official evaluation, or cap provider billing."
+      },
+      "source_path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T233301Z\\0d193766\\events-20261029T233301Z-2836fec3.jsonl",
+      "source_sha256": "f67a47c96da2b05826d2a1b2ed7e72644f8405a82b6626ddcb762639efb3d289",
+      "official_tools_executed": 0
+    }
+  }
+}

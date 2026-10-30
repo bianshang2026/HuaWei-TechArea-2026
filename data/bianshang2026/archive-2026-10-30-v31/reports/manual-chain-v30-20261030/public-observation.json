@@ -1,0 +1,107 @@
+{
+  "session_id": "c84a7f568b534c19acef5387d9c6064f",
+  "observation": {
+    "current_state": {
+      "time": {
+        "current_month": 6,
+        "current_quarter": 2,
+        "current_year": 1
+      },
+      "status": {
+        "health": 2,
+        "dignity": 7,
+        "skill": 12,
+        "network": 5,
+        "level": "L2",
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "c84a7f568b534c19acef5387d9c6064f",
+      "available_choice_count": 3
+    },
+    "current_event": {
+      "title": "Whether to warn that the sprint is overcommitted",
+      "description": "In sprint planning, Product brings in far more story points than the team can handle. Your manager looks at you: “Can we do it?” Everyone else stays quiet."
+    },
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Use the numbers to show the team is over capacity, and suggest cutting scope"
+      },
+      {
+        "choice": 2,
+        "action": "Nod and take it on"
+      },
+      {
+        "choice": 3,
+        "action": "Raise it privately with your manager after the meeting"
+      }
+    ],
+    "events": ""
+  },
+  "observation_id": "bf15bb063d7bc6cb018e9ff9b3f57dbb21b7e61d98e4a016321d409a1397ad99",
+  "logs": {
+    "session_id": "c84a7f568b534c19acef5387d9c6064f",
+    "log_file": "<PROJECT>\\.career_sim_runner\\dashboard\\logs_20261026\\c84a7f568b534c19acef5387d9c6064f.log",
+    "count": 10,
+    "entries": [
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "salary",
+        "message": "Half-year performance bonus (C): +0.075"
+      },
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "salary",
+        "message": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, angry, what were you waiting for? Everything you buried is about to go off.\n\nAt lunch a diligent peer whispers: “Rough quarter. I gave the boss the context.”"
+      },
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "promotion",
+        "message": "Promotion notice: you passed the half-year review and moved from L1 to L2 (Engineer)."
+      },
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "action",
+        "message": "Month 5 | A colleague hogging the printer\nYou need a short meeting pack printed now. Quentin is using the shared printer for a hundred-odd pages of personal material, checking each page as it comes o...\nChose #1: Explain politely that you have something urgent and ask to jump in for two pages\nDignity +1, Network +1, Output +1\nNotes: 本地控制台手动选择"
+      },
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "event",
+        "message": "Month 6 | A colleague hogging the printer completed\nOutcome: Quentin lets you jump in with the urgent pages and you make the meeting. He gives way as soon as you ask."
+      },
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "action",
+        "message": "Month 6 | A new colleague with no sense of privacy\nLou picks up on it, looks a bit embarrassed and stops. You move the conversation on to work and hobbies, and things feel normal again. A couple of days later...\nChose #1: Kindly suggest she gossips less and focuses on the work while she's new, for her own sake\nNetwork +2, Skill +1, Dignity +1\nNotes: 本地控制台手动选择"
+      },
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "event",
+        "message": "Month 6 | A new colleague with no sense of privacy completed\nOutcome: Lou took your kind advice to heart and now sees you as a reliable senior colleague. You kept your own boundary and helped a new joiner find her feet..."
+      },
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "warning",
+        "message": "Old landmines all go off at once, and half a year of work goes up in smoke!"
+      },
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "action",
+        "message": "Month 6 | Choosing a path for a legacy service hitting its limits\nA core order service you own has been live for three years and is reaching its performance limit. Monitoring shows QPS already at 80% of the original design ...\nChose #2: Refactor in stages on the current architecture\nSkill +2, Output +1, Health -1\nNotes: 本地控制台手动选择"
+      },
+      {
+        "session_id": "c84a7f568b534c19acef5387d9c6064f",
+        "entry_type": "event",
+        "message": "Month 6 | Choosing a path for a legacy service hitting its limits completed\nOutcome: The staged refactor goes smoothly. The timetable largely holds and your Skill grows, though some risk stays in the old code while the work goes on, ..."
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "sessions": 34,
+  "all_window_slots": 272,
+  "observed_reviews": 202,
+  "window_status": {
+    "observed_review": 202,
+    "not_reached": 62,
+    "review_not_recorded": 8
+  },
+  "coverage": {
+    "complete": 202
+  },
+  "by_environment_role": [
+    {
+      "environment": "engine=?;data=?",
+      "level": "L1",
+      "windows": 14,
+      "sessions": 10,
+      "promotions": 8,
+      "grade_by_outcome": {
+        "C/stayed": 6,
+        "C/promoted": 8
+      }
+    },
+    {
+      "environment": "engine=?;data=?",
+      "level": "L2",
+      "windows": 9,
+      "sessions": 8,
+      "promotions": 8,
+      "grade_by_outcome": {
+        "C/stayed": 1,
+        "B/promoted": 8
+      }
+    },
+    {
+      "environment": "engine=?;data=?",
+      "level": "L3",
+      "windows": 14,
+      "sessions": 8,
+      "promotions": 8,
+      "grade_by_outcome": {
+        "B/stayed": 6,
+        "B/promoted": 8
+      }
+    },
+    {
+      "environment": "engine=?;data=?",
+      "level": "L4",
+      "windows": 24,
+      "sessions": 8,
+      "promotions": 7,
+      "grade_by_outcome": {
+        "B/stayed": 8,
+        "A/stayed": 9,
+        "A/promoted": 7
+      }
+    },
+    {
+      "environment": "engine=?;data=?",
+      "level": "L5",
+      "windows": 7,
+      "sessions": 5,
+      "promotions": 1,
+      "grade_by_outcome": {
+        "C/stayed": 1,
+        "B/stayed": 5,
+        "A/promoted": 1
+      }
+    },
+    {
+      "environment": "engine=1.0.4;data=1.0.4",
+      "level": "L1",
+      "windows": 4,
+      "sessions": 1,
+      "promotions": 0,
+      "grade_by_outcome": {
+        "C/stayed": 3,
+        "D/stayed": 1
+      }
+    },
+    {
+      "environment": "engine=1.0.5;data=1.0.5",
+      "level": "L1",
+      "windows": 18,
+      "sessions": 11,
+      "promotions": 9,
+      "grade_by_outcome": {
+        "C/stayed": 7,
+        "C/promoted": 9,
+        "D/stayed": 2
+      }
+    },
+    {
+      "environment": "engine=1.0.5;data=1.0.5",
+      "level": "L2",
+      "windows": 12,
+      "sessions": 9,
+      "promotions": 9,
+      "grade_by_outcome": {
+        "B/promoted": 6,
+        "C/promoted": 3,
+        "C/stayed": 3
+      }
+    },
+    {
+      "environment": "engine=1.0.5;data=1.0.5",
+      "level": "L3",
+      "windows": 16,
+      "sessions": 9,
+      "promotions": 8,
+      "grade_by_outcome": {
+        "B/stayed": 8,
+        "B/promoted": 8
+      }
+    },
+    {
+      "environment": "engine=1.0.5;data=1.0.5",
+      "level": "L4",
+      "windows": 19,
+      "sessions": 6,
+      "promotions": 4,
+      "grade_by_outcome": {
+        "B/stayed": 8,
+        "A/stayed": 7,
+        "A/promoted": 4
+      }
+    },
+    {
+      "environment": "engine=1.0.5;data=1.0.5",
+      "level": "L5",
+      "windows": 2,
+      "sessions": 2,
+      "promotions": 0,
+      "grade_by_outcome": {
+        "B/stayed": 2
+      }
+    },
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L1",
+      "windows": 18,
+      "sessions": 10,
+      "promotions": 9,
+      "grade_by_outcome": {
+        "C/promoted": 9,
+        "C/stayed": 7,
+        "D/stayed": 2
+      }
+    },
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L2",
+      "windows": 13,
+      "sessions": 9,
+      "promotions": 8,
+      "grade_by_outcome": {
+        "B/promoted": 6,
+        "C/stayed": 4,
+        "D/stayed": 1,
+        "C/promoted": 2
+      }
+    },
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L3",
+      "windows": 13,
+      "sessions": 7,
+      "promotions": 7,
+      "grade_by_outcome": {
+        "B/stayed": 6,
+        "B/promoted": 7
+      }
+    },
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L4",
+      "windows": 17,
+      "sessions": 7,
+      "promotions": 4,
+      "grade_by_outcome": {
+        "B/stayed": 8,
+        "A/stayed": 5,
+        "A/promoted": 4
+      }
+    },
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L5",
+      "windows": 2,
+      "sessions": 2,
+      "promotions": 0,
+      "grade_by_outcome": {
+        "A/stayed": 1,
+        "B/stayed": 1
+      }
+    }
+  ],
+  "different_choice_different_promotion_groups": 30,
+  "source_files": 39
+}

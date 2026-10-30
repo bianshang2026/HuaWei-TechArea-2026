@@ -1,0 +1,132 @@
+{
+  "created_at_utc": "2026-10-21T18:40:29.075137+00:00",
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\execution-guard-20261021T184029Z",
+  "files": [
+    "career_sim_runner\\execution_guard.py",
+    "career_sim_runner\\guard_config.py",
+    "career_sim_runner\\guarded_mcp.py",
+    "career_sim_runner\\harness.py",
+    "career_sim_runner\\headless_play.py",
+    "career_sim_runner\\setup.py",
+    "career_sim_runner\\ws_client.py",
+    "dashboard\\index.html",
+    "scripts\\execution_guard_smoke.py",
+    "tests\\conftest.py",
+    "tests\\test_execution_guard.py",
+    "tests\\test_guard_config.py"
+  ],
+  "configuration_activated": true,
+  "paid_model_calls": 0,
+  "validation": {
+    "pytest_passed": 146,
+    "new_tests": 28,
+    "ruff": "passed",
+    "official_validator": "overall_ok=True",
+    "real_official_stdio": "passed",
+    "web_served_html": "passed",
+    "javascript_syntax": "passed",
+    "backend_current_revision": "confirmed",
+    "model_calls": 0,
+    "new_rollout_score": null
+  },
+  "iteration_changes": [
+    {
+      "time": "2026-10-21T18:44:17.018802+00:00",
+      "files": [
+        "career_sim_runner\\guarded_mcp.py",
+        "career_sim_runner\\guard_config.py",
+        "career_sim_runner\\headless_play.py",
+        "career_sim_runner\\ws_client.py",
+        "tests\\test_execution_guard.py",
+        "scripts\\execution_guard_smoke.py",
+        "tests\\test_guard_config.py"
+      ]
+    },
+    {
+      "time": "2026-10-21T18:46:56.788508+00:00",
+      "files": [
+        "scripts\\execution_guard_smoke.py",
+        "tests\\test_guard_config.py"
+      ]
+    },
+    {
+      "time": "2026-10-21T18:48:42.509807+00:00",
+      "files": [
+        "career_sim_runner\\execution_guard.py",
+        "career_sim_runner\\ws_client.py",
+        "tests\\test_execution_guard.py",
+        "dashboard\\index.html"
+      ]
+    },
+    {
+      "time": "2026-10-21T18:50:35.706628+00:00",
+      "files": [
+        "career_sim_runner\\guarded_mcp.py",
+        "scripts\\execution_guard_smoke.py"
+      ]
+    },
+    {
+      "time": "2026-10-21T18:51:30.389117+00:00",
+      "files": [
+        "career_sim_runner\\guarded_mcp.py",
+        "career_sim_runner\\guard_config.py",
+        "career_sim_runner\\ws_client.py",
+        "tests\\test_execution_guard.py",
+        "tests\\test_guard_config.py"
+      ]
+    },
+    {
+      "time": "2026-10-21T18:51:55.938650+00:00",
+      "files": [
+        "career_sim_runner\\ws_client.py"
+      ]
+    },
+    {
+      "time": "2026-10-21T18:52:23.675946+00:00",
+      "files": [
+        "tests\\test_execution_guard.py"
+      ]
+    },
+    {
+      "time": "2026-10-21T18:53:33.540084+00:00",
+      "files": [
+        "tests\\test_execution_guard.py",
+        "tests\\conftest.py"
+      ]
+    },
+    {
+      "time": "2026-10-21T18:55:46.064647+00:00",
+      "files": [
+        "career_sim_runner\\guarded_mcp.py",
+        "tests\\test_execution_guard.py"
+      ]
+    },
+    {
+      "time": "2026-10-21T18:57:33.648556+00:00",
+      "files": [
+        "career_sim_runner\\headless_play.py",
+        "career_sim_runner\\ws_client.py"
+      ]
+    },
+    {
+      "time": "2026-10-21T19:01:08.303167+00:00",
+      "files": [
+        "tests\\test_execution_guard.py"
+      ]
+    }
+  ],
+  "configured_at_utc": "2026-10-21T18:57:35.772284+00:00",
+  "execution_guard": {
+    "enabled": true,
+    "version": "execution-guard-1",
+    "implementation_sha256": "1282dcd5bd9ca73b817808094806f12327bcea6fc8fa2871213bbfbe49360c49",
+    "scope": "local_mcp_boundary",
+    "cloud_deployment_verified": false
+  },
+  "credential_files_unchanged": true,
+  "backend_reload_acknowledged": true,
+  "backend_guard_registered": true,
+  "idle_backend_restarted": true,
+  "backend_restart_launcher_pid": 39668,
+  "finalized_at_utc": "2026-10-21T19:02:11.541228+00:00"
+}

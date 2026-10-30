@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "version": "v24",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\feedback-v24-20261029T185139Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v24-v23-20261029T185139Z",
+  "completed_at_utc": "2026-10-29T18:51:51.028582+00:00",
+  "tests": 417,
+  "new_tests": 17,
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v24: Evidence checkpoints and balanced development",
+    "strategy_digest": "230f5603f74911152fd12c6ef0dd1b84a0df45201d081fd165f8e48a36da916b",
+    "files_verified": 6,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\feedback-v24-20261029T185139Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "registered_skills": [
+    "decision",
+    "follow-through"
+  ],
+  "changed_files": [
+    "solution/skills/decision/SKILL.md",
+    "solution/skills/follow-through/SKILL.md",
+    "solution/manifest.json",
+    "solution/skills/decision/scripts/review_memory.py",
+    "solution/skills/decision/scripts/decision_audit.py",
+    "solution/skills/decision/reference/audit_inputs.md",
+    "career_sim_runner/execution_evidence.py",
+    "dashboard/index.html",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md",
+    "tests/test_feedback_v24.py"
+  ],
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "strategy_digest": "230f5603f74911152fd12c6ef0dd1b84a0df45201d081fd165f8e48a36da916b",
+  "runner_revision": "b45f1834aa14acacc679be12e580aba475676ebe9ef77920571abf1230619ea1",
+  "original_run_files_unchanged": true,
+  "instance_sessions_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "official_backend_restarted": false,
+  "web_available": true,
+  "model_behaviour_tested": false,
+  "final_submission_validation": "missing_video"
+}

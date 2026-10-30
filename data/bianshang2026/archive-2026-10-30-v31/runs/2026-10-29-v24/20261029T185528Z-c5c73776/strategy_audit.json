@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 207,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 15,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L3",
+      "note": "FT:checked - Health recovery to maintain excellent buffer",
+      "call_id": "call_40532bd11f0e46d785954d08"
+    },
+    {
+      "month": 30,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L4",
+      "note": "FT:checked - Health recovery to maintain buffer through stressful whistleblowing transition",
+      "call_id": "call_82a73387822c4c28ac118a18"
+    },
+    {
+      "month": 39,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "FT:checked - Health recovery to restore buffer for final months",
+      "call_id": "call_f0f285003bec4a629453d812"
+    },
+    {
+      "month": 42,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L5",
+      "note": "FT:checked - Health recovery to maintain buffer at L5",
+      "call_id": "call_d6ad5558a3c641848d0eba5f"
+    }
+  ],
+  "tool_name_mismatches": [],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

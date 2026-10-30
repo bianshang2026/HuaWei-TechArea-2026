@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "status": "issues_detected",
+  "checks": {
+    "visible_skill_read_requests_before_game": false,
+    "current_state_before_each_action": false,
+    "no_nominal_budget_or_phase_conflict": false,
+    "plan_write_request_observed": false,
+    "quarterly_main_scope_observed": true,
+    "matching_main_checkpoints": false,
+    "formal_review_scope_observed": true,
+    "review_check_returns_cover_observed_reviews": false,
+    "prior_window_feedback_observed": false
+  },
+  "action_requests": 79,
+  "malformed_records": 0,
+  "skill_read_requests_observed": [],
+  "skill_read_requests_before_game": [],
+  "action_requests_without_new_state": [
+    {
+      "event_index": 49,
+      "call_id": "call_023f6uuuuakuh54n0macpe8k",
+      "month": 3,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 51,
+      "call_id": "call_00_31of8zv8y1amax1x3ba6uj6b",
+      "month": 3,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 97,
+      "call_id": "call_00_icwhqmyseopw7smlrxjdaqj0",
+      "month": 6,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 99,
+      "call_id": "call_zaaq8fvrdxp9tmhp1hvsnryk",
+      "month": 6,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 141,
+      "call_id": "call_00_dl45i2swy8yd8bryuegchs71",
+      "month": 9,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 143,
+      "call_id": "call_nicgt8gr5z9lfvhcl2vyc448",
+      "month": 9,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 189,
+      "call_id": "call_ojdjkaaykwss08xjbazq7rl5",
+      "month": 12,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 191,
+      "call_id": "call_00_0eyp3gp3za1uewvxqg0nhvv3",
+      "month": 12,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 237,
+      "call_id": "call_00_qe5925xatc4w8sw12lvzrgsr",
+      "month": 15,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 239,
+      "call_id": "call_n40190sh2jxpt9iu6af5wtjd",
+      "month": 15,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 285,
+      "call_id": "call_uqza3zvjpq7mgsqgvrqyy6xc",
+      "month": 18,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 287,
+      "call_id": "call_00_cd4bg2gjkm6f73kzsrnkxphf",
+      "month": 18,
+      "last_visible_phase": "Quarterly energy allocation"
+    }
+  ],
+  "action_requests_without_any_state": [],
+  "nominal_budget_or_phase_conflicts": [
+    {
+      "event_index": 99,
+      "call_id": "call_zaaq8fvrdxp9tmhp1hvsnryk",
+      "month": 6,
+      "last_visible_phase": "Quarterly energy allocation",
+      "last_observed_energy": 3,
+      "nominal_cost_using_old_menu": 4,
+      "accepted_request_ids": [
+        "call_00_1cz9jtvvjuzisjb8grspmkcm",
+        "call_00_icwhqmyseopw7smlrxjdaqj0",
+        "call_zaaq8fvrdxp9tmhp1hvsnryk"
+      ],
+      "actual_later_action_phase_confirmed": false
+    }
+  ],
+  "main_requests_by_last_visible_phase": 5,
+  "main_requests_with_exact_or_core_checkpoint": 0,
+  "formal_reviews_observed": 3,
+  "helper_returns": {
+    "transition": 0,
+    "dispatch": 0,
+    "batch": 0,
+    "review": 0,
+    "compact": 0,
+    "resource": 0
+  },
+  "plan_write_requests": 0,
+  "window_history_required": true,
+  "window_history_returns": 0,
+  "adherence_guaranteed": false,
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "notice": "Visible requests do not prove successful reading, persistence, understanding or good choices. State freshness and old-menu budget conflicts are execution diagnostics, not confirmed later server actions. Missing calls do not prove tools were unavailable. Minimum evidence is not full-run validation, official approval, survival, promotion, score or billing verification.",
+  "run_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T233301Z\\0d193766",
+  "strategy_name": "CareerSurvivor v28: Outcome-led choices and bounded feedback",
+  "source_sha256": {
+    "events-20261029T233301Z-2836fec3.jsonl": "f67a47c96da2b05826d2a1b2ed7e72644f8405a82b6626ddcb762639efb3d289"
+  },
+  "event_files_read": 1,
+  "files_written": 0,
+  "audit_source_sha256": {
+    "execution_acceptance.py": "559f58cffe2c28b0fb64106cfc7dc1346c39740ad30b0e09d15ff534e0fb45ec",
+    "execution_evidence.py": "dddb9e259d9bb5a6dfcda6ec95dcf03c2ece6fc1f10ee7595780007a8b580da4",
+    "plan_evidence.py": "75c1bcfd06565aac7db03b72f532d5b0271cfa505356d8288a5d79ef7c3f696c"
+  }
+}

@@ -1,0 +1,652 @@
+{
+  "requests": {
+    "transition": 0,
+    "dispatch": 0,
+    "batch": 0,
+    "review": 1,
+    "compact": 0,
+    "resource": 4
+  },
+  "returns": {
+    "transition": 0,
+    "dispatch": 0,
+    "batch": 0,
+    "review": 1,
+    "compact": 0,
+    "resource": 4
+  },
+  "main_actions": 1,
+  "main_actions_after_batch": 0,
+  "main_actions_without_batch": 1,
+  "main_actions_after_resource": 1,
+  "main_actions_without_resource": 0,
+  "resource_verified": [
+    [
+      "fa8d3bb15ad241c581ac67965c240458",
+      3,
+      "L1",
+      "25a1ebd1bbff58506efa22a00fe4e7a2468814500b842c0b79ee8a462ca0f7fc"
+    ],
+    [
+      "fa8d3bb15ad241c581ac67965c240458",
+      6,
+      "L1",
+      "fa895786954badfe0f5a55f02f140e444f4fc709995e18cd07ed330d5fa3ede6"
+    ]
+  ],
+  "resource_core_verified": [
+    [
+      "fa8d3bb15ad241c581ac67965c240458",
+      3,
+      "L1",
+      "d53677ce68a2334c2c415a2bd5b1dea0700ef8dfb270d0db3024ca5a40b604be"
+    ],
+    [
+      "fa8d3bb15ad241c581ac67965c240458",
+      6,
+      "L1",
+      "50019a83a1b713f9f7169e999dac0efb4a3087bed34fbcd2c62f478f82bdf45a"
+    ]
+  ],
+  "main_actions_after_core_resource": 1,
+  "main_actions_without_core_resource": 0,
+  "resource_returns_with_window_history": 2,
+  "unclassified_helper_requests": 0,
+  "pending": {},
+  "verified_months": [],
+  "context": {
+    "session_id": "fa8d3bb15ad241c581ac67965c240458",
+    "month": 6,
+    "role": "L1",
+    "phase": "Quarterly main action",
+    "decision_fingerprint": "fa895786954badfe0f5a55f02f140e444f4fc709995e18cd07ed330d5fa3ede6",
+    "decision_core_fingerprint": "50019a83a1b713f9f7169e999dac0efb4a3087bed34fbcd2c62f478f82bdf45a"
+  },
+  "role_plan_requests": {
+    "requests": 2,
+    "matching_requests": 2,
+    "mismatched_requests": 0,
+    "main_with_current_plan_request": 1,
+    "main_without_current_plan_request": 0,
+    "review_revision": 1,
+    "context": {
+      "session_id": "fa8d3bb15ad241c581ac67965c240458",
+      "role": "L1",
+      "month": 6,
+      "phase": "Quarterly main action"
+    },
+    "seen_reviews": [
+      [
+        "fa8d3bb15ad241c581ac67965c240458",
+        6,
+        "Half-year performance bonus (C): +0.075"
+      ]
+    ],
+    "request_only": true,
+    "last_request": {
+      "plan": {
+        "session_id": "fa8d3bb15ad241c581ac67965c240458",
+        "role": "L1",
+        "month": 6,
+        "delivery": "Cedar Retail: live scope truthfully corrected (T+1, forecasting later); offered annex help + phase-two PoC. Stage: annex/repair. Accept: annex signed, payment released.",
+        "capability": "Skill 9 fine; need visible-output evidence (report materials) + client/sales comms (Kim feedback).",
+        "cooperation": "Manager briefed on VP chat and client boundary report; peer gave context; rebuild network (3).",
+        "protection": "Health 4 with HR risk warnings m4-6: recovery warranted; client boundary pattern raised; HiddenRisk unknown.",
+        "feedback": "M6 formal C, same role L1: 'don't look like someone who works hard and never wins. Same bar in six months.' Next review m12.",
+        "reassess": "output/network flat 3mo -> changed mechanism: report materials + network + health; rerun resource audit at next main checkpoint.",
+        "resource_window": {
+          "schema_version": 1,
+          "session_id": "fa8d3bb15ad241c581ac67965c240458",
+          "role": "L1",
+          "month": 6,
+          "stats": {
+            "health": 4,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "output": 3,
+            "wealth": 2,
+            "energy": 3
+          }
+        }
+      },
+      "matched": true,
+      "review_revision": 1
+    }
+  },
+  "last_window_progress": {
+    "status": "same_month",
+    "interval_only": true,
+    "single_action_effect_identified": false,
+    "independently_authenticated": false,
+    "net_changes": {
+      "health": 2,
+      "dignity": 0,
+      "skill": 0,
+      "network": 0,
+      "output": 0,
+      "wealth": 0,
+      "energy": -3
+    },
+    "nonpositive_goals": [],
+    "reassessment_requested": false,
+    "from_month": 6,
+    "to_month": 6,
+    "month_span": 0,
+    "before_role": "L1",
+    "after_role": "L1",
+    "notice": "All intervening choices and settlements may contribute; compare another feasible mechanism or justify the current purpose. No action ban, role cap, hidden threshold, confirmed execution or risk clearance follows."
+  },
+  "processed": [
+    [
+      "auxiliary_tool_result",
+      "call_2f5f1113723e461299c3e245"
+    ],
+    [
+      "auxiliary_tool_result",
+      "call_3116edb427ff42fa9d19e917"
+    ],
+    [
+      "auxiliary_tool_result",
+      "call_5188ad2ca4ad4525816b6c0d"
+    ],
+    [
+      "auxiliary_tool_result",
+      "call_a4ac0a2af72b4fae96d53799"
+    ],
+    [
+      "auxiliary_tool_result",
+      "call_ee0d447e8a174d249abbc57d"
+    ],
+    [
+      "tool_call",
+      "call_01b707c859b54b2a8de56a6b"
+    ],
+    [
+      "tool_call",
+      "call_0e44cb43958249afbe670827"
+    ],
+    [
+      "tool_call",
+      "call_10a0007a58434cf4b245976e"
+    ],
+    [
+      "tool_call",
+      "call_1ec4d2144c8b4222a8c1de3a"
+    ],
+    [
+      "tool_call",
+      "call_257ed3d0fabd4b38a58c7f60"
+    ],
+    [
+      "tool_call",
+      "call_2be5750ca31a4c06bcd845c8"
+    ],
+    [
+      "tool_call",
+      "call_2cc60aa711494740ae9d6b55"
+    ],
+    [
+      "tool_call",
+      "call_2d9ee5d938004f77bd3d6471"
+    ],
+    [
+      "tool_call",
+      "call_2db2d0b8a78f48d98a8450d6"
+    ],
+    [
+      "tool_call",
+      "call_2f5f1113723e461299c3e245"
+    ],
+    [
+      "tool_call",
+      "call_2fe9b5f2c5594aebbf0597aa"
+    ],
+    [
+      "tool_call",
+      "call_30ac47e75667431d8c08e990"
+    ],
+    [
+      "tool_call",
+      "call_30e646bf82894e50bf67c531"
+    ],
+    [
+      "tool_call",
+      "call_3116edb427ff42fa9d19e917"
+    ],
+    [
+      "tool_call",
+      "call_324cefff344c4aa4829090cb"
+    ],
+    [
+      "tool_call",
+      "call_33baeaa53fb447cbabd4a161"
+    ],
+    [
+      "tool_call",
+      "call_3f3e3091bd1b4f5e9863c1a0"
+    ],
+    [
+      "tool_call",
+      "call_4406d1b584ce4f3c80c025e1"
+    ],
+    [
+      "tool_call",
+      "call_4c8e043a3d55442fa82da96f"
+    ],
+    [
+      "tool_call",
+      "call_50654e7da3f545b6ae811770"
+    ],
+    [
+      "tool_call",
+      "call_5188ad2ca4ad4525816b6c0d"
+    ],
+    [
+      "tool_call",
+      "call_540d12e964e147288bb610e6"
+    ],
+    [
+      "tool_call",
+      "call_542767d1864a48ad8677508d"
+    ],
+    [
+      "tool_call",
+      "call_55b93a152bb3454ebcb6ce87"
+    ],
+    [
+      "tool_call",
+      "call_5d90cb30563f49278abfbb4f"
+    ],
+    [
+      "tool_call",
+      "call_5f9b1bcd05ca409591bee86f"
+    ],
+    [
+      "tool_call",
+      "call_5fda785c8377448aad48a12c"
+    ],
+    [
+      "tool_call",
+      "call_666d953d27a540b583a1d3db"
+    ],
+    [
+      "tool_call",
+      "call_68912a89ae0243f18fa5c29f"
+    ],
+    [
+      "tool_call",
+      "call_6955207f09324b0baf704819"
+    ],
+    [
+      "tool_call",
+      "call_7aa88d72fb534c8287384cbb"
+    ],
+    [
+      "tool_call",
+      "call_85ae7c487eac48eb92f3a432"
+    ],
+    [
+      "tool_call",
+      "call_873a094244ea41ea93bd3cfc"
+    ],
+    [
+      "tool_call",
+      "call_879f98827894415abcf72b9a"
+    ],
+    [
+      "tool_call",
+      "call_8f65cd8091a44753b9accfca"
+    ],
+    [
+      "tool_call",
+      "call_8fcc5a4696fe45adab281f26"
+    ],
+    [
+      "tool_call",
+      "call_92df7e0a6c8242de964519fd"
+    ],
+    [
+      "tool_call",
+      "call_97d42310982f4a80877c24cc"
+    ],
+    [
+      "tool_call",
+      "call_9c9ae89b5f9a498786a223f8"
+    ],
+    [
+      "tool_call",
+      "call_a4ac0a2af72b4fae96d53799"
+    ],
+    [
+      "tool_call",
+      "call_a67c57ba80a34fa7b4b0fa53"
+    ],
+    [
+      "tool_call",
+      "call_a98e81a284bf48ceb6c6d4e3"
+    ],
+    [
+      "tool_call",
+      "call_afb968c17b044197b0429410"
+    ],
+    [
+      "tool_call",
+      "call_b61e7bcceb7248c1876e7cfd"
+    ],
+    [
+      "tool_call",
+      "call_b62d57288ba641b5b5441a43"
+    ],
+    [
+      "tool_call",
+      "call_ba7de98d27b64017a7b26ca0"
+    ],
+    [
+      "tool_call",
+      "call_bc4d68ca819d4320b3762a31"
+    ],
+    [
+      "tool_call",
+      "call_bd8c43424de74a9986013a5a"
+    ],
+    [
+      "tool_call",
+      "call_bf2852b35cc945f5857d6c36"
+    ],
+    [
+      "tool_call",
+      "call_c81fd0963e3e45d7bc1896c9"
+    ],
+    [
+      "tool_call",
+      "call_cae675a7f22945cea81cdd80"
+    ],
+    [
+      "tool_call",
+      "call_cdd8ff07eea448c5be5982b7"
+    ],
+    [
+      "tool_call",
+      "call_d09e66665dbe48778db795a3"
+    ],
+    [
+      "tool_call",
+      "call_d28c2254d1734c05bcd61079"
+    ],
+    [
+      "tool_call",
+      "call_d9c247e6407a42918ee6b4b2"
+    ],
+    [
+      "tool_call",
+      "call_da795fe0441e48ebae6a57d1"
+    ],
+    [
+      "tool_call",
+      "call_dbf26f6beb254b01990487f3"
+    ],
+    [
+      "tool_call",
+      "call_dda896f93e9d4cbe8f074453"
+    ],
+    [
+      "tool_call",
+      "call_e251d39328ec452097372546"
+    ],
+    [
+      "tool_call",
+      "call_e7ba5fab7a8a471abafd6a92"
+    ],
+    [
+      "tool_call",
+      "call_ead7bd6fab2b42aa99ffd5ed"
+    ],
+    [
+      "tool_call",
+      "call_ee0d447e8a174d249abbc57d"
+    ],
+    [
+      "tool_call",
+      "call_f153d456f27c468f8ff9a21b"
+    ],
+    [
+      "tool_call",
+      "call_f83b77301d9c4c188d396d1a"
+    ],
+    [
+      "tool_call",
+      "call_fb3819191b0d450faa9fed2c"
+    ],
+    [
+      "tool_call",
+      "call_fc140de35af94d12b3664474"
+    ],
+    [
+      "tool_call",
+      "call_fe5e792eb2b443f788a5f355"
+    ],
+    [
+      "tool_result",
+      "call_01b707c859b54b2a8de56a6b"
+    ],
+    [
+      "tool_result",
+      "call_0e44cb43958249afbe670827"
+    ],
+    [
+      "tool_result",
+      "call_10a0007a58434cf4b245976e"
+    ],
+    [
+      "tool_result",
+      "call_1ec4d2144c8b4222a8c1de3a"
+    ],
+    [
+      "tool_result",
+      "call_2be5750ca31a4c06bcd845c8"
+    ],
+    [
+      "tool_result",
+      "call_2cc60aa711494740ae9d6b55"
+    ],
+    [
+      "tool_result",
+      "call_2d9ee5d938004f77bd3d6471"
+    ],
+    [
+      "tool_result",
+      "call_2db2d0b8a78f48d98a8450d6"
+    ],
+    [
+      "tool_result",
+      "call_2fe9b5f2c5594aebbf0597aa"
+    ],
+    [
+      "tool_result",
+      "call_30ac47e75667431d8c08e990"
+    ],
+    [
+      "tool_result",
+      "call_30e646bf82894e50bf67c531"
+    ],
+    [
+      "tool_result",
+      "call_324cefff344c4aa4829090cb"
+    ],
+    [
+      "tool_result",
+      "call_33baeaa53fb447cbabd4a161"
+    ],
+    [
+      "tool_result",
+      "call_3f3e3091bd1b4f5e9863c1a0"
+    ],
+    [
+      "tool_result",
+      "call_4406d1b584ce4f3c80c025e1"
+    ],
+    [
+      "tool_result",
+      "call_4c8e043a3d55442fa82da96f"
+    ],
+    [
+      "tool_result",
+      "call_50654e7da3f545b6ae811770"
+    ],
+    [
+      "tool_result",
+      "call_542767d1864a48ad8677508d"
+    ],
+    [
+      "tool_result",
+      "call_55b93a152bb3454ebcb6ce87"
+    ],
+    [
+      "tool_result",
+      "call_5d90cb30563f49278abfbb4f"
+    ],
+    [
+      "tool_result",
+      "call_5f9b1bcd05ca409591bee86f"
+    ],
+    [
+      "tool_result",
+      "call_5fda785c8377448aad48a12c"
+    ],
+    [
+      "tool_result",
+      "call_666d953d27a540b583a1d3db"
+    ],
+    [
+      "tool_result",
+      "call_68912a89ae0243f18fa5c29f"
+    ],
+    [
+      "tool_result",
+      "call_6955207f09324b0baf704819"
+    ],
+    [
+      "tool_result",
+      "call_7aa88d72fb534c8287384cbb"
+    ],
+    [
+      "tool_result",
+      "call_873a094244ea41ea93bd3cfc"
+    ],
+    [
+      "tool_result",
+      "call_879f98827894415abcf72b9a"
+    ],
+    [
+      "tool_result",
+      "call_8f65cd8091a44753b9accfca"
+    ],
+    [
+      "tool_result",
+      "call_8fcc5a4696fe45adab281f26"
+    ],
+    [
+      "tool_result",
+      "call_9c9ae89b5f9a498786a223f8"
+    ],
+    [
+      "tool_result",
+      "call_a67c57ba80a34fa7b4b0fa53"
+    ],
+    [
+      "tool_result",
+      "call_a98e81a284bf48ceb6c6d4e3"
+    ],
+    [
+      "tool_result",
+      "call_afb968c17b044197b0429410"
+    ],
+    [
+      "tool_result",
+      "call_b61e7bcceb7248c1876e7cfd"
+    ],
+    [
+      "tool_result",
+      "call_b62d57288ba641b5b5441a43"
+    ],
+    [
+      "tool_result",
+      "call_ba7de98d27b64017a7b26ca0"
+    ],
+    [
+      "tool_result",
+      "call_bc4d68ca819d4320b3762a31"
+    ],
+    [
+      "tool_result",
+      "call_bd8c43424de74a9986013a5a"
+    ],
+    [
+      "tool_result",
+      "call_bf2852b35cc945f5857d6c36"
+    ],
+    [
+      "tool_result",
+      "call_c81fd0963e3e45d7bc1896c9"
+    ],
+    [
+      "tool_result",
+      "call_cdd8ff07eea448c5be5982b7"
+    ],
+    [
+      "tool_result",
+      "call_d09e66665dbe48778db795a3"
+    ],
+    [
+      "tool_result",
+      "call_d28c2254d1734c05bcd61079"
+    ],
+    [
+      "tool_result",
+      "call_d9c247e6407a42918ee6b4b2"
+    ],
+    [
+      "tool_result",
+      "call_da795fe0441e48ebae6a57d1"
+    ],
+    [
+      "tool_result",
+      "call_dbf26f6beb254b01990487f3"
+    ],
+    [
+      "tool_result",
+      "call_dda896f93e9d4cbe8f074453"
+    ],
+    [
+      "tool_result",
+      "call_e251d39328ec452097372546"
+    ],
+    [
+      "tool_result",
+      "call_e7ba5fab7a8a471abafd6a92"
+    ],
+    [
+      "tool_result",
+      "call_ead7bd6fab2b42aa99ffd5ed"
+    ],
+    [
+      "tool_result",
+      "call_f153d456f27c468f8ff9a21b"
+    ],
+    [
+      "tool_result",
+      "call_f83b77301d9c4c188d396d1a"
+    ],
+    [
+      "tool_result",
+      "call_fc140de35af94d12b3664474"
+    ],
+    [
+      "tool_result",
+      "call_fe5e792eb2b443f788a5f355"
+    ]
+  ],
+  "local_observer_only": true,
+  "notice": "Observed requests and structured outputs; not proof of all inputs, adherence or an official runtime interceptor"
+}

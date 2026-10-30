@@ -1,0 +1,217 @@
+[
+  {
+    "source_run": "20261020T222552Z/d742a093",
+    "observed_level_changes": [
+      {
+        "level": "L2",
+        "scope_known": true,
+        "responsibility_scope": "module_ownership",
+        "planning_direction": "Own modules, close delivery loops and sustain collaboration.",
+        "first_observed_at_level_month": 12,
+        "observed_pillar_changes_at_this_level": {
+          "skill": 0,
+          "network": 0,
+          "output": 0
+        },
+        "missed_reviews_observed_at_this_level": [],
+        "last_observed_level_change": {
+          "month": 12,
+          "from": "L1",
+          "to": "L2"
+        },
+        "next_review": 18,
+        "remaining_review_windows": 6,
+        "planning_horizon": "next_review",
+        "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+      },
+      {
+        "level": "L3",
+        "scope_known": true,
+        "responsibility_scope": "core_technical_ownership",
+        "planning_direction": "Own core modules and build technical accountability with realized delivery.",
+        "first_observed_at_level_month": 18,
+        "observed_pillar_changes_at_this_level": {
+          "skill": 0,
+          "network": 0,
+          "output": 0
+        },
+        "missed_reviews_observed_at_this_level": [],
+        "last_observed_level_change": {
+          "month": 18,
+          "from": "L2",
+          "to": "L3"
+        },
+        "next_review": 24,
+        "remaining_review_windows": 5,
+        "planning_horizon": "next_review",
+        "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+      },
+      {
+        "level": "L4",
+        "scope_known": true,
+        "responsibility_scope": "critical_system_impact",
+        "planning_direction": "Develop critical-system responsibility and major-project impact; maintain collaboration and delivery.",
+        "first_observed_at_level_month": 30,
+        "observed_pillar_changes_at_this_level": {
+          "skill": 0,
+          "network": 0,
+          "output": 0
+        },
+        "missed_reviews_observed_at_this_level": [],
+        "last_observed_level_change": {
+          "month": 30,
+          "from": "L3",
+          "to": "L4"
+        },
+        "next_review": 36,
+        "remaining_review_windows": 3,
+        "planning_horizon": "next_review",
+        "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+      },
+      {
+        "level": "L5",
+        "scope_known": true,
+        "responsibility_scope": "subsystem_or_team",
+        "planning_direction": "Lead a subsystem or small team; assess technical capability, delivery and partner support together.",
+        "first_observed_at_level_month": 48,
+        "observed_pillar_changes_at_this_level": {
+          "skill": 0,
+          "network": 0,
+          "output": 0
+        },
+        "missed_reviews_observed_at_this_level": [],
+        "last_observed_level_change": {
+          "month": 48,
+          "from": "L4",
+          "to": "L5"
+        },
+        "next_review": null,
+        "remaining_review_windows": 0,
+        "planning_horizon": "survival_and_realizable_terminal_value",
+        "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+      }
+    ],
+    "final_development_context": {
+      "level": "L5",
+      "scope_known": true,
+      "responsibility_scope": "subsystem_or_team",
+      "planning_direction": "Lead a subsystem or small team; assess technical capability, delivery and partner support together.",
+      "first_observed_at_level_month": 48,
+      "observed_pillar_changes_at_this_level": {
+        "skill": 3,
+        "network": 3,
+        "output": 5
+      },
+      "missed_reviews_observed_at_this_level": [],
+      "last_observed_level_change": {
+        "month": 48,
+        "from": "L4",
+        "to": "L5"
+      },
+      "next_review": null,
+      "remaining_review_windows": 0,
+      "planning_horizon": "survival_and_realizable_terminal_value",
+      "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+    },
+    "major_incidents_preserved": []
+  },
+  {
+    "source_run": "20261021T003427Z/761da979",
+    "observed_level_changes": [
+      {
+        "level": "L2",
+        "scope_known": true,
+        "responsibility_scope": "module_ownership",
+        "planning_direction": "Own modules, close delivery loops and sustain collaboration.",
+        "first_observed_at_level_month": 6,
+        "observed_pillar_changes_at_this_level": {
+          "skill": 0,
+          "network": 0,
+          "output": 0
+        },
+        "missed_reviews_observed_at_this_level": [],
+        "last_observed_level_change": {
+          "month": 6,
+          "from": "L1",
+          "to": "L2"
+        },
+        "next_review": 12,
+        "remaining_review_windows": 7,
+        "planning_horizon": "next_review",
+        "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+      },
+      {
+        "level": "L3",
+        "scope_known": true,
+        "responsibility_scope": "core_technical_ownership",
+        "planning_direction": "Own core modules and build technical accountability with realized delivery.",
+        "first_observed_at_level_month": 12,
+        "observed_pillar_changes_at_this_level": {
+          "skill": 0,
+          "network": 0,
+          "output": 0
+        },
+        "missed_reviews_observed_at_this_level": [],
+        "last_observed_level_change": {
+          "month": 12,
+          "from": "L2",
+          "to": "L3"
+        },
+        "next_review": 18,
+        "remaining_review_windows": 6,
+        "planning_horizon": "next_review",
+        "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+      },
+      {
+        "level": "L4",
+        "scope_known": true,
+        "responsibility_scope": "critical_system_impact",
+        "planning_direction": "Develop critical-system responsibility and major-project impact; maintain collaboration and delivery.",
+        "first_observed_at_level_month": 24,
+        "observed_pillar_changes_at_this_level": {
+          "skill": 0,
+          "network": 0,
+          "output": 0
+        },
+        "missed_reviews_observed_at_this_level": [],
+        "last_observed_level_change": {
+          "month": 24,
+          "from": "L3",
+          "to": "L4"
+        },
+        "next_review": 30,
+        "remaining_review_windows": 4,
+        "planning_horizon": "next_review",
+        "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+      }
+    ],
+    "final_development_context": {
+      "level": "L4",
+      "scope_known": true,
+      "responsibility_scope": "critical_system_impact",
+      "planning_direction": "Develop critical-system responsibility and major-project impact; maintain collaboration and delivery.",
+      "first_observed_at_level_month": 24,
+      "observed_pillar_changes_at_this_level": {
+        "skill": 3,
+        "network": 2,
+        "output": -3
+      },
+      "missed_reviews_observed_at_this_level": [],
+      "last_observed_level_change": {
+        "month": 24,
+        "from": "L3",
+        "to": "L4"
+      },
+      "next_review": null,
+      "remaining_review_windows": 0,
+      "planning_horizon": "survival_and_realizable_terminal_value",
+      "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+    },
+    "major_incidents_preserved": [
+      {
+        "month": 23,
+        "evidence": "Old landmines detonate together"
+      }
+    ]
+  }
+]

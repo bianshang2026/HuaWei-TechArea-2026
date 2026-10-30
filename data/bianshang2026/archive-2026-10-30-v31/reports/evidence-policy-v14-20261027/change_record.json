@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\evidence-policy-v14-20261027T215529Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v14-v13.1-20261027T215529Z",
+  "active_version": "v14",
+  "tests": 320,
+  "new_tests": 25,
+  "completed_at_utc": "2026-10-27T21:55:37.183672+00:00",
+  "strategy_digest": "bc8602a9b1695b041727d453fdde875251a1571401524db85b57610c5108fe9c",
+  "runner_revision": "2d0e446e997ac77fc5d00d6aa522675e474e32df31290692b2a0997d895b5847",
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v14: Observed gains and dispatch diagnosis",
+    "strategy_digest": "bc8602a9b1695b041727d453fdde875251a1571401524db85b57610c5108fe9c",
+    "files_verified": 5,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\evidence-policy-v14-20261027T215529Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "source_files": [
+    "solution/skills/decision/SKILL.md",
+    "solution/skills/decision/scripts/decision_audit.py",
+    "solution/skills/decision/reference/audit_inputs.md",
+    "tests/test_evidence_policy_v14.py",
+    "solution/manifest.json",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "tests/fixtures/observed_shortfalls_7312.json"
+  ],
+  "original_run_files": 296,
+  "original_run_files_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "web_available": true,
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "policy_performance_measured": false,
+  "final_submission_validation": "missing_video",
+  "official_runtime_interception": false,
+  "source_of_main_changes": "submitted_manifest_skill_and_pure_helper"
+}

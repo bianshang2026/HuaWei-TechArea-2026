@@ -1,0 +1,491 @@
+{
+  "versions": [
+    {
+      "name": "Career Survival Intelligent Agent",
+      "strategy_digest": "a96d75e64d124aca4fcb68c5e1662e64934e9691b6a803eec24f2838e3d790ee",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "07c22befc5",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot",
+      "export_dir": "版本快照/a96d75e64d12",
+      "files_sha256": {
+        "design/decision_report.md": "401f20113afdaf925d29eefbd3eaf3468f4727ecae56069646bbd12d412f3aad",
+        "design/optimization_report.md": "768f4c40d1541bfa607e36e195ee28062c8ea5b5f6dfd43c23e8ef2779a88efa",
+        "design/skills_design.md": "6a558575e72e6006710202eee308f1468488ee68dad158334e4ae60cc55ebd89",
+        "manifest.json": "92ff3ddd4cf34d45b34db2badfc32eb59bbe172575dc0ff29b2a44d24aa9af0a",
+        "README.md": "694b38f0c05f12695441b5f8bf118ac38cbeefb04a5110f86f442fb6bc0a59b0",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/SKILL.md": "0f469c623b366a9bfd7cb110d2edc387196d38480b83269dc84f57bb67466729",
+        "skills/observer/SKILL.md": "e4e7da2fc6cc831bc726bb6a0c0372d832bc712326a12d72adfd23e9819ed9ff",
+        "skills/planner/SKILL.md": "3295cd44c47b7b0464049ff18f00531c3a12e92eef2deb29a386b6bb38aba845",
+        "skills/risk/SKILL.md": "632b86352ae0d456731a1d98d9d835cacf325b75583c336ede5839a80a368303"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "Career Survival Intelligent Agent",
+      "strategy_digest": "24c891a1fe581eb6e2b139b4e66bff7c412e04603c1943a4dab42f99a3d733fe",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "0b61142172",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot",
+      "export_dir": "版本快照/24c891a1fe58",
+      "files_sha256": {
+        "design/decision_report.md": "401f20113afdaf925d29eefbd3eaf3468f4727ecae56069646bbd12d412f3aad",
+        "design/optimization_report.md": "3fe0449cfa8d5f865f3b2348383dae581a4e4f1289892f7e08d7bee550c8d93f",
+        "design/skills_design.md": "4112948224b0e7d5e5dc90497edc158d85f4fdc52c83616b092ed7f6d2907a85",
+        "manifest.json": "038dcb0930ed781d5dfd952a1b3c3fa64aa319a46ba3da95d713bb8571d90394",
+        "README.md": "3720782e70434f4807730be5af38ee56c75e2512058b018f54c705212c62653e",
+        "skills/decision/references/ledger.md": "c385bc2c5c67c05ac22e98a471898eb216e039faf34f53d9d5d25c89210020ec",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "9a8b39108dcffc4b196e5aee08d614ce80cea1a3b302a60e1b2b6afd938bdf93",
+        "skills/observer/SKILL.md": "621f3ca490f451994bab186d392feb2b4b2d8d1ef55a6cfa898518db38ffabd9",
+        "skills/planner/SKILL.md": "3ebcb94f2460aba847dc111e284e566c55e091aeba261ffe858dff828f3fa3b6",
+        "skills/risk/SKILL.md": "8e15ca0cdffa34b933b2a49d7a7c16c777cdd88bd339a141206efe6e14ae0b18"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "CareerSurvivor Balanced Risk Fusion v1",
+      "strategy_digest": "8d09e37b58a5a094d72ca60111ef3f397156c980e9efbf7d31d2d97dc6a13d53",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "3a44d66c0a",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot",
+      "export_dir": "版本快照/8d09e37b58a5",
+      "files_sha256": {
+        "design/decision_report.md": "9ed417026d41881f9fd1e64e2a1a9ba446fc9d1b090c9b5318b0a1a20fb07ac9",
+        "design/fusion_evidence.json": "a1464ac04e1771c710097109f8b1d3396391d96dbe00722b23792ade253dc187",
+        "design/optimization_report.md": "b60ed31cbfbc1144ff5728cc8ec4dd0d152bcb4d7402445a604c478a0110a61f",
+        "design/skills_design.md": "1caa8b50b46c5f41b01649c2dd0b9502bffdc3ddcf59b45583ce40ae5285f34f",
+        "manifest.json": "ba015480b168be80b75dfc9cda6c9cab5ccdda8170db89766a7762fc95c75554",
+        "README.md": "64680e52cef553771ccc37e774ee5cfcb4f296d8b1c93f096e8f64fe6ad3d9a0",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "d0e6a303815e8b1e6a26b22f5def2eda497b8863acf40c3aba420484c1c77a75"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "CareerSurvivor Fusion v2: Promotion and Income",
+      "strategy_digest": "c46f6bd69d811c7a7d30c77d764813eeb45ba3ac2a4eac591771e941084eee36",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "c58bf5bc8b",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot",
+      "export_dir": "版本快照/c46f6bd69d81",
+      "files_sha256": {
+        "design/decision_report.md": "04ce063b28d6d7abfc48c1aa0582abf16bd242352ff2757c780adbd5ebcedfcc",
+        "design/fusion_evidence.json": "b57d161678c9fe65b2941d0b90d4407d2a1b61259d3d17788e8d946eb7d8fcf9",
+        "design/optimization_report.md": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+        "design/skills_design.md": "8054f11cb1eaac56e9275de44cdfe6b33814bfe5101b5941da9c3f8c589e2a02",
+        "manifest.json": "e42bf75b5338c5e5ab97501b22ab3ac1b903652d62e117671d57452dcf8c6613",
+        "README.md": "e5e574db6b493b41b974d1a050b417bd59687e3f3e17b53ba688949b7859a02b",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "62f9ddfeae449f1bd1e90f17949b7a52802f5679b2a97f5418df2174b2841f06"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "CareerSurvivor Fusion v3: Coordinated Development",
+      "strategy_digest": "35b40556482f76cc7e54f896305c9d62e6ee85feb8652a01df63b1d9c9578d9a",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "0688883c60",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot",
+      "export_dir": "版本快照/35b40556482f",
+      "files_sha256": {
+        "design/decision_report.md": "586fa966e3d200856e1be339dc65fe708f3c8182c37e5e458d4aa6668e73424f",
+        "design/fusion_evidence.json": "3b2933e5fac61505794a2ed9ee5e2b80faea73209f9d2dfc45be0f7c36f41d0d",
+        "design/optimization_report.md": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+        "design/skills_design.md": "bf6f99e19542404cfa158a0e91cb6835eeb231a94ab3e074ac52fce1c755c6a5",
+        "manifest.json": "8a782a5d15df9adf9f0b7dd0c086a0f22c475c4995ca0adb11c4bceb1a73c596",
+        "README.md": "14b01619814d12e5f6cb5605d376895af083bdb9db321eff8e91d64c2adc7b85",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "798688e9b2b3151dd2fd7f0362ca3bf2b7e69b38570f56ab70955f4812296e80"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "CareerSurvivor Fusion v4: Evidence-based Correction",
+      "strategy_digest": "e4e494eb67bcf1b5a9baea1f832406d4c0094dbf181ba213d3bbed2da5b9cf74",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "0cdc02cac8",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot",
+      "export_dir": "版本快照/e4e494eb67bc",
+      "files_sha256": {
+        "design/correction_skill.md": "27f22a908fb86a33296f54504884b06866322c446ed9c03e6b823d64542414f5",
+        "design/decision_report.md": "586fa966e3d200856e1be339dc65fe708f3c8182c37e5e458d4aa6668e73424f",
+        "design/fusion_evidence.json": "3b2933e5fac61505794a2ed9ee5e2b80faea73209f9d2dfc45be0f7c36f41d0d",
+        "design/optimization_report.md": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+        "design/skills_design.md": "bf6f99e19542404cfa158a0e91cb6835eeb231a94ab3e074ac52fce1c755c6a5",
+        "manifest.json": "0dc7009c6202fb41af2868b74e116213013ebc310102ec5030eadeb2e6d70f93",
+        "README.md": "14b01619814d12e5f6cb5605d376895af083bdb9db321eff8e91d64c2adc7b85",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "fe3b0bc095170a32576f58ffaa94ff9baf3b9ead5948a502e193c9adfb131d9b",
+        "skills/review-and-correct/SKILL.md": "12ac5c3e47382d151d00de5cbc5c88c72962edc1bc96786b58ee1a0a626f01d8"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "CareerSurvivor Fusion v5: Public Evidence Checks",
+      "strategy_digest": "3f374a44d2a6041bd1a164003ae7ed041240e1fd825f8c253f29050453d280bb",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "f5a3418d72",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot",
+      "export_dir": "版本快照/3f374a44d2a6",
+      "files_sha256": {
+        "design/correction_skill.md": "27f22a908fb86a33296f54504884b06866322c446ed9c03e6b823d64542414f5",
+        "design/decision_report.md": "5abb9e95b59f6c854ae05e2bfb0a318b611eb2eac0ed9994ff6602c12b3e9a5f",
+        "design/fusion_evidence.json": "3b2933e5fac61505794a2ed9ee5e2b80faea73209f9d2dfc45be0f7c36f41d0d",
+        "design/optimization_report.md": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+        "design/program_checks.md": "1c176adccaa7f56d8a8789a5bfdb59b6b85dd7ac38fdb0ea8ce71f94fc3ba16d",
+        "design/skills_design.md": "a0944bc47ccb44059d7ed3871f52cf0d60184ded039a5af7d6d7a412ad6b2c0c",
+        "manifest.json": "677aef9a4d103f290474e0bdff86256ed5df6b154e9a023b9d8080c38e90a1ac",
+        "README.md": "14b01619814d12e5f6cb5605d376895af083bdb9db321eff8e91d64c2adc7b85",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "1cb2a2ef1b4023d05a40df385081d15d53737c2abc1fc3cef20a13971f966b31",
+        "skills/review-and-correct/scripts/public_guard.py": "4a7b96d93e86cff891f12cea14531f4f2139bde82baaa5b03bd2a9187697f6b2",
+        "skills/review-and-correct/SKILL.md": "37d79d706823e10951d3fc30ae08a0f6f93680539b27370fe72cdd7bf16f09ee"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "CareerSurvivor Fusion v6: Level-aware Development",
+      "strategy_digest": "86ea2795f0ef3eb0a61e94fe10c13dc50f0fbb310b52366b3ecff193bf7f6ddc",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "530aff39e4",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot",
+      "export_dir": "版本快照/86ea2795f0ef",
+      "files_sha256": {
+        "design/correction_skill.md": "27f22a908fb86a33296f54504884b06866322c446ed9c03e6b823d64542414f5",
+        "design/decision_report.md": "c7fce8a28911cce74a698e772fe2f2087c07030556e06527405a9edf6630ec41",
+        "design/fusion_evidence.json": "3b2933e5fac61505794a2ed9ee5e2b80faea73209f9d2dfc45be0f7c36f41d0d",
+        "design/level_aware_development.md": "c7c95395ee29aaf72ab8c74059303c3ec84ecfc28bc2b823cdfb703e38940562",
+        "design/optimization_report.md": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+        "design/program_checks.md": "1c176adccaa7f56d8a8789a5bfdb59b6b85dd7ac38fdb0ea8ce71f94fc3ba16d",
+        "design/skills_design.md": "07804bb1ce213f5ae2e36ba231f5f7ad6018828d45c3e53a854c175e0aa63478",
+        "manifest.json": "e50eee0d3d77bdbf28c1f2e1c39c7dc09e5c4cfa456fe92b153f074c37291f88",
+        "README.md": "14b01619814d12e5f6cb5605d376895af083bdb9db321eff8e91d64c2adc7b85",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/references/level_planning.md": "7761976391ce3451cb1b91b087dc75c3962bf11fb979324decf2fce7ae0c5529",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "d578e6377c24fc72bbd889f915bce2071420a0918eda3ccddab63a4577910f60",
+        "skills/review-and-correct/scripts/public_guard.py": "4510260e5bdddc3d1a652c104bdba033f0d9cb50dd44466df562fffd1ee98be8",
+        "skills/review-and-correct/SKILL.md": "44bc2acdc051dcf6ba85fbd89ffdd39a9ab2a1d0ecb34a8486c1bad03d6e6862"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "CareerSurvivor v7: Evidence-driven Dynamic Decisions",
+      "strategy_digest": "fddb69c58da6a45de825594470ac6ef3f41f77b8e8cb1398b80bd4c5dcdf0e01",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "8cf761eabc",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot",
+      "export_dir": "版本快照/fddb69c58da6",
+      "files_sha256": {
+        "design/decision_report.md": "e4e908ce1a93d3c3b6e3b173195d7dc5596deddf86e2fc01134e2c121d4a5adf",
+        "design/fusion_evidence.json": "14499a02262bcf7c433ff5367233ecf4c97c0634920535143a328483d4fe2d78",
+        "design/optimization_report.md": "5787c11aa36770d98e16489e9b9ac754bcb2e1e186d6c2b028a79d556abc2bd0",
+        "design/skills_design.md": "8932b882d57eb26dc6febd4697a8c315593016844cccf361ba99f6f7bed283f1",
+        "manifest.json": "92311da17286224c9badfab7c2c6a57326da842abf168e5c1244039e3948dd37",
+        "README.md": "a5a8d8e71b2cc2b0b2e66bdae760c60c04c4842937100e51c0d86c15e5781a22",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "cde962a795e86feb17d2d3f01af0f9edd48db05d0e7834123504f2f83714d0e0"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "CareerSurvivor v8: Projects, Visibility and Verified Growth",
+      "strategy_digest": "bcf17d6cbe83d079a0e47b29257e1344d154dfa4754ca530c1c326e2384a8e30",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "083dc74fe4",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot",
+      "export_dir": "版本快照/bcf17d6cbe83",
+      "files_sha256": {
+        "design/decision_report.md": "964689f48ea317b6767e4bb0b87a7781f391ecf79c345d6e617b796df8062fb8",
+        "design/fusion_evidence.json": "619ca62a7b3cbd6c9b2e9bcf607dc5b55a93589b90862a449bd5737105e50a7c",
+        "design/optimization_report.md": "a7cdd46cec29b341e0f7d58a982a0c4870babff4016a5f9d71877670abdd3a8f",
+        "design/skills_design.md": "f3e3915854e7ae26f23d4f119c8c078c880aa6b8a11598f7acf46dfd26e7367b",
+        "manifest.json": "183c20cc06f271cb5b1c56a4b813210c64301226ae7f4d3472dcb290bb9de745",
+        "README.md": "17c0184a885492ff55715571095dd854204a73a394799f6f2139b1ff2a8e984d",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "544190c855dc1e451d5ea0976fa45d562f1d3a5c06027d53ebcb5f5ec9739a24"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "v9 Evidence and Review Windows",
+      "strategy_digest": "c485d4374af5b322aa702e61b4a1096e8dd6e2333529944380ee0e8e488f8a24",
+      "evidence": "historical_backup_no_separate_model_run",
+      "actual_run_id": null,
+      "source": "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution",
+      "export_dir": "版本快照/c485d4374af5",
+      "files_sha256": {
+        "design/decision_report.md": "72f65e3f2009da06ee40cd77ae67051011a0c048d92b6cb810ad6d0be9ad5d44",
+        "design/fusion_evidence.json": "b57d161678c9fe65b2941d0b90d4407d2a1b61259d3d17788e8d946eb7d8fcf9",
+        "design/optimization_report.md": "e41b5bb77bfcbea30882d55f1cfbab5493c17cdd17d831331e8e470de324e456",
+        "design/skills_design.md": "f0f91c4ae9d1d69ca8a4b8b4db3ce9772672ec4573bf58ad5d26d470d3cc5b24",
+        "manifest.json": "8db692c7ea3b68fd33e760240372a836555d6692f0149304db57abdf40ec0b13",
+        "README.md": "0f465b0be7fbfb9e5ca74292a8e38ec6f4e2156a6c2cd943bc937b65dd1d26d6",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "0776b7c00807c0b6d6d3699782d21276b3d459afc900825acd6bbe97320d726c"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "CareerSurvivor v9.1: Executable Evidence Core",
+      "strategy_digest": "0e31c7e39a6ba50dd87d65f5c1a479ec554f91a69f44906638389ce3e04b52c5",
+      "evidence": "actual_run_snapshot",
+      "actual_run_id": "b2e2734b72",
+      "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot",
+      "export_dir": "版本快照/0e31c7e39a6b",
+      "files_sha256": {
+        "design/decision_report.md": "3146362787e2dea65104a62807f6e86ba134f1721fb715131b6f2386b0f6c46b",
+        "design/fusion_evidence.json": "b57d161678c9fe65b2941d0b90d4407d2a1b61259d3d17788e8d946eb7d8fcf9",
+        "design/optimization_report.md": "e41b5bb77bfcbea30882d55f1cfbab5493c17cdd17d831331e8e470de324e456",
+        "design/skills_design.md": "fc6bfae7d66fe63071632e4c5410b951531dbe0f686b30b5910a3afba916c89d",
+        "manifest.json": "4bc709917e692efad6882b239a8922ed9350847a4d5f1348fb4ca9da43005efb",
+        "README.md": "01ddcfcb6fc04edd6d29da80442356392825fd20aaeb40e437f68024b47a89d0",
+        "skills/decision/references/executable.md": "8aba008534bd035daee8a19aed1b30fbd7039d753e141946d52fe9c77236b229",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/controller.py": "54bf3b9b2f7d89264eb1f756c1caed4ca20d8561fa8455c1112709bd859a1c66",
+        "skills/decision/scripts/decision_core.py": "cf0dd798d1064d2176eef643623ea7c66dc7c265cc76cb16a69f75062d65dcd2",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "fd03fe5211787afc1003e952dd8b7d20f5ae22f910721d0d82dea0e8fbb984d4"
+      },
+      "digest_recomputed_matches_record": true
+    },
+    {
+      "name": "v10半年窗口候选",
+      "strategy_digest": "14bbad3da9b5cc2af70920d4fa9951968eb975d5e7285f2a677d72dae970411e",
+      "evidence": "candidate_not_activated",
+      "actual_run_id": null,
+      "source": "<PROJECT>\\strategy_candidates\\review-cycle-v10",
+      "export_dir": "版本快照/14bbad3da9b5",
+      "files_sha256": {
+        "design/decision_report.md": "3146362787e2dea65104a62807f6e86ba134f1721fb715131b6f2386b0f6c46b",
+        "design/fusion_evidence.json": "b57d161678c9fe65b2941d0b90d4407d2a1b61259d3d17788e8d946eb7d8fcf9",
+        "design/optimization_report.md": "e41b5bb77bfcbea30882d55f1cfbab5493c17cdd17d831331e8e470de324e456",
+        "design/skills_design.md": "fc6bfae7d66fe63071632e4c5410b951531dbe0f686b30b5910a3afba916c89d",
+        "design/test_window_candidate.py": "a756020dcd518212f78e07d7cf9bf349d6561a8693cc13fc07d924f0fb2809b4",
+        "design/半年窗口候选说明.md": "168bd7f9624295f7d4fedb3a903f750e692e12b61496ddfa8b7e0fcf47d65e8c",
+        "manifest.json": "c156145beaa68e9261f3566214736edc65e00dadbb099b2c67f8b475f5310db3",
+        "README.md": "95d5887e1ce16b24996af217af585afa595f0c7d87cb67996f5c929e1b09127c",
+        "skills/decision/references/executable.md": "8aba008534bd035daee8a19aed1b30fbd7039d753e141946d52fe9c77236b229",
+        "skills/decision/references/ledger.md": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+        "skills/decision/scripts/agent_loop.py": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+        "skills/decision/scripts/controller.py": "54bf3b9b2f7d89264eb1f756c1caed4ca20d8561fa8455c1112709bd859a1c66",
+        "skills/decision/scripts/decision_core.py": "2a889d919872e5c0590591a8c3b4b44167e3d50f967025b98e3f61c0217c2026",
+        "skills/decision/scripts/decision_support.py": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+        "skills/decision/SKILL.md": "01e6d5de3627ad817ecd8e1a043ea60cae7b00d4bb0709f8839fb69ed507b2ab"
+      },
+      "digest_recomputed_matches_record": true
+    }
+  ],
+  "diffs": [
+    {
+      "from": "a96d75e64d124aca4fcb68c5e1662e64934e9691b6a803eec24f2838e3d790ee",
+      "to": "24c891a1fe581eb6e2b139b4e66bff7c412e04603c1943a4dab42f99a3d733fe",
+      "file": "版本差异/a96d75e64d_to_24c891a1fe.diff",
+      "changed_paths": [
+        "README.md",
+        "design/optimization_report.md",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md",
+        "skills/decision/references/ledger.md",
+        "skills/decision/scripts/decision_support.py",
+        "skills/observer/SKILL.md",
+        "skills/planner/SKILL.md",
+        "skills/risk/SKILL.md"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "24c891a1fe581eb6e2b139b4e66bff7c412e04603c1943a4dab42f99a3d733fe",
+      "to": "8d09e37b58a5a094d72ca60111ef3f397156c980e9efbf7d31d2d97dc6a13d53",
+      "file": "版本差异/24c891a1fe_to_8d09e37b58.diff",
+      "changed_paths": [
+        "README.md",
+        "design/decision_report.md",
+        "design/fusion_evidence.json",
+        "design/optimization_report.md",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md",
+        "skills/decision/references/ledger.md",
+        "skills/observer/SKILL.md",
+        "skills/planner/SKILL.md",
+        "skills/risk/SKILL.md"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "8d09e37b58a5a094d72ca60111ef3f397156c980e9efbf7d31d2d97dc6a13d53",
+      "to": "c46f6bd69d811c7a7d30c77d764813eeb45ba3ac2a4eac591771e941084eee36",
+      "file": "版本差异/8d09e37b58_to_c46f6bd69d.diff",
+      "changed_paths": [
+        "README.md",
+        "design/decision_report.md",
+        "design/fusion_evidence.json",
+        "design/optimization_report.md",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "c46f6bd69d811c7a7d30c77d764813eeb45ba3ac2a4eac591771e941084eee36",
+      "to": "35b40556482f76cc7e54f896305c9d62e6ee85feb8652a01df63b1d9c9578d9a",
+      "file": "版本差异/c46f6bd69d_to_35b4055648.diff",
+      "changed_paths": [
+        "README.md",
+        "design/decision_report.md",
+        "design/fusion_evidence.json",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "35b40556482f76cc7e54f896305c9d62e6ee85feb8652a01df63b1d9c9578d9a",
+      "to": "e4e494eb67bcf1b5a9baea1f832406d4c0094dbf181ba213d3bbed2da5b9cf74",
+      "file": "版本差异/35b4055648_to_e4e494eb67.diff",
+      "changed_paths": [
+        "design/correction_skill.md",
+        "manifest.json",
+        "skills/decision/SKILL.md",
+        "skills/review-and-correct/SKILL.md"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "e4e494eb67bcf1b5a9baea1f832406d4c0094dbf181ba213d3bbed2da5b9cf74",
+      "to": "3f374a44d2a6041bd1a164003ae7ed041240e1fd825f8c253f29050453d280bb",
+      "file": "版本差异/e4e494eb67_to_3f374a44d2.diff",
+      "changed_paths": [
+        "design/decision_report.md",
+        "design/program_checks.md",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md",
+        "skills/review-and-correct/SKILL.md",
+        "skills/review-and-correct/scripts/public_guard.py"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "3f374a44d2a6041bd1a164003ae7ed041240e1fd825f8c253f29050453d280bb",
+      "to": "86ea2795f0ef3eb0a61e94fe10c13dc50f0fbb310b52366b3ecff193bf7f6ddc",
+      "file": "版本差异/3f374a44d2_to_86ea2795f0.diff",
+      "changed_paths": [
+        "design/decision_report.md",
+        "design/level_aware_development.md",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md",
+        "skills/decision/references/level_planning.md",
+        "skills/review-and-correct/SKILL.md",
+        "skills/review-and-correct/scripts/public_guard.py"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "86ea2795f0ef3eb0a61e94fe10c13dc50f0fbb310b52366b3ecff193bf7f6ddc",
+      "to": "fddb69c58da6a45de825594470ac6ef3f41f77b8e8cb1398b80bd4c5dcdf0e01",
+      "file": "版本差异/86ea2795f0_to_fddb69c58d.diff",
+      "changed_paths": [
+        "README.md",
+        "design/correction_skill.md",
+        "design/decision_report.md",
+        "design/fusion_evidence.json",
+        "design/level_aware_development.md",
+        "design/optimization_report.md",
+        "design/program_checks.md",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md",
+        "skills/decision/references/level_planning.md",
+        "skills/review-and-correct/SKILL.md",
+        "skills/review-and-correct/scripts/public_guard.py"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "fddb69c58da6a45de825594470ac6ef3f41f77b8e8cb1398b80bd4c5dcdf0e01",
+      "to": "bcf17d6cbe83d079a0e47b29257e1344d154dfa4754ca530c1c326e2384a8e30",
+      "file": "版本差异/fddb69c58d_to_bcf17d6cbe.diff",
+      "changed_paths": [
+        "README.md",
+        "design/decision_report.md",
+        "design/fusion_evidence.json",
+        "design/optimization_report.md",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "bcf17d6cbe83d079a0e47b29257e1344d154dfa4754ca530c1c326e2384a8e30",
+      "to": "c485d4374af5b322aa702e61b4a1096e8dd6e2333529944380ee0e8e488f8a24",
+      "file": "版本差异/bcf17d6cbe_to_c485d4374a.diff",
+      "changed_paths": [
+        "README.md",
+        "design/decision_report.md",
+        "design/fusion_evidence.json",
+        "design/optimization_report.md",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "c485d4374af5b322aa702e61b4a1096e8dd6e2333529944380ee0e8e488f8a24",
+      "to": "0e31c7e39a6ba50dd87d65f5c1a479ec554f91a69f44906638389ce3e04b52c5",
+      "file": "版本差异/c485d4374a_to_0e31c7e39a.diff",
+      "changed_paths": [
+        "README.md",
+        "design/decision_report.md",
+        "design/skills_design.md",
+        "manifest.json",
+        "skills/decision/SKILL.md",
+        "skills/decision/references/executable.md",
+        "skills/decision/scripts/controller.py",
+        "skills/decision/scripts/decision_core.py"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    },
+    {
+      "from": "0e31c7e39a6ba50dd87d65f5c1a479ec554f91a69f44906638389ce3e04b52c5",
+      "to": "14bbad3da9b5cc2af70920d4fa9951968eb975d5e7285f2a677d72dae970411e",
+      "file": "版本差异/0e31c7e39a_to_14bbad3da9.diff",
+      "changed_paths": [
+        "README.md",
+        "design/test_window_candidate.py",
+        "design/半年窗口候选说明.md",
+        "manifest.json",
+        "skills/decision/SKILL.md",
+        "skills/decision/scripts/decision_core.py"
+      ],
+      "order": "saved_version_export_order_not_claimed_as_every_deployment"
+    }
+  ]
+}

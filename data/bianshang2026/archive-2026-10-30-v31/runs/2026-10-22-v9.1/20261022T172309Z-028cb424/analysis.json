@@ -1,0 +1,142 @@
+{
+  "tool_calls": 60,
+  "action_calls": 28,
+  "successful_actions": 28,
+  "observations": 29,
+  "duplicates_ignored": 0,
+  "promotions": [],
+  "months": [
+    {
+      "month": 1,
+      "stats": {
+        "health": 5,
+        "dignity": 7,
+        "skill": 3,
+        "network": 4,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 2,
+      "stats": {
+        "health": 4,
+        "dignity": 9,
+        "skill": 4,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 0,
+        "wealth": 0,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 3,
+      "stats": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 6,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 2,
+        "wealth": 0,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 4,
+      "stats": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 1,
+        "wealth": 0,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 5,
+      "stats": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 1,
+        "wealth": 0,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 6,
+      "stats": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": -1,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 7,
+      "stats": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": -1,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 8,
+      "stats": {
+        "health": 3,
+        "dignity": 9,
+        "skill": 8,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 8,
+        "output": 3,
+        "wealth": 0,
+        "energy": 0
+      },
+      "feedback": "Monthly base salary: +0.3 (L1)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。\n\nBroke — months with an empty wallet. Somehow this job makes you poorer the longer you stay."
+    }
+  ],
+  "usage_reports": [
+    {
+      "model": "deepseek-v4-flash",
+      "input_tokens": 3486492,
+      "output_tokens": 12072,
+      "total_tokens": 3498564,
+      "cache_tokens": 3392384,
+      "cache_hit_rate": "97.3%"
+    }
+  ],
+  "source": "public_mcp_events",
+  "cost_status": "provider_bill_required"
+}

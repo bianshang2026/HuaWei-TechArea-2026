@@ -1,0 +1,9 @@
+# CareerSurvivor v9：证据与晋升窗口
+
+本版基于历史v2和64.39分局复盘，将季度动作的依据、目标及替代方案放进同一次官方take_action的notes字段。只提交一个decision Skill，保留manifest与设计文档。没有新增第二个付费模型或额外计划工具。
+
+本地执行层检查结构和公开依据，并记录实际增量、未修复损失及半年评审。Skill在官方云端可以使用相同notes格式，但提交ZIP不会自动安装本地Python代理；不能把本地校验效果当作云端保证。
+
+状态：候选改进，无付费实跑成绩。v2历史70.67、v8失败25.73及64.39局都是历史数据，不是v9成绩。原始记录与旧代码完整保留。
+
+skills/decision/scripts中的agent_loop和decision_support是保留的可选接口示例，不是默认JiuwenSwarm控制器。实际运行以官方JiuwenSwarm及本地MCP入口为准。

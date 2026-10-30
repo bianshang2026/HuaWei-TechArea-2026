@@ -1,0 +1,153 @@
+{
+  "source": "saved_public_mcp_events",
+  "model_calls": 0,
+  "session_id": "b0a7d97a31254643901ecc1397e2f261",
+  "reviews": [
+    {
+      "month": 6,
+      "grade": "C",
+      "level": "L1"
+    },
+    {
+      "month": 12,
+      "grade": "C",
+      "level": "L1"
+    },
+    {
+      "month": 18,
+      "grade": "D",
+      "level": "L1"
+    },
+    {
+      "month": 24,
+      "grade": "C",
+      "level": "L1"
+    }
+  ],
+  "zero_visible_gain_actions": [
+    {
+      "action": "Network maintenance",
+      "month": 3,
+      "delta": {
+        "duration_in_level": 0,
+        "energy": -1,
+        "wealth": 0,
+        "dignity": 0,
+        "network": 0,
+        "health": 0,
+        "skill": 0,
+        "output": 0
+      },
+      "confounded": false,
+      "zero_visible_gain": true
+    },
+    {
+      "action": "Prepare report materials",
+      "month": 6,
+      "delta": {
+        "duration_in_level": 0,
+        "energy": -1,
+        "wealth": 0,
+        "dignity": 0,
+        "network": 0,
+        "health": 0,
+        "skill": 0,
+        "output": 0
+      },
+      "confounded": false,
+      "zero_visible_gain": true
+    },
+    {
+      "action": "Network maintenance",
+      "month": 9,
+      "delta": {
+        "duration_in_level": 0,
+        "energy": -1,
+        "wealth": 0,
+        "dignity": 0,
+        "network": 0,
+        "health": 0,
+        "skill": 0,
+        "output": 0
+      },
+      "confounded": false,
+      "zero_visible_gain": true
+    },
+    {
+      "action": "Network maintenance",
+      "month": 9,
+      "delta": {
+        "duration_in_level": 0,
+        "energy": -1,
+        "wealth": 0,
+        "dignity": 0,
+        "network": 0,
+        "health": 0,
+        "skill": 0,
+        "output": 0
+      },
+      "confounded": false,
+      "zero_visible_gain": true
+    },
+    {
+      "action": "Prepare report materials",
+      "month": 18,
+      "delta": {
+        "duration_in_level": 0,
+        "energy": -1,
+        "wealth": 0,
+        "dignity": 0,
+        "network": 0,
+        "health": 0,
+        "skill": 0,
+        "output": 0
+      },
+      "confounded": false,
+      "zero_visible_gain": true
+    },
+    {
+      "action": "Prepare report materials",
+      "month": 21,
+      "delta": {
+        "duration_in_level": 0,
+        "energy": -1,
+        "wealth": 0,
+        "dignity": 0,
+        "network": 0,
+        "health": 0,
+        "skill": 0,
+        "output": 0
+      },
+      "confounded": false,
+      "zero_visible_gain": true
+    }
+  ],
+  "repeated_stall_actions": [
+    {
+      "month": 9,
+      "action": "Network maintenance",
+      "note": "Q3 energy: Network maintenance (network 3 -> 4); weak promo dimension, no health/risk cost.",
+      "meaning": "Previous visible zero gain in same context; delayed benefit not ruled out."
+    },
+    {
+      "month": 9,
+      "action": "Network maintenance",
+      "note": "Q3 energy: Network maintenance (network +1); continue building weak promo dimension.",
+      "meaning": "Previous visible zero gain in same context; delayed benefit not ruled out."
+    },
+    {
+      "month": 18,
+      "action": "Prepare report materials",
+      "note": "Q6 energy: second prepare report materials (Output 3 -> 4); keep visible wins high.",
+      "meaning": "Previous visible zero gain in same context; delayed benefit not ruled out."
+    },
+    {
+      "month": 21,
+      "action": "Prepare report materials",
+      "note": "Q7 energy: second prepare report materials (Output 3 -> 4).",
+      "meaning": "Previous visible zero gain in same context; delayed benefit not ruled out."
+    }
+  ],
+  "confounded_transitions": 23,
+  "limits": "Does not reproduce alternate futures, infer hidden thresholds or prove an improved score."
+}

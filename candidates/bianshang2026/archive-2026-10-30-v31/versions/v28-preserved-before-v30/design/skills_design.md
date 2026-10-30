@@ -1,0 +1,27 @@
+# Skill design and official execution boundary
+
+## Architecture
+
+The official single agent reads decision and follow-through and uses the original simulation MCP tools: new_game, observe, take_action, show_employee_handbook and check_latest_logs. The participant submission does not implement a replacement Agent loop, tool proxy, independent gate, extra agent or additional model service.
+
+Decision reads the complete public situation, compares the proposal and its strongest feasible alternative, and links a current-role result to explicit cost, displacement and verification. Follow-through checks that reasoning, due concerns, feasibility and exact execution in the same agent. FT notes explain a decision; they do not prove compliance.
+
+## Responsibility and recoverable state
+
+The role index loads only the currently observed level. Ten references retain the published responsibility and offer separate planning directions. Their guidance is not private eligibility, a fixed timetable, a fitted stat ceiling or a named-event answer. L10 has no invented successor.
+
+One career_plan todo stores actual session/role/current month, delivery, applied capability, cooperation, protection, literal review facts and reassessment. It can also hold the resource helper's optional small snapshot. Use official registered todo schemas, append into an existing list, update the same item and inspect receipts. Do not overwrite unrelated tasks or create multiple active gameplay tasks. After context loss recover the description; unavailable storage has an explicit in-context fallback. The entire description stays bounded to 1200 characters.
+
+## Public-evidence helpers
+
+decision_audit.py resource mode validates current choices and declared counts, compares offered costs and separate goal units, and can compare genuinely available accepted original transitions. Its new window_memory contains only schema version, session, role, month and finite public stats. The next main checkpoint can use it to calculate window_progress without copying an old menu or growing history. Cross-session, future or malformed snapshot inputs are rejected. Same-month and role-changing intervals are labelled separately.
+
+An interval includes every intervening story and settlement. A nonpositive goal requests comparison or a concrete justified continuation; it cannot establish an action effect, hard cap, risk clearance or a permanent action prohibition. The helper never chooses or dispatches. review_memory.py keeps literal formal feedback and supplied role context separate; compare_public.py remains available for public numerical comparison.
+
+Inputs remain original public JSON as data and stdout remains complete. observation_fingerprint binds the exact supplied event/status/menu representation. decision_core_fingerprint separately binds full status, complete menu, session/month, phase identity, flags and declared menu count, excluding event narrative/rule prose. Neither authenticates input nor proves the semantic decision correct.
+
+## Resources and protection
+
+Compare whole feasible Energy combinations under budget and selection limits, retaining the separate main-action opportunity. High-intensity work plus recovery is not a default. Specific due dangers retain a feasible response, while ordinary maintenance cannot indefinitely eliminate development. Health is a working capacity objective, not a maximum target or an invented numeric safety line. Honest boundaries may have cooperation costs; compare supported repair without false credit.
+
+Local monitoring of helper returns, exact/core coverage and plan-write requests is passive, not part of official decision enforcement. Local source snapshots include the plan observer dependency. Offline checks verify software and evidence boundaries, not performance. The required final presentation video remains outstanding.

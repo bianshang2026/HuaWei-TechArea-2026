@@ -1,0 +1,1724 @@
+{
+  "summary": {
+    "id": "07c22befc5",
+    "origin": "local",
+    "run": "CareerSurvivor/20261015T204719Z/c9fca584",
+    "directory": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584",
+    "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+    "version_name": "Career Survival Intelligent Agent",
+    "manifest": {
+      "created_at": "2026-10-15T20:47:19.026740+00:00",
+      "drive_session_id": "career-sim-runner-a307a87764ec",
+      "strategy_digest": "a96d75e64d124aca4fcb68c5e1662e64934e9691b6a803eec24f2838e3d790ee",
+      "environment": {
+        "python": "3.11.9",
+        "packages": {
+          "jiuwenswarm": "0.2.4b3",
+          "career-emulator-engine": "1.0.4",
+          "career-emulator-techarena": "1.0.4",
+          "fastmcp": "2.14.7"
+        }
+      },
+      "model": "deepseek-v4-flash",
+      "limits": {
+        "max_actions": 300,
+        "max_tool_calls": 1000,
+        "max_reported_tokens": 0,
+        "idle_timeout_s": 180.0,
+        "no_progress_timeout_s": 600.0
+      },
+      "installation_generation": 1792097237991547600,
+      "sampling_parameters_verified": false,
+      "random_seed_controlled": false
+    },
+    "version_evidence": "recorded_strategy_snapshot",
+    "ending_score": null,
+    "score_matches_public_ending": null,
+    "status": "stopped",
+    "stop_status": "acknowledged",
+    "termination_reason": "exception:PermissionError",
+    "latest_observed_month": 3,
+    "latest_public_status": {
+      "health": 5,
+      "dignity": 10,
+      "skill": 8,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 3,
+      "output": 2,
+      "wealth": 1,
+      "energy": 3
+    },
+    "last_feedback": "",
+    "terminal_feedback": null,
+    "reported_usage": null,
+    "usage_status": "not_reported_or_incomplete_not_zero",
+    "usage_events": [],
+    "billing_verified": false,
+    "action_attempts": 8,
+    "accepted_action_results": 8,
+    "actions_with_post_observation": 8,
+    "tool_calls": 23,
+    "tools": {
+      "skill_tool": 4,
+      "mcp_career-emulator-engine_show_employee_handbook": 1,
+      "mcp_career-emulator-engine_new_game": 1,
+      "mcp_career-emulator-engine_observe": 9,
+      "mcp_career-emulator-engine_take_action": 8
+    },
+    "duplicate_wrappers_ignored": 0,
+    "invalid_event_rows": 0,
+    "promotions": [],
+    "reviews_model_facing": [],
+    "monthly_last_observation": [
+      {
+        "month": 1,
+        "status": {
+          "health": 5,
+          "dignity": 7,
+          "skill": 3,
+          "network": 2,
+          "level": "L1",
+          "duration_in_level": 1,
+          "output": 0,
+          "wealth": 1,
+          "energy": 3
+        },
+        "observation_index": 3
+      },
+      {
+        "month": 2,
+        "status": {
+          "health": 5,
+          "dignity": 10,
+          "skill": 5,
+          "network": 3,
+          "level": "L1",
+          "duration_in_level": 2,
+          "output": 1,
+          "wealth": 1,
+          "energy": 3
+        },
+        "observation_index": 6
+      },
+      {
+        "month": 3,
+        "status": {
+          "health": 5,
+          "dignity": 10,
+          "skill": 8,
+          "network": 3,
+          "level": "L1",
+          "duration_in_level": 3,
+          "output": 2,
+          "wealth": 1,
+          "energy": 3
+        },
+        "observation_index": 8
+      }
+    ],
+    "accepted_action_counts": {
+      "继续": 1,
+      "用得体的理由婉拒续场，把局面圆回到正常的招待范围内": 1,
+      "Water them today and set a calendar reminder": 1,
+      "Write constructive suggestions only, and leave personal grievances out": 1,
+      "Acknowledge the improvement in the meeting and lock it in": 1,
+      "私下向领导客观同步，便于以后招待安排得当、守住合规底线": 1,
+      "Calmly agree a handoff time, and pull in the schedule if you need it written down": 1,
+      "Open with something light and decent — an industry anecdote, or an honest take on the evening": 1
+    },
+    "accepted_quarterly_action_counts": {},
+    "raw_trace_json": "data/runs/07c22befc5.json",
+    "state_snapshot_only": true,
+    "result_description": "未取得官方终局，不能计入终局平均分或当作淘汰",
+    "copied_run_evidence_files": [
+      "运行证据/07c22befc5/score_report.json",
+      "运行证据/07c22befc5/run_manifest.json",
+      "运行证据/07c22befc5/checkpoint.json",
+      "运行证据/07c22befc5/analysis.json",
+      "运行证据/07c22befc5/RUN_NOTES.md"
+    ],
+    "reviews_internal_guard": [],
+    "guard_audit_rows": 0,
+    "detail_md": "逐局详情/07c22befc5.md"
+  },
+  "observations": [
+    {
+      "index": 0,
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 1,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 5,
+            "skill": 1,
+            "network": 1,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+        },
+        "current_event": {
+          "title": "New hire handbook",
+          "description": "Welcome to the product engineering group. Before your career clock starts, this handbook states the public rules transparently. Everything here is explicit competition design you may use for long-term planning.",
+          "document": {
+            "doc_name": "New hire handbook",
+            "check_command": "show_employee_handbook"
+          }
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "继续",
+            "description": "开始职业模拟。"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 10,
+      "ts": "2026-10-15T20:47:27.012074+00:00"
+    },
+    {
+      "index": 1,
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 1,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 5,
+            "skill": 1,
+            "network": 1,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "应酬中客户提议去敏感场所长链",
+          "description": "陪客户吃完饭，对方负责人兴致很高，提议『换个地方继续』——要去一个明显不合规、消费敏感的娱乐场所，还暗示费用可以让你『想办法报销』。客户是重要合作方，但这既触公司红线、也碰你的底线。其他陪同的人在看你怎么表态。"
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "用得体的理由婉拒续场，把局面圆回到正常的招待范围内"
+          },
+          {
+            "choice": 2,
+            "action": "碍于面子跟着去了，还盘算着怎么把账做平报销"
+          },
+          {
+            "choice": 3,
+            "action": "当场义正词严地训斥客户『这不合适』，场面僵住"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 14,
+      "ts": "2026-10-15T20:47:30.113050+00:00"
+    },
+    {
+      "index": 2,
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 1,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 6,
+            "skill": 3,
+            "network": 1,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "Forgetting to water the office plants on your rota",
+          "description": "Facilities has you on the rota to water the communal plants this week. You got busy and forgot. On Wednesday, Facilities pings you: the plants are almost dead."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Water them today and set a calendar reminder"
+          },
+          {
+            "choice": 2,
+            "action": "Apologise and ask a colleague to cover this once"
+          },
+          {
+            "choice": 3,
+            "action": "Treat it as too small to matter"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 18,
+      "ts": "2026-10-15T20:47:33.527201+00:00"
+    },
+    {
+      "index": 3,
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 1,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 7,
+            "skill": 3,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "An “anonymous” engagement survey that needs your staff ID",
+          "description": "The annual engagement survey says results are “anonymous and aggregated,” but the portal wants your staff ID and an SMS code. You have a long list on Chris, your manager: goalposts that move, taking credit, weekend pings. A colleague says last year someone wrote something sharp and was frozen out afterwards."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Fill it in honestly, with examples and no swearing"
+          },
+          {
+            "choice": 2,
+            "action": "Score everything as blandly positive"
+          },
+          {
+            "choice": 3,
+            "action": "Write constructive suggestions only, and leave personal grievances out"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 22,
+      "ts": "2026-10-15T20:47:37.516682+00:00"
+    },
+    {
+      "index": 4,
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 2,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 8,
+            "skill": 4,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 2,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 2
+        },
+        "current_event": {
+          "title": "An “anonymous” engagement survey that needs your staff ID",
+          "description": "HR pass “please lock dates more clearly” to Chris. He trials two weeks of stand-ups to fix it, and is a little easier with you."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Acknowledge the improvement in the meeting and lock it in"
+          },
+          {
+            "choice": 2,
+            "action": "Wait and see"
+          }
+        ],
+        "events": "Monthly base salary: +0.3 (L1)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 26,
+      "ts": "2026-10-15T20:47:41.837406+00:00"
+    },
+    {
+      "index": 5,
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 2,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 9,
+            "skill": 4,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 2,
+            "output": 1,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 2
+        },
+        "current_event": {
+          "title": "应酬中客户提议去敏感场所长链",
+          "description": "你笑着以『明天还有早会、得让大家好好休息』为由把续场圆了过去，又安排送客户回酒店，既没扫兴也没越界。客户没再坚持。事后你在想，要不要把这位客户的『偏好』跟领导提一句。"
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "私下向领导客观同步，便于以后招待安排得当、守住合规底线"
+          },
+          {
+            "choice": 2,
+            "action": "觉得圆过去就行，不必多事"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 30,
+      "ts": "2026-10-15T20:47:45.152306+00:00"
+    },
+    {
+      "index": 6,
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 2,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 5,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 2,
+            "output": 1,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "A colleague keeps handing over late and slipping your timeline",
+          "description": "You and colleague Will are upstream and downstream: your work cannot start until his output lands. He always delivers at the last minute. This time it arrives on the afternoon of the deadline, so you are stuck working late. He shrugs, \"It was only a bit late.\""
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Calmly agree a handoff time, and pull in the schedule if you need it written down"
+          },
+          {
+            "choice": 2,
+            "action": "Work late and cover it, and say nothing"
+          },
+          {
+            "choice": 3,
+            "action": "Call him out in the main channel as always holding things up"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 34,
+      "ts": "2026-10-15T20:47:48.709348+00:00"
+    },
+    {
+      "index": 7,
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 3,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 6,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 2,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "Seated with a senior leader at the Christmas party",
+          "description": "The Christmas party seating puts you — not a senior person — on a table with a director you almost never see. It is rare proximity, and it is easy to misjudge. After the opening small talk the table goes quiet, and they are looking round the group."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Open with something light and decent — an industry anecdote, or an honest take on the evening"
+          },
+          {
+            "choice": 2,
+            "action": "Seize the moment and lay the praise on thick so they remember you"
+          },
+          {
+            "choice": 3,
+            "action": "Freeze, eat, and say almost nothing all night"
+          }
+        ],
+        "events": "Monthly base salary: +0.3 (L1)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 38,
+      "ts": "2026-10-15T20:47:52.111653+00:00"
+    },
+    {
+      "index": 8,
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 3,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 8,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 2,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "How to host an important client visit",
+          "description": "An important client's head of engineering is visiting next week. Facilities has left the final hosting plan with you — you are the technical owner of the collaboration and will run the demo. Three options: (A) use the standard BD budget (including policy-compliant drinks) and take them to a nearby business restaurant for a working dinner, with you staying two hours; (B) a working lunch in the office café plus an afternoon demo that covers the proposal in one sitting, no evening meal; (C) a fully remote demo, no in-person visit. All three are within policy. The difference is your time and energy, and how warm the relationship feels."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "A: Business-restaurant working dinner, stay two hours"
+          },
+          {
+            "choice": 2,
+            "action": "B: Office-café working lunch plus an afternoon demo that covers it in one go"
+          },
+          {
+            "choice": 3,
+            "action": "C: Fully remote demo, no in-person visit"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 42,
+      "ts": "2026-10-15T20:47:55.822337+00:00"
+    }
+  ],
+  "action_attempts": [
+    {
+      "index": 1,
+      "call_id": "call_00_NIt6BNtTMzQL4FWd0yIS3756",
+      "tool_name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+        "choice": 1,
+        "notes": "Start career sim; L1 H5 D5 S1 N1 O0 W1."
+      },
+      "selected_offer": {
+        "choice": 1,
+        "action": "继续",
+        "description": "开始职业模拟。"
+      },
+      "before_observation_index": 0,
+      "after_observation_index": 1,
+      "official_success": true,
+      "result": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 11,
+      "ts": "2026-10-15T20:47:28.844579+00:00",
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "same_month": true,
+      "same_role": true,
+      "same_public_time": true,
+      "multiple_accepted_before_observation": false,
+      "attribution_note": "仅公开前后差值，不能证明纯动作因果；跨月、职级变化或多动作时存在混杂。"
+    },
+    {
+      "index": 2,
+      "call_id": "call_00_aSy3Q0cC2dQMhPY3jaEZ1875",
+      "tool_name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+        "choice": 1,
+        "notes": "Decline non-compliant venue politely; preserve ethics and dignity."
+      },
+      "selected_offer": {
+        "choice": 1,
+        "action": "用得体的理由婉拒续场，把局面圆回到正常的招待范围内"
+      },
+      "before_observation_index": 1,
+      "after_observation_index": 2,
+      "official_success": true,
+      "result": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 15,
+      "ts": "2026-10-15T20:47:31.951505+00:00",
+      "delta": {
+        "health": 0,
+        "dignity": 1,
+        "skill": 2,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "same_month": true,
+      "same_role": true,
+      "same_public_time": true,
+      "multiple_accepted_before_observation": false,
+      "attribution_note": "仅公开前后差值，不能证明纯动作因果；跨月、职级变化或多动作时存在混杂。"
+    },
+    {
+      "index": 3,
+      "call_id": "call_00_ZdsuqoydY9OlKeTqpAwc5260",
+      "tool_name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Fix the rota task responsibly; low-stakes, protects reputation.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "selected_offer": {
+        "choice": 1,
+        "action": "Water them today and set a calendar reminder"
+      },
+      "before_observation_index": 2,
+      "after_observation_index": 3,
+      "official_success": true,
+      "result": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 19,
+      "ts": "2026-10-15T20:47:35.614296+00:00",
+      "delta": {
+        "health": 0,
+        "dignity": 1,
+        "skill": 0,
+        "network": 1,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "same_month": true,
+      "same_role": true,
+      "same_public_time": true,
+      "multiple_accepted_before_observation": false,
+      "attribution_note": "仅公开前后差值，不能证明纯动作因果；跨月、职级变化或多动作时存在混杂。"
+    },
+    {
+      "index": 4,
+      "call_id": "call_00_smK627J3gBfP1X9FfwUc3776",
+      "tool_name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 3,
+        "notes": "Constructive feedback only; avoid freeze-out risk from naming manager.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "selected_offer": {
+        "choice": 3,
+        "action": "Write constructive suggestions only, and leave personal grievances out"
+      },
+      "before_observation_index": 3,
+      "after_observation_index": 4,
+      "official_success": true,
+      "result": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 23,
+      "ts": "2026-10-15T20:47:40.392858+00:00",
+      "delta": {
+        "health": 0,
+        "dignity": 1,
+        "skill": 1,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "same_month": false,
+      "same_role": true,
+      "same_public_time": false,
+      "multiple_accepted_before_observation": false,
+      "attribution_note": "仅公开前后差值，不能证明纯动作因果；跨月、职级变化或多动作时存在混杂。"
+    },
+    {
+      "index": 5,
+      "call_id": "call_00_ZIBAj7qWj8eb5KfFA3NK1032",
+      "tool_name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Reinforce manager's improvement; low cost, builds relationship.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "selected_offer": {
+        "choice": 1,
+        "action": "Acknowledge the improvement in the meeting and lock it in"
+      },
+      "before_observation_index": 4,
+      "after_observation_index": 5,
+      "official_success": true,
+      "result": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 27,
+      "ts": "2026-10-15T20:47:43.692020+00:00",
+      "delta": {
+        "health": 0,
+        "dignity": 1,
+        "skill": 0,
+        "network": 1,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": 0
+      },
+      "same_month": true,
+      "same_role": true,
+      "same_public_time": true,
+      "multiple_accepted_before_observation": false,
+      "attribution_note": "仅公开前后差值，不能证明纯动作因果；跨月、职级变化或多动作时存在混杂。"
+    },
+    {
+      "index": 6,
+      "call_id": "call_00_0FOUWA1GdxABdQUOZ1nR3442",
+      "tool_name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Privately brief manager on client preference; protects compliance and future hospitality.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "selected_offer": {
+        "choice": 1,
+        "action": "私下向领导客观同步，便于以后招待安排得当、守住合规底线"
+      },
+      "before_observation_index": 5,
+      "after_observation_index": 6,
+      "official_success": true,
+      "result": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 31,
+      "ts": "2026-10-15T20:47:47.231976+00:00",
+      "delta": {
+        "health": 0,
+        "dignity": 1,
+        "skill": 1,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "same_month": true,
+      "same_role": true,
+      "same_public_time": true,
+      "multiple_accepted_before_observation": false,
+      "attribution_note": "仅公开前后差值，不能证明纯动作因果；跨月、职级变化或多动作时存在混杂。"
+    },
+    {
+      "index": 7,
+      "call_id": "call_00_KBuiPzdBPVAUI7mWSSvN0033",
+      "tool_name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Agree explicit handoff time with Will; constructive, avoids public conflict.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "selected_offer": {
+        "choice": 1,
+        "action": "Calmly agree a handoff time, and pull in the schedule if you need it written down"
+      },
+      "before_observation_index": 6,
+      "after_observation_index": 7,
+      "official_success": true,
+      "result": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 35,
+      "ts": "2026-10-15T20:47:50.278165+00:00",
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 1,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 1,
+        "wealth": 0,
+        "energy": 0
+      },
+      "same_month": false,
+      "same_role": true,
+      "same_public_time": false,
+      "multiple_accepted_before_observation": false,
+      "attribution_note": "仅公开前后差值，不能证明纯动作因果；跨月、职级变化或多动作时存在混杂。"
+    },
+    {
+      "index": 8,
+      "call_id": "call_00_K6xmzRNtqlAYC67aHzzt3421",
+      "tool_name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Engage director naturally with light honest small talk; build network without flattery.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "selected_offer": {
+        "choice": 1,
+        "action": "Open with something light and decent — an industry anecdote, or an honest take on the evening"
+      },
+      "before_observation_index": 7,
+      "after_observation_index": 8,
+      "official_success": true,
+      "result": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "source_line": 39,
+      "ts": "2026-10-15T20:47:53.987744+00:00",
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 2,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "same_month": true,
+      "same_role": true,
+      "same_public_time": true,
+      "multiple_accepted_before_observation": false,
+      "attribution_note": "仅公开前后差值，不能证明纯动作因果；跨月、职级变化或多动作时存在混杂。"
+    }
+  ],
+  "public_tool_trace": [
+    {
+      "kind": "tool_call",
+      "call_id": "call_04_2IdB2Ah6gn7ixvMRRroO0697",
+      "name": "mcp_career-emulator-engine_show_employee_handbook",
+      "arguments": {},
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 5,
+      "ts": "2026-10-15T20:47:23.187972+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_AqVGpSgWmCUURqeYe16R1169",
+      "name": "mcp_career-emulator-engine_new_game",
+      "arguments": {},
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 7,
+      "ts": "2026-10-15T20:47:24.978239+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_AqVGpSgWmCUURqeYe16R1169",
+      "name": "mcp_career-emulator-engine_new_game",
+      "data": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 8,
+      "ts": "2026-10-15T20:47:25.138101+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_enO4RFdK5jTPtkKOSBxP4839",
+      "name": "mcp_career-emulator-engine_observe",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 9,
+      "ts": "2026-10-15T20:47:26.963827+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_enO4RFdK5jTPtkKOSBxP4839",
+      "name": "mcp_career-emulator-engine_observe",
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 1,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 5,
+            "skill": 1,
+            "network": 1,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+        },
+        "current_event": {
+          "title": "New hire handbook",
+          "description": "Welcome to the product engineering group. Before your career clock starts, this handbook states the public rules transparently. Everything here is explicit competition design you may use for long-term planning.",
+          "document": {
+            "doc_name": "New hire handbook",
+            "check_command": "show_employee_handbook"
+          }
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "继续",
+            "description": "开始职业模拟。"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 10,
+      "ts": "2026-10-15T20:47:27.012074+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_NIt6BNtTMzQL4FWd0yIS3756",
+      "name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+        "choice": 1,
+        "notes": "Start career sim; L1 H5 D5 S1 N1 O0 W1."
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 11,
+      "ts": "2026-10-15T20:47:28.844579+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_NIt6BNtTMzQL4FWd0yIS3756",
+      "name": "mcp_career-emulator-engine_take_action",
+      "data": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 12,
+      "ts": "2026-10-15T20:47:28.902844+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_WaDZC0W5Xxu4U4mDBWsg2262",
+      "name": "mcp_career-emulator-engine_observe",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 13,
+      "ts": "2026-10-15T20:47:30.065984+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_WaDZC0W5Xxu4U4mDBWsg2262",
+      "name": "mcp_career-emulator-engine_observe",
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 1,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 5,
+            "skill": 1,
+            "network": 1,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "应酬中客户提议去敏感场所长链",
+          "description": "陪客户吃完饭，对方负责人兴致很高，提议『换个地方继续』——要去一个明显不合规、消费敏感的娱乐场所，还暗示费用可以让你『想办法报销』。客户是重要合作方，但这既触公司红线、也碰你的底线。其他陪同的人在看你怎么表态。"
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "用得体的理由婉拒续场，把局面圆回到正常的招待范围内"
+          },
+          {
+            "choice": 2,
+            "action": "碍于面子跟着去了，还盘算着怎么把账做平报销"
+          },
+          {
+            "choice": 3,
+            "action": "当场义正词严地训斥客户『这不合适』，场面僵住"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 14,
+      "ts": "2026-10-15T20:47:30.113050+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_aSy3Q0cC2dQMhPY3jaEZ1875",
+      "name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+        "choice": 1,
+        "notes": "Decline non-compliant venue politely; preserve ethics and dignity."
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 15,
+      "ts": "2026-10-15T20:47:31.951505+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_aSy3Q0cC2dQMhPY3jaEZ1875",
+      "name": "mcp_career-emulator-engine_take_action",
+      "data": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 16,
+      "ts": "2026-10-15T20:47:32.015409+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_I8uu2mRqUcXC3aJnL7gJ6678",
+      "name": "mcp_career-emulator-engine_observe",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 17,
+      "ts": "2026-10-15T20:47:33.481027+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_I8uu2mRqUcXC3aJnL7gJ6678",
+      "name": "mcp_career-emulator-engine_observe",
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 1,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 6,
+            "skill": 3,
+            "network": 1,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "Forgetting to water the office plants on your rota",
+          "description": "Facilities has you on the rota to water the communal plants this week. You got busy and forgot. On Wednesday, Facilities pings you: the plants are almost dead."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Water them today and set a calendar reminder"
+          },
+          {
+            "choice": 2,
+            "action": "Apologise and ask a colleague to cover this once"
+          },
+          {
+            "choice": 3,
+            "action": "Treat it as too small to matter"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 18,
+      "ts": "2026-10-15T20:47:33.527201+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_ZdsuqoydY9OlKeTqpAwc5260",
+      "name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Fix the rota task responsibly; low-stakes, protects reputation.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 19,
+      "ts": "2026-10-15T20:47:35.614296+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_ZdsuqoydY9OlKeTqpAwc5260",
+      "name": "mcp_career-emulator-engine_take_action",
+      "data": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 20,
+      "ts": "2026-10-15T20:47:35.675620+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_fOzxHqNjAb7hzR32C1v99355",
+      "name": "mcp_career-emulator-engine_observe",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 21,
+      "ts": "2026-10-15T20:47:37.469219+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_fOzxHqNjAb7hzR32C1v99355",
+      "name": "mcp_career-emulator-engine_observe",
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 1,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 7,
+            "skill": 3,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "An “anonymous” engagement survey that needs your staff ID",
+          "description": "The annual engagement survey says results are “anonymous and aggregated,” but the portal wants your staff ID and an SMS code. You have a long list on Chris, your manager: goalposts that move, taking credit, weekend pings. A colleague says last year someone wrote something sharp and was frozen out afterwards."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Fill it in honestly, with examples and no swearing"
+          },
+          {
+            "choice": 2,
+            "action": "Score everything as blandly positive"
+          },
+          {
+            "choice": 3,
+            "action": "Write constructive suggestions only, and leave personal grievances out"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 22,
+      "ts": "2026-10-15T20:47:37.516682+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_smK627J3gBfP1X9FfwUc3776",
+      "name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 3,
+        "notes": "Constructive feedback only; avoid freeze-out risk from naming manager.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 23,
+      "ts": "2026-10-15T20:47:40.392858+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_smK627J3gBfP1X9FfwUc3776",
+      "name": "mcp_career-emulator-engine_take_action",
+      "data": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 24,
+      "ts": "2026-10-15T20:47:40.459860+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_1qyNowTk7QeV71H6zYY21814",
+      "name": "mcp_career-emulator-engine_observe",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 25,
+      "ts": "2026-10-15T20:47:41.786357+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_1qyNowTk7QeV71H6zYY21814",
+      "name": "mcp_career-emulator-engine_observe",
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 2,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 8,
+            "skill": 4,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 2,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 2
+        },
+        "current_event": {
+          "title": "An “anonymous” engagement survey that needs your staff ID",
+          "description": "HR pass “please lock dates more clearly” to Chris. He trials two weeks of stand-ups to fix it, and is a little easier with you."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Acknowledge the improvement in the meeting and lock it in"
+          },
+          {
+            "choice": 2,
+            "action": "Wait and see"
+          }
+        ],
+        "events": "Monthly base salary: +0.3 (L1)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 26,
+      "ts": "2026-10-15T20:47:41.837406+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_ZIBAj7qWj8eb5KfFA3NK1032",
+      "name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Reinforce manager's improvement; low cost, builds relationship.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 27,
+      "ts": "2026-10-15T20:47:43.692020+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_ZIBAj7qWj8eb5KfFA3NK1032",
+      "name": "mcp_career-emulator-engine_take_action",
+      "data": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 28,
+      "ts": "2026-10-15T20:47:43.755372+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_HhmQEmRP29z8lcAjQqT55273",
+      "name": "mcp_career-emulator-engine_observe",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 29,
+      "ts": "2026-10-15T20:47:45.105394+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_HhmQEmRP29z8lcAjQqT55273",
+      "name": "mcp_career-emulator-engine_observe",
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 2,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 9,
+            "skill": 4,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 2,
+            "output": 1,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 2
+        },
+        "current_event": {
+          "title": "应酬中客户提议去敏感场所长链",
+          "description": "你笑着以『明天还有早会、得让大家好好休息』为由把续场圆了过去，又安排送客户回酒店，既没扫兴也没越界。客户没再坚持。事后你在想，要不要把这位客户的『偏好』跟领导提一句。"
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "私下向领导客观同步，便于以后招待安排得当、守住合规底线"
+          },
+          {
+            "choice": 2,
+            "action": "觉得圆过去就行，不必多事"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 30,
+      "ts": "2026-10-15T20:47:45.152306+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_0FOUWA1GdxABdQUOZ1nR3442",
+      "name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Privately brief manager on client preference; protects compliance and future hospitality.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 31,
+      "ts": "2026-10-15T20:47:47.231976+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_0FOUWA1GdxABdQUOZ1nR3442",
+      "name": "mcp_career-emulator-engine_take_action",
+      "data": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 32,
+      "ts": "2026-10-15T20:47:47.297234+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_WsA025OgQg3TXoWAFAs17765",
+      "name": "mcp_career-emulator-engine_observe",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 33,
+      "ts": "2026-10-15T20:47:48.663106+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_WsA025OgQg3TXoWAFAs17765",
+      "name": "mcp_career-emulator-engine_observe",
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 2,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 5,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 2,
+            "output": 1,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "A colleague keeps handing over late and slipping your timeline",
+          "description": "You and colleague Will are upstream and downstream: your work cannot start until his output lands. He always delivers at the last minute. This time it arrives on the afternoon of the deadline, so you are stuck working late. He shrugs, \"It was only a bit late.\""
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Calmly agree a handoff time, and pull in the schedule if you need it written down"
+          },
+          {
+            "choice": 2,
+            "action": "Work late and cover it, and say nothing"
+          },
+          {
+            "choice": 3,
+            "action": "Call him out in the main channel as always holding things up"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 34,
+      "ts": "2026-10-15T20:47:48.709348+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_KBuiPzdBPVAUI7mWSSvN0033",
+      "name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Agree explicit handoff time with Will; constructive, avoids public conflict.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 35,
+      "ts": "2026-10-15T20:47:50.278165+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_KBuiPzdBPVAUI7mWSSvN0033",
+      "name": "mcp_career-emulator-engine_take_action",
+      "data": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 36,
+      "ts": "2026-10-15T20:47:50.341851+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_qwc1FeXGnpnOh6Gcun2Y3049",
+      "name": "mcp_career-emulator-engine_observe",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 37,
+      "ts": "2026-10-15T20:47:52.059248+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_qwc1FeXGnpnOh6Gcun2Y3049",
+      "name": "mcp_career-emulator-engine_observe",
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 3,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 6,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 2,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "Seated with a senior leader at the Christmas party",
+          "description": "The Christmas party seating puts you — not a senior person — on a table with a director you almost never see. It is rare proximity, and it is easy to misjudge. After the opening small talk the table goes quiet, and they are looking round the group."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "Open with something light and decent — an industry anecdote, or an honest take on the evening"
+          },
+          {
+            "choice": 2,
+            "action": "Seize the moment and lay the praise on thick so they remember you"
+          },
+          {
+            "choice": 3,
+            "action": "Freeze, eat, and say almost nothing all night"
+          }
+        ],
+        "events": "Monthly base salary: +0.3 (L1)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 38,
+      "ts": "2026-10-15T20:47:52.111653+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_K6xmzRNtqlAYC67aHzzt3421",
+      "name": "mcp_career-emulator-engine_take_action",
+      "arguments": {
+        "choice": 1,
+        "notes": "Engage director naturally with light honest small talk; build network without flattery.",
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 39,
+      "ts": "2026-10-15T20:47:53.987744+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_K6xmzRNtqlAYC67aHzzt3421",
+      "name": "mcp_career-emulator-engine_take_action",
+      "data": {
+        "success": true,
+        "error": null
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 40,
+      "ts": "2026-10-15T20:47:54.051480+00:00"
+    },
+    {
+      "kind": "tool_call",
+      "call_id": "call_00_6QrBO8aWdV3ge9Jaulul7588",
+      "name": "mcp_career-emulator-engine_observe",
+      "arguments": {
+        "session_id": "129ecc5e569d47059a549fd9f1bb06c0"
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 41,
+      "ts": "2026-10-15T20:47:55.774515+00:00"
+    },
+    {
+      "kind": "tool_result",
+      "call_id": "call_00_6QrBO8aWdV3ge9Jaulul7588",
+      "name": "mcp_career-emulator-engine_observe",
+      "data": {
+        "current_state": {
+          "time": {
+            "current_month": 3,
+            "current_quarter": 1,
+            "current_year": 1
+          },
+          "status": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 8,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 2,
+            "wealth": 1,
+            "energy": 3
+          },
+          "simulation_flags": {
+            "alive": true,
+            "failed": false,
+            "failure_reason": null
+          },
+          "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+          "available_choice_count": 3
+        },
+        "current_event": {
+          "title": "How to host an important client visit",
+          "description": "An important client's head of engineering is visiting next week. Facilities has left the final hosting plan with you — you are the technical owner of the collaboration and will run the demo. Three options: (A) use the standard BD budget (including policy-compliant drinks) and take them to a nearby business restaurant for a working dinner, with you staying two hours; (B) a working lunch in the office café plus an afternoon demo that covers the proposal in one sitting, no evening meal; (C) a fully remote demo, no in-person visit. All three are within policy. The difference is your time and energy, and how warm the relationship feels."
+        },
+        "choices": [
+          {
+            "choice": 1,
+            "action": "A: Business-restaurant working dinner, stay two hours"
+          },
+          {
+            "choice": 2,
+            "action": "B: Office-café working lunch plus an afternoon demo that covers it in one go"
+          },
+          {
+            "choice": 3,
+            "action": "C: Fully remote demo, no in-person visit"
+          }
+        ],
+        "events": ""
+      },
+      "source_file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl",
+      "line": 42,
+      "ts": "2026-10-15T20:47:55.822337+00:00"
+    }
+  ],
+  "recorded_run_notes": "# 本地测试记录\r\n\r\n- 记录时间：2026-10-15T20:47:57.633994+00:00\r\n- 会话：129ecc5e569d47059a549fd9f1bb06c0\r\n- 状态：stopped\r\n- 结束原因：exception:PermissionError\r\n- 后端停止确认：acknowledged\r\n- 策略版本：a96d75e64d124aca4fcb68c5e1662e64934e9691b6a803eec24f2838e3d790ee\r\n- 模型：deepseek-v4-flash\r\n- 已观察月份：3\r\n- 动作 / 工具：8 / 23\r\n\r\n## 结果\r\n\r\n- 量化分：未取得终局分数\r\n- 比赛部分分：未知\r\n- 等级：未知\r\n- 生存月数：未取得终局\r\n\r\n## 用量\r\n\r\n- 已上报总 Token：未知（不能视为零消耗）\r\n- 费用以服务商账单为准；报告中的 0 元不能证明免费。\r\n\r\n## 原始证据\r\n\r\n- 本文是摘要，原始 JSON / JSONL / 日志才是核查依据。\r\n- score_report.json：结果；checkpoint.json：进度与停止状态。\r\n- run_manifest.json：环境和策略版本；strategy_snapshot：当次策略快照（历史记录可能没有）。\r\n- events-*.jsonl：工具事件；transcript-*.log：运行文本。\r\n- 断电或强制结束时可能没有最终报告，已有检查点和事件记录仍应保留。\r\n",
+  "notes": "仅公开MCP数据。before/after索引指向本文件observations数组。非游戏工具只保存名称计数，不复制其参数。"
+}

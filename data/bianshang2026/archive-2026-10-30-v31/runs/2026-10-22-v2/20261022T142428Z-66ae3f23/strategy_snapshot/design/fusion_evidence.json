@@ -1,0 +1,48 @@
+{
+  "version": "fusion-v2",
+  "created_at_utc": "2026-10-20T19:51:34.237015+00:00",
+  "active_skills": [
+    "decision"
+  ],
+  "skill_sha256": "62f9ddfeae449f1bd1e90f17949b7a52802f5679b2a97f5418df2174b2841f06",
+  "sources": [
+    {
+      "name": "fusion-v1",
+      "score": 58.48,
+      "level": 4,
+      "months": 48,
+      "report": "20261020T192048Z/b46ee80b/score_report.json"
+    },
+    {
+      "name": "historical-local-baseline",
+      "score": 70.16,
+      "level": 5
+    },
+    {
+      "name": "A-risk-first",
+      "scores": [
+        72.46,
+        69.34
+      ]
+    }
+  ],
+  "new_version_game_scores": [],
+  "paid_runs_started": 0,
+  "old_solution_backup": "<PROJECT>\\.career_sim_runner\\change_backups\\fusion-v2-20261020T195134Z",
+  "limits": [
+    "policy bands are not official safety thresholds",
+    "hidden promotion rules",
+    "no proven score improvement"
+  ],
+  "validation": {
+    "tests_passed": 89,
+    "static_checks": "passed",
+    "official_validation": "passed",
+    "historical_audit": {
+      "run": "20261020T192048Z/b46ee80b",
+      "high_buffer_recovery_candidates": 5,
+      "tool_name_mismatches": 10
+    },
+    "full_game_score": null
+  }
+}

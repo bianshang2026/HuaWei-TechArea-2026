@@ -1,0 +1,318 @@
+{
+  "v22": {
+    "usage": {
+      "input_tokens": 82151256,
+      "output_tokens": 121023,
+      "total_tokens": 82272279,
+      "total_cost": 0.0,
+      "cache_tokens": 81742208,
+      "by_model": {
+        "deepseek-v4-flash": {
+          "input_tokens": 82151256,
+          "output_tokens": 121023,
+          "total_tokens": 82272279,
+          "cache_tokens": 81742208,
+          "total_cost": 0.0
+        }
+      }
+    },
+    "score": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 68.63,
+      "competition_partial_score": 48.04,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 37.2,
+          "normalized_score": 46.5,
+          "weight": 0.2,
+          "weighted_score": 9.3
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 112.0,
+          "normalized_score": 93.33,
+          "weight": 0.15,
+          "weighted_score": 14.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 3.0,
+          "normalized_score": 70.0,
+          "weight": 0.1,
+          "weighted_score": 7.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 50.0,
+          "normalized_score": 83.33,
+          "weight": 0.1,
+          "weighted_score": 8.33
+        }
+      ]
+    },
+    "counters": {
+      "action_calls": 247,
+      "successful_actions": 206,
+      "tool_calls": 510,
+      "wrong_tool_names": 41
+    },
+    "tool_names": {
+      "read_file": 4,
+      "mcp_career-emulator-engine_show_employee_handbook": 1,
+      "mcp_career-emulator-engine_new_game": 1,
+      "mcp_career-emulator-engine_observe": 248,
+      "mcp_career-emulator-engine_take_action": 206,
+      "mcp-career-emulator-engine_take_action": 37,
+      "bash": 6,
+      "write_file": 3,
+      "mcp__career-emulator-engine_take_action": 4
+    },
+    "event_kinds": {
+      "tool_call": 510,
+      "tool_result": 456,
+      "auxiliary_tool_result": 5,
+      "usage": 1,
+      "frame_final": 1
+    },
+    "event_types": {
+      "chat.tool_call": 510,
+      "chat.tool_result": 456,
+      "": 7
+    },
+    "mean_action_note_chars": 366.63157894736844,
+    "transcript_chars": 253644
+  },
+  "v21": {
+    "usage": {
+      "input_tokens": 69036268,
+      "output_tokens": 112626,
+      "total_tokens": 69148894,
+      "total_cost": 0.0,
+      "cache_tokens": 68664448,
+      "by_model": {
+        "deepseek-v4-flash": {
+          "input_tokens": 69036268,
+          "output_tokens": 112626,
+          "total_tokens": 69148894,
+          "cache_tokens": 68664448,
+          "total_cost": 0.0
+        }
+      }
+    },
+    "score": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 65.51,
+      "competition_partial_score": 45.86,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 28.7,
+          "normalized_score": 35.88,
+          "weight": 0.2,
+          "weighted_score": 7.18
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 104.0,
+          "normalized_score": 86.67,
+          "weight": 0.15,
+          "weighted_score": 13.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 1.0,
+          "normalized_score": 90.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 38.0,
+          "normalized_score": 63.33,
+          "weight": 0.1,
+          "weighted_score": 6.33
+        }
+      ]
+    },
+    "counters": {
+      "action_calls": 237,
+      "successful_actions": 200,
+      "tool_calls": 462,
+      "wrong_tool_names": 37
+    },
+    "tool_names": {
+      "skill_tool": 2,
+      "mcp_career-emulator-engine_show_employee_handbook": 1,
+      "read_file": 1,
+      "mcp_career-emulator-engine_new_game": 1,
+      "mcp_career-emulator-engine_observe": 201,
+      "mcp_career-emulator-engine_take_action": 200,
+      "write_file": 10,
+      "bash": 9,
+      "mcp-career-emulator-engine_take_action": 37
+    },
+    "event_kinds": {
+      "tool_call": 462,
+      "tool_result": 403,
+      "auxiliary_tool_result": 9,
+      "usage": 1,
+      "frame_final": 1
+    },
+    "event_types": {
+      "chat.tool_call": 462,
+      "chat.tool_result": 403,
+      "": 11
+    },
+    "mean_action_note_chars": 283.8396624472574,
+    "transcript_chars": 217189
+  },
+  "v14": {
+    "usage": {
+      "input_tokens": 50446575,
+      "output_tokens": 75140,
+      "total_tokens": 50521715,
+      "total_cost": 0.0,
+      "cache_tokens": 50133120,
+      "by_model": {
+        "deepseek-v4-flash": {
+          "input_tokens": 50446575,
+          "output_tokens": 75140,
+          "total_tokens": 50521715,
+          "cache_tokens": 50133120,
+          "total_cost": 0.0
+        }
+      }
+    },
+    "score": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 73.07,
+      "competition_partial_score": 51.15,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 37.6,
+          "normalized_score": 47.0,
+          "weight": 0.2,
+          "weighted_score": 9.4
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 130.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 0.0,
+          "normalized_score": 100.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 52.0,
+          "normalized_score": 86.67,
+          "weight": 0.1,
+          "weighted_score": 8.67
+        }
+      ]
+    },
+    "counters": {
+      "action_calls": 200,
+      "successful_actions": 199,
+      "tool_calls": 407,
+      "wrong_tool_names": 1
+    },
+    "tool_names": {
+      "read_file": 2,
+      "mcp_career-emulator-engine_show_employee_handbook": 1,
+      "mcp_career-emulator-engine_new_game": 1,
+      "list_files": 1,
+      "mcp_career-emulator-engine_observe": 201,
+      "mcp_career-emulator-engine_take_action": 199,
+      "mcp-career-emulator-engine_take_action": 1,
+      "code": 1
+    },
+    "event_kinds": {
+      "tool_call": 407,
+      "tool_result": 402,
+      "usage": 1,
+      "frame_final": 1
+    },
+    "event_types": {
+      "chat.tool_call": 407,
+      "chat.tool_result": 402,
+      "": 2
+    },
+    "mean_action_note_chars": 299.695,
+    "transcript_chars": 108895
+  }
+}

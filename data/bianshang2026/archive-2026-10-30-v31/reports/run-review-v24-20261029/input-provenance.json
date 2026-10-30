@@ -1,0 +1,356 @@
+[
+  {
+    "line": 52,
+    "id": "call_349d3ebbaf1c4d1caf2574c0",
+    "mode": "resource",
+    "month": 3,
+    "official_phase": "Quarterly energy allocation",
+    "supplied_phase": "Quarterly energy allocation",
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 8,
+    "supplied_choice_count": 8,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": true
+  },
+  {
+    "line": 90,
+    "id": "call_cc27745d03b94fce8b8fa29a",
+    "mode": "review",
+    "month": 6,
+    "official_phase": "One umbrella, a downpour, and Jordan at going-home time",
+    "supplied_phase": null,
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 2,
+    "supplied_choice_count": 0,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": true
+  },
+  {
+    "line": 112,
+    "id": "call_503e46af999f40c3b12fdf7f",
+    "mode": "resource",
+    "month": 6,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 9,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": true
+  },
+  {
+    "line": 162,
+    "id": "call_69480a3a221543728092ffbc",
+    "mode": "resource",
+    "month": 9,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 9,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": true
+  },
+  {
+    "line": 196,
+    "id": "call_398326f5c0ac4428ac921513",
+    "mode": "review",
+    "month": 12,
+    "official_phase": "Anonymous feedback — do you own up?",
+    "supplied_phase": null,
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 2,
+    "supplied_choice_count": 0,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": true
+  },
+  {
+    "line": 220,
+    "id": "call_454c0b719bf049fd8f73e00a",
+    "mode": "resource",
+    "month": 12,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 9,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": true
+  },
+  {
+    "line": 270,
+    "id": "call_7c81e9c3b602441e9e3137f6",
+    "mode": "resource",
+    "month": 15,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 9,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 300,
+    "id": "call_727709f9b9194add98b44804",
+    "mode": "review",
+    "month": 18,
+    "official_phase": "Your idea is pitched first by someone else",
+    "supplied_phase": null,
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 2,
+    "supplied_choice_count": 0,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": true
+  },
+  {
+    "line": 322,
+    "id": "call_371fba6777bf4f20a86c9471",
+    "mode": "resource",
+    "month": 18,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 9,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 378,
+    "id": "call_0418adb5faf84e7484802c20",
+    "mode": "resource",
+    "month": 21,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 6,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 408,
+    "id": "call_6da5701068084e0e82f23663",
+    "mode": "review",
+    "month": 24,
+    "official_phase": "Seated with a senior leader at the Christmas party",
+    "supplied_phase": null,
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 2,
+    "supplied_choice_count": 0,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 410,
+    "id": "call_73823db2648a49f49f451724",
+    "mode": "review",
+    "month": 24,
+    "official_phase": "Seated with a senior leader at the Christmas party",
+    "supplied_phase": null,
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 2,
+    "supplied_choice_count": 0,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 436,
+    "id": "call_12b10324075a421685d2347c",
+    "mode": "resource",
+    "month": 24,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 5,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 490,
+    "id": "call_aa652a60d5f345f98713d64c",
+    "mode": "resource",
+    "month": 27,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 2,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 520,
+    "id": "call_fd6231035af04b93860ec3ec",
+    "mode": "review",
+    "month": 30,
+    "official_phase": "After dinner, karaoke with someone on the promotion panel",
+    "supplied_phase": null,
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 2,
+    "supplied_choice_count": 0,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 590,
+    "id": "call_c741164a273146a5aced8308",
+    "mode": "resource",
+    "month": 33,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 1,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 624,
+    "id": "call_94f2d933c1e944df963cc9e3",
+    "mode": "review",
+    "month": 36,
+    "official_phase": "The lunchtime badminton league and your body's limits",
+    "supplied_phase": null,
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 2,
+    "supplied_choice_count": 0,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 694,
+    "id": "call_429f87cdcdd54da59af0f5e5",
+    "mode": "resource",
+    "month": 39,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 1,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 724,
+    "id": "call_aa5079abd6a7439bb8a36fbc",
+    "mode": "review",
+    "month": 42,
+    "official_phase": "An engagement survey that asks for your staff ID",
+    "supplied_phase": null,
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 2,
+    "supplied_choice_count": 0,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 748,
+    "id": "call_bb4269d1d1444303aa476fea",
+    "mode": "resource",
+    "month": 42,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 1,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 798,
+    "id": "call_23a7ecd3e77b4a7f902c4883",
+    "mode": "resource",
+    "month": 45,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [
+      "wealth: differs"
+    ],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 1,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  },
+  {
+    "line": 856,
+    "id": "call_905da107b82147ef884266ba",
+    "mode": "resource",
+    "month": 48,
+    "official_phase": "Quarterly main action",
+    "supplied_phase": "Quarterly main action",
+    "status_differences": [],
+    "event_equal": false,
+    "official_choice_count": 9,
+    "supplied_choice_count": 1,
+    "choices_equal": false,
+    "previous_observation_supplied": false,
+    "prints_full_stdout": false
+  }
+]

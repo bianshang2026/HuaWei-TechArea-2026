@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-27T21:03:07.379668+00:00",
+  "drive_session_id": "career-sim-runner-1f7e8b0d111e",
+  "submission_dir": "<PROJECT>\\solution",
+  "strategy_digest": "53f234b6f36efff56e6513835d048e1c5ecf16822c58bef47598c802ac402c40",
+  "submission_artifact_digest": "596d696eb7f2d0402a6d78529d2afa4adb376fa8c3094e74c78add9ef0306319",
+  "db_path": "<PROJECT>\\.career_sim_runner\\career_emu\\career_emulator_20261026.sqlite3",
+  "environment": {
+    "python": "3.11.9",
+    "packages": {
+      "jiuwenswarm": "0.2.4b3",
+      "career-emulator-engine": "1.0.6",
+      "career-emulator-techarena": "1.0.8",
+      "fastmcp": "2.14.7"
+    }
+  },
+  "limits": {
+    "max_actions": 300,
+    "max_tool_calls": 1000,
+    "max_reported_tokens": 0,
+    "max_stalled_turns": 3,
+    "idle_timeout_s": 180.0,
+    "no_progress_timeout_s": 600.0
+  },
+  "model": "deepseek-v4-flash",
+  "sampling_parameters_verified": false,
+  "random_seed_controlled": false,
+  "execution_guard": {
+    "enabled": false
+  },
+  "runner_revision": "bda0fecbe2fc03eb14b3b042569c0eaa9dcdea81832ca0573ec0262946c4fca5",
+  "runner_source_hashes": {
+    "ws_client.py": "3487c9f9d5c5e9bfb00f8e0b0c9808ec94794f686e84e6a780148ce65e1c87c0",
+    "agent_loop.py": "6015b912d1803aabb9d356222d7c6638f1606e7d4fe1b44832a705e03a082686",
+    "harness.py": "16a43fbfd8186b17b1eaf46605a2c29af4a9b6b8df07b7d41fcfda58fd696e28",
+    "transcript.py": "7865f511a21f3ec98121ed242327e807f32551e80db8eae3dcfecb03884b4b80",
+    "headless_play.py": "5ff46fc5f9ede3eb48bace7fe33b6b51e9567fa33d3151c6524f9ebdfa51f46d",
+    "public_results.py": "766240b2e4d9134d793ec2201d87cd9dca5d9746fd30a0b29cd255720b97af4f",
+    "installed_policy.py": "d836e67ff761fc06583281ff9ca3876743d82c50ac55902898c16054fd8426f8",
+    "score.py": "23e2e035d347c2ad1d70e8d1740daf8ef5df3eb0a0a42e3b57e856e42dc1301c",
+    "constants.py": "7e6e93d43db0364e312580ec026b22d791dc781788fdc413cf12e58f7e29176a",
+    "models.py": "f0896b64773f558cb6d50ca6d08c7f14d1fa0d660d2511d8661f20e691b38672",
+    "prompts/identity.md": "cc78d925ba7610481963accca06ac327c6ad9475e553f7be06c7e48b9bc572b1",
+    "prompts/play_headless.md": "68b1f9003391cf057227dd696de5f0024db0c7c70751fdb9e7b6a2dd8c8cce98",
+    "prompts/play_headless_continue.md": "1b67880764fa9242968127552ffd90e3ac4a8e751b1191537396ae0d4606caad"
+  },
+  "installation_generation": 1793134987195010400,
+  "status": "interrupted",
+  "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+  "termination_reason": "execution_guard_tool_name_limit",
+  "strategy_audit_status": "written"
+}

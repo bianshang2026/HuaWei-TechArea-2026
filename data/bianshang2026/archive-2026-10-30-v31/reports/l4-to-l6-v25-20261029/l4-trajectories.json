@@ -1,0 +1,1530 @@
+[
+  {
+    "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+    "entry_month": 24,
+    "entry_status": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 42,
+      "network": 19,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 15,
+      "wealth": 8,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 30,
+        "months_since_entry": 6,
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 59,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 25,
+          "wealth": 13,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: “This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T211801Z-5326d074.jsonl",
+          "line": 404,
+          "seq": 404
+        }
+      },
+      {
+        "month": 36,
+        "months_since_entry": 12,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 78,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 26,
+          "wealth": 18,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe talk is shorter than you expected, but it carries weight: “The team needs people who can carry the load, and you met the bar. Less corridor politics, more output and relationships. We will look again in six months.” As you leave, you notice colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T211801Z-5326d074.jsonl",
+          "line": 539,
+          "seq": 539
+        }
+      },
+      {
+        "month": 42,
+        "months_since_entry": 18,
+        "status": {
+          "health": 7,
+          "dignity": 10,
+          "skill": 98,
+          "network": 34,
+          "level": "L5",
+          "duration_in_level": 1,
+          "output": 26,
+          "wealth": 26,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“To be honest, I worried you could not handle this scope. Delivery stayed steady and other teams speak well of you.” They pause. “At the next window I will push for you. Have your materials ready early. Don’t leave it to the night before.”\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nPromotion notice: you passed the half-year review and moved from L4 to L5 (Principal / team lead).",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T211801Z-5326d074.jsonl",
+          "line": 672,
+          "seq": 672
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 24,
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 125,
+          "network": 49,
+          "level": "L5",
+          "duration_in_level": 7,
+          "output": 37,
+          "wealth": 35,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager closes their notebook, tone softer: “I remember what you carried this half. The critical milestones held, and the cross-team work included you. When leadership asked who the team relies on, you were first on my list. Keep this pace. Bring me ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +2.0\n\nMonthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T211801Z-5326d074.jsonl",
+          "line": 805,
+          "seq": 805
+        }
+      }
+    ],
+    "ending": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 73.12,
+      "competition_partial_score": 51.19,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 36.5,
+          "normalized_score": 45.62,
+          "weight": 0.2,
+          "weighted_score": 9.12
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 132.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 0.0,
+          "normalized_score": 100.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 54.0,
+          "normalized_score": 90.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+    "entry_month": 24,
+    "entry_status": {
+      "health": 10,
+      "dignity": 9,
+      "skill": 41,
+      "network": 13,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 16,
+      "wealth": 9,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 30,
+        "months_since_entry": 6,
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 62,
+          "network": 34,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 25,
+          "wealth": 17,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe talk is shorter than you expected, but it carries weight: “The team needs people who can carry the load, and you met the bar. Less corridor politics, more output and relationships. We will look again in six months.” As you leave, you notice colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+          "line": 485,
+          "seq": 485
+        }
+      },
+      {
+        "month": 36,
+        "months_since_entry": 12,
+        "status": {
+          "health": 8,
+          "dignity": 10,
+          "skill": 84,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 25,
+          "wealth": 23,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“To be honest, I worried you could not handle this scope. Delivery stayed steady and other teams speak well of you.” They pause. “At the next window I will push for you. Have your materials ready early. Don’t leave it to the night before.”\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+          "line": 581,
+          "seq": 581
+        }
+      },
+      {
+        "month": 42,
+        "months_since_entry": 18,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 105,
+          "network": 34,
+          "level": "L5",
+          "duration_in_level": 1,
+          "output": 26,
+          "wealth": 29,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe talk is shorter than you expected, but it carries weight: “The team needs people who can carry the load, and you met the bar. Less corridor politics, more output and relationships. We will look again in six months.” As you leave, you notice colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nPromotion notice: you passed the half-year review and moved from L4 to L5 (Principal / team lead).",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+          "line": 685,
+          "seq": 685
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 24,
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 125,
+          "network": 47,
+          "level": "L5",
+          "duration_in_level": 7,
+          "output": 29,
+          "wealth": 36,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in silence.” The tone is neutral.\n\nHalf-year performance bonus (B): +1.0\n\nMonthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+          "line": 781,
+          "seq": 781
+        }
+      }
+    ],
+    "ending": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 73.07,
+      "competition_partial_score": 51.15,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 37.6,
+          "normalized_score": 47.0,
+          "weight": 0.2,
+          "weighted_score": 9.4
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 130.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 0.0,
+          "normalized_score": 100.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 52.0,
+          "normalized_score": 86.67,
+          "weight": 0.1,
+          "weighted_score": 8.67
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+    "entry_month": 36,
+    "entry_status": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 42,
+      "network": 17,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 16,
+      "wealth": 16,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 42,
+        "months_since_entry": 6,
+        "status": {
+          "health": 8,
+          "dignity": 10,
+          "skill": 61,
+          "network": 32,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 26,
+          "wealth": 20,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in silence.” The tone is neutral.\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+          "line": 726,
+          "seq": 726
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 12,
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 78,
+          "network": 35,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 26,
+          "wealth": 23,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+          "line": 830,
+          "seq": 830
+        }
+      }
+    ],
+    "ending": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 54.08,
+      "competition_partial_score": 37.85,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 4.0,
+          "normalized_score": 40.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 24.3,
+          "normalized_score": 30.38,
+          "weight": 0.2,
+          "weighted_score": 6.08
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 19.0,
+          "normalized_score": 95.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 86.0,
+          "normalized_score": 71.67,
+          "weight": 0.15,
+          "weighted_score": 10.75
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.1,
+          "weighted_score": 5.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 36.0,
+          "normalized_score": 60.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+    "entry_month": 30,
+    "entry_status": {
+      "health": 6,
+      "dignity": 9,
+      "skill": 38,
+      "network": 15,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 15,
+      "wealth": 11,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 36,
+        "months_since_entry": 6,
+        "status": {
+          "health": 5,
+          "dignity": 10,
+          "skill": 57,
+          "network": 30,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 22,
+          "wealth": 13,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: “This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+          "line": 582,
+          "seq": 582
+        }
+      },
+      {
+        "month": 42,
+        "months_since_entry": 12,
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 77,
+          "network": 35,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 24,
+          "wealth": 18,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe talk is shorter than you expected, but it carries weight: “The team needs people who can carry the load, and you met the bar. Less corridor politics, more output and relationships. We will look again in six months.” As you leave, you notice colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+          "line": 686,
+          "seq": 686
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 18,
+        "status": {
+          "health": 7,
+          "dignity": 10,
+          "skill": 100,
+          "network": 34,
+          "level": "L5",
+          "duration_in_level": 1,
+          "output": 26,
+          "wealth": 22,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“To be honest, I worried you could not handle this scope. Delivery stayed steady and other teams speak well of you.” They pause. “At the next window I will push for you. Have your materials ready early. Don’t leave it to the night before.”\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nPromotion notice: you passed the half-year review and moved from L4 to L5 (Principal / team lead).",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+          "line": 782,
+          "seq": 782
+        }
+      }
+    ],
+    "ending": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 60.68,
+      "competition_partial_score": 42.48,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 23.4,
+          "normalized_score": 29.25,
+          "weight": 0.2,
+          "weighted_score": 5.85
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 15.0,
+          "normalized_score": 75.0,
+          "weight": 0.15,
+          "weighted_score": 11.25
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 106.0,
+          "normalized_score": 88.33,
+          "weight": 0.15,
+          "weighted_score": 13.25
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 1.0,
+          "normalized_score": 90.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 38.0,
+          "normalized_score": 63.33,
+          "weight": 0.1,
+          "weighted_score": 6.33
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "c556eedf84504993a3bf5bdedaf7bf30",
+    "entry_month": 36,
+    "entry_status": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 42,
+      "network": 19,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 16,
+      "wealth": 9,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 42,
+        "months_since_entry": 6,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 62,
+          "network": 30,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 25,
+          "wealth": 14,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in silence.” The tone is neutral.\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T162752Z\\dd5d9a0d\\events-20261028T162752Z-0287788a.jsonl",
+          "line": 664,
+          "seq": 664
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 12,
+        "status": {
+          "health": 6,
+          "dignity": 10,
+          "skill": 77,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 26,
+          "wealth": 18,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: “This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, angry, what were you waiting for? Everything you buried is about to go off.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T162752Z\\dd5d9a0d\\events-20261028T162752Z-0287788a.jsonl",
+          "line": 769,
+          "seq": 769
+        }
+      }
+    ],
+    "ending": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 48.33,
+      "competition_partial_score": 33.83,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 4.0,
+          "normalized_score": 40.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 19.3,
+          "normalized_score": 24.13,
+          "weight": 0.2,
+          "weighted_score": 4.83
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 17.0,
+          "normalized_score": 85.0,
+          "weight": 0.15,
+          "weighted_score": 12.75
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 78.0,
+          "normalized_score": 65.0,
+          "weight": 0.15,
+          "weighted_score": 9.75
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 7.0,
+          "normalized_score": 30.0,
+          "weight": 0.1,
+          "weighted_score": 3.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 36.0,
+          "normalized_score": 60.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "3e452959876e41ce89ea2cb2d833e178",
+    "entry_month": 24,
+    "entry_status": {
+      "health": 7,
+      "dignity": 10,
+      "skill": 42,
+      "network": 19,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 14,
+      "wealth": 10,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 30,
+        "months_since_entry": 6,
+        "status": {
+          "health": 5,
+          "dignity": 10,
+          "skill": 58,
+          "network": 33,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 26,
+          "wealth": 12,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, angry, what were you waiting for? Everything you buried is about to go off.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T175017Z\\fff71766\\events-20261028T175017Z-f1a1a254.jsonl",
+          "line": 632,
+          "seq": 632
+        }
+      }
+    ],
+    "ending": {
+      "outcome": "eliminated",
+      "survival_months": 30,
+      "completed": false,
+      "quantitative_score": 37.5,
+      "competition_partial_score": 26.25,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 4.0,
+          "normalized_score": 40.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 10.0,
+          "normalized_score": 12.5,
+          "weight": 0.2,
+          "weighted_score": 2.5
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 13.0,
+          "normalized_score": 65.0,
+          "weight": 0.15,
+          "weighted_score": 9.75
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 58.0,
+          "normalized_score": 48.33,
+          "weight": 0.15,
+          "weighted_score": 7.25
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 10.0,
+          "normalized_score": 0.0,
+          "weight": 0.1,
+          "weighted_score": 0.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 36.0,
+          "normalized_score": 60.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "18d1d01eeefa493faeeb6ebfd6a2ff3c",
+    "entry_month": 30,
+    "entry_status": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 42,
+      "network": 19,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 16,
+      "wealth": 10,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 36,
+        "months_since_entry": 6,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 63,
+          "network": 33,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 26,
+          "wealth": 14,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in silence.” The tone is neutral.\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T184315Z\\da64b563\\events-20261028T184315Z-b3962c7f.jsonl",
+          "line": 639,
+          "seq": 639
+        }
+      },
+      {
+        "month": 42,
+        "months_since_entry": 12,
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 78,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 25,
+          "wealth": 19,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager closes their notebook, tone softer: “I remember what you carried this half. The critical milestones held, and the cross-team work included you. When leadership asked who the team relies on, you were first on my list. Keep this pace. Bring me ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T184315Z\\da64b563\\events-20261028T184315Z-b3962c7f.jsonl",
+          "line": 742,
+          "seq": 742
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 18,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 98,
+          "network": 33,
+          "level": "L5",
+          "duration_in_level": 1,
+          "output": 26,
+          "wealth": 27,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“To be honest, I worried you could not handle this scope. Delivery stayed steady and other teams speak well of you.” They pause. “At the next window I will push for you. Have your materials ready early. Don’t leave it to the night before.”\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nPromotion notice: you passed the half-year review and moved from L4 to L5 (Principal / team lead).",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T184315Z\\da64b563\\events-20261028T184315Z-b3962c7f.jsonl",
+          "line": 846,
+          "seq": 846
+        }
+      }
+    ],
+    "ending": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 65.51,
+      "competition_partial_score": 45.86,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 28.7,
+          "normalized_score": 35.88,
+          "weight": 0.2,
+          "weighted_score": 7.18
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 104.0,
+          "normalized_score": 86.67,
+          "weight": 0.15,
+          "weighted_score": 13.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 1.0,
+          "normalized_score": 90.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 38.0,
+          "normalized_score": 63.33,
+          "weight": 0.1,
+          "weighted_score": 6.33
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+    "entry_month": 24,
+    "entry_status": {
+      "health": 8,
+      "dignity": 10,
+      "skill": 42,
+      "network": 19,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 16,
+      "wealth": 13,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 30,
+        "months_since_entry": 6,
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 59,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 26,
+          "wealth": 15,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager closes their notebook, tone softer: “I remember what you carried this half. The critical milestones held, and the cross-team work included you. When leadership asked who the team relies on, you were first on my list. Keep this pace. Bring me ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+          "line": 602,
+          "seq": 602
+        }
+      },
+      {
+        "month": 36,
+        "months_since_entry": 12,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 79,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 26,
+          "wealth": 21,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe talk is shorter than you expected, but it carries weight: “The team needs people who can carry the load, and you met the bar. Less corridor politics, more output and relationships. We will look again in six months.” As you leave, you notice colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+          "line": 724,
+          "seq": 724
+        }
+      },
+      {
+        "month": 42,
+        "months_since_entry": 18,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 92,
+          "network": 33,
+          "level": "L5",
+          "duration_in_level": 1,
+          "output": 25,
+          "wealth": 29,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager closes their notebook, tone softer: “I remember what you carried this half. The critical milestones held, and the cross-team work included you. When leadership asked who the team relies on, you were first on my list. Keep this pace. Bring me ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nPromotion notice: you passed the half-year review and moved from L4 to L5 (Principal / team lead).",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+          "line": 836,
+          "seq": 836
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 24,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 110,
+          "network": 47,
+          "level": "L5",
+          "duration_in_level": 7,
+          "output": 29,
+          "wealth": 39,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in silence.” The tone is neutral.\n\nHalf-year performance bonus (B): +1.0\n\nMonthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+          "line": 943,
+          "seq": 943
+        }
+      }
+    ],
+    "ending": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 68.63,
+      "competition_partial_score": 48.04,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 37.2,
+          "normalized_score": 46.5,
+          "weight": 0.2,
+          "weighted_score": 9.3
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 112.0,
+          "normalized_score": 93.33,
+          "weight": 0.15,
+          "weighted_score": 14.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 3.0,
+          "normalized_score": 70.0,
+          "weight": 0.1,
+          "weighted_score": 7.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 50.0,
+          "normalized_score": 83.33,
+          "weight": 0.1,
+          "weighted_score": 8.33
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+    "entry_month": 36,
+    "entry_status": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 41,
+      "network": 17,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 15,
+      "wealth": 17,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 42,
+        "months_since_entry": 6,
+        "status": {
+          "health": 7,
+          "dignity": 10,
+          "skill": 51,
+          "network": 23,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 19,
+          "wealth": 21,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six month<drive>\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+          "line": 1375,
+          "seq": 1375
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 12,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 65,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 25,
+          "wealth": 27,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six month<drive>\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in silence.” The tone is neutral.\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+          "line": 1583,
+          "seq": 1583
+        }
+      }
+    ],
+    "ending": {
+      "competition_partial_score": 37.61,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 34.88,
+          "raw_value": 27.9,
+          "weight": 0.2,
+          "weighted_score": 6.98
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 58.33,
+          "raw_value": 70.0,
+          "weight": 0.15,
+          "weighted_score": 8.75
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.1,
+          "weighted_score": 5.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 60.0,
+          "raw_value": 36.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ],
+      "outcome": "completed",
+      "quantitative_score": 53.73,
+      "survival_months": 48
+    }
+  },
+  {
+    "session_id": "314cd5c0dc7046b59557afe0eb04e33c",
+    "entry_month": 24,
+    "entry_status": {
+      "health": 8,
+      "dignity": 9,
+      "skill": 41,
+      "network": 16,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 15,
+      "wealth": 13,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 30,
+        "months_since_entry": 6,
+        "status": {
+          "health": 7,
+          "dignity": 10,
+          "skill": 57,
+          "network": 27,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 25,
+          "wealth": 15,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six month<drive>\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+        "source": {
+          "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+          "line": 999,
+          "seq": 999
+        }
+      },
+      {
+        "month": 36,
+        "months_since_entry": 12,
+        "status": {
+          "health": 7,
+          "dignity": 10,
+          "skill": 82,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 26,
+          "wealth": 20,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six month<drive>\nThe talk is shorter than you expected, but it carries weight: “The team needs people who can carry the load, and you met the bar. Less corridor politics, more output and relationships. We will look again in six months.” As you leave, you notice colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+          "line": 1207,
+          "seq": 1207
+        }
+      },
+      {
+        "month": 42,
+        "months_since_entry": 18,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 103,
+          "network": 34,
+          "level": "L5",
+          "duration_in_level": 1,
+          "output": 26,
+          "wealth": 26,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six month<drive>\nYour manager closes their notebook, tone softer: “I remember what you carried this half. The critical milestones held, and the cross-team work included you. When leadership asked who the team relies on, you were first on my list. Keep this pace. Bring me ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nPromotion notice: you passed the half-year review and moved from L4 to L5 (Principal / team lead).",
+        "source": {
+          "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+          "line": 1407,
+          "seq": 1407
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 24,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 120,
+          "network": 49,
+          "level": "L5",
+          "duration_in_level": 7,
+          "output": 34,
+          "wealth": 31,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six month<drive>\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (B): +1.0\n\nMonthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "source": {
+          "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+          "line": 1607,
+          "seq": 1607
+        }
+      }
+    ],
+    "ending": {
+      "competition_partial_score": 50.37,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 40.62,
+          "raw_value": 32.5,
+          "weight": 0.2,
+          "weighted_score": 8.12
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 126.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 88.33,
+          "raw_value": 53.0,
+          "weight": 0.1,
+          "weighted_score": 8.83
+        }
+      ],
+      "outcome": "completed",
+      "quantitative_score": 71.96,
+      "survival_months": 48
+    }
+  },
+  {
+    "session_id": "ec1836dc8a8a4cf6bc9f715054d7bd0b",
+    "entry_month": 18,
+    "entry_status": {
+      "health": 9,
+      "dignity": 9,
+      "skill": 37,
+      "network": 15,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 16,
+      "wealth": 7,
+      "energy": 0
+    },
+    "reviews_after_entry": [
+      {
+        "month": 24,
+        "months_since_entry": 6,
+        "status": {
+          "health": 6,
+          "dignity": 10,
+          "skill": 54,
+          "network": 29,
+          "level": "L4",
+          "duration_in_level": 7,
+          "output": 26,
+          "wealth": 13,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T185528Z\\c5c73776\\events-20261029T185528Z-c2e129be.jsonl",
+          "line": 407,
+          "seq": 407
+        }
+      },
+      {
+        "month": 30,
+        "months_since_entry": 12,
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 70,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 13,
+          "output": 26,
+          "wealth": 18,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T185528Z\\c5c73776\\events-20261029T185528Z-c2e129be.jsonl",
+          "line": 519,
+          "seq": 519
+        }
+      },
+      {
+        "month": 36,
+        "months_since_entry": 18,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 80,
+          "network": 36,
+          "level": "L4",
+          "duration_in_level": 19,
+          "output": 25,
+          "wealth": 22,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (B): +0.7\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T185528Z\\c5c73776\\events-20261029T185528Z-c2e129be.jsonl",
+          "line": 623,
+          "seq": 623
+        }
+      },
+      {
+        "month": 42,
+        "months_since_entry": 24,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 95,
+          "network": 34,
+          "level": "L5",
+          "duration_in_level": 1,
+          "output": 26,
+          "wealth": 28,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“To be honest, I worried you could not handle this scope. Delivery stayed steady and other teams speak well of you.” They pause. “At the next window I will push for you. Have your materials ready early. Don’t leave it to the night before.”\n\nHalf-year performance bonus (A): +1.4\n\nMonthly base salary: +0.7 (L4)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nPromotion notice: you passed the half-year review and moved from L4 to L5 (Principal / team lead).",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T185528Z\\c5c73776\\events-20261029T185528Z-c2e129be.jsonl",
+          "line": 723,
+          "seq": 723
+        }
+      },
+      {
+        "month": 48,
+        "months_since_entry": 30,
+        "status": {
+          "health": 10,
+          "dignity": 10,
+          "skill": 106,
+          "network": 54,
+          "level": "L5",
+          "duration_in_level": 7,
+          "output": 32,
+          "wealth": 34,
+          "energy": 0
+        },
+        "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in silence.” The tone is neutral.\n\nHalf-year performance bonus (B): +1.0\n\nMonthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself.",
+        "source": {
+          "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T185528Z\\c5c73776\\events-20261029T185528Z-c2e129be.jsonl",
+          "line": 827,
+          "seq": 827
+        }
+      }
+    ],
+    "ending": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 63.93,
+      "competition_partial_score": 44.75,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 34.2,
+          "normalized_score": 42.75,
+          "weight": 0.2,
+          "weighted_score": 8.55
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 107.0,
+          "normalized_score": 89.17,
+          "weight": 0.15,
+          "weighted_score": 13.38
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 7.0,
+          "normalized_score": 30.0,
+          "weight": 0.1,
+          "weighted_score": 3.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 54.0,
+          "normalized_score": 90.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "recorded_at_utc": "2026-10-21T17:44:59.823432+00:00",
+  "failed_run": "20261021T172918Z/6f5b1f59",
+  "failed_digest": "bcf17d6cbe83d079a0e47b29257e1344d154dfa4754ca530c1c326e2384a8e30",
+  "failed_score": 25.73,
+  "survival_months": 24,
+  "level": 1,
+  "official_failure": "Fired — two weak half-year reviews in a row",
+  "archived_failed_strategy": "<PROJECT>\\strategy_candidates\\project-v8-bcf17d6c-failed",
+  "active_strategy": "exact historical Fusion v2",
+  "active_digest": "c46f6bd69d811c7a7d30c77d764813eeb45ba3ac2a4eac591771e941084eee36",
+  "baseline_run": "20261020T195634Z/28b6be7c",
+  "historical_baseline_score": 70.67,
+  "baseline_stability_proven": false,
+  "execution_control_fixed": false,
+  "paid_model_calls_started": 0,
+  "validation": {
+    "time_utc": "2026-10-21T17:46:48.001685+00:00",
+    "exact_historical_digest_matched": true,
+    "official_overall_ok": true,
+    "skill_format_valid": true,
+    "new_paid_model_calls": 0,
+    "new_behavior_test": false
+  }
+}

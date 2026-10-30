@@ -1,0 +1,131 @@
+{
+  "web_url": "http://127.0.0.1:8765/",
+  "served_updated_html": true,
+  "javascript_syntax_ok": true,
+  "backend_current_guard_registered": true,
+  "execution_guard": {
+    "enabled": true,
+    "version": "execution-guard-1",
+    "implementation_sha256": "1282dcd5bd9ca73b817808094806f12327bcea6fc8fa2871213bbfbe49360c49",
+    "scope": "local_mcp_boundary",
+    "cloud_deployment_verified": false
+  },
+  "solution_digest": "c46f6bd69d811c7a7d30c77d764813eeb45ba3ac2a4eac591771e941084eee36",
+  "historical_review": {
+    "source": "v8_failure_audit.json",
+    "kind": "retrospective_diagnostic_only",
+    "counterfactual_rollout": false,
+    "new_score": null,
+    "findings": [
+      {
+        "month": 6,
+        "call_id": "call_00_OX4LjvtgeZBN9RLFJDKf7730",
+        "action": "Health recovery",
+        "status": {
+          "health": 1,
+          "dignity": 9,
+          "skill": 9,
+          "network": 3,
+          "level": "L1",
+          "duration_in_level": 6,
+          "output": 3,
+          "wealth": 3,
+          "energy": 3
+        },
+        "decision": "allowed",
+        "reason": "No fact-based prohibition"
+      },
+      {
+        "month": 6,
+        "call_id": "call_00_cSH0yzRuwD5NN4H4pouu7636",
+        "action": "Health recovery",
+        "status": {
+          "health": 3,
+          "dignity": 9,
+          "skill": 9,
+          "network": 3,
+          "level": "L1",
+          "duration_in_level": 6,
+          "output": 3,
+          "wealth": 3,
+          "energy": 2
+        },
+        "decision": "allowed",
+        "reason": "No fact-based prohibition"
+      },
+      {
+        "month": 6,
+        "call_id": "call_00_69HBAze5dyviaDNeDEPR6151",
+        "action": "Health recovery",
+        "status": {
+          "health": 5,
+          "dignity": 9,
+          "skill": 9,
+          "network": 3,
+          "level": "L1",
+          "duration_in_level": 6,
+          "output": 3,
+          "wealth": 3,
+          "energy": 1
+        },
+        "decision": "allowed",
+        "reason": "No fact-based prohibition"
+      },
+      {
+        "month": 15,
+        "call_id": "call_00_kOkwVyFW40sq43HerfJ52260",
+        "action": "High-intensity work",
+        "status": {
+          "health": 8,
+          "dignity": 10,
+          "skill": 9,
+          "network": 3,
+          "level": "L1",
+          "duration_in_level": 15,
+          "output": 3,
+          "wealth": 6,
+          "energy": 3
+        },
+        "decision": "corroborated_output_plateau",
+        "reason": "当前角色/产出已有本局零增长证据，并与历史平台一致；禁止用高强度继续碰平台。"
+      },
+      {
+        "month": 18,
+        "call_id": "call_00_j9XKtRnEMAYrKrT98PPV6193",
+        "action": "Health recovery",
+        "status": {
+          "health": 7,
+          "dignity": 10,
+          "skill": 9,
+          "network": 3,
+          "level": "L1",
+          "duration_in_level": 18,
+          "output": 3,
+          "wealth": 6,
+          "energy": 2
+        },
+        "decision": "allowed",
+        "reason": "No fact-based prohibition"
+      },
+      {
+        "month": 18,
+        "call_id": "call_00_d2srYtE0SlzV5tlrKwlJ7829",
+        "action": "Health recovery",
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 9,
+          "network": 3,
+          "level": "L1",
+          "duration_in_level": 18,
+          "output": 3,
+          "wealth": 6,
+          "energy": 1
+        },
+        "decision": "allowed",
+        "reason": "No fact-based prohibition"
+      }
+    ]
+  },
+  "model_calls": 0
+}

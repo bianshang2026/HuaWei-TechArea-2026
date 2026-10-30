@@ -1,0 +1,86 @@
+{
+  "submission_name": "CareerSurvivor",
+  "submission_dir": "<PROJECT>\\solution",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-22806bbb117d",
+  "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+  "play_exit_code": 0,
+  "termination_reason": null,
+  "token_usage": {
+    "input_tokens": 82151256,
+    "output_tokens": 121023,
+    "total_tokens": 82272279,
+    "total_cost": 0.0,
+    "cache_tokens": 81742208,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 82151256,
+        "output_tokens": 121023,
+        "total_tokens": 82272279,
+        "cache_tokens": 81742208,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {
+    "outcome": "completed",
+    "survival_months": 48,
+    "completed": true,
+    "quantitative_score": 68.63,
+    "competition_partial_score": 48.04,
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 5.0,
+        "normalized_score": 50.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 37.2,
+        "normalized_score": 46.5,
+        "weight": 0.2,
+        "weighted_score": 9.3
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 20.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 112.0,
+        "normalized_score": 93.33,
+        "weight": 0.15,
+        "weighted_score": 14.0
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 3.0,
+        "normalized_score": 70.0,
+        "weight": 0.1,
+        "weighted_score": 7.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 50.0,
+        "normalized_score": 83.33,
+        "weight": 0.1,
+        "weighted_score": 8.33
+      }
+    ]
+  },
+  "output_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8",
+  "events_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+  "transcript_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\transcript-20261029T150122Z-7b492c6a.log",
+  "scored_at": "2026-10-29T15:28:04.298556+00:00"
+}

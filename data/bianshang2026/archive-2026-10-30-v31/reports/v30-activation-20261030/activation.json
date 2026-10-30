@@ -1,0 +1,38 @@
+{
+  "status": "loaded_unvalidated_model_execution",
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\activate-v30-20261030T035124Z",
+  "previous": {
+    "verified": true,
+    "design_name": "CareerSurvivor v28: Outcome-led choices and bounded feedback",
+    "strategy_digest": "17a4fc484a51ef2b8632fb8f787a28839243921bd9d25cd96453e7cdcae5ba69",
+    "files_verified": 20,
+    "identity_verified": true,
+    "model_calls": 0
+  },
+  "target_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "installed": {
+    "verified": true,
+    "design_name": "CareerSurvivor v30 candidate: Ownership, follow-through and review windows",
+    "strategy_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+    "files_verified": 20,
+    "identity_verified": true,
+    "model_calls": 0
+  },
+  "reloaded": true,
+  "protected_files_verified": 46,
+  "deployed_checks_exit_code": 0,
+  "paid_run_started": false,
+  "web_installation": {
+    "verified": true,
+    "design_name": "CareerSurvivor v30 candidate: Ownership, follow-through and review windows",
+    "strategy_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+    "files_verified": 20,
+    "identity_verified": true,
+    "model_calls": 0,
+    "source_name": "CareerSurvivor v30 candidate: Ownership, follow-through and review windows",
+    "installed_name": "CareerSurvivor v30 candidate: Ownership, follow-through and review windows"
+  },
+  "completed_at": "2026-10-30T03:51:25.799177+00:00"
+}

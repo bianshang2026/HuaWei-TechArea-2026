@@ -18,3 +18,9 @@ from them by path:
 - `techarena-career-sim/strategy_candidates/fusion-v6-86ea2795/`: used by two tests.
 
 The development history is in `techarena-career-sim/docs/IMPROVEMENT_LOG.md` and `TEST_HISTORY.md`.
+
+
+## 2026-10-30 local archive
+
+[All available local versions through v31](archive-2026-10-30-v31/README.md), with validation limits.
+[Cleaned local run data and reports](../../data/bianshang2026/archive-2026-10-30-v31/README.md).

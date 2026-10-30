@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-27T21:18:00.451723+00:00",
+  "drive_session_id": "career-sim-runner-38629788e28a",
+  "submission_dir": "<PROJECT>\\solution",
+  "strategy_digest": "96189bd6b485b3de7f875d9f2cc9acec55e81239274ea6bd147419bf16128052",
+  "submission_artifact_digest": "3b8f80eb733ba3058953e7142636d91058291730f1125f32c29f52a68af716fe",
+  "db_path": "<PROJECT>\\.career_sim_runner\\career_emu\\career_emulator_20261026.sqlite3",
+  "environment": {
+    "python": "3.11.9",
+    "packages": {
+      "jiuwenswarm": "0.2.4b3",
+      "career-emulator-engine": "1.0.6",
+      "career-emulator-techarena": "1.0.8",
+      "fastmcp": "2.14.7"
+    }
+  },
+  "limits": {
+    "max_actions": 300,
+    "max_tool_calls": 1000,
+    "max_reported_tokens": 0,
+    "max_stalled_turns": 3,
+    "idle_timeout_s": 180,
+    "no_progress_timeout_s": 600
+  },
+  "model": "deepseek-v4-flash",
+  "sampling_parameters_verified": false,
+  "random_seed_controlled": false,
+  "execution_guard": {
+    "enabled": false
+  },
+  "runner_revision": "210f3da68494e21e99bad0258135ba211bd00aad20bd6f8c4c9603ce073f5b10",
+  "runner_source_hashes": {
+    "ws_client.py": "85ae2cc0e45c0159b1c57d218796ecdc3c7f497dc197d00e50ecf7ce7784adaa",
+    "agent_loop.py": "cfb07b5d8f48a5ac8eb4bf3d8fb4de6efc8c15d97c7cd14355532d2c0d0f29bd",
+    "harness.py": "16a43fbfd8186b17b1eaf46605a2c29af4a9b6b8df07b7d41fcfda58fd696e28",
+    "transcript.py": "7865f511a21f3ec98121ed242327e807f32551e80db8eae3dcfecb03884b4b80",
+    "headless_play.py": "5ff46fc5f9ede3eb48bace7fe33b6b51e9567fa33d3151c6524f9ebdfa51f46d",
+    "public_results.py": "766240b2e4d9134d793ec2201d87cd9dca5d9746fd30a0b29cd255720b97af4f",
+    "installed_policy.py": "d836e67ff761fc06583281ff9ca3876743d82c50ac55902898c16054fd8426f8",
+    "score.py": "23e2e035d347c2ad1d70e8d1740daf8ef5df3eb0a0a42e3b57e856e42dc1301c",
+    "constants.py": "7e6e93d43db0364e312580ec026b22d791dc781788fdc413cf12e58f7e29176a",
+    "models.py": "f0896b64773f558cb6d50ca6d08c7f14d1fa0d660d2511d8661f20e691b38672",
+    "prompts/identity.md": "2b29a76ea6a7456e6a4d1ffd435fabc542bca37a6d70fa87a6e4a7e23a2fe65f",
+    "prompts/play_headless.md": "68b1f9003391cf057227dd696de5f0024db0c7c70751fdb9e7b6a2dd8c8cce98",
+    "prompts/play_headless_continue.md": "ace35a6410d1b975549e546a427fd13319917ebde053e7599d3b308bbb82184c"
+  },
+  "installation_generation": 1793135596092633200,
+  "evaluation_representative": false,
+  "recovery_lineage": {
+    "parent_output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211309Z\\recovery-d83c4319",
+    "original_output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T210307Z\\d83c4319",
+    "old_drive_session": "career-sim-runner-1f7e8b0d111e",
+    "new_drive_session": "career-sim-runner-38629788e28a",
+    "same_simulator_session": "6960db0b9b044b268eb0060f28c0c87e",
+    "prior_wrong_tool_names": 27,
+    "reason": "One clean-context recovery after the old conversation continued repeating wrong names",
+    "mixed_strategy_and_runner_versions": true,
+    "prior_usage_unreported": true
+  },
+  "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+  "status": "finished",
+  "termination_reason": null,
+  "strategy_audit_status": "written"
+}

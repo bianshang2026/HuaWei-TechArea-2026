@@ -1,0 +1,32 @@
+{
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\feedback-delivery-20261022T144920Z",
+  "files": [
+    "career_sim_runner\\guarded_mcp.py",
+    "tests\\test_execution_guard.py",
+    "scripts\\execution_guard_smoke.py"
+  ],
+  "new_model_calls": 0,
+  "validation": {
+    "pytest_passed": 149,
+    "new_consumptive_feedback_tests": 3,
+    "ruff": "passed",
+    "real_official_feedback_delivery": "passed",
+    "official_validator": "overall_ok=True",
+    "backend_current_revision": "confirmed",
+    "new_model_calls": 0,
+    "new_score": null
+  },
+  "raw_run_modified": false,
+  "backend_guard_registered": true,
+  "execution_guard": {
+    "enabled": true,
+    "version": "execution-guard-1",
+    "implementation_sha256": "9e532e0184e26a2adc4ea7f5a2be2668600498bc9be2510c6a6554b525f31571",
+    "scope": "local_mcp_boundary",
+    "cloud_deployment_verified": false
+  },
+  "idle_backend_restarted": true,
+  "env_files_unchanged": true,
+  "backend_launcher_pid": 36748,
+  "finalized_at_utc": "2026-10-22T14:57:43.433546+00:00"
+}

@@ -1,0 +1,267 @@
+{
+  "source_run": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093",
+  "report": {
+    "schema_version": 1,
+    "session_id": "e54136611a104dfc8ab1455c615263af",
+    "revision": 206,
+    "month": 49,
+    "level": "L5",
+    "risk_evidence": "calm",
+    "next_review": null,
+    "expected_action_tool": "mcp_career-emulator-engine_take_action",
+    "pillars": {
+      "skill": 101,
+      "network": 37,
+      "output": 31
+    },
+    "candidate_checks": [],
+    "recent_warnings": [
+      {
+        "id": 3,
+        "code": "tool_name_mismatch",
+        "actual": "mcp-career-emulator-engine_take_action",
+        "expected": "mcp_career-emulator-engine_take_action",
+        "call_id": "call_00_FzzY51imkCnLgX6X4DqN0555"
+      },
+      {
+        "id": 4,
+        "code": "review_without_promotion",
+        "month": 24,
+        "level": "L3",
+        "pillars": {
+          "skill": 36,
+          "network": 17,
+          "output": 15
+        }
+      },
+      {
+        "id": 5,
+        "code": "tool_name_mismatch",
+        "actual": "mcp-career-emulator-engine_take_action",
+        "expected": "mcp_career-emulator-engine_take_action",
+        "call_id": "call_00_3xXnqnMm3tBUIxnLxYbn9473"
+      },
+      {
+        "id": 6,
+        "code": "tool_name_mismatch",
+        "actual": "mcp-career-emulator-engine_take_action",
+        "expected": "mcp_career-emulator-engine_take_action",
+        "call_id": "call_00_eZZ0uHbXkXH7gaQDXWDt6327"
+      },
+      {
+        "id": 7,
+        "code": "review_without_promotion",
+        "month": 36,
+        "level": "L4",
+        "pillars": {
+          "skill": 60,
+          "network": 33,
+          "output": 26
+        }
+      },
+      {
+        "id": 8,
+        "code": "high_intensity_risk_not_calm",
+        "month": 36,
+        "choice": 1,
+        "call_id": "call_00_67jkQRQTdQxHvbagiY2O6279",
+        "risk": "some"
+      },
+      {
+        "id": 9,
+        "code": "high_intensity_low_or_unknown_buffer",
+        "month": 39,
+        "choice": 1,
+        "call_id": "call_00_OSS4yNyRcLavr9QKICju0241",
+        "stat": "health",
+        "value": 6
+      },
+      {
+        "id": 10,
+        "code": "repeated_zero_target",
+        "month": 39,
+        "level": "L4",
+        "action": "High-intensity work",
+        "target": "output",
+        "value": 26,
+        "count": 2,
+        "other_gains": {}
+      },
+      {
+        "id": 11,
+        "code": "review_without_promotion",
+        "month": 42,
+        "level": "L4",
+        "pillars": {
+          "skill": 83,
+          "network": 36,
+          "output": 26
+        }
+      },
+      {
+        "id": 12,
+        "code": "repeat_stalled_target",
+        "month": 42,
+        "choice": 1,
+        "call_id": "call_00_1YAA5fQCBf7YW5HNfmF50309",
+        "target": "output",
+        "count": 2,
+        "value": 26,
+        "meaning": "Reconsider this target; other benefits/maintenance may still justify action."
+      },
+      {
+        "id": 13,
+        "code": "repeated_zero_target",
+        "month": 42,
+        "level": "L4",
+        "action": "High-intensity work",
+        "target": "output",
+        "value": 26,
+        "count": 3,
+        "other_gains": {}
+      },
+      {
+        "id": 14,
+        "code": "tool_name_mismatch",
+        "actual": "mcp-career-emulator-engine_take_action",
+        "expected": "mcp_career-emulator-engine_take_action",
+        "call_id": "call_00_fBIRlJquLF1JAyUsShGR0611"
+      }
+    ],
+    "warning_count": 14,
+    "feedback_read_requests": 0,
+    "unparseable_rows": 0,
+    "notice": "Public evidence/policy checks only. No hidden promotion formula; no action interception. Read requests and CORRECT text do not prove compliance."
+  },
+  "warnings": [
+    {
+      "id": 1,
+      "code": "review_without_promotion",
+      "month": 6,
+      "level": "L1",
+      "pillars": {
+        "skill": 9,
+        "network": 3,
+        "output": 1
+      }
+    },
+    {
+      "id": 2,
+      "code": "tool_name_mismatch",
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_Z10dsoZAflBGOpPwnO7W8374"
+    },
+    {
+      "id": 3,
+      "code": "tool_name_mismatch",
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_FzzY51imkCnLgX6X4DqN0555"
+    },
+    {
+      "id": 4,
+      "code": "review_without_promotion",
+      "month": 24,
+      "level": "L3",
+      "pillars": {
+        "skill": 36,
+        "network": 17,
+        "output": 15
+      }
+    },
+    {
+      "id": 5,
+      "code": "tool_name_mismatch",
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_3xXnqnMm3tBUIxnLxYbn9473"
+    },
+    {
+      "id": 6,
+      "code": "tool_name_mismatch",
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_eZZ0uHbXkXH7gaQDXWDt6327"
+    },
+    {
+      "id": 7,
+      "code": "review_without_promotion",
+      "month": 36,
+      "level": "L4",
+      "pillars": {
+        "skill": 60,
+        "network": 33,
+        "output": 26
+      }
+    },
+    {
+      "id": 8,
+      "code": "high_intensity_risk_not_calm",
+      "month": 36,
+      "choice": 1,
+      "call_id": "call_00_67jkQRQTdQxHvbagiY2O6279",
+      "risk": "some"
+    },
+    {
+      "id": 9,
+      "code": "high_intensity_low_or_unknown_buffer",
+      "month": 39,
+      "choice": 1,
+      "call_id": "call_00_OSS4yNyRcLavr9QKICju0241",
+      "stat": "health",
+      "value": 6
+    },
+    {
+      "id": 10,
+      "code": "repeated_zero_target",
+      "month": 39,
+      "level": "L4",
+      "action": "High-intensity work",
+      "target": "output",
+      "value": 26,
+      "count": 2,
+      "other_gains": {}
+    },
+    {
+      "id": 11,
+      "code": "review_without_promotion",
+      "month": 42,
+      "level": "L4",
+      "pillars": {
+        "skill": 83,
+        "network": 36,
+        "output": 26
+      }
+    },
+    {
+      "id": 12,
+      "code": "repeat_stalled_target",
+      "month": 42,
+      "choice": 1,
+      "call_id": "call_00_1YAA5fQCBf7YW5HNfmF50309",
+      "target": "output",
+      "count": 2,
+      "value": 26,
+      "meaning": "Reconsider this target; other benefits/maintenance may still justify action."
+    },
+    {
+      "id": 13,
+      "code": "repeated_zero_target",
+      "month": 42,
+      "level": "L4",
+      "action": "High-intensity work",
+      "target": "output",
+      "value": 26,
+      "count": 3,
+      "other_gains": {}
+    },
+    {
+      "id": 14,
+      "code": "tool_name_mismatch",
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_fBIRlJquLF1JAyUsShGR0611"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "strategy_unchanged": true,
+  "source_hashes": {
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl": "b6322c1fc8e56c8564ebe44706ea130c18550db009e4fd42ea3f717401c16d6a",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\run_manifest.json": "cfca659e9d28dbdf7ccb341fbbb3bdf2bbefcc51c2634fc323be357a2916317d",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\RUN_NOTES.md": "6747921ba2ff2388dc8fac9a56f18bc9adbd96131501e327e4b19c8fd5e67da8",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl": "935c08e2e988d9c620c1b41536e9ebe21ab0131a47a922b836c5580a94b345df",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\run_manifest.json": "0f238664f7371749538bb3708d70946e4f42a67e9e99ba54ff6c56c709fa2683",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\RUN_NOTES.md": "37a78e071253f2fb1b372d465db8e10439839680cbdb37b3cbfc991300fdb619",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\events-20261029T155203Z-20d685c5.jsonl": "c5b83079df25d5f956f2936613acd6590a636be80ee285fbebd8125e2c37882e",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\run_manifest.json": "597f1c157b9aafff774a1b8a84ce3284e7c11c5e3e64ce929ee65aa5fe5f45c5",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\RUN_NOTES.md": "e996f3ee42a1bb2c29d10f4250e712871d2bce8adaca90c9fbaaa88897303fb2"
+  },
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "candidate_installed": false,
+  "report_backup": "<PROJECT>\\.career_sim_runner\\change_backups\\strategy-proposal-20261029T162657Z"
+}

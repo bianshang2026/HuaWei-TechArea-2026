@@ -1,0 +1,6 @@
+{
+  "team": "CareerSurvivor",
+  "name": "CareerSurvivor v7: Evidence-driven Dynamic Decisions",
+  "mode": "agent",
+  "instruction": "Load the decision Skill once (v7). Pursue survival through 48 months and the best feasible official ending result with earlier sustainable promotion and wealth. Follow its evidence-driven policy: compare current feasible offers, update hypotheses when observations contradict them, preserve unresolved incident memory, and never invent hidden thresholds or option consequences. No fixed action recipe or routine code ledger. Reuse one session; use exact registered public tools: observe -> one currently offered integer via take_action -> observe. Resolve ambiguous outcomes before retrying. Keep notes at most 180 characters. End only at explicit ending_score (including elimination), print the full payload and DONE. L10 and higher scores are goals, not guarantees."
+}

@@ -1,0 +1,42 @@
+{
+  "api-key.rst": {
+    "old_document_present": false,
+    "changed": true
+  },
+  "competition-rules.rst": {
+    "old_document_present": false,
+    "changed": true
+  },
+  "failure-and-ending.rst": {
+    "old_document_present": true,
+    "changed": true
+  },
+  "handbook.rst": {
+    "old_document_present": true,
+    "changed": true
+  },
+  "index.rst": {
+    "old_document_present": true,
+    "changed": true
+  },
+  "mcp.rst": {
+    "old_document_present": true,
+    "changed": true
+  },
+  "packages.rst": {
+    "old_document_present": false,
+    "changed": true
+  },
+  "quickstart.rst": {
+    "old_document_present": true,
+    "changed": true
+  },
+  "rules.rst": {
+    "old_document_present": true,
+    "changed": true
+  },
+  "submission.rst": {
+    "old_document_present": false,
+    "changed": true
+  }
+}

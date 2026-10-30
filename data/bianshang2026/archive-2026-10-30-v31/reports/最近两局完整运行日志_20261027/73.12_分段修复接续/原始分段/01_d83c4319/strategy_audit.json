@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 8,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [],
+  "tool_name_mismatches": [
+    {
+      "month": 2,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_cXO88heNwN5QpaZN4ma61817"
+    },
+    {
+      "month": 3,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_9OYHjkKLufMQp0W0dJK64613"
+    },
+    {
+      "month": 3,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_ZCqJ410WIbTrn3d9HQ7D1656"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

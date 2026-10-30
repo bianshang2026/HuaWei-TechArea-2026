@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "version": "v25",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\l4-to-l6-v25-20261029T203118Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v25-v24-20261029T203118Z",
+  "completed_at_utc": "2026-10-29T20:31:36.004688+00:00",
+  "tests": 423,
+  "new_tests": 6,
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v25: L4-to-L6 progression planning",
+    "strategy_digest": "b43231df4d9dd16ad9ed59b9e1ba4ea10833974755e53c65696f7c0972f28885",
+    "files_verified": 7,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\l4-to-l6-v25-20261029T203118Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "registered_skills": [
+    "decision",
+    "follow-through"
+  ],
+  "changed_files": [
+    "solution/skills/decision/reference/l4_to_l6.md",
+    "solution/skills/decision/SKILL.md",
+    "solution/skills/follow-through/SKILL.md",
+    "solution/manifest.json",
+    "solution/skills/decision/scripts/decision_audit.py",
+    "solution/skills/decision/reference/audit_inputs.md",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md",
+    "tests/test_l4_l6_v25.py"
+  ],
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "strategy_digest": "b43231df4d9dd16ad9ed59b9e1ba4ea10833974755e53c65696f7c0972f28885",
+  "runner_revision": "2659baf513d09748f4dcd9667dc752ddaba5776ec7ea75fdbb40517b6f47a4d4",
+  "original_run_files_unchanged": true,
+  "instance_sessions_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "official_backend_restarted": false,
+  "web_available": true,
+  "model_behaviour_tested": false,
+  "final_submission_validation": "missing_video"
+}

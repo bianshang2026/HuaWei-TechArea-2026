@@ -1,0 +1,115 @@
+{
+  "tool_calls": 67,
+  "action_calls": 25,
+  "successful_actions": 25,
+  "observations": 26,
+  "duplicates_ignored": 0,
+  "promotions": [],
+  "months": [
+    {
+      "month": 1,
+      "stats": {
+        "health": 4,
+        "dignity": 8,
+        "skill": 2,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 2,
+      "stats": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 4,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 2,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 3,
+      "stats": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 5,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 1,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 4,
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 6,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 1,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 5,
+      "stats": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 6,
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "feedback": ""
+    }
+  ],
+  "usage_reports": [
+    {
+      "model": "deepseek-v4-flash",
+      "input_tokens": 2676291,
+      "output_tokens": 23728,
+      "total_tokens": 2700019,
+      "cache_tokens": 2287601,
+      "cache_hit_rate": "85.5%",
+      "input_cost": 0.077005,
+      "output_cost": 0.004318,
+      "total_cost": 0.081324
+    }
+  ],
+  "source": "public_mcp_events",
+  "cost_status": "provider_bill_required"
+}

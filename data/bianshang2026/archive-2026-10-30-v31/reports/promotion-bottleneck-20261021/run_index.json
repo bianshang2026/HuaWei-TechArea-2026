@@ -1,0 +1,1830 @@
+[
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261015T170540Z",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": null,
+    "source_sha256": "b308e944d85c77170b4882671988b7768f8f0ea08a410cdf8612a4b8215d015b",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 24,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 42,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 49.11,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 42.88,
+          "raw_value": 34.3,
+          "weight": 0.2,
+          "weighted_score": 8.58
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 131.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 83.33,
+          "raw_value": 50.0,
+          "weight": 0.1,
+          "weighted_score": 8.33
+        }
+      ],
+      "grade": "A",
+      "grade_meaning": "Steady climb — promotions and pay bumps are on track; in mid-year reviews your manager finally says your name without hesitation.",
+      "outcome": "completed",
+      "quantitative_score": 70.16,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 8,
+      "Network maintenance": 14,
+      "Prepare report materials": 22,
+      "Apply for a key project": 15,
+      "Defuse legacy risk": 2,
+      "Build a mentorship": 1
+    }
+  },
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261015T205449Z/8f361bb8",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": "Career Survival Intelligent Agent",
+    "source_sha256": "f8199040ab2cdf974c26a1c487d40cd1b6d2316311081c505e971f9e44a0d836",
+    "promotions": [],
+    "score": {
+      "competition_partial_score": 18.82,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 10.0,
+          "raw_value": 1.0,
+          "weight": 0.3,
+          "weighted_score": 3.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 3.0,
+          "raw_value": 2.4,
+          "weight": 0.2,
+          "weighted_score": 0.6
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 80.0,
+          "raw_value": 16.0,
+          "weight": 0.15,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 7.5,
+          "raw_value": 9.0,
+          "weight": 0.15,
+          "weighted_score": 1.12
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 1.67,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 0.17
+        }
+      ],
+      "grade": "E",
+      "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+      "outcome": "eliminated",
+      "quantitative_score": 26.89,
+      "survival_months": 24
+    },
+    "quarter_counts": {
+      "Health recovery": 4,
+      "Network maintenance": 8,
+      "Apply for a key project": 6,
+      "Prepare report materials": 7,
+      "Defuse legacy risk": 1,
+      "Build a mentorship": 1
+    }
+  },
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261019T220652Z/14b342be",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": "Career Survival Intelligent Agent",
+    "source_sha256": "94101fb5e8b8a57594d34ee6f10e9458ed802f91023b56a3c99f2cea8a71251e",
+    "promotions": [
+      {
+        "month": 12,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 18,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 30,
+        "from": "L3",
+        "to": "L4"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 42.07,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 30.5,
+          "raw_value": 24.4,
+          "weight": 0.2,
+          "weighted_score": 6.1
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 78.33,
+          "raw_value": 94.0,
+          "weight": 0.15,
+          "weighted_score": 11.75
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 60.0,
+          "raw_value": 36.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 60.1,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Prepare report materials": 24,
+      "Network maintenance": 5,
+      "Apply for a key project": 10,
+      "Defuse legacy risk": 5,
+      "Build a mentorship": 3,
+      "Health recovery": 7,
+      "Lay low and reduce risk": 2,
+      "Skill learning": 1,
+      "Apply for rotation": 1
+    }
+  },
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261020T192048Z/b46ee80b",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": "CareerSurvivor Balanced Risk Fusion v1",
+    "source_sha256": "dbb46cc41e52a020fa66a5e70cc4b809b6a3cbe983a90ac069556cda2de98c8b",
+    "promotions": [
+      {
+        "month": 12,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 18,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 30,
+        "from": "L3",
+        "to": "L4"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 40.93,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 20.5,
+          "raw_value": 16.4,
+          "weight": 0.2,
+          "weighted_score": 4.1
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 75.83,
+          "raw_value": 91.0,
+          "weight": 0.15,
+          "weighted_score": 11.37
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 60.0,
+          "raw_value": 36.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ],
+      "grade": "C",
+      "grade_meaning": "Barely hanging on — not being cut counts as a win; bonus barely covers delivery dinners. Round two starts now.",
+      "outcome": "completed",
+      "quantitative_score": 58.48,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 12,
+      "Prepare report materials": 15,
+      "Network maintenance": 7,
+      "Apply for a key project": 10,
+      "High-intensity work": 1,
+      "Build a mentorship": 2,
+      "Skill learning": 1,
+      "Defuse legacy risk": 5,
+      "Lay low and reduce risk": 4
+    }
+  },
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261020T195634Z/28b6be7c",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": "CareerSurvivor Fusion v2: Promotion and Income",
+    "source_sha256": "5228c7197de9b97e9d628de849d58a4159dd10bb45ef7d425a1ccd4433665356",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 24,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 42,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 49.47,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 39.62,
+          "raw_value": 31.7,
+          "weight": 0.2,
+          "weighted_score": 7.93
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 120.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 85.0,
+          "raw_value": 51.0,
+          "weight": 0.1,
+          "weighted_score": 8.5
+        }
+      ],
+      "grade": "A",
+      "grade_meaning": "Steady climb — promotions and pay bumps are on track; in mid-year reviews your manager finally says your name without hesitation.",
+      "outcome": "completed",
+      "quantitative_score": 70.67,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 4,
+      "Prepare report materials": 23,
+      "Apply for a key project": 11,
+      "Defuse legacy risk": 10,
+      "Network maintenance": 1,
+      "Lay low and reduce risk": 5
+    }
+  },
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261020T215549Z/a0f3f7d8",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": "CareerSurvivor Fusion v3: Coordinated Development",
+    "source_sha256": "9183b4c767152ba1e86e050fa8c0c8a0a12ce56e38eef9dcdd75ea27692bbb7e",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 18,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 42,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 48.84,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 43.88,
+          "raw_value": 35.1,
+          "weight": 0.2,
+          "weighted_score": 8.78
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 125.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 70.0,
+          "raw_value": 3.0,
+          "weight": 0.1,
+          "weighted_score": 7.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 90.0,
+          "raw_value": 54.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 69.78,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 8,
+      "Network maintenance": 8,
+      "Apply for a key project": 15,
+      "Prepare report materials": 12,
+      "Defuse legacy risk": 5,
+      "Lay low and reduce risk": 1,
+      "High-intensity work": 5
+    }
+  },
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261020T222552Z/d742a093",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": "CareerSurvivor Fusion v4: Evidence-based Correction",
+    "source_sha256": "43d5c40f1bc75710cb6b505b21d40d4966555c8a801c7f3555e7d13a52a3bae2",
+    "promotions": [
+      {
+        "month": 12,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 18,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 30,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 48,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 44.5,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 27.62,
+          "raw_value": 22.1,
+          "weight": 0.2,
+          "weighted_score": 5.53
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 84.17,
+          "raw_value": 101.0,
+          "weight": 0.15,
+          "weighted_score": 12.62
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 61.67,
+          "raw_value": 37.0,
+          "weight": 0.1,
+          "weighted_score": 6.17
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 63.57,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 9,
+      "Prepare report materials": 14,
+      "Network maintenance": 7,
+      "Apply for a key project": 13,
+      "Build a mentorship": 1,
+      "Defuse legacy risk": 2,
+      "Report results to your manager": 1,
+      "High-intensity work": 7,
+      "Lay low and reduce risk": 1
+    }
+  },
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261021T003427Z/761da979",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": "CareerSurvivor Fusion v5: Public Evidence Checks",
+    "source_sha256": "f176d5dddc867571dac83b33aa82c8c0c9f484cc0947e437c3417fc3c1497ace",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 24,
+        "from": "L3",
+        "to": "L4"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 24.82,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 5.0,
+          "raw_value": 4.0,
+          "weight": 0.2,
+          "weighted_score": 1.0
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 90.0,
+          "raw_value": 18.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 37.5,
+          "raw_value": 45.0,
+          "weight": 0.15,
+          "weighted_score": 5.62
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 0.0,
+          "raw_value": 10.0,
+          "weight": 0.1,
+          "weighted_score": 0.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 33.33,
+          "raw_value": 20.0,
+          "weight": 0.1,
+          "weighted_score": 3.33
+        }
+      ],
+      "grade": "D",
+      "grade_meaning": "Mid-course exit — your resume gains a chapter you would rather skip; in interviews you say the role was not the right fit.",
+      "outcome": "eliminated",
+      "quantitative_score": 35.46,
+      "survival_months": 26
+    },
+    "quarter_counts": {
+      "Defuse legacy risk": 5,
+      "Health recovery": 1,
+      "Lay low and reduce risk": 2,
+      "Network maintenance": 3,
+      "Apply for a key project": 5,
+      "Prepare report materials": 6,
+      "High-intensity work": 2,
+      "Report results to your manager": 1
+    }
+  },
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261021T005952Z/e39d7157",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": "CareerSurvivor Fusion v6: Level-aware Development",
+    "source_sha256": "2d27bbab0f74ec7a68a53328dd406a13fd81f34b0e25c76d1ea890a165a10f98",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 24,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 36,
+        "from": "L3",
+        "to": "L4"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 27.03,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 11.37,
+          "raw_value": 9.1,
+          "weight": 0.2,
+          "weighted_score": 2.27
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 85.0,
+          "raw_value": 17.0,
+          "weight": 0.15,
+          "weighted_score": 12.75
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 41.67,
+          "raw_value": 50.0,
+          "weight": 0.15,
+          "weighted_score": 6.25
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 0.0,
+          "raw_value": 10.0,
+          "weight": 0.1,
+          "weighted_score": 0.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 53.33,
+          "raw_value": 32.0,
+          "weight": 0.1,
+          "weighted_score": 5.33
+        }
+      ],
+      "grade": "D",
+      "grade_meaning": "Mid-course exit — your resume gains a chapter you would rather skip; in interviews you say the role was not the right fit.",
+      "outcome": "eliminated",
+      "quantitative_score": 38.61,
+      "survival_months": 41
+    },
+    "quarter_counts": {
+      "Prepare report materials": 23,
+      "Network maintenance": 4,
+      "Health recovery": 6,
+      "Apply for a key project": 9,
+      "Defuse legacy risk": 2,
+      "Lay low and reduce risk": 1,
+      "Skill learning": 1,
+      "Build a mentorship": 2,
+      "Report results to your manager": 1
+    }
+  },
+  {
+    "origin": "local",
+    "id": "CareerSurvivor/20261021T152746Z/24abe4d3",
+    "path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3",
+    "model": [
+      "deepseek-v4-flash"
+    ],
+    "version": "CareerSurvivor v7: Evidence-driven Dynamic Decisions",
+    "source_sha256": "51779e939b10a8b00e6c025b9042fc7dc69c42083d096fc19f9901b89476f307",
+    "promotions": [
+      {
+        "month": 12,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 18,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 30,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 48,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 44.29,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 27.62,
+          "raw_value": 22.1,
+          "weight": 0.2,
+          "weighted_score": 5.53
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 81.67,
+          "raw_value": 98.0,
+          "weight": 0.15,
+          "weighted_score": 12.25
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 65.0,
+          "raw_value": 39.0,
+          "weight": 0.1,
+          "weighted_score": 6.5
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 63.27,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Network maintenance": 10,
+      "Health recovery": 8,
+      "Apply for a key project": 10,
+      "Prepare report materials": 18,
+      "Defuse legacy risk": 6,
+      "Lay low and reduce risk": 1,
+      "Report results to your manager": 1,
+      "Build a mentorship": 4
+    }
+  },
+  {
+    "origin": "collaborator",
+    "id": "outputs/Arena UK 2026 Codex B/20261020T164546Z",
+    "path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T164546Z",
+    "model": [
+      "deepseek-flash"
+    ],
+    "version": null,
+    "source_sha256": "3e7bddea5860017b31fbeb8ae4f023ae8b23e73240405d7b653719bdb4810944",
+    "promotions": [],
+    "score": {
+      "competition_partial_score": 19.81,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 10.0,
+          "raw_value": 1.0,
+          "weight": 0.3,
+          "weighted_score": 3.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 0.87,
+          "raw_value": 0.7,
+          "weight": 0.2,
+          "weighted_score": 0.17
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 90.0,
+          "raw_value": 18.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 7.5,
+          "raw_value": 9.0,
+          "weight": 0.15,
+          "weighted_score": 1.12
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 5.0,
+          "raw_value": 3.0,
+          "weight": 0.1,
+          "weighted_score": 0.5
+        }
+      ],
+      "grade": "E",
+      "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+      "outcome": "eliminated",
+      "quantitative_score": 28.3,
+      "survival_months": 12
+    },
+    "quarter_counts": {
+      "Health recovery": 2,
+      "Defuse legacy risk": 2,
+      "Lay low and reduce risk": 1,
+      "Prepare report materials": 2,
+      "Network maintenance": 1,
+      "Report results to your manager": 1,
+      "Apply for a key project": 1
+    }
+  },
+  {
+    "origin": "collaborator",
+    "id": "outputs/Arena UK 2026 Codex B/20261020T171553Z",
+    "path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T171553Z",
+    "model": [
+      "deepseek-flash"
+    ],
+    "version": null,
+    "source_sha256": "e7e0a8b7a0dd3aab6da1058c2614c55537ff6347722b10a26e7462c048842697",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 18,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 30,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 48,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 45.01,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 27.75,
+          "raw_value": 22.2,
+          "weight": 0.2,
+          "weighted_score": 5.55
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 90.0,
+          "raw_value": 108.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 60.0,
+          "raw_value": 36.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 64.3,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 9,
+      "Prepare report materials": 17,
+      "Apply for a key project": 12,
+      "Network maintenance": 12,
+      "Skill learning": 1,
+      "Defuse legacy risk": 4,
+      "Lay low and reduce risk": 4
+    }
+  },
+  {
+    "origin": "collaborator",
+    "id": "outputs/Career Survival C/20261020T164837Z",
+    "path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T164837Z",
+    "model": [
+      "deepseek-flash"
+    ],
+    "version": null,
+    "source_sha256": "1aeb439b6fcf7203b78944b4b1e4eb815fb5e68228660df0b274229640d1cbcc",
+    "promotions": [
+      {
+        "month": 12,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 18,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 30,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 48,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 46.02,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 34.12,
+          "raw_value": 27.3,
+          "weight": 0.2,
+          "weighted_score": 6.83
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 85.0,
+          "raw_value": 102.0,
+          "weight": 0.15,
+          "weighted_score": 12.75
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 61.67,
+          "raw_value": 37.0,
+          "weight": 0.1,
+          "weighted_score": 6.17
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 65.74,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 6,
+      "Network maintenance": 4,
+      "Prepare report materials": 18,
+      "Apply for a key project": 8,
+      "Defuse legacy risk": 10,
+      "Report results to your manager": 8
+    }
+  },
+  {
+    "origin": "collaborator",
+    "id": "outputs/Career Survival C/20261020T172944Z",
+    "path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T172944Z",
+    "model": [
+      "deepseek-flash"
+    ],
+    "version": null,
+    "source_sha256": "aa9b42c1127cea4d1d17f691dea3b4c6e7b89a299f43461856e05702ce5da2da",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 18,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 36,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 47.51,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 44.38,
+          "raw_value": 35.5,
+          "weight": 0.2,
+          "weighted_score": 8.88
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 127.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.1,
+          "weighted_score": 5.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 90.0,
+          "raw_value": 54.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 67.88,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 7,
+      "Prepare report materials": 24,
+      "Apply for a key project": 12,
+      "High-intensity work": 1,
+      "Network maintenance": 7,
+      "Defuse legacy risk": 4,
+      "Lay low and reduce risk": 2,
+      "Build a mentorship": 2
+    }
+  },
+  {
+    "origin": "collaborator",
+    "id": "outputs/CareerSurvivor/20261020T155114Z",
+    "path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor\\20261020T155114Z",
+    "model": [
+      "deepseek-flash"
+    ],
+    "version": null,
+    "source_sha256": "b82a12b60ae1bd9481c8fd1a8308f1baf039c646e497c3acf8cc55ccb454d963",
+    "promotions": [],
+    "score": {
+      "competition_partial_score": 11.29,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 10.0,
+          "raw_value": 1.0,
+          "weight": 0.3,
+          "weighted_score": 3.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 1.25,
+          "raw_value": 1.0,
+          "weight": 0.2,
+          "weighted_score": 0.25
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 75.0,
+          "raw_value": 15.0,
+          "weight": 0.15,
+          "weighted_score": 11.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 7.5,
+          "raw_value": 9.0,
+          "weight": 0.15,
+          "weighted_score": 1.12
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 0.0,
+          "raw_value": 10.0,
+          "weight": 0.1,
+          "weighted_score": 0.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 5.0,
+          "raw_value": 3.0,
+          "weight": 0.1,
+          "weighted_score": 0.5
+        }
+      ],
+      "grade": "E",
+      "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+      "outcome": "eliminated",
+      "quantitative_score": 16.12,
+      "survival_months": 13
+    },
+    "quarter_counts": {
+      "Network maintenance": 2,
+      "Prepare report materials": 1,
+      "Apply for a key project": 2,
+      "Skill learning": 1,
+      "Health recovery": 3,
+      "Apply for rotation": 1,
+      "Defuse legacy risk": 1,
+      "Lay low and reduce risk": 1,
+      "High-intensity work": 1
+    }
+  },
+  {
+    "origin": "collaborator",
+    "id": "outputs/CareerSurvivor-Merged/20261020T174930Z",
+    "path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-Merged\\20261020T174930Z",
+    "model": [
+      "deepseek-flash"
+    ],
+    "version": null,
+    "source_sha256": "8c037acf82a8d6fb8a0712da1971afeefcc4807a3f59075bb1190869a3f00f32",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 24,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 42,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 45.4,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 30.12,
+          "raw_value": 24.1,
+          "weight": 0.2,
+          "weighted_score": 6.03
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 127.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.1,
+          "weighted_score": 5.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 88.33,
+          "raw_value": 53.0,
+          "weight": 0.1,
+          "weighted_score": 8.83
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 64.86,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Prepare report materials": 13,
+      "Health recovery": 8,
+      "Lay low and reduce risk": 7,
+      "Apply for a key project": 5,
+      "Defuse legacy risk": 5,
+      "Network maintenance": 5,
+      "Skill learning": 6,
+      "Apply for rotation": 4
+    }
+  },
+  {
+    "origin": "collaborator",
+    "id": "outputs/CareerSurvivor-MergedV2/20261020T180827Z",
+    "path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-MergedV2\\20261020T180827Z",
+    "model": [
+      "deepseek-flash"
+    ],
+    "version": null,
+    "source_sha256": "ae768195fb34445cc391e8cd326020f7255015e6dc63d0a264ea4fa6e548a993",
+    "promotions": [
+      {
+        "month": 12,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 18,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 30,
+        "from": "L3",
+        "to": "L4"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 44.47,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 36.0,
+          "raw_value": 28.8,
+          "weight": 0.2,
+          "weighted_score": 7.2
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 90.0,
+          "raw_value": 108.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 58.33,
+          "raw_value": 35.0,
+          "weight": 0.1,
+          "weighted_score": 5.83
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 63.53,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Network maintenance": 3,
+      "Prepare report materials": 13,
+      "Apply for rotation": 5,
+      "Health recovery": 11,
+      "Lay low and reduce risk": 10,
+      "Apply for a key project": 1,
+      "Defuse legacy risk": 6,
+      "Reserve energy (no action)": 1,
+      "Skill learning": 4
+    }
+  },
+  {
+    "origin": "collaborator",
+    "id": "outputs/CareerSurvivor-RiskFirst/20261020T163144Z",
+    "path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T163144Z",
+    "model": [
+      "deepseek-flash"
+    ],
+    "version": null,
+    "source_sha256": "ddf2f0b23d332feface2ff7123771433f2f2c86ab635657c82661c32ed3d94fe",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 18,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 36,
+        "from": "L4",
+        "to": "L5"
+      },
+      {
+        "month": 48,
+        "from": "L5",
+        "to": "L6"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 50.72,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 60.0,
+          "raw_value": 6.0,
+          "weight": 0.3,
+          "weighted_score": 18.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 40.62,
+          "raw_value": 32.5,
+          "weight": 0.2,
+          "weighted_score": 8.12
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 90.0,
+          "raw_value": 18.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 137.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 88.33,
+          "raw_value": 53.0,
+          "weight": 0.1,
+          "weighted_score": 8.83
+        }
+      ],
+      "grade": "A",
+      "grade_meaning": "Steady climb — promotions and pay bumps are on track; in mid-year reviews your manager finally says your name without hesitation.",
+      "outcome": "completed",
+      "quantitative_score": 72.46,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 4,
+      "Network maintenance": 6,
+      "Prepare report materials": 26,
+      "Apply for a key project": 12,
+      "Defuse legacy risk": 3,
+      "Lay low and reduce risk": 4,
+      "High-intensity work": 3
+    }
+  },
+  {
+    "origin": "collaborator",
+    "id": "outputs/CareerSurvivor-RiskFirst/20261020T170157Z",
+    "path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T170157Z",
+    "model": [
+      "deepseek-flash"
+    ],
+    "version": null,
+    "source_sha256": "b75ad4670d90a2460870fc3f7f2842c927c4c6a39c4325d7d08442591e68704b",
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 24,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 42,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 48.54,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 38.38,
+          "raw_value": 30.7,
+          "weight": 0.2,
+          "weighted_score": 7.68
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 90.0,
+          "raw_value": 108.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 81.67,
+          "raw_value": 49.0,
+          "weight": 0.1,
+          "weighted_score": 8.17
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 69.34,
+      "survival_months": 48
+    },
+    "quarter_counts": {
+      "Health recovery": 5,
+      "Network maintenance": 5,
+      "Prepare report materials": 26,
+      "Apply for a key project": 9,
+      "Lay low and reduce risk": 7,
+      "Defuse legacy risk": 6
+    }
+  }
+]

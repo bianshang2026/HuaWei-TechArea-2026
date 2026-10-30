@@ -1,0 +1,118 @@
+{
+  "tool_calls": 70,
+  "action_calls": 26,
+  "successful_actions": 26,
+  "observations": 27,
+  "duplicates_ignored": 0,
+  "promotions": [],
+  "months": [
+    {
+      "month": 1,
+      "stats": {
+        "health": 4,
+        "dignity": 7,
+        "skill": 4,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 2,
+      "stats": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 7,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 2,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 3,
+      "stats": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 1,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 4,
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 1,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 5,
+      "stats": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 6,
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 7,
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "feedback": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, angry, what were you waiting for? Everything you buried is about to go off."
+    }
+  ],
+  "usage_reports": [],
+  "source": "public_mcp_events",
+  "cost_status": "provider_bill_required"
+}

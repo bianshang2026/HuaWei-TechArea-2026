@@ -1,0 +1,9 @@
+# Why the judgement process changed
+
+The preceding v19.1 run completed 48 months at L4 with quantitative score 48.33. Recorded decisions repeatedly treated larger raw Skill as adequate capability and smaller Output as the binding deficit. Reports with unobserved target gains continued to receive resources, and no code/bash helper execution was recorded. This shows that clear instructions and passing software tests did not establish effective feedback-based judgement.
+
+The broader development review covers known local and collaborator public logs, separated by environment and deduplicated by session. It motivates general distinctions between mandatory delivery and optional extra contribution, capability/cooperation investment and immediate output, and observable benefit versus conjecture. Different initial states and cross-month settlement limit causal claims. The submission contains no historical choice table, inferred threshold or assertion of a universal best answer.
+
+v20 reorganises the method around the current situation. It screens offered choices, compares their concrete consequences, challenges the leading candidate with supported contrary evidence, then updates the next decision after observation. A previous expected benefit cannot keep justifying repetition after contrary evidence without a concrete changed condition. A manageable short-term cost may serve relevant growth while actual commitments and buffers remain viable.
+
+Risk/health protection and exact tool execution requirements are retained. Local prompts are consolidated to mirror the submitted method. Helper algorithms and the official loop remain unchanged; no compulsory semantic gate is claimed. v20 has no paid/model-driven test. Offline verification cannot establish better judgement, promotion, survival, higher scores or lower fees. The final English presentation video remains missing.

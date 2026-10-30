@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 206,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 3,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L1",
+      "note": "FT:checked. Last 1 energy - Health recovery builds a buffer. Health has been bouncing between 5-7, a recovery now helps maintain resilience through the coming months.",
+      "call_id": "call_81014204a85f4192a577e47d"
+    },
+    {
+      "month": 6,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L2",
+      "note": "FT:checked. Last 1 energy to Health recovery - maintaining health buffer for Q3 delivery.",
+      "call_id": "call_e5ee56e730364d868d06004e"
+    },
+    {
+      "month": 15,
+      "action": "Health recovery",
+      "before": 10,
+      "level": "L2",
+      "note": "FT:checked. Last 1 energy - Health recovery maintains buffer given the recent health scare (thyroid nodule, abnormal ECG).",
+      "call_id": "call_23c004ba35b349d78d6aa624"
+    },
+    {
+      "month": 18,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L3",
+      "note": "FT:checked. Health at 7 after crisis - urgent recovery needed. Health recovery (1E): Health+2.",
+      "call_id": "call_26e4cd5883594535a3f07d0c"
+    },
+    {
+      "month": 18,
+      "action": "Mental recovery",
+      "before": 9,
+      "level": "L3",
+      "note": "FT:checked. Mental recovery (1E): Dignity+2 - restore dignity after crisis hit it to 9.",
+      "call_id": "call_2ddff2cd529146819cb26ba6"
+    },
+    {
+      "month": 21,
+      "action": "Health recovery",
+      "before": 10,
+      "level": "L3",
+      "note": "Health recovery (1E): Health+2 - maintain buffer",
+      "call_id": "call_40b318ca77ca43a891a67661"
+    },
+    {
+      "month": 24,
+      "action": "Health recovery",
+      "before": 10,
+      "level": "L3",
+      "note": "Health recovery - maintain buffer",
+      "call_id": "call_91ec46b0ad994e3ba5109a68"
+    },
+    {
+      "month": 27,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L3",
+      "note": "Health recovery - restore health to full after slight dip",
+      "call_id": "call_31b7ad496b624012b26076f2"
+    },
+    {
+      "month": 30,
+      "action": "Health recovery",
+      "before": 10,
+      "level": "L4",
+      "note": "Health recovery - last 1 energy",
+      "call_id": "call_663b0cdcdaae47ad87a1c06c"
+    },
+    {
+      "month": 33,
+      "action": "Health recovery",
+      "before": 10,
+      "level": "L4",
+      "note": "Health recovery - last 1 energy",
+      "call_id": "call_358c64bf9f1b4b10b7e162bf"
+    },
+    {
+      "month": 36,
+      "action": "Mental recovery",
+      "before": 10,
+      "level": "L4",
+      "note": "Mental recovery - restore dignity buffer",
+      "call_id": "call_9592069189994039b564f406"
+    },
+    {
+      "month": 39,
+      "action": "Mental recovery",
+      "before": 10,
+      "level": "L4",
+      "note": "Mental recovery - restore dignity",
+      "call_id": "call_909ce0b24b3e47fcb4329f13"
+    },
+    {
+      "month": 42,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Health recovery - maintain buffer",
+      "call_id": "call_f22c0326e351455189a9c460"
+    }
+  ],
+  "tool_name_mismatches": [],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

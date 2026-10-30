@@ -1,0 +1,18 @@
+{
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "candidate_model_execution": "not_tested",
+  "promotion_effect": "not_tested",
+  "existing_functional_checks": {
+    "exit_code": 0,
+    "output": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.0.3, pluggy-1.6.0\nrootdir: <USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\manual_chain_review_20261030\\verification-project\nconfigfile: pyproject.toml\nplugins: anyio-4.13.0, asyncio-1.4.0, mock-3.15.1\nasyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function\ncollected 71 items\n\ntests\\test_plan_evidence_v27.py ...............                          [ 21%]\ntests\\test_choice_feedback_v28.py ...............................        [ 64%]\ntests\\test_execution_acceptance.py ........                              [ 76%]\ntests\\test_feedback_v24.py .................                             [100%]\n\n============================= 71 passed in 0.48s ==============================\n"
+  },
+  "pinned_official_local_structure": {
+    "exit_code": 0,
+    "output": "{\"ok\": true, \"checks\": [{\"name\": \"submission-structure\", \"ok\": true, \"detail\": \"Required local-run structure is present: manifest.json, README.md, design/skills_design.md, design/decision_report.md, and at least one skills/*/SKILL.md\"}, {\"name\": \"submission-layout\", \"ok\": true, \"detail\": \"Submission layout valid: CareerSurvivor\"}, {\"name\": \"manifest-fields\", \"ok\": true, \"detail\": \"manifest.json team and mode fields are valid\"}, {\"name\": \"skill-frontmatter\", \"ok\": true, \"detail\": \"All 2 skill(s) have valid SKILL.md frontmatter\"}]}\n"
+  },
+  "pinned_official_final": {
+    "exit_code": 1,
+    "output": "overall_ok=False\n[FAIL] submission-structure: Missing required file: <USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\manual_chain_review_20261030\\candidate\\presentation.mp4\n"
+  }
+}

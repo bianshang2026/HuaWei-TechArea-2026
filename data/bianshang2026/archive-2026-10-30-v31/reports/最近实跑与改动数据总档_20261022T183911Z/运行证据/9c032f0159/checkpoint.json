@@ -1,0 +1,109 @@
+{
+  "drive_session_id": "career-sim-runner-a727c3fbcfc5",
+  "session_id": "b0a7d97a31254643901ecc1397e2f261",
+  "status": "finished",
+  "action_calls": 97,
+  "tool_calls": 201,
+  "successful_actions": 97,
+  "last_month": 24,
+  "last_year": 2,
+  "stats": {
+    "health": 9,
+    "dignity": 7,
+    "skill": 9,
+    "network": 1,
+    "level": "L1",
+    "duration_in_level": 24,
+    "output": 2,
+    "wealth": 2,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "outcome": "eliminated",
+    "survival_months": 24,
+    "completed": false,
+    "quantitative_score": 26.89,
+    "competition_partial_score": 18.82,
+    "grade": "E",
+    "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 1.0,
+        "normalized_score": 10.0,
+        "weight": 0.3,
+        "weighted_score": 3.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 2.4,
+        "normalized_score": 3.0,
+        "weight": 0.2,
+        "weighted_score": 0.6
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 16.0,
+        "normalized_score": 80.0,
+        "weight": 0.15,
+        "weighted_score": 12.0
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 9.0,
+        "normalized_score": 7.5,
+        "weight": 0.15,
+        "weighted_score": 1.12
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 0.0,
+        "normalized_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 1.0,
+        "normalized_score": 1.67,
+        "weight": 0.1,
+        "weighted_score": 0.17
+      }
+    ]
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-15T21:02:25.751780+00:00",
+  "usage": {
+    "input_tokens": 16313904,
+    "output_tokens": 39613,
+    "total_tokens": 16353517,
+    "total_cost": 0.0,
+    "cache_tokens": 16145792,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 16313904,
+        "output_tokens": 39613,
+        "total_tokens": 16353517,
+        "cache_tokens": 16145792,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-15T21:02:25.747061+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (C): -0.3\n\nMonthly base salary: +0.3 (L1)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nFired — two weak half-year reviews in a row. No deck saves you now. Your manager invites you for “coffee” — after that cup, you do not go back to your desk.",
+  "last_choice": 1,
+  "last_note": "Client praised unshipped feature: politely clarify in-scope vs roadmap now; prevent false premise on contract value.",
+  "termination_reason": null
+}

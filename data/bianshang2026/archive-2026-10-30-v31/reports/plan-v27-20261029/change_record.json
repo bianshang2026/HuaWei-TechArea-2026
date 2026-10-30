@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "version": "v27",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\plan-v27-20261029T223327Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v27-v26-20261029T223327Z",
+  "completed_at_utc": "2026-10-29T22:33:41.817252+00:00",
+  "tests": 438,
+  "new_tests": 15,
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v27: Persistent current-run review plans",
+    "strategy_digest": "25d229fe504b3bbf27f6af40a8833ebde628fd94aab7e8a45aa80fda385b77b0",
+    "files_verified": 19,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\plan-v27-20261029T223327Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "registered_skills": [
+    "decision",
+    "follow-through"
+  ],
+  "changed_files": [
+    "solution/manifest.json",
+    "solution/skills/decision/SKILL.md",
+    "solution/skills/follow-through/SKILL.md",
+    "solution/skills/decision/reference/current_plan.md",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md",
+    "career_sim_runner/plan_evidence.py",
+    "career_sim_runner/execution_evidence.py",
+    "dashboard/index.html",
+    "tests/test_plan_evidence_v27.py"
+  ],
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "strategy_digest": "25d229fe504b3bbf27f6af40a8833ebde628fd94aab7e8a45aa80fda385b77b0",
+  "runner_revision": "31efbf54e3cebd9e8941aebb4a47b62b52175aa48ca65c2a447b2f468b244f4a",
+  "original_run_files_unchanged": true,
+  "instance_sessions_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "official_backend_restarted": false,
+  "web_available": true,
+  "model_behaviour_tested": false,
+  "final_submission_validation": "missing_video",
+  "helper_algorithms_unchanged": true,
+  "role_references": 10,
+  "role_index": true,
+  "files_verified": 19
+}

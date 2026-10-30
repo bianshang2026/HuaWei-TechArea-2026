@@ -1,0 +1,214 @@
+{
+  "drive_session_id": "career-sim-runner-38629788e28a",
+  "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+  "status": "finished",
+  "action_calls": 290,
+  "tool_calls": 586,
+  "successful_actions": 200,
+  "last_month": 49,
+  "last_year": 5,
+  "stats": {
+    "health": 10,
+    "dignity": 10,
+    "skill": 132,
+    "network": 54,
+    "level": "L5",
+    "duration_in_level": 8,
+    "output": 38,
+    "wealth": 36,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "outcome": "completed",
+    "survival_months": 48,
+    "completed": true,
+    "quantitative_score": 73.12,
+    "competition_partial_score": 51.19,
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 5.0,
+        "normalized_score": 50.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 36.5,
+        "normalized_score": 45.62,
+        "weight": 0.2,
+        "weighted_score": 9.12
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 20.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 132.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 0.0,
+        "normalized_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 54.0,
+        "normalized_score": 90.0,
+        "weight": 0.1,
+        "weighted_score": 9.0
+      }
+    ]
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-27T21:37:48.790212+00:00",
+  "usage": {
+    "input_tokens": 63752789,
+    "output_tokens": 105154,
+    "total_tokens": 63857943,
+    "total_cost": 0.0,
+    "cache_tokens": 63397504,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 63752789,
+        "output_tokens": 105154,
+        "total_tokens": 63857943,
+        "cache_tokens": 63397504,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-27T21:37:48.782185+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback_is_fresh": true,
+  "public_memory": {
+    "baseline": {
+      "month": 42,
+      "role": "L5",
+      "stats": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 98,
+        "network": 34,
+        "output": 26,
+        "wealth": 26,
+        "energy": 0
+      }
+    },
+    "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+    "month": 49,
+    "role": "L5",
+    "stats": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 132,
+      "network": 54,
+      "output": 38,
+      "wealth": 36,
+      "energy": 0
+    },
+    "feedback": [
+      {
+        "month": 44,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+        "truncated": false
+      },
+      {
+        "month": 45,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 46,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+        "truncated": false
+      },
+      {
+        "month": 47,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 48,
+        "role": "L5",
+        "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager closes their notebook, tone softer: “I remember what you carried this half. The critical milestones held, and the cross-team work included you. When leadership ",
+        "truncated": true
+      },
+      {
+        "month": 49,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      }
+    ],
+    "event": "",
+    "last_net_change": {
+      "network": 1,
+      "health": 0,
+      "energy": 0,
+      "output": 0,
+      "skill": 2,
+      "wealth": 1,
+      "dignity": 0
+    },
+    "month_changed": true,
+    "role_changed": false,
+    "attribution": "Net change only; action causation and review confirmation are unverified"
+  },
+  "last_action": {
+    "call_id": "call_00_nGohFx1Q4MNnzBmepihU5649",
+    "choice": 4,
+    "notes": "Verified energy spend: network 52->53, energy 0; output stayed 38 again, confirming output is capped at 38 so any main action leaning on output wastes points. Final month (48), no ",
+    "pending": false,
+    "accepted": true
+  },
+  "last_choice": 4,
+  "last_note": "Verified energy spend: network 52->53, energy 0; output stayed 38 again, confirming output is capped at 38 so any main action leaning on output wastes points. Final month (48), no open survival concern: health 10, dignity 10, network 53, wealth 35, HR positive. Choice 4 (rotation) gives Skill+2 and ",
+  "last_decision_review": null,
+  "feedback": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+  "wrong_tool_names": 90,
+  "termination_reason": null,
+  "consecutive_wrong_tool_names": 0,
+  "recovery_lineage": {
+    "parent_output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211309Z\\recovery-d83c4319",
+    "original_output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T210307Z\\d83c4319",
+    "old_drive_session": "career-sim-runner-1f7e8b0d111e",
+    "new_drive_session": "career-sim-runner-38629788e28a",
+    "same_simulator_session": "6960db0b9b044b268eb0060f28c0c87e",
+    "prior_wrong_tool_names": 27,
+    "reason": "One clean-context recovery after the old conversation continued repeating wrong names",
+    "mixed_strategy_and_runner_versions": true,
+    "prior_usage_unreported": true
+  },
+  "prior_usage_unreported": true,
+  "loop": {
+    "turns_in_segment": 1,
+    "stalled_turns_in_segment": 0,
+    "ignored_frames": 0,
+    "local_operational_limits_not_simulator_rules": true
+  }
+}

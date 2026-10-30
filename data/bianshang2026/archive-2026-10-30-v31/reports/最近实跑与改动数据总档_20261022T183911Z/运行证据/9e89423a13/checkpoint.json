@@ -1,0 +1,117 @@
+{
+  "drive_session_id": "career-sim-runner-6e84c1a2ae55",
+  "session_id": "474b38bae5d8459599ede654c3188359",
+  "status": "finished",
+  "action_calls": 206,
+  "tool_calls": 415,
+  "successful_actions": 205,
+  "last_month": 49,
+  "last_year": 5,
+  "stats": {
+    "health": 10,
+    "dignity": 10,
+    "skill": 105,
+    "network": 37,
+    "level": "L5",
+    "duration_in_level": 2,
+    "output": 31,
+    "wealth": 20,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "competition_partial_score": 45.07,
+    "completed": true,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 50.0,
+        "raw_value": 5.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 25.5,
+        "raw_value": 20.4,
+        "weight": 0.2,
+        "weighted_score": 5.1
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 100.0,
+        "raw_value": 20.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 87.5,
+        "raw_value": 105.0,
+        "weight": 0.15,
+        "weighted_score": 13.12
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 100.0,
+        "raw_value": 0.0,
+        "weight": 0.1,
+        "weighted_score": 10.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 61.67,
+        "raw_value": 37.0,
+        "weight": 0.1,
+        "weighted_score": 6.17
+      }
+    ],
+    "grade": "B",
+    "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+    "outcome": "completed",
+    "quantitative_score": 64.39,
+    "survival_months": 48
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-22T14:40:42.912241+00:00",
+  "usage": {
+    "input_tokens": 53001494,
+    "output_tokens": 61351,
+    "total_tokens": 53062845,
+    "total_cost": 0.0,
+    "cache_tokens": 52671744,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 53001494,
+        "output_tokens": 61351,
+        "total_tokens": 53062845,
+        "cache_tokens": 52671744,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-22T14:40:42.905726+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "",
+  "execution_guard": {
+    "version": "execution-guard-1",
+    "active": true,
+    "blocked_count": 1,
+    "last_code": "no_remaining_visible_gain",
+    "last_reason": "该动作全部明示正收益已满或在本局同条件下不增长；请比较其他有收益的选择。",
+    "terminal": false
+  },
+  "last_choice": 1,
+  "last_note": "Final main action: key project lifts Output+2, Skill+1, Network+1 — broadest terminal gain at L5 with H10/D10/S104/N36/W19.",
+  "termination_reason": null
+}

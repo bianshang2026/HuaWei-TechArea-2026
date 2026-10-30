@@ -1,0 +1,103 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\resource-policy-v18-20261028T012645Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v18-v17-20261028T012645Z",
+  "active_version": "v18",
+  "tests": 392,
+  "new_tests": 23,
+  "completed_at_utc": "2026-10-28T01:26:56.125343+00:00",
+  "strategy_digest": "9467fde24f312bdf505d57b76187a31ef5aa1713b17586197342475048b0713c",
+  "runner_revision": "f36a019cc38001aa3199de92bf844c3761c7a065c13f2ebfd5b5ed4edea8da30",
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v18: Feedback-driven resource allocation",
+    "strategy_digest": "9467fde24f312bdf505d57b76187a31ef5aa1713b17586197342475048b0713c",
+    "files_verified": 5,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\resource-policy-v18-20261028T012645Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "source_files": [
+    "solution/skills/decision/scripts/decision_audit.py",
+    "solution/skills/decision/SKILL.md",
+    "solution/manifest.json",
+    "solution/skills/decision/reference/audit_inputs.md",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "career_sim_runner/execution_evidence.py",
+    "career_sim_runner/transcript.py",
+    "dashboard/index.html",
+    "tests/test_resource_policy_v18.py",
+    "tests/fixtures/v17_resource_public_menu.json"
+  ],
+  "original_run_files": 367,
+  "original_run_files_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "web_available": true,
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "policy_performance_measured": false,
+  "final_submission_validation": "missing_video",
+  "official_runtime_interception": false,
+  "source_of_main_changes": "submitted_manifest_skill_and_pure_helper",
+  "resource_public_replay": {
+    "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+    "month": 21,
+    "proposed_goal_shortfalls": [
+      "output"
+    ],
+    "no_action_dispatched": true
+  },
+  "historical_execution_replay": {
+    "v16": {
+      "requests": {
+        "transition": 0,
+        "dispatch": 0,
+        "batch": 0,
+        "review": 0,
+        "compact": 0,
+        "resource": 0
+      },
+      "returns": {
+        "transition": 0,
+        "dispatch": 0,
+        "batch": 0,
+        "review": 0,
+        "compact": 0,
+        "resource": 0
+      },
+      "unclassified_helper_requests": 6
+    },
+    "v17": {
+      "requests": {
+        "transition": 0,
+        "dispatch": 0,
+        "batch": 0,
+        "review": 0,
+        "compact": 0,
+        "resource": 0
+      },
+      "returns": {
+        "transition": 0,
+        "dispatch": 0,
+        "batch": 0,
+        "review": 0,
+        "compact": 0,
+        "resource": 0
+      },
+      "unclassified_helper_requests": 0
+    }
+  },
+  "local_observer_does_not_intercept": true
+}

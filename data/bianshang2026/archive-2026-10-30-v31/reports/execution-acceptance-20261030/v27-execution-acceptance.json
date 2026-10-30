@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "status": "issues_detected",
+  "checks": {
+    "visible_skill_read_requests_before_game": true,
+    "current_state_before_each_action": false,
+    "no_nominal_budget_or_phase_conflict": true,
+    "plan_write_request_observed": true,
+    "quarterly_main_scope_observed": true,
+    "matching_main_checkpoints": false,
+    "formal_review_scope_observed": true,
+    "review_check_returns_cover_observed_reviews": false
+  },
+  "action_requests": 43,
+  "malformed_records": 0,
+  "skill_read_requests_observed": [
+    "decision",
+    "follow-through"
+  ],
+  "skill_read_requests_before_game": [
+    "decision",
+    "follow-through"
+  ],
+  "action_requests_without_new_state": [
+    {
+      "event_index": 61,
+      "call_id": "call_5b71a89b305047e493e15939",
+      "month": 3,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 111,
+      "call_id": "call_2626d40c9d62420c97a77313",
+      "month": 6,
+      "last_visible_phase": "Quarterly energy allocation"
+    },
+    {
+      "event_index": 161,
+      "call_id": "call_ec138792a0564298a083cb16",
+      "month": 9,
+      "last_visible_phase": "Quarterly energy allocation"
+    }
+  ],
+  "action_requests_without_any_state": [],
+  "nominal_budget_or_phase_conflicts": [],
+  "main_requests_by_last_visible_phase": 3,
+  "main_requests_with_exact_or_core_checkpoint": 0,
+  "formal_reviews_observed": 2,
+  "helper_returns": {
+    "transition": 0,
+    "dispatch": 0,
+    "batch": 0,
+    "review": 1,
+    "compact": 0,
+    "resource": 3
+  },
+  "plan_write_requests": 2,
+  "window_history_required": false,
+  "window_history_returns": 0,
+  "adherence_guaranteed": false,
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "notice": "Visible requests do not prove successful reading, persistence, understanding or good choices. State freshness and old-menu budget conflicts are execution diagnostics, not confirmed later server actions. Missing calls do not prove tools were unavailable. Minimum evidence is not full-run validation, official approval, survival, promotion, score or billing verification.",
+  "run_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a",
+  "strategy_name": "CareerSurvivor v27: Persistent current-run review plans",
+  "source_sha256": {
+    "events-20261029T225406Z-18f8a2ee.jsonl": "71630ae482adec0113186717d7a61c2731d4c3a48c099b50e286d3f0bef3f1f9"
+  },
+  "event_files_read": 1,
+  "files_written": 0,
+  "audit_source_sha256": {
+    "execution_acceptance.py": "559f58cffe2c28b0fb64106cfc7dc1346c39740ad30b0e09d15ff534e0fb45ec",
+    "execution_evidence.py": "dddb9e259d9bb5a6dfcda6ec95dcf03c2ece6fc1f10ee7595780007a8b580da4",
+    "plan_evidence.py": "75c1bcfd06565aac7db03b72f532d5b0271cfa505356d8288a5d79ef7c3f696c"
+  }
+}

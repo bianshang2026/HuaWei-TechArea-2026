@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\risk-policy-v13-20261027T205651Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v13-v12-20261027T205651Z",
+  "original_run_files": 241,
+  "active_version": "v13",
+  "tests": 287,
+  "completed_at_utc": "2026-10-27T20:56:59.691909+00:00",
+  "strategy_digest": "53f234b6f36efff56e6513835d048e1c5ecf16822c58bef47598c802ac402c40",
+  "runner_revision": "bda0fecbe2fc03eb14b3b042569c0eaa9dcdea81832ca0573ec0262946c4fca5",
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v13: Evidence-based risk recovery",
+    "strategy_digest": "53f234b6f36efff56e6513835d048e1c5ecf16822c58bef47598c802ac402c40",
+    "files_verified": 3,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\dashboard\\instance_backups\\verified-install-20261027T205658Z-189a893a"
+  },
+  "official_tools": [
+    "check_latest_logs",
+    "new_game",
+    "observe",
+    "show_employee_handbook",
+    "take_action"
+  ],
+  "source_files": [
+    "solution/skills/decision/SKILL.md",
+    "solution/manifest.json",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md"
+  ],
+  "original_run_files_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "web_available": true,
+  "final_submission_validation": "missing_video",
+  "risk_policy_model_tested": false,
+  "new_strategy_scores": "not_measured",
+  "guard_type": "instruction-level decision procedure, not an independent runtime interceptor"
+}

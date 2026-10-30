@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 199,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 21,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L3",
+      "note": "Q7 energy (3pts). Stats strong (S37 N11 O10 D10) but Health 8 is the only stat that can end the run, so Health recovery first (H8->10). Then Defuse legacy risk (2) to keep hidden risk low for the remaining 27 months. No High-intensity this quarter: Output 10 needs no push and it raises HiddenRisk.",
+      "call_id": "call_00_kQYyxoTS9tUp8VTlHq5n6578"
+    },
+    {
+      "month": 27,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Last 1pt: Health recovery (H8->10). Dignity is capped at 10 and Network 29 is ample, so the only meaningful remaining gain is restoring the full health buffer before the M30 promotion window.",
+      "call_id": "call_00_sMl8dsGj4COsjYnBWdEI5080"
+    },
+    {
+      "month": 33,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Last 1pt: Health recovery (H8->10) before the M36 window. Dignity capped at 10 and Network 36 is ample, so restoring the full health buffer is the best use of the final point.",
+      "call_id": "call_00_Im1A0tCwnUSSxzltYRYR9162"
+    },
+    {
+      "month": 36,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Q12 energy (3pts), 12 months left. H8 D10 S88 N36 O26 W23 at L4; my manager promised to push at the next window and asked for materials ready early. Health recovery first (H8->10), then Prepare report materials and Network maintenance as cheap promotion prep.",
+      "call_id": "call_00_UJXmYLWpUJ0QCp4sqRsB8111"
+    },
+    {
+      "month": 39,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Third Health recovery (verified H6->8, now ->10): full buffer before the final 9 months. Skill 99, Network 36, Output 26, Dignity 10 need nothing this quarter; only Health can end the run.",
+      "call_id": "call_00_KQUQNoPbNoTgxOWShYgX3694"
+    },
+    {
+      "month": 42,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L5",
+      "note": "High-intensity work verified again: Output 26->28, Health 10->9, Dignity 10->9, HiddenRisk +1. Last 1pt to Health recovery (H9->10) to cancel that cost before the final stretch; blackout is the only fatal ending, so I keep Health topped up rather than adding Network.",
+      "call_id": "call_00_fXXbvUIxQS8IqtvGLDtw8732"
+    }
+  ],
+  "tool_name_mismatches": [
+    {
+      "month": 5,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_WFzTn3hlMiZWJ92gQksV2546"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

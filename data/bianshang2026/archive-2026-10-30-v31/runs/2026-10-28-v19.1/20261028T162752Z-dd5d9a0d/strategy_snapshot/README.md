@@ -1,0 +1,11 @@
+# CareerSurvivor v19.1
+
+One official JiuwenSwarm agent uses a four-step choice method: identify the actual need, compare two feasible offered options, connect the tradeoff to the task and career horizon, then choose once and revise from public feedback. A forced choice requires no invented alternative. Notes remain concise.
+
+Performance, advancement and earned income are pursued within high-priority risk and health buffers. The target is controllable exposure and adequate working health, rather than eliminating all risk or keeping Health full. Mild warnings need proportionate prevention. Escalating warnings or a major incident give relevant mitigation priority at the nearest feasible opportunity, with costs reserved before discretionary spending and the actual phase sequence checked. An incident, promotion or favourable grade is not a risk reset. Relevant reassurance after proportionate mitigation allows growth spending to resume; uncertain effects do not justify indefinite retreat.
+
+Facts, explanations and hoped-for results remain distinct. A professional label, a compromise or the size of a raw stat does not establish the best choice. Capability, cooperation, delivered work and recognition are considered together, with monthly preparation for the next actual review. No hidden risk estimate, failure threshold, role ceiling, fitted formula or story-answer mapping is supplied.
+
+The three existing pure standard-library helpers retain their JSON interfaces and algorithms. Use original public inputs and complete unchanged output; a filtered summary does not replace the diagnostic envelope. They dispatch no action and access no files, network, simulator internals or credentials. The unmodified official single-agent runtime and five original MCP tools remain the execution layer.
+
+The preceding v19 run ended at month 18/L3 with an official quantitative score of 24.18 and a trust-crisis elimination after a second major incident. It informs this general risk-buffer revision, not a fixed answer to its final story. v19.1 has no model-driven result. Static checks cannot establish adherence, survival, grades, promotion or lower fees. The required final English presentation video remains missing.

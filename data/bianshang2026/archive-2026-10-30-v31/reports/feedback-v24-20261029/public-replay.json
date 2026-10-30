@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "formal_review_replays": 97,
+  "C_with_advancement_replays": 14,
+  "main_menu_comparisons": 191,
+  "main_cross_month_pairs": 191,
+  "model_calls": 0,
+  "game_calls": 0,
+  "agent_adherence_tested": false,
+  "meaning": "Offline pure-function replay only, not a new career run or proof the agent will execute these checks."
+}

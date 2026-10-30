@@ -1,0 +1,103 @@
+{
+  "games": 23,
+  "new_to_local_raw": 14,
+  "duplicates": 9,
+  "downloaded_logs": 7,
+  "new_logs": 4,
+  "new_paired_actions": 582,
+  "by_version": {
+    "A-risk-first": {
+      "games": 2,
+      "mean_score": 70.9,
+      "levels": {
+        "L6": 1,
+        "L5": 1
+      },
+      "eliminated": 0
+    },
+    "bianshang-main-0b29c65": {
+      "games": 1,
+      "mean_score": 16.12,
+      "levels": {
+        "L1": 1
+      },
+      "eliminated": 1
+    },
+    "bianshang-v11-ecf91df": {
+      "games": 2,
+      "mean_score": 17.32,
+      "levels": {
+        "L1": 2
+      },
+      "eliminated": 2
+    },
+    "career-survival-v1": {
+      "games": 2,
+      "mean_score": 45.58,
+      "levels": {
+        "L1": 1,
+        "L5": 1
+      },
+      "eliminated": 1
+    },
+    "career-survival-v2": {
+      "games": 6,
+      "mean_score": 64.97,
+      "levels": {
+        "L5": 4,
+        "L4": 2
+      },
+      "eliminated": 0
+    },
+    "career-survival-v3": {
+      "games": 2,
+      "mean_score": 60.41,
+      "levels": {
+        "L5": 1,
+        "L4": 1
+      },
+      "eliminated": 0
+    },
+    "career-survival-v4": {
+      "games": 2,
+      "mean_score": 63.77,
+      "levels": {
+        "L5": 2
+      },
+      "eliminated": 0
+    },
+    "codex-B": {
+      "games": 2,
+      "mean_score": 46.3,
+      "levels": {
+        "L1": 1,
+        "L5": 1
+      },
+      "eliminated": 1
+    },
+    "codex-C": {
+      "games": 2,
+      "mean_score": 66.81,
+      "levels": {
+        "L5": 2
+      },
+      "eliminated": 0
+    },
+    "merged-v1": {
+      "games": 1,
+      "mean_score": 64.86,
+      "levels": {
+        "L5": 1
+      },
+      "eliminated": 0
+    },
+    "merged-v2": {
+      "games": 1,
+      "mean_score": 63.53,
+      "levels": {
+        "L4": 1
+      },
+      "eliminated": 0
+    }
+  }
+}

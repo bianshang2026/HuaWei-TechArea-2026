@@ -1,0 +1,41 @@
+{
+  "source_run": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3",
+  "reviews": [
+    {
+      "observed_month": 6,
+      "grade": "C",
+      "bonus_quote": "Half-year performance bonus (C): +0.075"
+    },
+    {
+      "observed_month": 12,
+      "grade": "C",
+      "bonus_quote": "Half-year performance bonus (C): +0.075"
+    },
+    {
+      "observed_month": 18,
+      "grade": "D",
+      "bonus_quote": "Half-year performance bonus (D): 0.0"
+    },
+    {
+      "observed_month": 24,
+      "grade": "D",
+      "bonus_quote": "Half-year performance bonus (D): 0.0"
+    }
+  ],
+  "first_d_focus": {
+    "public_health": 7,
+    "primary_objective": "performance_and_advancement",
+    "review_attention": "performance_recovery",
+    "last_verified_review": {
+      "observed_month": 18,
+      "grade": "D"
+    },
+    "health_objective": "adequate_working_buffer",
+    "health_recovery_proves_performance_repair": false,
+    "official_failure_count_inferred": false,
+    "promotion_readiness_proven": false,
+    "notice": "Agent policy attention only: link actions to exact feedback; assess physical threats separately; no health threshold or automatic action selection"
+  },
+  "model_calls": 0,
+  "not_a_new_game_or_model_compliance_test": true
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "environment": "engine=1.0.4;data=1.0.4",
+    "level": "L1",
+    "n": 4,
+    "sessions": 1,
+    "promoted": 0,
+    "grade_outcome": {
+      "C/stayed": 3,
+      "D/stayed": 1
+    }
+  },
+  {
+    "environment": "engine=1.0.5;data=1.0.5",
+    "level": "L1",
+    "n": 18,
+    "sessions": 11,
+    "promoted": 9,
+    "grade_outcome": {
+      "C/stayed": 7,
+      "C/promoted": 9,
+      "D/stayed": 2
+    }
+  },
+  {
+    "environment": "engine=1.0.5;data=1.0.5",
+    "level": "L2",
+    "n": 12,
+    "sessions": 9,
+    "promoted": 9,
+    "grade_outcome": {
+      "B/promoted": 6,
+      "C/promoted": 3,
+      "C/stayed": 3
+    }
+  },
+  {
+    "environment": "engine=1.0.5;data=1.0.5",
+    "level": "L3",
+    "n": 16,
+    "sessions": 9,
+    "promoted": 8,
+    "grade_outcome": {
+      "B/stayed": 8,
+      "B/promoted": 8
+    }
+  },
+  {
+    "environment": "engine=1.0.5;data=1.0.5",
+    "level": "L4",
+    "n": 19,
+    "sessions": 6,
+    "promoted": 4,
+    "grade_outcome": {
+      "B/stayed": 8,
+      "A/stayed": 7,
+      "A/promoted": 4
+    }
+  },
+  {
+    "environment": "engine=1.0.5;data=1.0.5",
+    "level": "L5",
+    "n": 2,
+    "sessions": 2,
+    "promoted": 0,
+    "grade_outcome": {
+      "B/stayed": 2
+    }
+  },
+  {
+    "environment": "engine=1.0.6;data=1.0.8",
+    "level": "L1",
+    "n": 31,
+    "sessions": 16,
+    "promoted": 12,
+    "grade_outcome": {
+      "C/promoted": 12,
+      "C/stayed": 13,
+      "D/stayed": 6
+    }
+  },
+  {
+    "environment": "engine=1.0.6;data=1.0.8",
+    "level": "L2",
+    "n": 19,
+    "sessions": 12,
+    "promoted": 11,
+    "grade_outcome": {
+      "B/promoted": 9,
+      "C/stayed": 7,
+      "D/stayed": 1,
+      "C/promoted": 2
+    }
+  },
+  {
+    "environment": "engine=1.0.6;data=1.0.8",
+    "level": "L3",
+    "n": 18,
+    "sessions": 10,
+    "promoted": 10,
+    "grade_outcome": {
+      "B/stayed": 8,
+      "B/promoted": 10
+    }
+  },
+  {
+    "environment": "engine=1.0.6;data=1.0.8",
+    "level": "L4",
+    "n": 25,
+    "sessions": 10,
+    "promoted": 6,
+    "grade_outcome": {
+      "B/stayed": 11,
+      "A/stayed": 8,
+      "A/promoted": 6
+    }
+  },
+  {
+    "environment": "engine=1.0.6;data=1.0.8",
+    "level": "L5",
+    "n": 4,
+    "sessions": 4,
+    "promoted": 0,
+    "grade_outcome": {
+      "A/stayed": 1,
+      "B/stayed": 3
+    }
+  },
+  {
+    "environment": "engine=?;data=?",
+    "level": "L1",
+    "n": 14,
+    "sessions": 10,
+    "promoted": 8,
+    "grade_outcome": {
+      "C/stayed": 6,
+      "C/promoted": 8
+    }
+  },
+  {
+    "environment": "engine=?;data=?",
+    "level": "L2",
+    "n": 9,
+    "sessions": 8,
+    "promoted": 8,
+    "grade_outcome": {
+      "C/stayed": 1,
+      "B/promoted": 8
+    }
+  },
+  {
+    "environment": "engine=?;data=?",
+    "level": "L3",
+    "n": 14,
+    "sessions": 8,
+    "promoted": 8,
+    "grade_outcome": {
+      "B/stayed": 6,
+      "B/promoted": 8
+    }
+  },
+  {
+    "environment": "engine=?;data=?",
+    "level": "L4",
+    "n": 24,
+    "sessions": 8,
+    "promoted": 7,
+    "grade_outcome": {
+      "B/stayed": 8,
+      "A/stayed": 9,
+      "A/promoted": 7
+    }
+  },
+  {
+    "environment": "engine=?;data=?",
+    "level": "L5",
+    "n": 7,
+    "sessions": 5,
+    "promoted": 1,
+    "grade_outcome": {
+      "C/stayed": 1,
+      "B/stayed": 5,
+      "A/promoted": 1
+    }
+  }
+]

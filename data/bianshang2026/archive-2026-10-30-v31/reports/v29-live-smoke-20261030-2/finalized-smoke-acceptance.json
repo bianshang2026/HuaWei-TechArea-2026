@@ -1,0 +1,23 @@
+{
+  "status": "minimum_execution_evidence_observed",
+  "output_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261030T023025Z\\15655b33",
+  "termination_reason": "execution_smoke:scope_reached",
+  "stop_status": "acknowledged",
+  "last_month": 7,
+  "observed_role": "L1",
+  "checks": {
+    "visible_skill_read_requests_before_game": true,
+    "current_state_before_each_action": true,
+    "no_nominal_budget_or_phase_conflict": true,
+    "plan_write_request_observed": true,
+    "quarterly_main_scope_observed": true,
+    "matching_main_checkpoints": true,
+    "formal_review_scope_observed": true,
+    "review_check_returns_cover_observed_reviews": true,
+    "prior_window_feedback_observed": true
+  },
+  "full_48_months_validated": false,
+  "promotion_score_or_billing_verified": false,
+  "limits_notice": "Month/action/tool/time limits request interruption after observation; in-flight work may exist. Reported-token limit depends on provider reporting. These are not a provider billing cap.",
+  "candidate_install_restored": true
+}

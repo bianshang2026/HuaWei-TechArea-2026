@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-10-22T18:19:25.158377+00:00",
+  "candidate": "<PROJECT>\\strategy_candidates\\review-cycle-v10",
+  "candidate_digest": "14bbad3da9b5cc2af70920d4fa9951968eb975d5e7285f2a677d72dae970411e",
+  "default_solution_digest": "0e31c7e39a6ba50dd87d65f5c1a479ec554f91a69f44906638389ce3e04b52c5",
+  "default_solution_unchanged": true,
+  "installed_or_activated": false,
+  "existing_resume": "binding_valid",
+  "new_model_calls": 0,
+  "core_sha256": "2a889d919872e5c0590591a8c3b4b44167e3d50f967025b98e3f61c0217c2026"
+}

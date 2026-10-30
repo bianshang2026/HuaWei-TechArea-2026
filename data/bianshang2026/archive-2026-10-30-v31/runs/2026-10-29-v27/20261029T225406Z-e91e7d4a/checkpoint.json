@@ -1,0 +1,1039 @@
+{
+  "drive_session_id": "career-sim-runner-b9b2178c1f33",
+  "session_id": "19a71e409d284dd6be71c07ea317cc1c",
+  "status": "stopped",
+  "action_calls": 43,
+  "tool_calls": 101,
+  "successful_actions": 43,
+  "last_month": 12,
+  "last_year": 1,
+  "stats": {
+    "health": 6,
+    "dignity": 10,
+    "skill": 9,
+    "network": 3,
+    "level": "L1",
+    "duration_in_level": 12,
+    "output": 2,
+    "wealth": 3,
+    "energy": 0
+  },
+  "phase": "The company tries to keep you after you look elsewhere",
+  "ending_score": null,
+  "stop_status": "acknowledged",
+  "updated_at": "2026-10-29T23:02:21.385740+00:00",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "total_cost": 0,
+    "cache_tokens": 0,
+    "by_model": {}
+  },
+  "usage_available": false,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-29T23:02:21.289083+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "execution_evidence": {
+    "requests": {
+      "transition": 0,
+      "dispatch": 0,
+      "batch": 0,
+      "review": 1,
+      "compact": 0,
+      "resource": 3
+    },
+    "returns": {
+      "transition": 0,
+      "dispatch": 0,
+      "batch": 0,
+      "review": 1,
+      "compact": 0,
+      "resource": 3
+    },
+    "main_actions": 3,
+    "main_actions_after_batch": 0,
+    "main_actions_without_batch": 3,
+    "main_actions_after_resource": 0,
+    "main_actions_without_resource": 3,
+    "resource_verified": [],
+    "unclassified_helper_requests": 0,
+    "pending": {},
+    "verified_months": [],
+    "context": {
+      "session_id": "19a71e409d284dd6be71c07ea317cc1c",
+      "month": 12,
+      "role": "L1",
+      "phase": "The company tries to keep you after you look elsewhere",
+      "decision_fingerprint": "d693095368e399620d4ea86144ce86a80aeddc1fc2c3cea31a819b4a8c53ddd1"
+    },
+    "role_plan_requests": {
+      "requests": 2,
+      "matching_requests": 1,
+      "mismatched_requests": 1,
+      "main_with_current_plan_request": 1,
+      "main_without_current_plan_request": 2,
+      "review_revision": 2,
+      "context": {
+        "session_id": "19a71e409d284dd6be71c07ea317cc1c",
+        "role": "L1",
+        "month": 12,
+        "phase": "The company tries to keep you after you look elsewhere"
+      },
+      "seen_reviews": [
+        [
+          "19a71e409d284dd6be71c07ea317cc1c",
+          6,
+          "Half-year performance bonus (C): +0.075"
+        ],
+        [
+          "19a71e409d284dd6be71c07ea317cc1c",
+          12,
+          "Half-year performance bonus (C): +0.075"
+        ]
+      ],
+      "request_only": true,
+      "last_request": {
+        "plan": {
+          "session_id": "19a71e409d284dd6be71c07ea317cc1c",
+          "role": "L1",
+          "month": 6,
+          "delivery": "Need visible wins - Output 3 insufficient. Key project applied for Q2. Must demonstrate results before next review.",
+          "capability": "Skill 9 adequate for L1. Need to apply skill to deliver actual results.",
+          "cooperation": "Network 2 - critically low. Manager relationship damaged after refusing award padding. Need sustained repair.",
+          "protection": "Health 4 adequate buffer. HiddenRisk accumulating per HR comments.",
+          "feedback": "C grade at 6-month review. Quote: 'Don't look like someone who works hard and never wins. Same bar in six months.' No role change. Senior colleague supportive.",
+          "reassess": "Month 12 (next 6-month review). Need material Output improvement and Network recovery before then."
+        },
+        "matched": false,
+        "review_revision": 1
+      }
+    },
+    "processed": [
+      [
+        "auxiliary_tool_result",
+        "call_5536dc67d94248a48e318f64"
+      ],
+      [
+        "auxiliary_tool_result",
+        "call_9d4112ad50ae40e9b20b09d0"
+      ],
+      [
+        "auxiliary_tool_result",
+        "call_aa6629faaa254635a78e18a6"
+      ],
+      [
+        "auxiliary_tool_result",
+        "call_f5b30d3105ce47d9b9201ca3"
+      ],
+      [
+        "tool_call",
+        "call_05113f671cb84bd8a7a0013a"
+      ],
+      [
+        "tool_call",
+        "call_08560f9c1f9742d69dd7830b"
+      ],
+      [
+        "tool_call",
+        "call_0a06542ddc2f4f198f5a97d4"
+      ],
+      [
+        "tool_call",
+        "call_1041cdaa619544ffb1d5a2ff"
+      ],
+      [
+        "tool_call",
+        "call_10d73da216964a39a8e3ac45"
+      ],
+      [
+        "tool_call",
+        "call_167e85bb10794845b4d79ecc"
+      ],
+      [
+        "tool_call",
+        "call_205aef068b5c4c2bbdb0aa60"
+      ],
+      [
+        "tool_call",
+        "call_2128ac1033624b7a86371bfb"
+      ],
+      [
+        "tool_call",
+        "call_242111ebafe64b0ead957cad"
+      ],
+      [
+        "tool_call",
+        "call_2626d40c9d62420c97a77313"
+      ],
+      [
+        "tool_call",
+        "call_2e6aa97aa62b4edc877c3251"
+      ],
+      [
+        "tool_call",
+        "call_301f5c8b3e4e44bd9e6ed7cb"
+      ],
+      [
+        "tool_call",
+        "call_30426c5f8f2a40158b33c493"
+      ],
+      [
+        "tool_call",
+        "call_31a424de30ae4d00800c0a14"
+      ],
+      [
+        "tool_call",
+        "call_31d20817e72a4b4f8f7284b9"
+      ],
+      [
+        "tool_call",
+        "call_322725700494485190f216a4"
+      ],
+      [
+        "tool_call",
+        "call_3a3039b364ee4ade980db850"
+      ],
+      [
+        "tool_call",
+        "call_3a976c401c70476596c2f4ad"
+      ],
+      [
+        "tool_call",
+        "call_3c8980f1eee240c6a6660fc3"
+      ],
+      [
+        "tool_call",
+        "call_3df00d4e411645fcb0363ebe"
+      ],
+      [
+        "tool_call",
+        "call_42d0d90fe5394723b24894ea"
+      ],
+      [
+        "tool_call",
+        "call_431c2b9b8751441e8aa5e4e7"
+      ],
+      [
+        "tool_call",
+        "call_46766e7251734325b37cd0df"
+      ],
+      [
+        "tool_call",
+        "call_48089937b8674f9b9e0b5f11"
+      ],
+      [
+        "tool_call",
+        "call_485ddaaa2dc84e2682797267"
+      ],
+      [
+        "tool_call",
+        "call_491f38d07c174266a97c3ddd"
+      ],
+      [
+        "tool_call",
+        "call_52c3cbb7895348a085bc464a"
+      ],
+      [
+        "tool_call",
+        "call_5536dc67d94248a48e318f64"
+      ],
+      [
+        "tool_call",
+        "call_5887790c0ae44c0087bf4c63"
+      ],
+      [
+        "tool_call",
+        "call_5a55bb84e942430eb6eef78d"
+      ],
+      [
+        "tool_call",
+        "call_5b71a89b305047e493e15939"
+      ],
+      [
+        "tool_call",
+        "call_623ac031b1d34d06a353d9ad"
+      ],
+      [
+        "tool_call",
+        "call_6945b8dd0cd94575bdaed3b7"
+      ],
+      [
+        "tool_call",
+        "call_6ab7b16b480e43b4b7be271c"
+      ],
+      [
+        "tool_call",
+        "call_6cb2cbb5e7744ed5a913582f"
+      ],
+      [
+        "tool_call",
+        "call_6cc62fe276d448d09bead45f"
+      ],
+      [
+        "tool_call",
+        "call_707f3923c80e4e928ca7798f"
+      ],
+      [
+        "tool_call",
+        "call_71a15e99f218435687a0e7fb"
+      ],
+      [
+        "tool_call",
+        "call_7334751e1ea84483a58f2754"
+      ],
+      [
+        "tool_call",
+        "call_73770036589147adbab1ee5b"
+      ],
+      [
+        "tool_call",
+        "call_7606f39e9c3140a0b7463726"
+      ],
+      [
+        "tool_call",
+        "call_763c62c190fa4f85bf0c44ba"
+      ],
+      [
+        "tool_call",
+        "call_77e6165b62c7448aabca7eb4"
+      ],
+      [
+        "tool_call",
+        "call_791e129775904faeb1947c02"
+      ],
+      [
+        "tool_call",
+        "call_7d62f6542cd54a5b8df8faba"
+      ],
+      [
+        "tool_call",
+        "call_7d79821abaeb446d9a8ea771"
+      ],
+      [
+        "tool_call",
+        "call_7f31127d870e4a7497bdc91e"
+      ],
+      [
+        "tool_call",
+        "call_874fe1f56a2a46fc98abfb18"
+      ],
+      [
+        "tool_call",
+        "call_87d33b0263564e36a3972836"
+      ],
+      [
+        "tool_call",
+        "call_8d5310ef37304c639724dc50"
+      ],
+      [
+        "tool_call",
+        "call_8eb77ac3de4f43728b6599c3"
+      ],
+      [
+        "tool_call",
+        "call_8fcfe3541bf748c6b977694d"
+      ],
+      [
+        "tool_call",
+        "call_905e6096049b457d88e449da"
+      ],
+      [
+        "tool_call",
+        "call_91b6c42ef7be45f5b4fcf0e8"
+      ],
+      [
+        "tool_call",
+        "call_9829dedbad694f66a75747f6"
+      ],
+      [
+        "tool_call",
+        "call_990fc155376b460f8783c1c1"
+      ],
+      [
+        "tool_call",
+        "call_99cee295b75843c9828a7c76"
+      ],
+      [
+        "tool_call",
+        "call_9bdeb39af5254e21b2d81b9e"
+      ],
+      [
+        "tool_call",
+        "call_9d4112ad50ae40e9b20b09d0"
+      ],
+      [
+        "tool_call",
+        "call_9fb6fe05698346ceb9c25bfe"
+      ],
+      [
+        "tool_call",
+        "call_a6256e9ff98546bd9c332648"
+      ],
+      [
+        "tool_call",
+        "call_aa6629faaa254635a78e18a6"
+      ],
+      [
+        "tool_call",
+        "call_ab6982c3fce64330830d7e57"
+      ],
+      [
+        "tool_call",
+        "call_aff418458d9646d0a8c7a0de"
+      ],
+      [
+        "tool_call",
+        "call_b350010dc71348f6950951c5"
+      ],
+      [
+        "tool_call",
+        "call_b3d7b6d800364a238febe489"
+      ],
+      [
+        "tool_call",
+        "call_b468019db5024f9ea1db4661"
+      ],
+      [
+        "tool_call",
+        "call_b50db835eaec4be4a554003e"
+      ],
+      [
+        "tool_call",
+        "call_b70ad5d7924347dbabd7375f"
+      ],
+      [
+        "tool_call",
+        "call_bd4d2c5e640b4df0a87a37cd"
+      ],
+      [
+        "tool_call",
+        "call_c100d72c5eac43fbaf226165"
+      ],
+      [
+        "tool_call",
+        "call_c29c20176b1d49f49e87c2e7"
+      ],
+      [
+        "tool_call",
+        "call_c3428531f1c943ebb27f2649"
+      ],
+      [
+        "tool_call",
+        "call_c6d263e62c5348caa11fe27b"
+      ],
+      [
+        "tool_call",
+        "call_c8c851e2cd1d43e19687c99d"
+      ],
+      [
+        "tool_call",
+        "call_caa6e03ea33342f7baea273c"
+      ],
+      [
+        "tool_call",
+        "call_ce4d036bcee140e6bab6e6e3"
+      ],
+      [
+        "tool_call",
+        "call_d4cb9244f0da4602942a9b1f"
+      ],
+      [
+        "tool_call",
+        "call_d561058b8adf4e709fdb33cf"
+      ],
+      [
+        "tool_call",
+        "call_d5a9801d478f4870affd8071"
+      ],
+      [
+        "tool_call",
+        "call_d6c443f72d1140b194584137"
+      ],
+      [
+        "tool_call",
+        "call_d8b82eeefd674b9894cadccf"
+      ],
+      [
+        "tool_call",
+        "call_d98ccb8f550f47f3a12702d9"
+      ],
+      [
+        "tool_call",
+        "call_d9ec3cc650d94deab20464aa"
+      ],
+      [
+        "tool_call",
+        "call_d9f97244217449eab7a4aa9d"
+      ],
+      [
+        "tool_call",
+        "call_d9fa654660114bb9b91fe968"
+      ],
+      [
+        "tool_call",
+        "call_dbf86030a41e4dc6b7035c25"
+      ],
+      [
+        "tool_call",
+        "call_dca6527a6979460883dde630"
+      ],
+      [
+        "tool_call",
+        "call_df20cd4d19af4929ba7d0620"
+      ],
+      [
+        "tool_call",
+        "call_df23726b06e64e6f8c6e0f8c"
+      ],
+      [
+        "tool_call",
+        "call_e0d9241b2f1a44a8b8daa043"
+      ],
+      [
+        "tool_call",
+        "call_e18e3c3842af475389add3f1"
+      ],
+      [
+        "tool_call",
+        "call_e1e747bfa81d46eb93ceca61"
+      ],
+      [
+        "tool_call",
+        "call_e4f00427c84849fd99187213"
+      ],
+      [
+        "tool_call",
+        "call_ec138792a0564298a083cb16"
+      ],
+      [
+        "tool_call",
+        "call_ec41ce4a45464c1595730f6a"
+      ],
+      [
+        "tool_call",
+        "call_ed5cd5e10aff405bb0aff653"
+      ],
+      [
+        "tool_call",
+        "call_f1d5e92f622745d2b7e769f6"
+      ],
+      [
+        "tool_call",
+        "call_f4753ecc80d844d1bdfb653a"
+      ],
+      [
+        "tool_call",
+        "call_f5b30d3105ce47d9b9201ca3"
+      ],
+      [
+        "tool_call",
+        "call_fc98f652cf2f41e58fe73ab6"
+      ],
+      [
+        "tool_result",
+        "call_05113f671cb84bd8a7a0013a"
+      ],
+      [
+        "tool_result",
+        "call_08560f9c1f9742d69dd7830b"
+      ],
+      [
+        "tool_result",
+        "call_0a06542ddc2f4f198f5a97d4"
+      ],
+      [
+        "tool_result",
+        "call_1041cdaa619544ffb1d5a2ff"
+      ],
+      [
+        "tool_result",
+        "call_10d73da216964a39a8e3ac45"
+      ],
+      [
+        "tool_result",
+        "call_167e85bb10794845b4d79ecc"
+      ],
+      [
+        "tool_result",
+        "call_205aef068b5c4c2bbdb0aa60"
+      ],
+      [
+        "tool_result",
+        "call_2128ac1033624b7a86371bfb"
+      ],
+      [
+        "tool_result",
+        "call_242111ebafe64b0ead957cad"
+      ],
+      [
+        "tool_result",
+        "call_2626d40c9d62420c97a77313"
+      ],
+      [
+        "tool_result",
+        "call_2e6aa97aa62b4edc877c3251"
+      ],
+      [
+        "tool_result",
+        "call_30426c5f8f2a40158b33c493"
+      ],
+      [
+        "tool_result",
+        "call_31a424de30ae4d00800c0a14"
+      ],
+      [
+        "tool_result",
+        "call_31d20817e72a4b4f8f7284b9"
+      ],
+      [
+        "tool_result",
+        "call_322725700494485190f216a4"
+      ],
+      [
+        "tool_result",
+        "call_3a3039b364ee4ade980db850"
+      ],
+      [
+        "tool_result",
+        "call_3a976c401c70476596c2f4ad"
+      ],
+      [
+        "tool_result",
+        "call_3c8980f1eee240c6a6660fc3"
+      ],
+      [
+        "tool_result",
+        "call_3df00d4e411645fcb0363ebe"
+      ],
+      [
+        "tool_result",
+        "call_431c2b9b8751441e8aa5e4e7"
+      ],
+      [
+        "tool_result",
+        "call_46766e7251734325b37cd0df"
+      ],
+      [
+        "tool_result",
+        "call_48089937b8674f9b9e0b5f11"
+      ],
+      [
+        "tool_result",
+        "call_485ddaaa2dc84e2682797267"
+      ],
+      [
+        "tool_result",
+        "call_491f38d07c174266a97c3ddd"
+      ],
+      [
+        "tool_result",
+        "call_5887790c0ae44c0087bf4c63"
+      ],
+      [
+        "tool_result",
+        "call_5a55bb84e942430eb6eef78d"
+      ],
+      [
+        "tool_result",
+        "call_5b71a89b305047e493e15939"
+      ],
+      [
+        "tool_result",
+        "call_623ac031b1d34d06a353d9ad"
+      ],
+      [
+        "tool_result",
+        "call_6945b8dd0cd94575bdaed3b7"
+      ],
+      [
+        "tool_result",
+        "call_6ab7b16b480e43b4b7be271c"
+      ],
+      [
+        "tool_result",
+        "call_6cb2cbb5e7744ed5a913582f"
+      ],
+      [
+        "tool_result",
+        "call_6cc62fe276d448d09bead45f"
+      ],
+      [
+        "tool_result",
+        "call_707f3923c80e4e928ca7798f"
+      ],
+      [
+        "tool_result",
+        "call_71a15e99f218435687a0e7fb"
+      ],
+      [
+        "tool_result",
+        "call_7334751e1ea84483a58f2754"
+      ],
+      [
+        "tool_result",
+        "call_73770036589147adbab1ee5b"
+      ],
+      [
+        "tool_result",
+        "call_7606f39e9c3140a0b7463726"
+      ],
+      [
+        "tool_result",
+        "call_763c62c190fa4f85bf0c44ba"
+      ],
+      [
+        "tool_result",
+        "call_77e6165b62c7448aabca7eb4"
+      ],
+      [
+        "tool_result",
+        "call_791e129775904faeb1947c02"
+      ],
+      [
+        "tool_result",
+        "call_7d62f6542cd54a5b8df8faba"
+      ],
+      [
+        "tool_result",
+        "call_7d79821abaeb446d9a8ea771"
+      ],
+      [
+        "tool_result",
+        "call_7f31127d870e4a7497bdc91e"
+      ],
+      [
+        "tool_result",
+        "call_874fe1f56a2a46fc98abfb18"
+      ],
+      [
+        "tool_result",
+        "call_87d33b0263564e36a3972836"
+      ],
+      [
+        "tool_result",
+        "call_8d5310ef37304c639724dc50"
+      ],
+      [
+        "tool_result",
+        "call_8eb77ac3de4f43728b6599c3"
+      ],
+      [
+        "tool_result",
+        "call_8fcfe3541bf748c6b977694d"
+      ],
+      [
+        "tool_result",
+        "call_905e6096049b457d88e449da"
+      ],
+      [
+        "tool_result",
+        "call_91b6c42ef7be45f5b4fcf0e8"
+      ],
+      [
+        "tool_result",
+        "call_9829dedbad694f66a75747f6"
+      ],
+      [
+        "tool_result",
+        "call_990fc155376b460f8783c1c1"
+      ],
+      [
+        "tool_result",
+        "call_99cee295b75843c9828a7c76"
+      ],
+      [
+        "tool_result",
+        "call_9bdeb39af5254e21b2d81b9e"
+      ],
+      [
+        "tool_result",
+        "call_9fb6fe05698346ceb9c25bfe"
+      ],
+      [
+        "tool_result",
+        "call_a6256e9ff98546bd9c332648"
+      ],
+      [
+        "tool_result",
+        "call_ab6982c3fce64330830d7e57"
+      ],
+      [
+        "tool_result",
+        "call_b3d7b6d800364a238febe489"
+      ],
+      [
+        "tool_result",
+        "call_b468019db5024f9ea1db4661"
+      ],
+      [
+        "tool_result",
+        "call_b50db835eaec4be4a554003e"
+      ],
+      [
+        "tool_result",
+        "call_b70ad5d7924347dbabd7375f"
+      ],
+      [
+        "tool_result",
+        "call_c100d72c5eac43fbaf226165"
+      ],
+      [
+        "tool_result",
+        "call_c29c20176b1d49f49e87c2e7"
+      ],
+      [
+        "tool_result",
+        "call_c3428531f1c943ebb27f2649"
+      ],
+      [
+        "tool_result",
+        "call_c6d263e62c5348caa11fe27b"
+      ],
+      [
+        "tool_result",
+        "call_c8c851e2cd1d43e19687c99d"
+      ],
+      [
+        "tool_result",
+        "call_caa6e03ea33342f7baea273c"
+      ],
+      [
+        "tool_result",
+        "call_ce4d036bcee140e6bab6e6e3"
+      ],
+      [
+        "tool_result",
+        "call_d4cb9244f0da4602942a9b1f"
+      ],
+      [
+        "tool_result",
+        "call_d561058b8adf4e709fdb33cf"
+      ],
+      [
+        "tool_result",
+        "call_d5a9801d478f4870affd8071"
+      ],
+      [
+        "tool_result",
+        "call_d6c443f72d1140b194584137"
+      ],
+      [
+        "tool_result",
+        "call_d8b82eeefd674b9894cadccf"
+      ],
+      [
+        "tool_result",
+        "call_d98ccb8f550f47f3a12702d9"
+      ],
+      [
+        "tool_result",
+        "call_d9ec3cc650d94deab20464aa"
+      ],
+      [
+        "tool_result",
+        "call_d9f97244217449eab7a4aa9d"
+      ],
+      [
+        "tool_result",
+        "call_d9fa654660114bb9b91fe968"
+      ],
+      [
+        "tool_result",
+        "call_dbf86030a41e4dc6b7035c25"
+      ],
+      [
+        "tool_result",
+        "call_dca6527a6979460883dde630"
+      ],
+      [
+        "tool_result",
+        "call_df20cd4d19af4929ba7d0620"
+      ],
+      [
+        "tool_result",
+        "call_df23726b06e64e6f8c6e0f8c"
+      ],
+      [
+        "tool_result",
+        "call_e0d9241b2f1a44a8b8daa043"
+      ],
+      [
+        "tool_result",
+        "call_e18e3c3842af475389add3f1"
+      ],
+      [
+        "tool_result",
+        "call_e1e747bfa81d46eb93ceca61"
+      ],
+      [
+        "tool_result",
+        "call_e4f00427c84849fd99187213"
+      ],
+      [
+        "tool_result",
+        "call_ec138792a0564298a083cb16"
+      ],
+      [
+        "tool_result",
+        "call_ed5cd5e10aff405bb0aff653"
+      ],
+      [
+        "tool_result",
+        "call_f1d5e92f622745d2b7e769f6"
+      ],
+      [
+        "tool_result",
+        "call_f4753ecc80d844d1bdfb653a"
+      ],
+      [
+        "tool_result",
+        "call_fc98f652cf2f41e58fe73ab6"
+      ]
+    ],
+    "local_observer_only": true,
+    "notice": "Observed requests and structured outputs; not proof of all inputs, adherence or an official runtime interceptor"
+  },
+  "wrong_tool_names": 0,
+  "consecutive_wrong_tool_names": 0,
+  "feedback_is_fresh": true,
+  "public_memory": {
+    "baseline": {
+      "month": 1,
+      "role": "L1",
+      "stats": {
+        "health": 5,
+        "dignity": 5,
+        "skill": 1,
+        "network": 1,
+        "output": 0,
+        "wealth": 1,
+        "energy": 3
+      }
+    },
+    "reviews": [
+      {
+        "observed_month": 6,
+        "grade": "C",
+        "status": "explicit",
+        "bonus_quote": "Half-year performance bonus (C): +0.075",
+        "source_sha256": "f7d877c921de1bd973b1d939e0870cc8990ab6880eabd07af980ece69b3defa7",
+        "role_context": {
+          "before_role": null,
+          "after_role": "L1",
+          "before_month": null,
+          "after_month": 6,
+          "change": "unknown",
+          "independently_authenticated": false
+        }
+      },
+      {
+        "observed_month": 12,
+        "grade": "C",
+        "status": "explicit",
+        "bonus_quote": "Half-year performance bonus (C): +0.075",
+        "source_sha256": "0185a50de70a056ec370de86a7938763bfe4ac7134fff5a3e3715d3641dd65ed",
+        "role_context": {
+          "before_role": null,
+          "after_role": "L1",
+          "before_month": null,
+          "after_month": 12,
+          "change": "unknown",
+          "independently_authenticated": false
+        }
+      }
+    ],
+    "session_id": "19a71e409d284dd6be71c07ea317cc1c",
+    "month": 12,
+    "role": "L1",
+    "stats": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "output": 2,
+      "wealth": 3,
+      "energy": 0
+    },
+    "feedback": [
+      {
+        "month": 7,
+        "role": "L1",
+        "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+        "truncated": false
+      },
+      {
+        "month": 8,
+        "role": "L1",
+        "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 9,
+        "role": "L1",
+        "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 10,
+        "role": "L1",
+        "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+        "truncated": false
+      },
+      {
+        "month": 11,
+        "role": "L1",
+        "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself.",
+        "truncated": false
+      },
+      {
+        "month": 12,
+        "role": "L1",
+        "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results ne",
+        "truncated": true
+      }
+    ],
+    "event": "The company tries to keep you after you look elsewhere",
+    "last_net_change": {
+      "skill": 0,
+      "health": 0,
+      "energy": 0,
+      "network": 0,
+      "wealth": 0,
+      "dignity": 0,
+      "output": 1
+    },
+    "month_changed": true,
+    "role_changed": false,
+    "attribution": "Net change only; action causation and review confirmation are unverified",
+    "decision_focus": {
+      "primary_objective": "performance_and_advancement",
+      "review_attention": "review_reassessment",
+      "observed_role_change": "unknown",
+      "official_failure_count_reset": false,
+      "last_verified_review": {
+        "observed_month": 12,
+        "grade": "C"
+      },
+      "health_objective": "adequate_working_buffer",
+      "health_recovery_proves_performance_repair": false,
+      "official_failure_count_inferred": false,
+      "promotion_readiness_proven": false,
+      "notice": "Agent policy attention only: link actions to exact feedback; assess physical threats separately; no health threshold or automatic action selection"
+    }
+  },
+  "last_action": {
+    "call_id": "call_99cee295b75843c9828a7c76",
+    "choice": 1,
+    "notes": "FT:checked. Manager acknowledged data but wants business framing AND hinted not to \"steal show\". Choice1: adapt to business language, keep technical value in write-up. Diplomatic c",
+    "pending": false,
+    "accepted": true
+  },
+  "last_choice": 1,
+  "last_note": "FT:checked. Manager acknowledged data but wants business framing AND hinted not to \"steal show\". Choice1: adapt to business language, keep technical value in write-up. Diplomatic compromise - shows I can communicate effectively while documenting real contribution. Manager agreed data was right; this",
+  "last_decision_review": null,
+  "feedback": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.\n\nAfter standup your manager keeps you back: “Output is thin, but I argued for context in your review, as a new hire.”",
+  "termination_reason": "user_stop"
+}

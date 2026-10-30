@@ -1,0 +1,88 @@
+{
+  "submission_name": "CareerSurvivor",
+  "submission_dir": "<PROJECT>\\solution",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-d8709aca3f70",
+  "session_id": "ea293987019e418e854503b4b9bab6e8",
+  "play_exit_code": 0,
+  "termination_reason": null,
+  "token_usage": {
+    "input_tokens": 45482495,
+    "output_tokens": 64010,
+    "total_tokens": 45546505,
+    "total_cost": 0.0,
+    "cache_tokens": 45182976,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 45482495,
+        "output_tokens": 64010,
+        "total_tokens": 45546505,
+        "cache_tokens": 45182976,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {
+    "competition_partial_score": 27.03,
+    "completed": false,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 40.0,
+        "raw_value": 4.0,
+        "weight": 0.3,
+        "weighted_score": 12.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 11.37,
+        "raw_value": 9.1,
+        "weight": 0.2,
+        "weighted_score": 2.27
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 85.0,
+        "raw_value": 17.0,
+        "weight": 0.15,
+        "weighted_score": 12.75
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 41.67,
+        "raw_value": 50.0,
+        "weight": 0.15,
+        "weighted_score": 6.25
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 0.0,
+        "raw_value": 10.0,
+        "weight": 0.1,
+        "weighted_score": 0.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 53.33,
+        "raw_value": 32.0,
+        "weight": 0.1,
+        "weighted_score": 5.33
+      }
+    ],
+    "grade": "D",
+    "grade_meaning": "Mid-course exit — your resume gains a chapter you would rather skip; in interviews you say the role was not the right fit.",
+    "outcome": "eliminated",
+    "quantitative_score": 38.61,
+    "survival_months": 41
+  },
+  "output_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157",
+  "events_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\events-20261021T005952Z.jsonl",
+  "transcript_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\transcript-20261021T005952Z.log",
+  "scored_at": "2026-10-21T01:15:30.730886+00:00"
+}

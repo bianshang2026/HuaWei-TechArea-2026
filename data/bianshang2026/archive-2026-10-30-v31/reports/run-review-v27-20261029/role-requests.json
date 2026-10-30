@@ -1,0 +1,34 @@
+[
+  {
+    "line": 5,
+    "month": null,
+    "tool": "read_file",
+    "arguments": {
+      "file_path": "<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\reference\\roles\\index.md"
+    }
+  },
+  {
+    "line": 6,
+    "month": null,
+    "tool": "read_file",
+    "arguments": {
+      "file_path": "<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\reference\\current_plan.md"
+    }
+  },
+  {
+    "line": 7,
+    "month": null,
+    "tool": "read_file",
+    "arguments": {
+      "file_path": "<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\reference\\audit_inputs.md"
+    }
+  },
+  {
+    "line": 8,
+    "month": null,
+    "tool": "read_file",
+    "arguments": {
+      "file_path": "<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\reference\\roles\\L1.md"
+    }
+  }
+]

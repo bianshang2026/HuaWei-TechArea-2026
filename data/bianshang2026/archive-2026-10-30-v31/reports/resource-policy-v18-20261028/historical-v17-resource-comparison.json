@@ -1,0 +1,335 @@
+{
+  "audit_kind": "resource",
+  "checkpoint": {
+    "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+    "month": 21,
+    "role": "L2"
+  },
+  "goals": [
+    "output",
+    "skill"
+  ],
+  "offers": [
+    {
+      "choice": 1,
+      "action": "High-intensity work",
+      "energy_cost": 2,
+      "energy_affordable": true,
+      "offered_visible_effects": {
+        "output": 2,
+        "health": -1,
+        "dignity": -1
+      },
+      "offered_unobservable_effects": {
+        "hiddenrisk": 1
+      },
+      "goals": {
+        "output": {
+          "offered_gain": 2,
+          "offered_gain_per_energy": 1.0,
+          "same_role_offer_trials": 1,
+          "same_start_observed_changes": [
+            0
+          ],
+          "recent_same_start_shortfall": true,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [
+            "health",
+            "wealth"
+          ],
+          "interpretation": "Observed net feedback only; other inputs may differ"
+        },
+        "skill": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 1,
+          "same_start_observed_changes": [
+            0
+          ],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [
+            "health",
+            "wealth"
+          ],
+          "interpretation": "Observed net feedback only; other inputs may differ"
+        }
+      },
+      "latest_same_role_net_changes": {
+        "health": -1,
+        "dignity": -1,
+        "skill": 0,
+        "network": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -2
+      }
+    },
+    {
+      "choice": 2,
+      "action": "Skill learning",
+      "energy_cost": 2,
+      "energy_affordable": true,
+      "offered_visible_effects": {
+        "skill": 1,
+        "health": -1
+      },
+      "offered_unobservable_effects": {},
+      "goals": {
+        "output": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        },
+        "skill": {
+          "offered_gain": 1,
+          "offered_gain_per_energy": 0.5,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        }
+      },
+      "latest_same_role_net_changes": null
+    },
+    {
+      "choice": 3,
+      "action": "Network maintenance",
+      "energy_cost": 1,
+      "energy_affordable": true,
+      "offered_visible_effects": {
+        "network": 1,
+        "dignity": 1
+      },
+      "offered_unobservable_effects": {},
+      "goals": {
+        "output": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        },
+        "skill": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        }
+      },
+      "latest_same_role_net_changes": null
+    },
+    {
+      "choice": 4,
+      "action": "Defuse legacy risk",
+      "energy_cost": 2,
+      "energy_affordable": true,
+      "offered_visible_effects": {},
+      "offered_unobservable_effects": {
+        "hiddenrisk": -1
+      },
+      "goals": {
+        "output": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        },
+        "skill": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        }
+      },
+      "latest_same_role_net_changes": null
+    },
+    {
+      "choice": 5,
+      "action": "Mental recovery",
+      "energy_cost": 1,
+      "energy_affordable": true,
+      "offered_visible_effects": {
+        "dignity": 2
+      },
+      "offered_unobservable_effects": {},
+      "goals": {
+        "output": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        },
+        "skill": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        }
+      },
+      "latest_same_role_net_changes": null
+    },
+    {
+      "choice": 6,
+      "action": "Health recovery",
+      "energy_cost": 1,
+      "energy_affordable": true,
+      "offered_visible_effects": {
+        "health": 2
+      },
+      "offered_unobservable_effects": {},
+      "goals": {
+        "output": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        },
+        "skill": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        }
+      },
+      "latest_same_role_net_changes": null
+    },
+    {
+      "choice": 7,
+      "action": "Prepare report materials",
+      "energy_cost": 1,
+      "energy_affordable": true,
+      "offered_visible_effects": {
+        "output": 1,
+        "dignity": 1
+      },
+      "offered_unobservable_effects": {},
+      "goals": {
+        "output": {
+          "offered_gain": 1,
+          "offered_gain_per_energy": 1.0,
+          "same_role_offer_trials": 1,
+          "same_start_observed_changes": [
+            0
+          ],
+          "recent_same_start_shortfall": true,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [
+            "health",
+            "dignity",
+            "wealth"
+          ],
+          "interpretation": "Observed net feedback only; other inputs may differ"
+        },
+        "skill": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 1,
+          "same_start_observed_changes": [
+            0
+          ],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [
+            "health",
+            "dignity",
+            "wealth"
+          ],
+          "interpretation": "Observed net feedback only; other inputs may differ"
+        }
+      },
+      "latest_same_role_net_changes": {
+        "health": 0,
+        "dignity": 1,
+        "skill": 0,
+        "network": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      }
+    },
+    {
+      "choice": 8,
+      "action": "Reserve energy (no action)",
+      "energy_cost": 0,
+      "energy_affordable": true,
+      "offered_visible_effects": {},
+      "offered_unobservable_effects": {},
+      "goals": {
+        "output": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        },
+        "skill": {
+          "offered_gain": null,
+          "offered_gain_per_energy": null,
+          "same_role_offer_trials": 0,
+          "same_start_observed_changes": [],
+          "recent_same_start_shortfall": false,
+          "cross_month_samples": 0,
+          "other_public_context_changed": [],
+          "interpretation": "No comparable sample; not zero return"
+        }
+      },
+      "latest_same_role_net_changes": null
+    }
+  ],
+  "unique_evidence_used": 2,
+  "proposed_choice": 1,
+  "proposed_goal_shortfalls": [
+    "output"
+  ],
+  "official_action_executed": false,
+  "inference_limits": {
+    "fixed_ceiling_established": false,
+    "promotion_readiness_established": false,
+    "risk_resolution_established": false,
+    "public_input_independently_verified": false,
+    "optimal_action_selected": false
+  },
+  "notice": "Use current feedback and separate goal units. Unknown effects stay unknown; visible zero does not invalidate risk reduction. Main actions also cost a quarterly slot. No winner, action ban, hidden threshold or growing ledger is produced"
+}

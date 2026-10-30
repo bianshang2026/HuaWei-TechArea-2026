@@ -1,0 +1,52 @@
+{
+  "index": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/index.rst.txt",
+    "sha256": "8607c98602fdf3feb42f07609e650726d845898e5d78507dc7a948c9fc54164c",
+    "bytes": 6386
+  },
+  "competition-rules": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/competition-rules.rst.txt",
+    "sha256": "a843c5805e87265ac4aeca9208d24972a9c4d322c642b71e604c11c191671ae1",
+    "bytes": 27376
+  },
+  "submission": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/submission.rst.txt",
+    "sha256": "90f0b2d01c283a97255a14a51a95cd36b122f29209d7f966c7fe585712448246",
+    "bytes": 12617
+  },
+  "api-key": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/api-key.rst.txt",
+    "sha256": "b3eda39683bfccbdfed58a261b021d89b8fbd1d5f60eaf78425b624f7426dac7",
+    "bytes": 6561
+  },
+  "packages": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/packages.rst.txt",
+    "sha256": "0039e264177ed00615f70c231e8f0353ac2ecf17f9d8e7124ea9913bddc325e3",
+    "bytes": 4320
+  },
+  "handbook": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/handbook.rst.txt",
+    "sha256": "e3e54cf55553df999460ce8234b98448479196cbc31d1eeb1ee56a7b2c95bce7",
+    "bytes": 4729
+  },
+  "rules": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/rules.rst.txt",
+    "sha256": "dfb594dd7918968d262dace9f9a5db66ae2155a645d316b0df7ac274fba439f0",
+    "bytes": 3865
+  },
+  "failure-and-ending": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/failure-and-ending.rst.txt",
+    "sha256": "6324e6e8c406ce2a5181f286f1015ae70e8e63e7921e5bf1305a7ad6d0c91760",
+    "bytes": 3722
+  },
+  "mcp": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/mcp.rst.txt",
+    "sha256": "ad1740654db4ced6ab6315fc32f34d8bb7862ce6b3b0c2e50298794bb51e6b83",
+    "bytes": 2831
+  },
+  "quickstart": {
+    "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/quickstart.rst.txt",
+    "sha256": "96f5f87bead1c5e6860376f87cd0e05f54f65fca224fe6a8b88cffe221a87838",
+    "bytes": 8355
+  }
+}

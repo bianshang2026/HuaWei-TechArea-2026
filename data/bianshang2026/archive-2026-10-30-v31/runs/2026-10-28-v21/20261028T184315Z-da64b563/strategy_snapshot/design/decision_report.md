@@ -1,0 +1,9 @@
+# A missed commitment became an execution review responsibility
+
+The v20 run reached L4 at month 24 but ended at month 30 with a second-major-incident trust crisis and quantitative score 37.5. After a first incident at month 25, the model promised mitigation at the next allocation. At month 27 it chose risk-raising delivery work, reporting and a project instead; later it deferred again to a month-30 opportunity that the career never reached. Risk wording softened in between, so continuous maximum alarm is not assumed. The failure is the absence of an explicit reconciliation when the promised response became due.
+
+The decision Skill already described risk priority and evidence-based revision. v21 adds a separate follow-through responsibility, read at startup and invoked by instruction before every action. It checks the proposal against actual opportunity order, active commitments, current buffers and supported benefit. A conflict returns the proposal to decision; changed evidence or a more immediate competing threat can justify an explicit revision rather than a rigid permanent protection rule.
+
+Existing notes retain a compact review label, reason and urgent open obligation, making later audits possible. Following acceptance, the next observation updates execution and outcome separately. Missing context or uncertain effects cannot be labelled resolved. Labels alone do not prove that review happened and cannot block a direct MCP call.
+
+No independent runtime gate, additional agent, hidden mechanics, fixed event answer, new MCP or helper algorithm is introduced. Core protocol travels in manifest and Skills; local prompts are consistent. v21 has no measured model compliance percentage or paid result, so neither 100% nor near-100% adherence is claimed. Static verification does not establish strategic effectiveness. The final English video remains missing.

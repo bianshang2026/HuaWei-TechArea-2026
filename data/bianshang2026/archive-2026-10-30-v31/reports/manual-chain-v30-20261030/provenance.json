@@ -1,0 +1,7 @@
+{
+  "source": "<PROJECT>\\.career_sim_runner\\dashboard\\logs_20261026\\c84a7f568b534c19acef5387d9c6064f.log",
+  "source_sha256": "b4864d01184a90ad7fb42456a1e756537683b3774f5c0daa120c5390006d8bad",
+  "public_observation_route": "GET /api/games/c84a7f568b534c19acef5387d9c6064f",
+  "new_actions": 0,
+  "new_model_calls": 0
+}

@@ -1,0 +1,30 @@
+{
+  "submission_name": "CareerSurvivor",
+  "submission_dir": "<PROJECT>\\solution",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-54de1e8c2bd1",
+  "session_id": "7c7bc7f73c0c4d54af7e854554eb155a",
+  "play_exit_code": 1,
+  "termination_reason": "continuation_stalled",
+  "token_usage": {
+    "input_tokens": 16764950,
+    "output_tokens": 47349,
+    "total_tokens": 16812299,
+    "total_cost": 0.0,
+    "cache_tokens": 16581248,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 16764950,
+        "output_tokens": 47349,
+        "total_tokens": 16812299,
+        "cache_tokens": 16581248,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {},
+  "output_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T012958Z\\3b21f8d2",
+  "events_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T012958Z\\3b21f8d2\\events-20261028T012958Z-ab6ba6a5.jsonl",
+  "transcript_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T012958Z\\3b21f8d2\\transcript-20261028T012958Z-ab6ba6a5.log",
+  "scored_at": "2026-10-28T01:38:55.656959+00:00"
+}

@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\judgement-v20-20261028T174639Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v20-v19-1-20261028T174639Z",
+  "active_version": "v20",
+  "tests": 392,
+  "new_tests": 0,
+  "completed_at_utc": "2026-10-28T17:46:43.026994+00:00",
+  "strategy_digest": "fb709cb56c874bdab8dbd9826df5a40cd1f4e474b67253417584cae2c0058309",
+  "runner_revision": "56dd6a28ddcc082ee7ce1c3b7ce62cb4f7d9ee2a728a432d3b31e13759d3bd20",
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v20: Situational judgement and feedback",
+    "strategy_digest": "fb709cb56c874bdab8dbd9826df5a40cd1f4e474b67253417584cae2c0058309",
+    "files_verified": 5,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\judgement-v20-20261028T174639Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "source_files": [
+    "solution/skills/decision/SKILL.md",
+    "solution/manifest.json",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md"
+  ],
+  "original_run_files": 421,
+  "original_run_files_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "web_available": true,
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "policy_performance_measured": false,
+  "final_submission_validation": "missing_video",
+  "official_runtime_interception": false,
+  "source_of_main_changes": "submitted_manifest_skill_and_consolidated_local_prompts",
+  "python_files_changed": false,
+  "helper_algorithms_unchanged": true,
+  "behavioural_effect_measured": false,
+  "offline_tests": 392,
+  "deployment_verified_by_file_hash": true
+}

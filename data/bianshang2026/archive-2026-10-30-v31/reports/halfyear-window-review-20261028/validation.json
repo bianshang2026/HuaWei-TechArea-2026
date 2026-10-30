@@ -1,0 +1,13 @@
+{
+  "sessions": 34,
+  "window_slots": 272,
+  "observed_reviews": 202,
+  "missing_or_not_reached_excluded": 70,
+  "accepted_actions_assigned_to_reviews": 4852,
+  "cross_review_transitions_flagged": 202,
+  "all_actions_assigned_once": true,
+  "all_action_times_precede_target_review": true,
+  "source_files_unchanged": 39,
+  "new_api_calls": 0,
+  "promotion_causality_established": false
+}

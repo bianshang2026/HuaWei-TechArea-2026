@@ -1,0 +1,2152 @@
+{
+  "level4_reviews": [
+    {
+      "id": "CareerSurvivor/20261015T170540Z",
+      "month": 30,
+      "before_month": 29,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 62,
+        "network": 32,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 25,
+        "wealth": 10,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 63,
+        "network": 33,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 26,
+        "wealth": 12,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261015T170540Z",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 83,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 26,
+        "wealth": 17,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 86,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 25,
+        "wealth": 19,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nThe talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261015T170540Z",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 103,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 26,
+        "wealth": 23,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 104,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 26,
+        "wealth": 24,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261019T220652Z/14b342be",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 53,
+        "network": 31,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 19,
+        "wealth": 14,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 54,
+        "network": 32,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 19,
+        "wealth": 15,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR神情复杂地说，你自求多福吧...",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261019T220652Z/14b342be",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 67,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 24,
+        "wealth": 18,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 67,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 24,
+        "wealth": 20,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager closes the notebook, tone softer: “I remember what you carried this half — critical milestones held, cross-team work included you. When leadership asked for backbone names, you were first on my list. Keep the pace; come to me with ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261019T220652Z/14b342be",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 88,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 25,
+        "wealth": 22,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 88,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 19,
+        "output": 26,
+        "wealth": 23,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nThe talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T192048Z/b46ee80b",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 55,
+        "network": 33,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 21,
+        "wealth": 13,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 55,
+        "network": 33,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 21,
+        "wealth": 12,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T192048Z/b46ee80b",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 70,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 26,
+        "wealth": 8,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 70,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 26,
+        "wealth": 10,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager closes the notebook, tone softer: “I remember what you carried this half — critical milestones held, cross-team work included you. When leadership asked for backbone names, you were first on my list. Keep the pace; come to me with ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T192048Z/b46ee80b",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 85,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 24,
+        "wealth": 14,
+        "energy": 0
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 87,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 19,
+        "output": 23,
+        "wealth": 15,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T195634Z/28b6be7c",
+      "month": 30,
+      "before_month": 29,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 63,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 26,
+        "wealth": 13,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 64,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 26,
+        "wealth": 14,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR神情复杂地说，你自求多福吧...",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T195634Z/28b6be7c",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 9,
+        "dignity": 9,
+        "skill": 85,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 26,
+        "wealth": 19,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 87,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 26,
+        "wealth": 21,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR神情复杂地说，你自求多福吧...",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T195634Z/28b6be7c",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 100,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 26,
+        "wealth": 21,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 100,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 26,
+        "wealth": 23,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager closes the notebook, tone softer: “I remember what you carried this half — critical milestones held, cross-team work included you. When leadership asked for backbone names, you were first on my list. Keep the pace; come to me with ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T215549Z/a0f3f7d8",
+      "month": 24,
+      "before_month": 23,
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 58,
+        "network": 31,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 22,
+        "wealth": 8,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 59,
+        "network": 32,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 24,
+        "wealth": 10,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T215549Z/a0f3f7d8",
+      "month": 30,
+      "before_month": 29,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 72,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 26,
+        "wealth": 14,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 73,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 26,
+        "wealth": 15,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nThe talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T215549Z/a0f3f7d8",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 80,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 24,
+        "wealth": 21,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 80,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 19,
+        "output": 24,
+        "wealth": 23,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T215549Z/a0f3f7d8",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 98,
+        "network": 34,
+        "level": "L4",
+        "duration_in_level": 24,
+        "output": 26,
+        "wealth": 27,
+        "energy": 0
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 98,
+        "network": 33,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 26,
+        "wealth": 29,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR神情复杂地说，你自求多福吧...\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T222552Z/d742a093",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 59,
+        "network": 31,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 26,
+        "wealth": 9,
+        "energy": 0
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 60,
+        "network": 33,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 26,
+        "wealth": 10,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T222552Z/d742a093",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 82,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 26,
+        "wealth": 16,
+        "energy": 0
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 83,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 26,
+        "wealth": 17,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T222552Z/d742a093",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 98,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 26,
+        "wealth": 19,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 98,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 26,
+        "wealth": 21,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261021T152746Z/24abe4d3",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 57,
+        "network": 29,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 21,
+        "wealth": 13,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 58,
+        "network": 30,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 21,
+        "wealth": 14,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261021T152746Z/24abe4d3",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 74,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 26,
+        "wealth": 17,
+        "energy": 0
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 74,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 26,
+        "wealth": 18,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261021T152746Z/24abe4d3",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 94,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 25,
+        "wealth": 22,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 95,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 25,
+        "wealth": 24,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/Arena UK 2026 Codex B/20261020T171553Z",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 57,
+        "network": 21,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 25,
+        "wealth": 15,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 58,
+        "network": 23,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 25,
+        "wealth": 16,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/Arena UK 2026 Codex B/20261020T171553Z",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 72,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 25,
+        "wealth": 14,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 73,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 25,
+        "wealth": 16,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/Arena UK 2026 Codex B/20261020T171553Z",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 99,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 26,
+        "wealth": 19,
+        "energy": 0
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 102,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 26,
+        "wealth": 21,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T164837Z",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 71,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 26,
+        "wealth": 18,
+        "energy": 0
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 71,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 26,
+        "wealth": 19,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T164837Z",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 81,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 25,
+        "wealth": 20,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 83,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 25,
+        "wealth": 22,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nThe talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T164837Z",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 99,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 26,
+        "wealth": 24,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 100,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 26,
+        "wealth": 26,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager closes the notebook, tone softer: “I remember what you carried this half — critical milestones held, cross-team work included you. When leadership asked for backbone names, you were first on my list. Keep the pace; come to me with ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T172944Z",
+      "month": 24,
+      "before_month": 23,
+      "before": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 52,
+        "network": 34,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 21,
+        "wealth": 9,
+        "energy": 0
+      },
+      "after": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 54,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 20,
+        "wealth": 10,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T172944Z",
+      "month": 30,
+      "before_month": 29,
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 72,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 26,
+        "wealth": 17,
+        "energy": 0
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 72,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 26,
+        "wealth": 16,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T172944Z",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 95,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 26,
+        "wealth": 21,
+        "energy": 0
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 96,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 26,
+        "wealth": 23,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nThe talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-Merged/20261020T174930Z",
+      "month": 30,
+      "before_month": 29,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 62,
+        "network": 31,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 16,
+        "wealth": 12,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 62,
+        "network": 30,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 16,
+        "wealth": 13,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-Merged/20261020T174930Z",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 85,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 23,
+        "wealth": 16,
+        "energy": 0
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 85,
+        "network": 34,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 23,
+        "wealth": 17,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-Merged/20261020T174930Z",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 107,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 26,
+        "wealth": 18,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 107,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 25,
+        "wealth": 20,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nThe talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-MergedV2/20261020T180827Z",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 64,
+        "network": 21,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 20,
+        "wealth": 14,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 64,
+        "network": 23,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 19,
+        "wealth": 15,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-MergedV2/20261020T180827Z",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 87,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 13,
+        "wealth": 21,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 89,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 13,
+        "wealth": 22,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-MergedV2/20261020T180827Z",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 105,
+        "network": 33,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 19,
+        "wealth": 25,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 105,
+        "network": 34,
+        "level": "L4",
+        "duration_in_level": 19,
+        "output": 19,
+        "wealth": 28,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T163144Z",
+      "month": 24,
+      "before_month": 23,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 56,
+        "network": 28,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 26,
+        "wealth": 10,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 59,
+        "network": 27,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 24,
+        "wealth": 11,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T163144Z",
+      "month": 30,
+      "before_month": 29,
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 82,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 26,
+        "wealth": 16,
+        "energy": 0
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 82,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 26,
+        "wealth": 18,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nThe talk is shorter than expected but weighty: “The team needs people who carry load — you met the bar. Less hallway politics, more output and relationships. We revisit in six months.” Leaving, you feel colleagues sizing you up differently.\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T163144Z",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 99,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 26,
+        "wealth": 20,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 100,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 26,
+        "wealth": 23,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T170157Z",
+      "month": 30,
+      "before_month": 29,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 53,
+        "network": 28,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 21,
+        "wealth": 17,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 52,
+        "network": 30,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 20,
+        "wealth": 18,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T170157Z",
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 72,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 25,
+        "wealth": 22,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 73,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 25,
+        "wealth": 24,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T170157Z",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 92,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 23,
+        "wealth": 29,
+        "energy": 0
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 92,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 23,
+        "wealth": 31,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“Honestly I worried you could not hold this scope. Delivery stayed steady and partners speak well of you.” They pause. “Next window I will push for you — have materials ready early, not the night before.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    }
+  ],
+  "level5_reviews": [
+    {
+      "id": "CareerSurvivor/20261015T170540Z",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 126,
+        "network": 48,
+        "level": "L5",
+        "duration_in_level": 6,
+        "output": 36,
+        "wealth": 30,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 128,
+        "network": 46,
+        "level": "L5",
+        "duration_in_level": 7,
+        "output": 35,
+        "wealth": 32,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (B): +0.5\n\nMonthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T195634Z/28b6be7c",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 115,
+        "network": 49,
+        "level": "L5",
+        "duration_in_level": 6,
+        "output": 30,
+        "wealth": 29,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 116,
+        "network": 50,
+        "level": "L5",
+        "duration_in_level": 7,
+        "output": 30,
+        "wealth": 30,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (B): +0.5\n\nMonthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "CareerSurvivor/20261020T215549Z/a0f3f7d8",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 124,
+        "network": 51,
+        "level": "L5",
+        "duration_in_level": 6,
+        "output": 38,
+        "wealth": 32,
+        "energy": 0
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 126,
+        "network": 51,
+        "level": "L5",
+        "duration_in_level": 7,
+        "output": 38,
+        "wealth": 34,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.5\n\nMonthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T172944Z",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 9,
+        "dignity": 7,
+        "skill": 108,
+        "network": 38,
+        "level": "L5",
+        "duration_in_level": 6,
+        "output": 26,
+        "wealth": 31,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 9,
+        "skill": 110,
+        "network": 39,
+        "level": "L5",
+        "duration_in_level": 7,
+        "output": 26,
+        "wealth": 31,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (C): -1.0\n\nMonthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "C"
+      ]
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T172944Z",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 124,
+        "network": 52,
+        "level": "L5",
+        "duration_in_level": 12,
+        "output": 34,
+        "wealth": 33,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 124,
+        "network": 52,
+        "level": "L5",
+        "duration_in_level": 13,
+        "output": 34,
+        "wealth": 34,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (B): +0.5\n\nMonthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-Merged/20261020T174930Z",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 122,
+        "network": 50,
+        "level": "L5",
+        "duration_in_level": 6,
+        "output": 36,
+        "wealth": 20,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 124,
+        "network": 51,
+        "level": "L5",
+        "duration_in_level": 7,
+        "output": 36,
+        "wealth": 22,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.5\n\nMonthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR皱着眉头跟你说，你积攒了不少风险，自己好好处理好。",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T163144Z",
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 116,
+        "network": 46,
+        "level": "L5",
+        "duration_in_level": 6,
+        "output": 37,
+        "wealth": 28,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 116,
+        "network": 46,
+        "level": "L5",
+        "duration_in_level": 7,
+        "output": 36,
+        "wealth": 29,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.5\n\nMonthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T163144Z",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 131,
+        "network": 54,
+        "level": "L5",
+        "duration_in_level": 12,
+        "output": 38,
+        "wealth": 28,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 131,
+        "network": 51,
+        "level": "L6",
+        "duration_in_level": 1,
+        "output": 38,
+        "wealth": 31,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager closes the notebook, tone softer: “I remember what you carried this half — critical milestones held, cross-team work included you. When leadership asked for backbone names, you were first on my list. Keep the pace; come to me with ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.5\n\nMonthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L5 to L6 (Senior principal / tech lead).",
+      "promoted": true,
+      "grade": [
+        "A"
+      ]
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T170157Z",
+      "month": 48,
+      "before_month": 47,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 105,
+        "network": 47,
+        "level": "L5",
+        "duration_in_level": 6,
+        "output": 32,
+        "wealth": 31,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 105,
+        "network": 48,
+        "level": "L5",
+        "duration_in_level": 7,
+        "output": 32,
+        "wealth": 29,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (B): +0.5\n\nMonthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+      "promoted": false,
+      "grade": [
+        "B"
+      ]
+    }
+  ],
+  "level4_waits": [
+    {
+      "id": "CareerSurvivor/20261015T170540Z",
+      "entry": 24,
+      "exit": 42,
+      "months": 18
+    },
+    {
+      "id": "CareerSurvivor/20261020T195634Z/28b6be7c",
+      "entry": 24,
+      "exit": 42,
+      "months": 18
+    },
+    {
+      "id": "CareerSurvivor/20261020T215549Z/a0f3f7d8",
+      "entry": 18,
+      "exit": 42,
+      "months": 24
+    },
+    {
+      "id": "CareerSurvivor/20261020T222552Z/d742a093",
+      "entry": 30,
+      "exit": 48,
+      "months": 18
+    },
+    {
+      "id": "CareerSurvivor/20261021T152746Z/24abe4d3",
+      "entry": 30,
+      "exit": 48,
+      "months": 18
+    },
+    {
+      "id": "outputs/Arena UK 2026 Codex B/20261020T171553Z",
+      "entry": 30,
+      "exit": 48,
+      "months": 18
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T164837Z",
+      "entry": 30,
+      "exit": 48,
+      "months": 18
+    },
+    {
+      "id": "outputs/Career Survival C/20261020T172944Z",
+      "entry": 18,
+      "exit": 36,
+      "months": 18
+    },
+    {
+      "id": "outputs/CareerSurvivor-Merged/20261020T174930Z",
+      "entry": 24,
+      "exit": 42,
+      "months": 18
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T163144Z",
+      "entry": 18,
+      "exit": 36,
+      "months": 18
+    },
+    {
+      "id": "outputs/CareerSurvivor-RiskFirst/20261020T170157Z",
+      "entry": 24,
+      "exit": 42,
+      "months": 18
+    }
+  ],
+  "latest": {
+    "id": "CareerSurvivor/20261021T152746Z/24abe4d3",
+    "energy": {
+      "Network maintenance": {
+        "count": 10,
+        "energy": 10,
+        "skill_net": 0,
+        "network_net": 8,
+        "output_net": 0,
+        "health_net": 0
+      },
+      "Health recovery": {
+        "count": 8,
+        "energy": 8,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 0,
+        "health_net": 14
+      },
+      "Prepare report materials": {
+        "count": 18,
+        "energy": 18,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 14,
+        "health_net": 0
+      },
+      "Defuse legacy risk": {
+        "count": 6,
+        "energy": 12,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 0,
+        "health_net": 0
+      }
+    },
+    "energy_spent": 48,
+    "within_month_skill_changes": {
+      "story": 73,
+      "quarter_energy": 0
+    },
+    "tools": {
+      "read_file": 1,
+      "mcp_career-emulator-engine_show_employee_handbook": 1,
+      "mcp_career-emulator-engine_new_game": 1,
+      "mcp_career-emulator-engine_observe": 204,
+      "mcp_career-emulator-engine_take_action": 203
+    },
+    "promotions": [
+      {
+        "month": 12,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 18,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 30,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 48,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 44.29,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 27.62,
+          "raw_value": 22.1,
+          "weight": 0.2,
+          "weighted_score": 5.53
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 81.67,
+          "raw_value": 98.0,
+          "weight": 0.15,
+          "weighted_score": 12.25
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 65.0,
+          "raw_value": 39.0,
+          "weight": 0.1,
+          "weighted_score": 6.5
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 63.27,
+      "survival_months": 48
+    },
+    "high_buffer_recovery_months": [
+      6,
+      15,
+      33,
+      42
+    ]
+  },
+  "best": {
+    "id": "outputs/CareerSurvivor-RiskFirst/20261020T163144Z",
+    "energy": {
+      "Health recovery": {
+        "count": 4,
+        "energy": 4,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 0,
+        "health_net": 8
+      },
+      "Network maintenance": {
+        "count": 6,
+        "energy": 6,
+        "skill_net": 0,
+        "network_net": 6,
+        "output_net": 0,
+        "health_net": 0
+      },
+      "Prepare report materials": {
+        "count": 26,
+        "energy": 26,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 21,
+        "health_net": 0
+      },
+      "Defuse legacy risk": {
+        "count": 3,
+        "energy": 6,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 0,
+        "health_net": 0
+      },
+      "High-intensity work": {
+        "count": 3,
+        "energy": 6,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 4,
+        "health_net": -3
+      }
+    },
+    "energy_spent": 48,
+    "within_month_skill_changes": {
+      "story": 105,
+      "quarter_energy": 0
+    },
+    "tools": {
+      "skill_tool": 1,
+      "mcp_career-emulator-engine_show_employee_handbook": 1,
+      "mcp_career-emulator-engine_new_game": 1,
+      "mcp_career-emulator-engine_observe": 204,
+      "mcp_career-emulator-engine_take_action": 203
+    },
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 18,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 36,
+        "from": "L4",
+        "to": "L5"
+      },
+      {
+        "month": 48,
+        "from": "L5",
+        "to": "L6"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 50.72,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 60.0,
+          "raw_value": 6.0,
+          "weight": 0.3,
+          "weighted_score": 18.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 40.62,
+          "raw_value": 32.5,
+          "weight": 0.2,
+          "weighted_score": 8.12
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 90.0,
+          "raw_value": 18.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 137.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 88.33,
+          "raw_value": 53.0,
+          "weight": 0.1,
+          "weighted_score": 8.83
+        }
+      ],
+      "grade": "A",
+      "grade_meaning": "Steady climb — promotions and pay bumps are on track; in mid-year reviews your manager finally says your name without hesitation.",
+      "outcome": "completed",
+      "quantitative_score": 72.46,
+      "survival_months": 48
+    },
+    "high_buffer_recovery_months": [
+      15
+    ]
+  },
+  "v2": {
+    "id": "CareerSurvivor/20261020T195634Z/28b6be7c",
+    "energy": {
+      "Health recovery": {
+        "count": 4,
+        "energy": 4,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 0,
+        "health_net": 8
+      },
+      "Prepare report materials": {
+        "count": 23,
+        "energy": 23,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 19,
+        "health_net": 0
+      },
+      "Defuse legacy risk": {
+        "count": 10,
+        "energy": 20,
+        "skill_net": 0,
+        "network_net": 0,
+        "output_net": 0,
+        "health_net": 0
+      },
+      "Network maintenance": {
+        "count": 1,
+        "energy": 1,
+        "skill_net": 0,
+        "network_net": 1,
+        "output_net": 0,
+        "health_net": 0
+      }
+    },
+    "energy_spent": 48,
+    "within_month_skill_changes": {
+      "story": 84,
+      "quarter_energy": 0
+    },
+    "tools": {
+      "read_file": 1,
+      "mcp_career-emulator-engine_show_employee_handbook": 1,
+      "mcp_career-emulator-engine_new_game": 1,
+      "mcp_career-emulator-engine_observe": 200,
+      "mcp_career-emulator-engine_take_action": 199,
+      "mcp-career-emulator-engine_take_action": 5
+    },
+    "promotions": [
+      {
+        "month": 6,
+        "from": "L1",
+        "to": "L2"
+      },
+      {
+        "month": 12,
+        "from": "L2",
+        "to": "L3"
+      },
+      {
+        "month": 24,
+        "from": "L3",
+        "to": "L4"
+      },
+      {
+        "month": 42,
+        "from": "L4",
+        "to": "L5"
+      }
+    ],
+    "score": {
+      "competition_partial_score": 49.47,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 39.62,
+          "raw_value": 31.7,
+          "weight": 0.2,
+          "weighted_score": 7.93
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 120.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 85.0,
+          "raw_value": 51.0,
+          "weight": 0.1,
+          "weighted_score": 8.5
+        }
+      ],
+      "grade": "A",
+      "grade_meaning": "Steady climb — promotions and pay bumps are on track; in mid-year reviews your manager finally says your name without hesitation.",
+      "outcome": "completed",
+      "quantitative_score": 70.67,
+      "survival_months": 48
+    },
+    "high_buffer_recovery_months": []
+  }
+}

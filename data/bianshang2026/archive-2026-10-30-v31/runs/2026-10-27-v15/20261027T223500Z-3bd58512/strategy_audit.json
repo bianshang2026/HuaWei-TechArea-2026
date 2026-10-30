@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 200,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 30,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L3",
+      "note": "Q10 energy 2/3: second Health recovery (1E, Health+2). First block verified +2 (6->8); Health is still the only stat below its ceiling and has been draining about a point a month, so a full buffer protects against the blackout ending.",
+      "call_id": "call_00_ZKnyBSNozD9ttx1GeKH51145"
+    },
+    {
+      "month": 33,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L3",
+      "note": "Q11 energy 2/3: Health recovery (1E, Health+2, capped to +1 at 10). Health 9 is the only visible stat below its ceiling; Skill 42, Output 16, Dignity 10 and Network 21 are all pinned at L3 caps, so this is the only productive stat use left. Blackout remains a hard game-over, so topping the buffer is",
+      "call_id": "call_00_54kmRFYxqCK9cTOFhu8q1263"
+    },
+    {
+      "month": 39,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Q13 energy 2/3: Health recovery (1E, Health+2). Health 8 is the lowest visible stat while Skill 57, Network 25, Output 26 and Dignity 10 are all above it, and blackout is an irreversible game-over. With a landmine warning live, holding a full health buffer matters more than one more point of network",
+      "call_id": "call_00_DirdXLNtKfNHczgzOsr89255"
+    },
+    {
+      "month": 42,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Q14 energy 1/3: Health recovery (1E, Health+2). Health 8 is the lowest visible stat and blackout is an irreversible game-over; this offer has met its advertised gain on every test. Skill 63, Network 35 and Output 25 all sit above it, so health is the binding constraint.",
+      "call_id": "call_00_sHDWQDVukDOc5WnvD7KZ0577"
+    }
+  ],
+  "tool_name_mismatches": [
+    {
+      "month": 3,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_dDCnAjQlNxl0Gc0UXNxe0699"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

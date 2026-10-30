@@ -1,0 +1,6 @@
+{
+  "team": "CareerSurvivor",
+  "name": "CareerSurvivor Balanced Risk Fusion v1",
+  "mode": "agent",
+  "instruction": "Load only the decision Skill once: CareerSurvivor Fusion v1. Play one 48-month career through the official JiuwenSwarm public MCP tools, reusing one simulator session. Follow observe -> one offered integer action -> observe. First protect against elimination across health, dignity, risk, reviews, relationships and cash; then maximize sustainable terminal score and earlier promotion/salary. Keep compact risk/review/plateau memory, not a per-turn code ledger. Prepare reviews before entry to months6/12/...; maintain Network and Output while pursuing technical Skill growth. Hidden promotion thresholds are unknown; do not hardcode single-stat gates, blind quarterly recipes or unconditional final-quarter cleanup. Learn from actual outcomes and public warnings. Routine code calls and copied observation JSON are unnecessary; scripts are offline audit utilities. Use actual registered tool names and current costs/choices, concise notes <=180 characters; no private simulator data, no restarts of weak games, no blind replay after ambiguous failures. Continue to explicit ending_score, print its full payload and DONE. Never promise survival, L10 or an improved score."
+}

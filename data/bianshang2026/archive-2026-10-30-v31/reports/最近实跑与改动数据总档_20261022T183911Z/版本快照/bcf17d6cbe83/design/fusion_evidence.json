@@ -1,0 +1,74 @@
+{
+  "version": "project-v8",
+  "created_at_utc": "2026-10-21T17:27:37.741871+00:00",
+  "active_skills": [
+    "decision"
+  ],
+  "previous_digest": "fddb69c58da6a45de825594470ac6ef3f41f77b8e8cb1398b80bd4c5dcdf0e01",
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\project-v8-20261021T172737Z",
+  "skill_sha256": "544190c855dc1e451d5ea0976fa45d562f1d3a5c06027d53ebcb5f5ec9739a24",
+  "verified_public_run_count": 19,
+  "reported_only_additional_runs": 4,
+  "historical_sources": [
+    {
+      "run": "20261021T152746Z/24abe4d3",
+      "version": "v7",
+      "score": 63.27,
+      "months": 48,
+      "level": 5
+    },
+    {
+      "run": "20261020T195634Z/28b6be7c",
+      "version": "v2",
+      "score": 70.67,
+      "months": 48,
+      "level": 5
+    },
+    {
+      "run": "CareerSurvivor-RiskFirst/20261020T163144Z",
+      "score": 72.46,
+      "months": 48,
+      "level": 6
+    }
+  ],
+  "reported_only_high_score": {
+    "score": 77.21,
+    "level": 6,
+    "raw_logs_available": false
+  },
+  "empirical_routine_output_plateaus": {
+    "L1": 3,
+    "L2": 6,
+    "L3": 16,
+    "L4": 26,
+    "L5": 38
+  },
+  "empirical_network_maintenance_plateaus": {
+    "L1": 3,
+    "L2": 7,
+    "L3": 21,
+    "L4": 36,
+    "L5": 54
+  },
+  "network_L1_story_counterexample_above_maintenance_plateau": true,
+  "official_constants_claimed": false,
+  "project_completion_guarantees_promotion": false,
+  "new_version_game_scores": [],
+  "paid_model_calls_started": 0,
+  "validation": {
+    "verified_at_utc": "2026-10-21T17:28:50.393839+00:00",
+    "existing_regression_tests_passed": 118,
+    "includes_archived_v6_checker_tests": true,
+    "official_overall_ok": true,
+    "skill_format_valid": true,
+    "preserved_existing_python_helpers": [
+      "skills/decision/scripts/agent_loop.py",
+      "skills/decision/scripts/decision_support.py"
+    ],
+    "paid_model_calls_started": 0,
+    "model_adherence_evaluated": false,
+    "new_version_game_score": null,
+    "scope": "policy/docs changed; no new runtime code or simulator change"
+  },
+  "behavior_improvement_proven": false
+}

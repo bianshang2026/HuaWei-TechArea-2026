@@ -1,0 +1,16 @@
+# Optional offline audit protocol
+
+Fusion v1 does not call this helper routinely during official play. The old protocol below is retained for reproducible offline diagnostics, not as a required gameplay workflow. Candidate terminal-value ranges are hypotheses; do not fabricate estimates or treat helper recommendations as official rewards.
+
+# Public evidence ledger protocol
+
+Use the available code tool; load `skills/decision/scripts/decision_support.py` with `runpy.run_path` in the agent workspace. Its functions use only Python stdlib and dictionaries. Keep JSON memory at `memory/career-<public session_id>.json`; never use a simulator database as memory. Paths are relative to the agent workspace; resolve the installed Skill location if the code tool uses another cwd.
+
+1. Initial observation: `ledger = update({}, observation)`; persist as JSON.
+2. After a confirmed action and fresh observe: `ledger = update(ledger, observation, {"choice": exact_previous_choice, "success": actual_success})`. Call once per action; if success is ambiguous recover from public logs first. Do not label ambiguous success true. Unsuccessful or cross-month deltas remain confounded.
+3. Before a quarterly commitment call `compare(ledger, candidates)`. Keep the returned compact result; do not print the whole ledger repeatedly. Save the updated ledger with code/file tools. Reload it only on subsequent tool invocations/context loss. CLI alternative: `python skills/decision/scripts/decision_support.py --state memory/career-SESSION.json`, with a JSON request on stdin (`observation`, optional `executed_action`, optional `candidates`).
+4. An admissible recommendation requires exact offered choice, `elimination_risk: "screened"` (means examined with evidence, never guaranteed safe), `survival_evidence`, `terminal_evidence`, and a finite ordered `terminal_gain_range: [lower, upper]`. These are explicitly estimated net final-score gains under a common scenario, including losses, foregone alternatives, later salary and future effects. Never pass raw Skill vs Network as comparable units or invent estimates. Known elimination uses `elimination_risk: "known"`; unresolved severe uncertainty stays unscreened.
+5. A previously ineffective context also requires `changed_context_or_delayed_benefit_evidence` to justify reconsideration. This is an evidence requirement, not permission to fabricate a story. A new target-stat starting value/level/phase is a new context; zero effect at a cap does not prevent recovery after a real loss.
+6. No recommendation means revise evidence or use a qualitative least-harmful reassessment; it is not permission to freeze, restart, guess a new choice ID or invent thresholds. When ranges overlap, a recommendation is a conservative ordering, not a proven optimum. Review warnings remain active until an actual stronger review; dropping the warning manually does not repair performance.
+
+Target mappings cover public handbook labels; unknown action labels remain unknown rather than assumed useless. Cross-month delta attribution is deliberately conservative. Hidden risk, story prerequisites and delayed reputation cannot be inferred from zero visible delta alone. The helper does not calculate the simulator's hidden promotion formula or alter MCP tools; actual usage by the official agent must be verified in a future authorized run.

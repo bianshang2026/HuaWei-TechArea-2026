@@ -1,0 +1,11 @@
+# Why the choice method was rewritten
+
+The v18 development run stopped at month 21/L2 after the user reported API-account funds exhausted. It had no official ending score. Its formal reviews were C, C and D; the last D cited cooperation, risk and output. Decision notes still used the sizes of raw Skill and Output to declare what mattered. An earlier resource calculation was reformatted before printing, removing its diagnostic envelope, and its input was rebuilt by hand. Existing software tests had not established model compliance or good judgement.
+
+This revision teaches how to choose: identify the current problem and affected commitments, compare two genuinely feasible options, examine supported benefit and opportunity cost, connect the decision to the next review and remaining career, then verify and revise. It asks whether an option actually addresses the cause or only sounds professional, balanced or visible. A short action note records the relevant tradeoff and next evidence, without requiring a transcript of deliberation.
+
+Monthly preparation is explicit, while formal grades and actual advancement are independently confirmed. A favourable grade does not establish promotion; poor performance requires a response to the specific gaps. Health supports sustainable work and is not the default target to maximise. Relevant participation threats retain protection. The policy does not force project, reporting, learning, mentorship, rotation, overwork or retreat as a permanent answer.
+
+Numerical helpers remain unchanged and advisory. Input instructions now emphasise original public JSON and complete, unchanged output; filtering away audit_kind and official_action_executed cannot serve as a preserved receipt. Local continuation prompts are consolidated around the same method. No prior-run thresholds, private mechanics, event-answer mapping, new MCP or official-loop modification is added.
+
+This is an instruction revision motivated by recorded failures, not a new score. The account is not used for a model-driven test, and the interrupted v18 session is not resumed. Offline regression and official structural checks can establish package consistency and preserve helper behaviour; they cannot guarantee correct choices, A/S ratings, L6/L10, survival or lower cost. The final English presentation video is still missing.

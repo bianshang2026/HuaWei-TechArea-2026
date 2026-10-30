@@ -1,0 +1,142 @@
+[
+  {
+    "run": "CareerSurvivor/20261015T170540Z",
+    "historical_quantitative_score": 70.16,
+    "survival_months": 48,
+    "reported_total_tokens": 61474686,
+    "tokens_per_month": 1280722.625,
+    "token_efficiency_under_20261026_public_formula": 68.771095,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261015T204719Z/c9fca584",
+    "historical_quantitative_score": null,
+    "survival_months": null,
+    "reported_total_tokens": null,
+    "tokens_per_month": null,
+    "token_efficiency_under_20261026_public_formula": null,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261015T205449Z/8f361bb8",
+    "historical_quantitative_score": 26.89,
+    "survival_months": 24,
+    "reported_total_tokens": 16353517,
+    "tokens_per_month": 681396.5416666666,
+    "token_efficiency_under_20261026_public_formula": 50.0,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261019T220652Z/14b342be",
+    "historical_quantitative_score": 60.1,
+    "survival_months": 48,
+    "reported_total_tokens": 61532185,
+    "tokens_per_month": 1281920.5208333333,
+    "token_efficiency_under_20261026_public_formula": 68.72317916666667,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261020T192048Z/b46ee80b",
+    "historical_quantitative_score": 58.48,
+    "survival_months": 48,
+    "reported_total_tokens": 51595982,
+    "tokens_per_month": 1074916.2916666667,
+    "token_efficiency_under_20261026_public_formula": 77.00334833333332,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261020T195634Z/28b6be7c",
+    "historical_quantitative_score": 70.67,
+    "survival_months": 48,
+    "reported_total_tokens": 46984176,
+    "tokens_per_month": 978837.0,
+    "token_efficiency_under_20261026_public_formula": 80.84652,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261020T215549Z/a0f3f7d8",
+    "historical_quantitative_score": 69.78,
+    "survival_months": 48,
+    "reported_total_tokens": 48201401,
+    "tokens_per_month": 1004195.8541666666,
+    "token_efficiency_under_20261026_public_formula": 79.83216583333333,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261020T222552Z/d742a093",
+    "historical_quantitative_score": 63.57,
+    "survival_months": 48,
+    "reported_total_tokens": 49927998,
+    "tokens_per_month": 1040166.625,
+    "token_efficiency_under_20261026_public_formula": 78.393335,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261021T003427Z/761da979",
+    "historical_quantitative_score": 35.46,
+    "survival_months": 26,
+    "reported_total_tokens": 18375065,
+    "tokens_per_month": 706733.2692307692,
+    "token_efficiency_under_20261026_public_formula": 50.0,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261021T005952Z/e39d7157",
+    "historical_quantitative_score": 38.61,
+    "survival_months": 41,
+    "reported_total_tokens": 45546505,
+    "tokens_per_month": 1110890.3658536586,
+    "token_efficiency_under_20261026_public_formula": 50.0,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261021T152746Z/24abe4d3",
+    "historical_quantitative_score": 63.27,
+    "survival_months": 48,
+    "reported_total_tokens": 48660991,
+    "tokens_per_month": 1013770.6458333334,
+    "token_efficiency_under_20261026_public_formula": 79.44917416666667,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261021T172918Z/6f5b1f59",
+    "historical_quantitative_score": 25.73,
+    "survival_months": 24,
+    "reported_total_tokens": 16890376,
+    "tokens_per_month": 703765.6666666666,
+    "token_efficiency_under_20261026_public_formula": 50.0,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261022T142428Z/66ae3f23",
+    "historical_quantitative_score": 64.39,
+    "survival_months": 48,
+    "reported_total_tokens": 53062845,
+    "tokens_per_month": 1105475.9375,
+    "token_efficiency_under_20261026_public_formula": 75.7809625,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  },
+  {
+    "run": "CareerSurvivor/20261022T172309Z/028cb424",
+    "historical_quantitative_score": 22.37,
+    "survival_months": 8,
+    "reported_total_tokens": 3498564,
+    "tokens_per_month": 437320.5,
+    "token_efficiency_under_20261026_public_formula": 50.0,
+    "official_version_score": null,
+    "note": "Historical illustration only; not a new official evaluation, not a three-run mean, no Skill-design score assumed."
+  }
+]

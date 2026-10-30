@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "session_id": "ea293987019e418e854503b4b9bab6e8",
+  "revision": 175,
+  "month": 41,
+  "level": "L4",
+  "risk_evidence": "critical",
+  "event_title": null,
+  "next_review": null,
+  "expected_action_tool": "mcp_career-emulator-engine_take_action",
+  "development_context": {
+    "level": "L4",
+    "scope_known": true,
+    "responsibility_scope": "critical_system_impact",
+    "planning_direction": "Develop critical-system responsibility and major-project impact; maintain collaboration and delivery.",
+    "first_observed_at_level_month": 36,
+    "observed_pillar_changes_at_this_level": {
+      "skill": 8,
+      "network": 13,
+      "output": 0
+    },
+    "missed_reviews_observed_at_this_level": [],
+    "last_observed_level_change": {
+      "month": 36,
+      "from": "L3",
+      "to": "L4"
+    },
+    "next_review": null,
+    "remaining_review_windows": 0,
+    "planning_horizon": "survival_and_realizable_terminal_value",
+    "instruction": "On a level change, rebuild the joint Skill/Network/Output plan from current feedback, actual offered opportunities, losses and realized gains. Do not transfer old thresholds or rank gaps by raw magnitude. Role scope is a planning interpretation, not the hidden promotion formula."
+  },
+  "pillars": {
+    "skill": 50,
+    "network": 32,
+    "output": 16
+  },
+  "candidate_checks": [],
+  "recent_warnings": [
+    {
+      "id": 1,
+      "code": "tool_name_mismatch",
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_BWBCM3QqqevRwVkRd5GK9679"
+    },
+    {
+      "id": 2,
+      "code": "level_changed_replan",
+      "month": 6,
+      "from": "L1",
+      "to": "L2",
+      "reason": "Old-level bottleneck hypotheses need fresh public evidence; survival constraints remain."
+    },
+    {
+      "id": 3,
+      "code": "major_blowup_observed",
+      "month": 11
+    },
+    {
+      "id": 4,
+      "code": "review_without_promotion",
+      "month": 12,
+      "level": "L2",
+      "pillars": {
+        "skill": 21,
+        "network": 7,
+        "output": 3
+      }
+    },
+    {
+      "id": 5,
+      "code": "review_without_promotion",
+      "month": 18,
+      "level": "L2",
+      "pillars": {
+        "skill": 21,
+        "network": 7,
+        "output": 4
+      }
+    },
+    {
+      "id": 6,
+      "code": "tool_name_mismatch",
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_Ndzgbfguo7525wUTSWru6656"
+    },
+    {
+      "id": 7,
+      "code": "level_changed_replan",
+      "month": 24,
+      "from": "L2",
+      "to": "L3",
+      "reason": "Old-level bottleneck hypotheses need fresh public evidence; survival constraints remain."
+    },
+    {
+      "id": 8,
+      "code": "tool_name_mismatch",
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_GDeetOMOW42K755COgHF6949"
+    },
+    {
+      "id": 9,
+      "code": "review_without_promotion",
+      "month": 30,
+      "level": "L3",
+      "pillars": {
+        "skill": 36,
+        "network": 17,
+        "output": 15
+      }
+    },
+    {
+      "id": 10,
+      "code": "level_changed_replan",
+      "month": 36,
+      "from": "L3",
+      "to": "L4",
+      "reason": "Old-level bottleneck hypotheses need fresh public evidence; survival constraints remain."
+    }
+  ],
+  "warning_count": 10,
+  "feedback_read_requests": 13,
+  "unparseable_rows": 0,
+  "major_incidents": [
+    {
+      "month": 11,
+      "evidence": "Old landmines detonate together"
+    }
+  ],
+  "incident_response_pending": false,
+  "notice": "Public evidence/policy checks only. No hidden promotion formula; no action interception. Read requests and CORRECT text do not prove compliance."
+}

@@ -1,0 +1,3334 @@
+[
+  {
+    "session_id": "c8f13436a51e42daa60146205272b6a2",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T164546Z"
+    ],
+    "score": {
+      "competition_partial_score": 19.81,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 10.0,
+          "raw_value": 1.0,
+          "weight": 0.3,
+          "weighted_score": 3.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 0.87,
+          "raw_value": 0.7,
+          "weight": 0.2,
+          "weighted_score": 0.17
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 90.0,
+          "raw_value": 18.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 7.5,
+          "raw_value": 9.0,
+          "weight": 0.15,
+          "weighted_score": 1.12
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 5.0,
+          "raw_value": 3.0,
+          "weight": 0.1,
+          "weighted_score": 0.5
+        }
+      ],
+      "grade": "E",
+      "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+      "outcome": "eliminated",
+      "quantitative_score": 28.3,
+      "survival_months": 12
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "bdeb7a87f7304ae481ba42a0dacd0948",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T171553Z"
+    ],
+    "score": {
+      "competition_partial_score": 45.01,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 27.75,
+          "raw_value": 22.2,
+          "weight": 0.2,
+          "weighted_score": 5.55
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 90.0,
+          "raw_value": 108.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 60.0,
+          "raw_value": 36.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 64.3,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "session_id": "13dc7fc61b3b4639afeaadbf8104271b",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T164837Z"
+    ],
+    "score": {
+      "competition_partial_score": 46.02,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 34.12,
+          "raw_value": 27.3,
+          "weight": 0.2,
+          "weighted_score": 6.83
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 85.0,
+          "raw_value": 102.0,
+          "weight": 0.15,
+          "weighted_score": 12.75
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 61.67,
+          "raw_value": 37.0,
+          "weight": 0.1,
+          "weighted_score": 6.17
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 65.74,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "session_id": "914062030a8e49edb2030c3423f327d9",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T172944Z"
+    ],
+    "score": {
+      "competition_partial_score": 47.51,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 44.38,
+          "raw_value": 35.5,
+          "weight": 0.2,
+          "weighted_score": 8.88
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 127.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.1,
+          "weighted_score": 5.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 90.0,
+          "raw_value": 54.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 67.88,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      },
+      {
+        "month": 42,
+        "level": "L5",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "4c625256d7364718a3988fcaab1dfc62",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-MergedV2\\20261020T180827Z"
+    ],
+    "score": {
+      "competition_partial_score": 44.47,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 36.0,
+          "raw_value": 28.8,
+          "weight": 0.2,
+          "weighted_score": 7.2
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 90.0,
+          "raw_value": 108.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 58.33,
+          "raw_value": 35.0,
+          "weight": 0.1,
+          "weighted_score": 5.83
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 63.53,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "cca9f325be4145f293291a47a3de379e",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-Merged\\20261020T174930Z"
+    ],
+    "score": {
+      "competition_partial_score": 45.4,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 30.12,
+          "raw_value": 24.1,
+          "weight": 0.2,
+          "weighted_score": 6.03
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 127.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.1,
+          "weighted_score": 5.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 88.33,
+          "raw_value": 53.0,
+          "weight": 0.1,
+          "weighted_score": 8.83
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 64.86,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "b21aa8fc10254919bd45688fdaec48e9",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T163144Z"
+    ],
+    "score": {
+      "competition_partial_score": 50.72,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 60.0,
+          "raw_value": 6.0,
+          "weight": 0.3,
+          "weighted_score": 18.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 40.62,
+          "raw_value": 32.5,
+          "weight": 0.2,
+          "weighted_score": 8.12
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 90.0,
+          "raw_value": 18.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 137.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 88.33,
+          "raw_value": 53.0,
+          "weight": 0.1,
+          "weighted_score": 8.83
+        }
+      ],
+      "grade": "A",
+      "grade_meaning": "Steady climb — promotions and pay bumps are on track; in mid-year reviews your manager finally says your name without hesitation.",
+      "outcome": "completed",
+      "quantitative_score": 72.46,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      },
+      {
+        "month": 42,
+        "level": "L5",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L6",
+        "grade": "A",
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "session_id": "f8069e44e167467c89d6759189a97880",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T170157Z"
+    ],
+    "score": {
+      "competition_partial_score": 48.54,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 38.38,
+          "raw_value": 30.7,
+          "weight": 0.2,
+          "weighted_score": 7.68
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 90.0,
+          "raw_value": 108.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 81.67,
+          "raw_value": 49.0,
+          "weight": 0.1,
+          "weighted_score": 8.17
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 69.34,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "3f32d19ccf0d48aba356ac241787b814",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor\\20261020T155114Z"
+    ],
+    "score": {
+      "competition_partial_score": 11.29,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 10.0,
+          "raw_value": 1.0,
+          "weight": 0.3,
+          "weighted_score": 3.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 1.25,
+          "raw_value": 1.0,
+          "weight": 0.2,
+          "weighted_score": 0.25
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 75.0,
+          "raw_value": 15.0,
+          "weight": 0.15,
+          "weighted_score": 11.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 7.5,
+          "raw_value": 9.0,
+          "weight": 0.15,
+          "weighted_score": 1.12
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 0.0,
+          "raw_value": 10.0,
+          "weight": 0.1,
+          "weighted_score": 0.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 5.0,
+          "raw_value": 3.0,
+          "weight": 0.1,
+          "weighted_score": 0.5
+        }
+      ],
+      "grade": "E",
+      "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+      "outcome": "eliminated",
+      "quantitative_score": 16.12,
+      "survival_months": 13
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "c53e7c49e8304840a6bf839273966f5a",
+    "environment": "engine=?;data=?",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z"
+    ],
+    "score": {
+      "competition_partial_score": 49.11,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 42.88,
+          "raw_value": 34.3,
+          "weight": 0.2,
+          "weighted_score": 8.58
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 131.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 83.33,
+          "raw_value": 50.0,
+          "weight": 0.1,
+          "weighted_score": 8.33
+        }
+      ],
+      "grade": "A",
+      "grade_meaning": "Steady climb — promotions and pay bumps are on track; in mid-year reviews your manager finally says your name without hesitation.",
+      "outcome": "completed",
+      "quantitative_score": 70.16,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+    "environment": "engine=1.0.4;data=1.0.4",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584"
+    ],
+    "score": {},
+    "reviews": []
+  },
+  {
+    "session_id": "b0a7d97a31254643901ecc1397e2f261",
+    "environment": "engine=1.0.4;data=1.0.4",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8"
+    ],
+    "score": {
+      "competition_partial_score": 18.82,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 10.0,
+          "raw_value": 1.0,
+          "weight": 0.3,
+          "weighted_score": 3.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 3.0,
+          "raw_value": 2.4,
+          "weight": 0.2,
+          "weighted_score": 0.6
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 80.0,
+          "raw_value": 16.0,
+          "weight": 0.15,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 7.5,
+          "raw_value": 9.0,
+          "weight": 0.15,
+          "weighted_score": 1.12
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 1.67,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 0.17
+        }
+      ],
+      "grade": "E",
+      "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+      "outcome": "eliminated",
+      "quantitative_score": 26.89,
+      "survival_months": 24
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 18,
+        "level": "L1",
+        "grade": "D",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "b432ef5d2014488abce675e47fe21747",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be"
+    ],
+    "score": {
+      "competition_partial_score": 42.07,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 30.5,
+          "raw_value": 24.4,
+          "weight": 0.2,
+          "weighted_score": 6.1
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 78.33,
+          "raw_value": 94.0,
+          "weight": 0.15,
+          "weighted_score": 11.75
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 60.0,
+          "raw_value": 36.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 60.1,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "d4857279211348149a1d8d8f83db0357",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b"
+    ],
+    "score": {
+      "competition_partial_score": 40.93,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 20.5,
+          "raw_value": 16.4,
+          "weight": 0.2,
+          "weighted_score": 4.1
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 75.83,
+          "raw_value": 91.0,
+          "weight": 0.15,
+          "weighted_score": 11.37
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 60.0,
+          "raw_value": 36.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ],
+      "grade": "C",
+      "grade_meaning": "Barely hanging on — not being cut counts as a win; bonus barely covers delivery dinners. Round two starts now.",
+      "outcome": "completed",
+      "quantitative_score": 58.48,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "a68a981e8e8a4ac289d9d3c88385b291",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c"
+    ],
+    "score": {
+      "competition_partial_score": 49.47,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 39.62,
+          "raw_value": 31.7,
+          "weight": 0.2,
+          "weighted_score": 7.93
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 120.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 85.0,
+          "raw_value": 51.0,
+          "weight": 0.1,
+          "weighted_score": 8.5
+        }
+      ],
+      "grade": "A",
+      "grade_meaning": "Steady climb — promotions and pay bumps are on track; in mid-year reviews your manager finally says your name without hesitation.",
+      "outcome": "completed",
+      "quantitative_score": 70.67,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "3c45766b405544bfa90d04a6b241de26",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8"
+    ],
+    "score": {
+      "competition_partial_score": 48.84,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 43.88,
+          "raw_value": 35.1,
+          "weight": 0.2,
+          "weighted_score": 8.78
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 100.0,
+          "raw_value": 125.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 70.0,
+          "raw_value": 3.0,
+          "weight": 0.1,
+          "weighted_score": 7.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 90.0,
+          "raw_value": 54.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 69.78,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "e54136611a104dfc8ab1455c615263af",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093"
+    ],
+    "score": {
+      "competition_partial_score": 44.5,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 27.62,
+          "raw_value": 22.1,
+          "weight": 0.2,
+          "weighted_score": 5.53
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 95.0,
+          "raw_value": 19.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 84.17,
+          "raw_value": 101.0,
+          "weight": 0.15,
+          "weighted_score": 12.62
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 61.67,
+          "raw_value": 37.0,
+          "weight": 0.1,
+          "weighted_score": 6.17
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 63.57,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "session_id": "3b28ec7609cb436791fb2a522ed73224",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979"
+    ],
+    "score": {
+      "competition_partial_score": 24.82,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 5.0,
+          "raw_value": 4.0,
+          "weight": 0.2,
+          "weighted_score": 1.0
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 90.0,
+          "raw_value": 18.0,
+          "weight": 0.15,
+          "weighted_score": 13.5
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 37.5,
+          "raw_value": 45.0,
+          "weight": 0.15,
+          "weighted_score": 5.62
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 0.0,
+          "raw_value": 10.0,
+          "weight": 0.1,
+          "weighted_score": 0.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 33.33,
+          "raw_value": 20.0,
+          "weight": 0.1,
+          "weighted_score": 3.33
+        }
+      ],
+      "grade": "D",
+      "grade_meaning": "Mid-course exit — your resume gains a chapter you would rather skip; in interviews you say the role was not the right fit.",
+      "outcome": "eliminated",
+      "quantitative_score": 35.46,
+      "survival_months": 26
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "session_id": "ea293987019e418e854503b4b9bab6e8",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157"
+    ],
+    "score": {
+      "competition_partial_score": 27.03,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 40.0,
+          "raw_value": 4.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 11.37,
+          "raw_value": 9.1,
+          "weight": 0.2,
+          "weighted_score": 2.27
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 85.0,
+          "raw_value": 17.0,
+          "weight": 0.15,
+          "weighted_score": 12.75
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 41.67,
+          "raw_value": 50.0,
+          "weight": 0.15,
+          "weighted_score": 6.25
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 0.0,
+          "raw_value": 10.0,
+          "weight": 0.1,
+          "weighted_score": 0.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 53.33,
+          "raw_value": 32.0,
+          "weight": 0.1,
+          "weighted_score": 5.33
+        }
+      ],
+      "grade": "D",
+      "grade_meaning": "Mid-course exit — your resume gains a chapter you would rather skip; in interviews you say the role was not the right fit.",
+      "outcome": "eliminated",
+      "quantitative_score": 38.61,
+      "survival_months": 41
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 18,
+        "level": "L2",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "session_id": "0702c8751dc84c5195edce4a75548e2f",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3"
+    ],
+    "score": {
+      "competition_partial_score": 44.29,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 27.62,
+          "raw_value": 22.1,
+          "weight": 0.2,
+          "weighted_score": 5.53
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 81.67,
+          "raw_value": 98.0,
+          "weight": 0.15,
+          "weighted_score": 12.25
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 65.0,
+          "raw_value": 39.0,
+          "weight": 0.1,
+          "weighted_score": 6.5
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 63.27,
+      "survival_months": 48
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "session_id": "11e419a932894246b1864d97eef78d25",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59"
+    ],
+    "score": {
+      "competition_partial_score": 18.01,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 10.0,
+          "raw_value": 1.0,
+          "weight": 0.3,
+          "weighted_score": 3.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 8.88,
+          "raw_value": 7.1,
+          "weight": 0.2,
+          "weighted_score": 1.78
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 70.0,
+          "raw_value": 14.0,
+          "weight": 0.15,
+          "weighted_score": 10.5
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 7.5,
+          "raw_value": 9.0,
+          "weight": 0.15,
+          "weighted_score": 1.12
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 3.33,
+          "raw_value": 2.0,
+          "weight": 0.1,
+          "weighted_score": 0.33
+        }
+      ],
+      "grade": "E",
+      "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+      "outcome": "eliminated",
+      "quantitative_score": 25.73,
+      "survival_months": 24
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 18,
+        "level": "L1",
+        "grade": "D",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L1",
+        "grade": "D",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "474b38bae5d8459599ede654c3188359",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23"
+    ],
+    "score": {
+      "competition_partial_score": 45.07,
+      "completed": true,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 50.0,
+          "raw_value": 5.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 25.5,
+          "raw_value": 20.4,
+          "weight": 0.2,
+          "weighted_score": 5.1
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 100.0,
+          "raw_value": 20.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 87.5,
+          "raw_value": 105.0,
+          "weight": 0.15,
+          "weighted_score": 13.12
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 100.0,
+          "raw_value": 0.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 61.67,
+          "raw_value": 37.0,
+          "weight": 0.1,
+          "weighted_score": 6.17
+        }
+      ],
+      "grade": "B",
+      "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+      "outcome": "completed",
+      "quantitative_score": 64.39,
+      "survival_months": 48
+    },
+    "reviews": []
+  },
+  {
+    "session_id": "61f637610e714a9d846309a430c9fa7e",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424"
+    ],
+    "score": {
+      "competition_partial_score": 15.66,
+      "completed": false,
+      "dimensions": [
+        {
+          "label": "Career level",
+          "name": "level",
+          "normalized_score": 10.0,
+          "raw_value": 1.0,
+          "weight": 0.3,
+          "weighted_score": 3.0
+        },
+        {
+          "label": "Total wealth",
+          "name": "wealth",
+          "normalized_score": 1.0,
+          "raw_value": 0.8,
+          "weight": 0.2,
+          "weighted_score": 0.2
+        },
+        {
+          "label": "Health & dignity",
+          "name": "resilience",
+          "normalized_score": 60.0,
+          "raw_value": 12.0,
+          "weight": 0.15,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Professional skill",
+          "name": "skill",
+          "normalized_score": 6.67,
+          "raw_value": 8.0,
+          "weight": 0.15,
+          "weighted_score": 1.0
+        },
+        {
+          "label": "Risk control",
+          "name": "risk_control",
+          "normalized_score": 90.0,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "label": "Workplace network",
+          "name": "network",
+          "normalized_score": 1.67,
+          "raw_value": 1.0,
+          "weight": 0.1,
+          "weighted_score": 0.17
+        }
+      ],
+      "grade": "E",
+      "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+      "outcome": "eliminated",
+      "quantitative_score": 22.37,
+      "survival_months": 8
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "5ee2fb8267e249388b9784db279c194d",
+    "environment": "engine=1.0.5;data=1.0.5",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228"
+    ],
+    "score": null,
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T210307Z\\d83c4319",
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211309Z\\recovery-d83c4319",
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319"
+    ],
+    "score": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 73.12,
+      "competition_partial_score": 51.19,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 36.5,
+          "normalized_score": 45.62,
+          "weight": 0.2,
+          "weighted_score": 9.12
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 132.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 0.0,
+          "normalized_score": 100.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 54.0,
+          "normalized_score": 90.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "A",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b"
+    ],
+    "score": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 73.07,
+      "competition_partial_score": 51.15,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 37.6,
+          "normalized_score": 47.0,
+          "weight": 0.2,
+          "weighted_score": 9.4
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 130.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 0.0,
+          "normalized_score": 100.0,
+          "weight": 0.1,
+          "weighted_score": 10.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 52.0,
+          "normalized_score": 86.67,
+          "weight": 0.1,
+          "weighted_score": 8.67
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512"
+    ],
+    "score": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 54.08,
+      "competition_partial_score": 37.85,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 4.0,
+          "normalized_score": 40.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 24.3,
+          "normalized_score": 30.38,
+          "weight": 0.2,
+          "weighted_score": 6.08
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 19.0,
+          "normalized_score": 95.0,
+          "weight": 0.15,
+          "weighted_score": 14.25
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 86.0,
+          "normalized_score": 71.67,
+          "weight": 0.15,
+          "weighted_score": 10.75
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.1,
+          "weighted_score": 5.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 36.0,
+          "normalized_score": 60.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3"
+    ],
+    "score": {
+      "outcome": "eliminated",
+      "survival_months": 24,
+      "completed": false,
+      "quantitative_score": 16.98,
+      "competition_partial_score": 11.89,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 1.0,
+          "normalized_score": 10.0,
+          "weight": 0.3,
+          "weighted_score": 3.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 6.1,
+          "normalized_score": 7.62,
+          "weight": 0.2,
+          "weighted_score": 1.53
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 12.0,
+          "normalized_score": 60.0,
+          "weight": 0.15,
+          "weighted_score": 9.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 9.0,
+          "normalized_score": 7.5,
+          "weight": 0.15,
+          "weighted_score": 1.12
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 8.0,
+          "normalized_score": 20.0,
+          "weight": 0.1,
+          "weighted_score": 2.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 2.0,
+          "normalized_score": 3.33,
+          "weight": 0.1,
+          "weighted_score": 0.33
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 18,
+        "level": "L1",
+        "grade": "D",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L1",
+        "grade": "D",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e"
+    ],
+    "score": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 60.68,
+      "competition_partial_score": 42.48,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 23.4,
+          "normalized_score": 29.25,
+          "weight": 0.2,
+          "weighted_score": 5.85
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 15.0,
+          "normalized_score": 75.0,
+          "weight": 0.15,
+          "weighted_score": 11.25
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 106.0,
+          "normalized_score": 88.33,
+          "weight": 0.15,
+          "weighted_score": 13.25
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 1.0,
+          "normalized_score": 90.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 38.0,
+          "normalized_score": 63.33,
+          "weight": 0.1,
+          "weighted_score": 6.33
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L2",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "session_id": "7c7bc7f73c0c4d54af7e854554eb155a",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T012958Z\\3b21f8d2"
+    ],
+    "score": {},
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L2",
+        "grade": "D",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "5077570ecbc8409cabbbd3a41acf1edf",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T154541Z\\1baf78b2"
+    ],
+    "score": {
+      "outcome": "eliminated",
+      "survival_months": 18,
+      "completed": false,
+      "quantitative_score": 24.18,
+      "competition_partial_score": 16.93,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 3.0,
+          "normalized_score": 30.0,
+          "weight": 0.3,
+          "weighted_score": 9.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 2.9,
+          "normalized_score": 3.62,
+          "weight": 0.2,
+          "weighted_score": 0.72
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 14.0,
+          "normalized_score": 70.0,
+          "weight": 0.15,
+          "weighted_score": 10.5
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 21.0,
+          "normalized_score": 17.5,
+          "weight": 0.15,
+          "weighted_score": 2.62
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 10.0,
+          "normalized_score": 0.0,
+          "weight": 0.1,
+          "weighted_score": 0.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 8.0,
+          "normalized_score": 13.33,
+          "weight": 0.1,
+          "weighted_score": 1.33
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "session_id": "c556eedf84504993a3bf5bdedaf7bf30",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T162752Z\\dd5d9a0d"
+    ],
+    "score": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 48.33,
+      "competition_partial_score": 33.83,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 4.0,
+          "normalized_score": 40.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 19.3,
+          "normalized_score": 24.13,
+          "weight": 0.2,
+          "weighted_score": 4.83
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 17.0,
+          "normalized_score": 85.0,
+          "weight": 0.15,
+          "weighted_score": 12.75
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 78.0,
+          "normalized_score": 65.0,
+          "weight": 0.15,
+          "weighted_score": 9.75
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 7.0,
+          "normalized_score": 30.0,
+          "weight": 0.1,
+          "weighted_score": 3.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 36.0,
+          "normalized_score": 60.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L1",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L2",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "3e452959876e41ce89ea2cb2d833e178",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T175017Z\\fff71766"
+    ],
+    "score": {
+      "outcome": "eliminated",
+      "survival_months": 30,
+      "completed": false,
+      "quantitative_score": 37.5,
+      "competition_partial_score": 26.25,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 4.0,
+          "normalized_score": 40.0,
+          "weight": 0.3,
+          "weighted_score": 12.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 10.0,
+          "normalized_score": 12.5,
+          "weight": 0.2,
+          "weighted_score": 2.5
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 13.0,
+          "normalized_score": 65.0,
+          "weight": 0.15,
+          "weighted_score": 9.75
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 58.0,
+          "normalized_score": 48.33,
+          "weight": 0.15,
+          "weighted_score": 7.25
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 10.0,
+          "normalized_score": 0.0,
+          "weight": 0.1,
+          "weighted_score": 0.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 36.0,
+          "normalized_score": 60.0,
+          "weight": 0.1,
+          "weighted_score": 6.0
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L3",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 24,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      }
+    ]
+  },
+  {
+    "session_id": "18d1d01eeefa493faeeb6ebfd6a2ff3c",
+    "environment": "engine=1.0.6;data=1.0.8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T184315Z\\da64b563"
+    ],
+    "score": {
+      "outcome": "completed",
+      "survival_months": 48,
+      "completed": true,
+      "quantitative_score": 65.51,
+      "competition_partial_score": 45.86,
+      "dimensions": [
+        {
+          "name": "level",
+          "label": "Career level",
+          "raw_value": 5.0,
+          "normalized_score": 50.0,
+          "weight": 0.3,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "wealth",
+          "label": "Total wealth",
+          "raw_value": 28.7,
+          "normalized_score": 35.88,
+          "weight": 0.2,
+          "weighted_score": 7.18
+        },
+        {
+          "name": "resilience",
+          "label": "Health & dignity",
+          "raw_value": 20.0,
+          "normalized_score": 100.0,
+          "weight": 0.15,
+          "weighted_score": 15.0
+        },
+        {
+          "name": "skill",
+          "label": "Professional skill",
+          "raw_value": 104.0,
+          "normalized_score": 86.67,
+          "weight": 0.15,
+          "weighted_score": 13.0
+        },
+        {
+          "name": "risk_control",
+          "label": "Risk control",
+          "raw_value": 1.0,
+          "normalized_score": 90.0,
+          "weight": 0.1,
+          "weighted_score": 9.0
+        },
+        {
+          "name": "network",
+          "label": "Workplace network",
+          "raw_value": 38.0,
+          "normalized_score": 63.33,
+          "weight": 0.1,
+          "weighted_score": 6.33
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "month": 6,
+        "level": "L2",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 12,
+        "level": "L2",
+        "grade": "C",
+        "promoted": false
+      },
+      {
+        "month": 18,
+        "level": "L3",
+        "grade": "C",
+        "promoted": true
+      },
+      {
+        "month": 24,
+        "level": "L3",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 30,
+        "level": "L4",
+        "grade": "B",
+        "promoted": true
+      },
+      {
+        "month": 36,
+        "level": "L4",
+        "grade": "B",
+        "promoted": false
+      },
+      {
+        "month": 42,
+        "level": "L4",
+        "grade": "A",
+        "promoted": false
+      },
+      {
+        "month": 48,
+        "level": "L5",
+        "grade": "A",
+        "promoted": true
+      }
+    ]
+  }
+]

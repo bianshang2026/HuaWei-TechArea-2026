@@ -1,0 +1,89 @@
+{
+  "recorded_at_utc": "2026-10-21T16:06:57.577008+00:00",
+  "source_path": "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\branch.md",
+  "source_sha256": "f5b740092a21054a9b1fce8ccaa28e31457fede99073e0a048c44241c7a951f1",
+  "runs": [
+    {
+      "run": "20261020T193152Z/a3ec4d05",
+      "score": 24.23,
+      "level": 1,
+      "survival_months": 24,
+      "completed": false,
+      "reported_cause": "two weak half-year reviews; fired",
+      "input_tokens": 14610396,
+      "output_tokens": 28363,
+      "evidence_status": "reported_summary_only",
+      "raw_logs_received": false,
+      "strategy_hash_verified": false
+    },
+    {
+      "run": "20261020T202807Z/58ae6d9e",
+      "score": 20.15,
+      "level": 1,
+      "survival_months": 3,
+      "completed": false,
+      "reported_cause": "unknown pending raw logs",
+      "input_tokens": 1013945,
+      "output_tokens": 3675,
+      "evidence_status": "reported_summary_only",
+      "raw_logs_received": false,
+      "strategy_hash_verified": false
+    },
+    {
+      "run": "20261020T202851Z/33d6d120",
+      "score": 77.21,
+      "level": 6,
+      "survival_months": 48,
+      "completed": true,
+      "reported_cause": "completed",
+      "input_tokens": 37846855,
+      "output_tokens": 57112,
+      "evidence_status": "reported_summary_only",
+      "raw_logs_received": false,
+      "strategy_hash_verified": false
+    },
+    {
+      "run": "20261020T204124Z/e24ec5bf",
+      "score": 53.95,
+      "level": 4,
+      "survival_months": 48,
+      "completed": true,
+      "reported_cause": "completed; tsv extraction missing according to source report",
+      "input_tokens": 38347613,
+      "output_tokens": 53603,
+      "evidence_status": "reported_summary_only",
+      "raw_logs_received": false,
+      "strategy_hash_verified": false
+    }
+  ],
+  "statistics": {
+    "four_reported_runs": {
+      "mean_score": "43.89",
+      "completed": 2,
+      "n": 4,
+      "max_score": 77.21
+    },
+    "six_same_named_runs_mixed_evidence": {
+      "mean_score": "52.89",
+      "completed": 4,
+      "n": 6,
+      "configuration_equivalence_verified": false
+    },
+    "verified_public_event_runs_unchanged": 19,
+    "new_reported_runs_pending_verification": 4
+  },
+  "model": {
+    "reported_alias": "deepseek-flash",
+    "claimed_correspondence": "DeepSeek V4.1 Flash",
+    "independently_verified": false
+  },
+  "simulator_version": "1.0.5 (reported)",
+  "limits": [
+    "No raw logs for the four new runs",
+    "No strategy snapshots/hashes for those four",
+    "No inference that choice directly gates promotion",
+    "No provider bill verification"
+  ],
+  "paid_model_calls": 0,
+  "strategy_modified": false
+}

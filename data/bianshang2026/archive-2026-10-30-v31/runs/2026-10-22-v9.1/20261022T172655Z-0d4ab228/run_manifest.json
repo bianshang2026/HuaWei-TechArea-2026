@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-22T17:26:55.541455+00:00",
+  "drive_session_id": "career-sim-runner-3fe1843a7d26",
+  "submission_dir": "<PROJECT>\\solution",
+  "strategy_digest": "0e31c7e39a6ba50dd87d65f5c1a479ec554f91a69f44906638389ce3e04b52c5",
+  "db_path": "<PROJECT>\\.career_sim_runner\\career_emu\\career_emulator.sqlite3",
+  "environment": {
+    "python": "3.11.9",
+    "packages": {
+      "jiuwenswarm": "0.2.4b3",
+      "career-emulator-engine": "1.0.5",
+      "career-emulator-techarena": "1.0.5",
+      "fastmcp": "2.14.7"
+    }
+  },
+  "limits": {
+    "max_actions": 300,
+    "max_tool_calls": 1000,
+    "max_reported_tokens": 0,
+    "idle_timeout_s": 180.0,
+    "no_progress_timeout_s": 600.0
+  },
+  "model": "deepseek-v4-flash",
+  "sampling_parameters_verified": false,
+  "random_seed_controlled": false,
+  "execution_guard": {
+    "enabled": true,
+    "version": "execution-guard-1",
+    "implementation_sha256": "1cb87d26e545b875089f0ae81498ef3a58a83121b3e829663c30e0196c289a44",
+    "scope": "local_mcp_boundary",
+    "cloud_deployment_verified": false,
+    "decision_contract": "quarterly-review-1",
+    "skill_code": "submitted-decision-core-1"
+  },
+  "installation_generation": 1792690014026605800,
+  "runtime_snapshot_files": {
+    "execution_guard.py": "ee1b3ad5b3d82a36734fd1d26bb5f1518907c5c60c4717c160c2eb57b43000bf",
+    "guarded_mcp.py": "4dff21dbe334f8896985858aa11df3c82d352a22981091611985af4656360d29",
+    "guard_config.py": "c2593dfb69afbb56ca567ce2be7ee81abf292e07fcdd4cae82db6c0458e00fe2",
+    "decision_review.py": "394979ae93e5e648c7055ee14d8a06b75e34f26886b23a2e22413726b269043b",
+    "harness.py": "3bd7049d7cb548525764ce80fdbb312be1a3f37e9b01dff6f27dd2f44d1878ec",
+    "headless_play.py": "712e208bf2a9ee146a7a885aa9791aa82df0f0f7720c7a81190a1ac985242099",
+    "ws_client.py": "b47a6974eb1acd5b3c064b3da1a5421de34f74d44d8732d35252fd6ccf1b1ee2"
+  },
+  "bundled_runtime_snapshot_files": {
+    "solution/skills/decision/scripts/decision_core.py": "cf0dd798d1064d2176eef643623ea7c66dc7c265cc76cb16a69f75062d65dcd2"
+  },
+  "status": "stopped",
+  "termination_reason": "transport_disconnected"
+}

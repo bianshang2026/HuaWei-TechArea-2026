@@ -1,0 +1,20 @@
+{
+  "generated_at_utc": "2026-10-22T18:39:14.343591+00:00",
+  "local_runs": 15,
+  "local_terminal_runs": 13,
+  "local_incomplete_runs": 2,
+  "collaborator_raw_runs": 9,
+  "collaborator_summary_only": 4,
+  "raw_runs": 24,
+  "action_attempt_records": 3773,
+  "public_observations": 3784,
+  "recorded_change_sections": 33,
+  "version_snapshots": 13,
+  "terminal_reports_match_observed_endings": true,
+  "version_hashes_checked": true,
+  "json_indices_checked": true,
+  "html_javascript_syntax_ok": true,
+  "new_model_calls": 0,
+  "source_run_files_modified": false,
+  "warnings": []
+}

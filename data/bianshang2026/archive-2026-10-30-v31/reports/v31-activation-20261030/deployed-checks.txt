@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.0.3, pluggy-1.6.0
+rootdir: <PROJECT>
+configfile: pyproject.toml
+plugins: anyio-4.13.0, asyncio-1.4.0, mock-3.15.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collected 71 items
+
+tests\test_plan_evidence_v27.py ...............                          [ 21%]
+tests\test_choice_feedback_v28.py ...............................        [ 64%]
+tests\test_execution_acceptance.py ........                              [ 76%]
+tests\test_feedback_v24.py .................                             [100%]
+
+============================= 71 passed in 0.27s ==============================

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 26,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [],
+  "tool_name_mismatches": [],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

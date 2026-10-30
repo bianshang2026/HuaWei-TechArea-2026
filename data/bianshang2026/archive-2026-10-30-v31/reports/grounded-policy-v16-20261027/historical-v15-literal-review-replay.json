@@ -1,0 +1,48 @@
+{
+  "source_run": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512",
+  "reviews": [
+    {
+      "observed_month": 6,
+      "grade": "C",
+      "bonus_quote": "Half-year performance bonus (C): +0.075"
+    },
+    {
+      "observed_month": 12,
+      "grade": "C",
+      "bonus_quote": "Half-year performance bonus (C): +0.075"
+    },
+    {
+      "observed_month": 18,
+      "grade": "B",
+      "bonus_quote": "Half-year performance bonus (B): +0.4"
+    },
+    {
+      "observed_month": 24,
+      "grade": "B",
+      "bonus_quote": "Half-year performance bonus (B): +0.5"
+    },
+    {
+      "observed_month": 30,
+      "grade": "B",
+      "bonus_quote": "Half-year performance bonus (B): +0.5"
+    },
+    {
+      "observed_month": 36,
+      "grade": "B",
+      "bonus_quote": "Half-year performance bonus (B): +0.5"
+    },
+    {
+      "observed_month": 42,
+      "grade": "B",
+      "bonus_quote": "Half-year performance bonus (B): +0.7"
+    },
+    {
+      "observed_month": 48,
+      "grade": "B",
+      "bonus_quote": "Half-year performance bonus (B): +0.7"
+    }
+  ],
+  "replayed_by": "current shared review memory",
+  "model_calls": 0,
+  "not_a_new_game_or_model_compliance_test": true
+}

@@ -1,0 +1,253 @@
+{
+  "review_date_uk": "2026-10-26",
+  "captured_at_utc": "2026-10-26T17:13:20.482274+00:00",
+  "required_files": {
+    "manifest.json": {
+      "present": true,
+      "bytes": 1759
+    },
+    "README.md": {
+      "present": true,
+      "bytes": 988
+    },
+    "presentation.mp4": {
+      "present": false,
+      "bytes": null
+    },
+    "design/skills_design.md": {
+      "present": true,
+      "bytes": 2397
+    },
+    "design/decision_report.md": {
+      "present": true,
+      "bytes": 2159
+    }
+  },
+  "manifest_mode": "agent",
+  "submission_name": "CareerSurvivor v9.1: Executable Evidence Core",
+  "installed_versions_metadata_only": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.5",
+    "career-emulator-techarena": "1.0.5"
+  },
+  "language_screening": [
+    {
+      "path": "design/decision_report.md",
+      "cjk_line_count": 8,
+      "examples": [
+        {
+          "line": 1,
+          "sample": "# 决策设计与证据边界（v9）"
+        },
+        {
+          "line": 3,
+          "sample": "64.39分局在6/12/30/48月晋升，L3阶段比已有L6局晚12个月；其23次报告包含4次同月同级零增量，且仍按原始数值大小认定短板。上次本地校验还漏传一次性反馈，已独立修复，不可将这些历史分数作为本版效果证明。"
+        },
+        {
+          "line": 5,
+          "sample": "本版决策流程：读取公开事实与反馈 → 比较下一评审前可兑现的2–3个选择 → 在同一次动作notes中提交目标/事实依据/可行替代/简短比较 → 本地校验 → 原官方执行 → 记录实际变化与是否跨月混杂 → 更新后续假设。叙事流畅不构成依据，合法动作不等于最优决策。"
+        }
+      ],
+      "limits": "Language screening only; exact official literals/proper names need separate classification."
+    },
+    {
+      "path": "design/fusion_evidence.json",
+      "cjk_line_count": 1,
+      "examples": [
+        {
+          "line": 31,
+          "sample": "  \"old_solution_backup\": \"<PROJECT>\\\\.career_sim_runner\\\\change_backups\\\\fusion-v2-20261020T195134Z\","
+        }
+      ],
+      "limits": "Language screening only; exact official literals/proper names need separate classification."
+    },
+    {
+      "path": "design/optimization_report.md",
+      "cjk_line_count": 5,
+      "examples": [
+        {
+          "line": 1,
+          "sample": "# v9改动与未验证项"
+        },
+        {
+          "line": 3,
+          "sample": "改动依据是64.39分L5局及既有19局/协作者日志分析；不把单局相关性当隐藏晋升公式。修复范围包括季度理由可核验、决策前比较替代、动作后记录实际结果、失败评审和未修复损失持续可见、时点约束以及运行源码留存。"
+        },
+        {
+          "line": 5,
+          "sample": "仍未知：确切晋升门槛、剧情组合权重、长链资格、领导支持的内部表示、反馈修复后能提升多少。也未证明v9比精确v2更优或能达到L10。Health高缓冲策略是公开证据约束下的保守工程政策，不是官方安全阈值。"
+        }
+      ],
+      "limits": "Language screening only; exact official literals/proper names need separate classification."
+    },
+    {
+      "path": "design/skills_design.md",
+      "cjk_line_count": 9,
+      "examples": [
+        {
+          "line": 1,
+          "sample": "# Skill与实际执行机制"
+        },
+        {
+          "line": 3,
+          "sample": "唯一decision Skill负责可移植的整体目标、动态比较、评审时点与风险原则。manifest明确同一契约，避免入口指令继续要求旧的自由文本季度notes。没有添加更多互相争夺优先级的长Skill。"
+        },
+        {
+          "line": 5,
+          "sample": "提交包scripts/decision_core.py核心（本地decision_review仅作导入适配）将已知事实组织成decision_support上下文：下次评审、最新评审、当前职级已错失的窗口、未修复损失、上一次季度方案及实际变化，以及各个可行choice可以使用的依据。季度动作必须提交结构化notes；故事保留简短自由说明，避免给未知剧情伪造标准答案。"
+        }
+      ],
+      "limits": "Language screening only; exact official literals/proper names need separate classification."
+    },
+    {
+      "path": "README.md",
+      "cjk_line_count": 5,
+      "examples": [
+        {
+          "line": 1,
+          "sample": "# CareerSurvivor v9.1：可执行证据核心"
+        },
+        {
+          "line": 3,
+          "sample": "Skill除了文字，还携带Python标准库程序。scripts/decision_core.py维护评审窗口、近期结果、损失和可用决策依据；scripts/controller.py提供可搬运的JSON接口。当前本地后端直接导入提交包中的同一核心，避免维护两份策略代码。"
+        },
+        {
+          "line": 5,
+          "sample": "本地MCP代理仍负责在动作执行前强制检查并持久保存状态；仅提交Skill ZIP不会自动带入这个代理。云端若提供Python工具，可按references/executable.md运行附带程序；是否实际执行必须以工具结果为准。脚本不调用模型或模拟器，不修改官方环境、数据或评分。"
+        }
+      ],
+      "limits": "Language screening only; exact official literals/proper names need separate classification."
+    },
+    {
+      "path": "skills/decision/scripts/controller.py",
+      "cjk_line_count": 2,
+      "examples": [
+        {
+          "line": 59,
+          "sample": "    for words, severity in ((('自求多福', '雷全要炸'), 'critical'),"
+        },
+        {
+          "line": 60,
+          "sample": "                            (('积攒了不少风险',), 'high'), (('有点风险',), 'some'), (('干得还不错',), 'calm')):"
+        }
+      ],
+      "limits": "Language screening only; exact official literals/proper names need separate classification."
+    },
+    {
+      "path": "skills/decision/scripts/decision_core.py",
+      "cjk_line_count": 7,
+      "examples": [
+        {
+          "line": 84,
+          "sample": "            pattern = r'medical|hospital|collapse|exhaust|burnout|健康.{0,8}(?:危|警)|住院|崩溃' if key == 'health' else r'humiliat|dignity.{0,12}crisis|尊严.{0,8}危'"
+        },
+        {
+          "line": 145,
+          "sample": "        return ('decision_review_required', '季度动作的notes须为JSON：goal、reason、alternative、why；复制本次decision_support中的可用依据。', False)"
+        },
+        {
+          "line": 147,
+          "sample": "        return 'decision_review_invalid', '目标、依据和比较说明必须为非空文本。', False"
+        }
+      ],
+      "limits": "Language screening only; exact official literals/proper names need separate classification."
+    },
+    {
+      "path": "skills/decision/SKILL.md",
+      "cjk_line_count": 1,
+      "examples": [
+        {
+          "line": 53,
+          "sample": "HR wording is evidence with provenance: 干得还不错=calm; 有点风险=some; 积攒了不少风险=high; 自求多福/雷全要炸=critical. Missing text does not clear a warning. A calm line does not erase an unresolved trust incident or other"
+        }
+      ],
+      "limits": "Language screening only; exact official literals/proper names need separate classification."
+    }
+  ],
+  "local_output_priors_line": {
+    "line": 12,
+    "text": "OUTPUT_PRIORS = {'L1': 3, 'L2': 6, 'L3': 16, 'L4': 26, 'L5': 38}"
+  },
+  "local_proxy_requires_organiser_review": true,
+  "submission_or_api_requests_sent": false,
+  "official_simulator_package_contents_read": false,
+  "strategy_or_config_modified": false,
+  "sources": {
+    "index": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/index.rst.txt",
+      "sha256": "8607c98602fdf3feb42f07609e650726d845898e5d78507dc7a948c9fc54164c",
+      "bytes": 6386
+    },
+    "competition-rules": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/competition-rules.rst.txt",
+      "sha256": "a843c5805e87265ac4aeca9208d24972a9c4d322c642b71e604c11c191671ae1",
+      "bytes": 27376
+    },
+    "submission": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/submission.rst.txt",
+      "sha256": "90f0b2d01c283a97255a14a51a95cd36b122f29209d7f966c7fe585712448246",
+      "bytes": 12617
+    },
+    "api-key": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/api-key.rst.txt",
+      "sha256": "b3eda39683bfccbdfed58a261b021d89b8fbd1d5f60eaf78425b624f7426dac7",
+      "bytes": 6561
+    },
+    "packages": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/packages.rst.txt",
+      "sha256": "0039e264177ed00615f70c231e8f0353ac2ecf17f9d8e7124ea9913bddc325e3",
+      "bytes": 4320
+    },
+    "handbook": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/handbook.rst.txt",
+      "sha256": "e3e54cf55553df999460ce8234b98448479196cbc31d1eeb1ee56a7b2c95bce7",
+      "bytes": 4729
+    },
+    "rules": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/rules.rst.txt",
+      "sha256": "dfb594dd7918968d262dace9f9a5db66ae2155a645d316b0df7ac274fba439f0",
+      "bytes": 3865
+    },
+    "failure-and-ending": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/failure-and-ending.rst.txt",
+      "sha256": "6324e6e8c406ce2a5181f286f1015ae70e8e63e7921e5bf1305a7ad6d0c91760",
+      "bytes": 3722
+    },
+    "mcp": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/mcp.rst.txt",
+      "sha256": "ad1740654db4ced6ab6315fc32f34d8bb7862ce6b3b0c2e50298794bb51e6b83",
+      "bytes": 2831
+    },
+    "quickstart": {
+      "url": "https://techarena-career-sim.readthedocs.io/en/latest/_sources/quickstart.rst.txt",
+      "sha256": "96f5f87bead1c5e6860376f87cd0e05f54f65fca224fe6a8b88cffe221a87838",
+      "bytes": 8355
+    }
+  },
+  "official_repo_dependencies": [
+    "pip",
+    "fastmcp>=2,<3",
+    "career-emulator-techarena==1.0.8",
+    "career-emulator-engine[mcp]==1.0.6",
+    "jiuwenswarm==0.2.4.beta3",
+    "rich>=13",
+    "pyyaml"
+  ],
+  "official_repo_metadata_source": {
+    "url": "https://raw.githubusercontent.com/RAI-Internal/techarena-career-sim/main/pyproject.toml",
+    "sha256": "960b0bda97d67f834bf81ba0bcd332b6f03fe4d33485f76c9812749ab2362438"
+  },
+  "platform_read_via_browser": {
+    "url": "https://techarena-uk.hydro.ac/",
+    "review_date_uk": "2026-10-26",
+    "cutoffs_gmt": [
+      "2026-10-28T00:00:00+00:00",
+      "2026-10-31T00:00:00+00:00",
+      "2026-11-02T00:01:00+00:00"
+    ],
+    "doc_final_cutoff_gmt": "2026-11-02T00:00:00+00:00",
+    "final_cutoff_discrepancy_seconds": 60,
+    "uploads_replaceable_before_each_cutoff": true,
+    "account_registration_or_team_status_verified": false
+  }
+}

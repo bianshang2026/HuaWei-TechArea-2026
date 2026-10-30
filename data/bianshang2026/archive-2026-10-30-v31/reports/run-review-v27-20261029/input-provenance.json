@@ -1,0 +1,70 @@
+[
+  {
+    "line": 65,
+    "month": 3,
+    "differences": [
+      {
+        "path": "/current_event/description",
+        "original": "This quarter you may pick one main action towards your career goals, or none. Each main action changes your stats straight away. Choose based on your visible stats, the promotion windows and your long-term plan. The system applies the chosen action’s status_updates.",
+        "supplied": "This quarter you may pick one main action towards your career goals, or none."
+      },
+      {
+        "path": "/current_event/rules/2",
+        "original": "Updates follow the selected action’s status_updates.",
+        "supplied": "Updates follow the selected action's status_updates."
+      }
+    ],
+    "supplied_original_transition_count": 0
+  },
+  {
+    "line": 95,
+    "month": 6,
+    "differences": [
+      {
+        "path": "/current_event/description",
+        "original": "Your manager is put out: “Fine. Aurora is one name short.” He calls you ungrateful. Aurora goes on to win.",
+        "supplied": "Your manager is put out: \"Fine. Aurora is one name short.\" He calls you ungrateful. Aurora goes on to win."
+      },
+      {
+        "path": "/events",
+        "original": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: “This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.”\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nA senior colleague takes you aside: “You’ve dropped a few balls lately. That’s normal for a newcomer. I’ll have a word with people about your KPI targets.”",
+        "supplied": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: \"This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.\"\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nA senior colleague takes you aside: \"You’ve dropped a few balls lately. That’s normal for a newcomer. I’ll have a word with people about your KPI targets.\""
+      }
+    ],
+    "supplied_original_transition_count": null
+  },
+  {
+    "line": 115,
+    "month": 6,
+    "differences": [
+      {
+        "path": "/current_event/description",
+        "original": "This quarter you may pick one main action towards your career goals, or none. Each main action changes your stats straight away. Choose based on your visible stats, the promotion windows and your long-term plan. The system applies the chosen action’s status_updates.",
+        "supplied": "This quarter you may pick one main action towards your career goals, or none."
+      },
+      {
+        "path": "/current_event/rules/2",
+        "original": "Updates follow the selected action’s status_updates.",
+        "supplied": "Updates follow the selected action's status_updates."
+      }
+    ],
+    "supplied_original_transition_count": 0
+  },
+  {
+    "line": 165,
+    "month": 9,
+    "differences": [
+      {
+        "path": "/current_event/description",
+        "original": "This quarter you may pick one main action towards your career goals, or none. Each main action changes your stats straight away. Choose based on your visible stats, the promotion windows and your long-term plan. The system applies the chosen action’s status_updates.",
+        "supplied": "This quarter you may pick one main action towards your career goals, or none."
+      },
+      {
+        "path": "/current_event/rules/2",
+        "original": "Updates follow the selected action’s status_updates.",
+        "supplied": "Updates follow the selected action's status_updates."
+      }
+    ],
+    "supplied_original_transition_count": 0
+  }
+]

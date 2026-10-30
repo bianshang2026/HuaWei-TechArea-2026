@@ -1,0 +1,58 @@
+{
+  "tool_calls": 25,
+  "action_calls": 11,
+  "successful_actions": 8,
+  "observations": 11,
+  "duplicates_ignored": 0,
+  "promotions": [],
+  "months": [
+    {
+      "month": 1,
+      "stats": {
+        "health": 5,
+        "dignity": 8,
+        "skill": 3,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 2,
+      "stats": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 7,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 3,
+      "stats": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 7,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    }
+  ],
+  "usage_reports": [],
+  "source": "public_mcp_events",
+  "cost_status": "provider_bill_required"
+}

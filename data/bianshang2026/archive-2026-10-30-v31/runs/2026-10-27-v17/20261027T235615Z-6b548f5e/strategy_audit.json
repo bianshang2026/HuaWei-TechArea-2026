@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 199,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [],
+  "tool_name_mismatches": [
+    {
+      "month": 19,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_q7kDIZ5byCIBE3OKJE4P9130"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

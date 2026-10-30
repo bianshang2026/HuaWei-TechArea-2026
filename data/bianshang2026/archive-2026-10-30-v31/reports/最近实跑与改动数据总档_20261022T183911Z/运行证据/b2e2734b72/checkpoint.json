@@ -1,0 +1,142 @@
+{
+  "drive_session_id": "career-sim-runner-df88ab9be469",
+  "session_id": "61f637610e714a9d846309a430c9fa7e",
+  "status": "finished",
+  "action_calls": 28,
+  "tool_calls": 60,
+  "successful_actions": 28,
+  "last_month": 8,
+  "last_year": 1,
+  "stats": {
+    "health": 3,
+    "dignity": 9,
+    "skill": 8,
+    "network": 1,
+    "level": "L1",
+    "duration_in_level": 8,
+    "output": 3,
+    "wealth": 0,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "competition_partial_score": 15.66,
+    "completed": false,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 10.0,
+        "raw_value": 1.0,
+        "weight": 0.3,
+        "weighted_score": 3.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 1.0,
+        "raw_value": 0.8,
+        "weight": 0.2,
+        "weighted_score": 0.2
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 60.0,
+        "raw_value": 12.0,
+        "weight": 0.15,
+        "weighted_score": 9.0
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 6.67,
+        "raw_value": 8.0,
+        "weight": 0.15,
+        "weighted_score": 1.0
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 90.0,
+        "raw_value": 1.0,
+        "weight": 0.1,
+        "weighted_score": 9.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 1.67,
+        "raw_value": 1.0,
+        "weight": 0.1,
+        "weighted_score": 0.17
+      }
+    ],
+    "grade": "E",
+    "grade_meaning": "Speed-run resignation — the badge never warmed up; reception barely learned your face.",
+    "outcome": "eliminated",
+    "quantitative_score": 22.37,
+    "survival_months": 8
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-22T17:25:33.202244+00:00",
+  "usage": {
+    "input_tokens": 3486492,
+    "output_tokens": 12072,
+    "total_tokens": 3498564,
+    "total_cost": 0.0,
+    "cache_tokens": 3392384,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 3486492,
+        "output_tokens": 12072,
+        "total_tokens": 3498564,
+        "cache_tokens": 3392384,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-22T17:25:33.195730+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "Monthly base salary: +0.3 (L1)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。\n\nBroke — months with an empty wallet. Somehow this job makes you poorer the longer you stay.",
+  "execution_guard": {
+    "version": "execution-guard-1",
+    "active": true,
+    "blocked_count": 0,
+    "last_code": null,
+    "last_reason": null,
+    "terminal": false,
+    "decision_contract": "quarterly-review-1"
+  },
+  "decision_context": {
+    "next_review": 12,
+    "last_review": {
+      "month": 6,
+      "grade": "C",
+      "level": "L1",
+      "promoted": false,
+      "post_review_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 1,
+        "wealth": 0,
+        "energy": 0
+      }
+    },
+    "missed_reviews_at_current_level": [
+      6
+    ]
+  },
+  "last_choice": 1,
+  "last_note": "Accept the manager's call and focus fully on the live project to protect delivery.",
+  "last_decision_review": null,
+  "termination_reason": null
+}

@@ -1,0 +1,52 @@
+{
+  "version": "dynamic-v7",
+  "created_at_utc": "2026-10-21T01:31:57.686117+00:00",
+  "active_skills": [
+    "decision"
+  ],
+  "previous_digest": "c46f6bd69d811c7a7d30c77d764813eeb45ba3ac2a4eac591771e941084eee36",
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\dynamic-v7-20261021T013157Z",
+  "skill_sha256": "cde962a795e86feb17d2d3f01af0f9edd48db05d0e7834123504f2f83714d0e0",
+  "sources": [
+    {
+      "run": "20261020T195634Z/28b6be7c",
+      "version": "fusion-v2",
+      "score": 70.67,
+      "months": 48
+    },
+    {
+      "run": "20261020T215549Z/a0f3f7d8",
+      "version": "fusion-v3",
+      "score": 69.78,
+      "months": 48
+    },
+    {
+      "run": "20261021T005952Z/e39d7157",
+      "version": "fusion-v6",
+      "score": 38.61,
+      "months": 41
+    }
+  ],
+  "paid_runs_started": 0,
+  "new_version_game_scores": [],
+  "validation": {
+    "verified_at_utc": "2026-10-21T01:43:35.082903+00:00",
+    "existing_regression_tests_passed": 118,
+    "includes_archived_experimental_tests": true,
+    "official_overall_ok": true,
+    "skill_format_valid": true,
+    "format_validator_encoding_retry": "Python -X utf8 after Windows GBK decode error",
+    "historical_public_endings_verified": 3,
+    "historical_cases": {
+      "reviews": 3,
+      "zero_growth": 3,
+      "loss_repair": 2,
+      "terminal_story": 1
+    },
+    "paid_model_calls": 0,
+    "model_behavior_tested": false,
+    "new_game_score": null
+  },
+  "behavior_improvement_proven": false,
+  "active_digest": "fddb69c58da6a45de825594470ac6ef3f41f77b8e8cb1398b80bd4c5dcdf0e01"
+}

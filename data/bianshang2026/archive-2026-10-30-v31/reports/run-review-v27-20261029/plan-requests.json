@@ -1,0 +1,78 @@
+[
+  {
+    "line": 9,
+    "month": null,
+    "tool": "todo_create",
+    "arguments": {
+      "tasks": [
+        {
+          "id": "start_game",
+          "content": "Start a new Career Emulator game session",
+          "activeForm": "Starting new game",
+          "description": "Call new_game to create a session and print SESSION_ID"
+        },
+        {
+          "id": "monthly_loop",
+          "content": "Play through 48 months via observe → decide → take_action",
+          "activeForm": "Playing through career months",
+          "description": "Loop through story events, quarterly energy allocation, main actions, and reviews"
+        },
+        {
+          "id": "end_game",
+          "content": "Print ending score and DONE when game ends",
+          "activeForm": "Printing final results",
+          "description": "When game ends, print the full ending_score payload and DONE"
+        }
+      ]
+    }
+  },
+  {
+    "line": 13,
+    "month": null,
+    "tool": "todo_modify",
+    "arguments": {
+      "action": "update",
+      "todos": [
+        {
+          "id": "start_game",
+          "status": "completed"
+        },
+        {
+          "id": "monthly_loop",
+          "status": "in_progress"
+        }
+      ]
+    }
+  },
+  {
+    "line": 21,
+    "month": 1,
+    "tool": "todo_create",
+    "arguments": {
+      "tasks": [
+        {
+          "activeForm": "Tracking career plan",
+          "content": "Career plan: L1 Junior Engineer",
+          "description": "{\"session_id\":\"19a71e409d284dd6be71c07ea317cc1c\",\"role\":\"L1\",\"month\":1,\"delivery\":\"Complete assigned tasks reliably, ask for guidance, surface blockers early. Establish dependable baseline output.\",\"capability\":\"Learn core workflow and tools. Take bounded ownership of small assigned modules.\",\"cooperation\":\"Build initial working relationships. Participate in team activities reasonably without sacrificing core work.\",\"protection\":\"Health 5, Dignity 5 adequate. No known imminent threats. Keep health/dignity above 3.\",\"feedback\":\"None yet - first month.\",\"reassess\":\"End of quarter 1 (month 3) for initial feedback.\"}",
+          "id": "career_plan",
+          "status": "in_progress"
+        }
+      ]
+    }
+  },
+  {
+    "line": 121,
+    "month": 7,
+    "tool": "todo_modify",
+    "arguments": {
+      "action": "update",
+      "todos": [
+        {
+          "description": "{\"session_id\":\"19a71e409d284dd6be71c07ea317cc1c\",\"role\":\"L1\",\"month\":6,\"delivery\":\"Need visible wins - Output 3 insufficient. Key project applied for Q2. Must demonstrate results before next review.\",\"capability\":\"Skill 9 adequate for L1. Need to apply skill to deliver actual results.\",\"cooperation\":\"Network 2 - critically low. Manager relationship damaged after refusing award padding. Need sustained repair.\",\"protection\":\"Health 4 adequate buffer. HiddenRisk accumulating per HR comments.\",\"feedback\":\"C grade at 6-month review. Quote: 'Don't look like someone who works hard and never wins. Same bar in six months.' No role change. Senior colleague supportive.\",\"reassess\":\"Month 12 (next 6-month review). Need material Output improvement and Network recovery before then.\"}",
+          "id": "career_plan",
+          "status": "in_progress"
+        }
+      ]
+    }
+  }
+]

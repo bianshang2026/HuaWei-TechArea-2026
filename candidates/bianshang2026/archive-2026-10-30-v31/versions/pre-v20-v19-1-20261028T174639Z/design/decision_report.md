@@ -1,0 +1,13 @@
+# Risk controls must preserve the opportunity to grow
+
+The preceding v19 development run ended at month 18/L3 with an official quantitative score of 24.18. It received C/C/B reviews and advanced at months 6 and 18. A first major incident occurred at month 15; the model then guessed risk might have been consumed, selected a publicly risk-raising action with no observed Output gain, and later postponed cleanup to the month-18 allocation. Escalating warnings persisted. The next story choice preceded the second major incident and trust-crisis elimination, before that allocation could be reached.
+
+The run did include one cleanup at month 12. It is therefore incorrect to say no mitigation was attempted. The final story and ending were adjacent, but this does not prove a universal fatal choice or that its alternative would have survived. Prior risk, incidents and phase order matter; no simulator internals or counterfactual result were inspected.
+
+The user's clarified objective is growth with risk and health kept in a workable range. v19.1 makes both high-priority constraints, while preserving performance, advancement and earned income as the normal growth objectives. Mild warnings receive proportionate prevention; escalation or a major incident prioritises relevant mitigation at the nearest feasible opportunity. Necessary feasible mitigation costs are reserved before discretionary spending, and plans must account for stories and settlement before future resources arrive.
+
+Unresolved exposure is not reset by an incident, promotion, grade or Network gain. It constrains additional exposure until relevant evidence supports improvement. A proportionate response and relevant reassurance permit a return to growth; neither a flat visible panel nor uncertain effects justify claiming mitigation failed or repeating it forever. Health similarly receives only the working buffer needed for current symptoms and commitments. Hidden numeric risk levels and safe thresholds are not inferred.
+
+The existing four-step choice method, numerical helper algorithms and official execution layer are retained. Changes travel in the submitted manifest/Skill and consistent local prompts; they do not create an independent interceptor, fixed story-answer list or permanent low-risk policy. Full helper output and original public inputs remain required, with their authenticity and semantic limitations acknowledged.
+
+v19.1 has no model-driven result. Offline checks establish package consistency and existing software behaviour, not adherence, survival, high grades, promotion, score improvement or savings. No new paid test is launched. The required final English presentation video remains missing.

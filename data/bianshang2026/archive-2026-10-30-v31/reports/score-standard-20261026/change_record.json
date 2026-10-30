@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "active_policy": "CareerSurvivor v11",
+  "source": "https://techarena-career-sim.readthedocs.io/en/latest/competition-rules.html",
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\score-standard-20261026T182805Z",
+  "legacy_archive": "<PROJECT>\\strategy_candidates\\legacy-v9.1-before-score-standard-20261026",
+  "completed_at_utc": "2026-10-26T18:28:14.851544+00:00",
+  "changed_files": [
+    "career_sim_runner/competition_scoring.py",
+    "tests/test_competition_scoring.py",
+    "docs/设计标准与评分口径_20261026.md",
+    "career_sim_runner/harness.py",
+    "career_sim_runner/decision_review.py",
+    "career_sim_runner/guard_config.py",
+    "tests/test_executable_skill.py",
+    "tests/test_decision_support.py",
+    "tests/test_agent_loop.py",
+    "dashboard/experiments.py",
+    "dashboard/server.py",
+    "dashboard/index.html",
+    "tests/test_dashboard.py",
+    "docs/SCORING_STANDARD.json"
+  ],
+  "strategy_digest": "5d8e6d629e98fc99a3b1b6cd783c455a1cfc4abbd237ed2d2b9adb2fdecd6b93",
+  "submission_artifact_digest": "aa84fb51f781d003b31d4ff1081b674f1cbd5a9403f52a236ca800bc479d7619",
+  "skill_text_size": {
+    "before": {
+      "bytes": 8702,
+      "words": 1221
+    },
+    "after": {
+      "bytes": 6310,
+      "words": 906
+    }
+  },
+  "protected_run_file_count": 241,
+  "historical_artifacts_unchanged": true,
+  "legacy_solution_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "backend_restarted": false,
+  "web_available": true,
+  "real_project_tests": 232,
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "submission_validation": "missing_presentation_video",
+  "new_strategy_outcomes": "not_measured"
+}

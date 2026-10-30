@@ -1,0 +1,542 @@
+{
+  "kind": "historical_fact_replay_only",
+  "not_a_new_policy_evaluation": true,
+  "paid_model_calls": 0,
+  "sources": {
+    "v2": {
+      "run": "20261020T195634Z/28b6be7c",
+      "events_file": "events-20261020T195634Z.jsonl",
+      "sha256": "5228c7197de9b97e9d628de849d58a4159dd10bb45ef7d425a1ccd4433665356"
+    },
+    "v3": {
+      "run": "20261020T215549Z/a0f3f7d8",
+      "events_file": "events-20261020T215549Z.jsonl",
+      "sha256": "9183b4c767152ba1e86e050fa8c0c8a0a12ce56e38eef9dcdd75ea27692bbb7e"
+    },
+    "v6": {
+      "run": "20261021T005952Z/e39d7157",
+      "events_file": "events-20261021T005952Z.jsonl",
+      "sha256": "2d27bbab0f74ec7a68a53328dd406a13fd81f34b0e25c76d1ea890a165a10f98"
+    }
+  },
+  "report_matches_public_ending": {
+    "v2": true,
+    "v3": true,
+    "v6": true
+  },
+  "unchanged_output_different_review_outcomes": [
+    {
+      "month": 30,
+      "before_month": 29,
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 63,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 6,
+        "output": 26,
+        "wealth": 13,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 64,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 26,
+        "wealth": 14,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager reads the half-year checklist: “Overall acceptable — boxes checked, no standout wins, no disasters. Keep going; flag blockers early, do not suffer in silence.” Tone is neutral.\n\nHalf-year performance bonus (B): +0.35\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR神情复杂地说，你自求多福吧..."
+    },
+    {
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 9,
+        "dignity": 9,
+        "skill": 85,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 12,
+        "output": 26,
+        "wealth": 19,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 87,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 26,
+        "wealth": 21,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR神情复杂地说，你自求多福吧..."
+    },
+    {
+      "month": 42,
+      "before_month": 41,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 100,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 18,
+        "output": 26,
+        "wealth": 21,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 100,
+        "network": 34,
+        "level": "L5",
+        "duration_in_level": 1,
+        "output": 26,
+        "wealth": 23,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nYour manager closes the notebook, tone softer: “I remember what you carried this half — critical milestones held, cross-team work included you. When leadership asked for backbone names, you were first on my list. Keep the pace; come to me with ideas and I will fight for resources.”\n\nHalf-year performance bonus (A): +1.0499999999999998\n\nMonthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。\n\nPromotion notice: half-year review passed. You moved from L4 to L5 (Principal / team lead)."
+    }
+  ],
+  "same_action_zero_growth": [
+    {
+      "cid": "call_00_JACRIhWtStlp5NGCQa9h7180",
+      "choice": 1,
+      "action": "High-intensity work",
+      "offer": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery: Output rises, but Health and Dignity pay a price, and HiddenRisk ticks up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "note": "M24 Q9, still L4 (no promotion). HR calm, H9>=7, Output 26 is the weak pillar -> justified high-intensity push.",
+      "same_month": true,
+      "delta": {
+        "health": -1,
+        "dignity": -1,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -2
+      },
+      "month": 24,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 62,
+        "network": 34,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 26,
+        "wealth": 10,
+        "energy": 3
+      },
+      "after": {
+        "health": 8,
+        "dignity": 9,
+        "skill": 62,
+        "network": 34,
+        "level": "L4",
+        "duration_in_level": 7,
+        "output": 26,
+        "wealth": 10,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_t0bwbuxuaPKf4DE6oCYV3328",
+      "choice": 1,
+      "action": "High-intensity work",
+      "offer": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery: Output rises, but Health and Dignity pay a price, and HiddenRisk ticks up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "note": "M33 Q12, M36 review next. H10/D10 maxed, HR calm, Output 26 still the binding pillar -> high-intensity push.",
+      "same_month": true,
+      "delta": {
+        "health": -1,
+        "dignity": -1,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -2
+      },
+      "month": 33,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 79,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 16,
+        "output": 26,
+        "wealth": 19,
+        "energy": 3
+      },
+      "after": {
+        "health": 9,
+        "dignity": 9,
+        "skill": 79,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 16,
+        "output": 26,
+        "wealth": 19,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_itFRG3qnFtMRA4u4zMyC1286",
+      "choice": 1,
+      "action": "High-intensity work",
+      "offer": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery: Output rises, but Health and Dignity pay a price, and HiddenRisk ticks up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "note": "M39 Q14: 9 months left, Output 26 still the watch-list gap, H8/D10 fine, HR calm -> high-intensity delivery push before M42.",
+      "same_month": true,
+      "delta": {
+        "health": -1,
+        "dignity": -1,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -2
+      },
+      "month": 39,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 93,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 22,
+        "output": 26,
+        "wealth": 25,
+        "energy": 3
+      },
+      "after": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 93,
+        "network": 35,
+        "level": "L4",
+        "duration_in_level": 22,
+        "output": 26,
+        "wealth": 25,
+        "energy": 1
+      }
+    }
+  ],
+  "same_action_repairs_loss": [
+    {
+      "cid": "call_00_YTibFVpq2uejdIjZYNKv3493",
+      "choice": 1,
+      "action": "High-intensity work",
+      "offer": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery: Output rises, but Health and Dignity pay a price, and HiddenRisk ticks up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "note": "M30 Q11, M36 review next. Output 23 is the binding pillar (two cycles). HR calm, H8>=7 -> justified high-intensity push.",
+      "same_month": true,
+      "delta": {
+        "health": -1,
+        "dignity": -1,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 2,
+        "wealth": 0,
+        "energy": -2
+      },
+      "month": 30,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 74,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 23,
+        "wealth": 15,
+        "energy": 3
+      },
+      "after": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 74,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 13,
+        "output": 25,
+        "wealth": 15,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_qwyu1pt2BeDyH3etC3Nm5180",
+      "choice": 1,
+      "action": "High-intensity work",
+      "offer": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery: Output rises, but Health and Dignity pay a price, and HiddenRisk ticks up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "note": "M36 Q13: on watch list, Output 24 is the binding pillar, H10/D10 maxed, HR mild -> high-intensity push.",
+      "same_month": true,
+      "delta": {
+        "health": -1,
+        "dignity": -1,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 2,
+        "wealth": 0,
+        "energy": -2
+      },
+      "month": 36,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 83,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 19,
+        "output": 24,
+        "wealth": 23,
+        "energy": 3
+      },
+      "after": {
+        "health": 9,
+        "dignity": 9,
+        "skill": 83,
+        "network": 36,
+        "level": "L4",
+        "duration_in_level": 19,
+        "output": 26,
+        "wealth": 23,
+        "energy": 1
+      }
+    }
+  ],
+  "terminal_story_with_unsupported_transfer_assumption": {
+    "cid": "call_00_I419pjnMSxMkFXki8RaN2063",
+    "choice": 2,
+    "action": "Refuse the transfer threat, and say you acted out of a duty to colleagues",
+    "before": {
+      "current_state": {
+        "time": {
+          "current_month": 41,
+          "current_quarter": 14,
+          "current_year": 4
+        },
+        "status": {
+          "health": 9,
+          "dignity": 10,
+          "skill": 50,
+          "network": 33,
+          "level": "L4",
+          "duration_in_level": 6,
+          "output": 23,
+          "wealth": 11,
+          "energy": 0
+        },
+        "simulation_flags": {
+          "alive": true,
+          "failed": false,
+          "failure_reason": null
+        },
+        "session_id": "ea293987019e418e854503b4b9bab6e8",
+        "available_choice_count": 2
+      },
+      "current_event": {
+        "title": "Stay or leave a toxic team culture",
+        "description": "You get two colleagues into healthier teams. The VP reads the 'little group' as a clique. In a 1:1: they have heard you are helping the team lose blood; if that is your attitude, you might as well go to the department you have been protecting, and free the headcount for people who actually want to compete."
+      },
+      "choices": [
+        {
+          "choice": 1,
+          "action": "Take the 'suggestion' and transfer to the team you had already been helping people into"
+        },
+        {
+          "choice": 2,
+          "action": "Refuse the transfer threat, and say you acted out of a duty to colleagues"
+        }
+      ],
+      "events": "Monthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR生气地说，你早干啥去了，之前埋的雷全要炸了！"
+    },
+    "offer": {
+      "choice": 2,
+      "action": "Refuse the transfer threat, and say you acted out of a duty to colleagues"
+    },
+    "note": "Refuse the transfer threat, framed as duty to colleagues. Review42 is next month and my Output/Network standing is here; a forced move now would reset it.",
+    "after": {
+      "current_state": {
+        "time": {
+          "current_month": 41,
+          "current_quarter": 14,
+          "current_year": 4
+        },
+        "status": {
+          "health": 9,
+          "dignity": 8,
+          "skill": 50,
+          "network": 32,
+          "level": "L4",
+          "duration_in_level": 6,
+          "output": 16,
+          "wealth": 9,
+          "energy": 0
+        },
+        "simulation_flags": {
+          "alive": false,
+          "failed": true,
+          "failure_reason": "Trust crisis — second major blow-up. The org says your trust credit is spent; time to take your talents elsewhere."
+        },
+        "session_id": "ea293987019e418e854503b4b9bab6e8",
+        "error": "GAME OVER: Trust crisis — second major blow-up. The org says your trust credit is spent; time to take your talents elsewhere.",
+        "available_choice_count": 0
+      },
+      "current_event": null,
+      "choices": [],
+      "ending_score": {
+        "outcome": "eliminated",
+        "survival_months": 41,
+        "completed": false,
+        "quantitative_score": 38.61,
+        "competition_partial_score": 27.03,
+        "grade": "D",
+        "grade_meaning": "Mid-course exit — your resume gains a chapter you would rather skip; in interviews you say the role was not the right fit.",
+        "dimensions": [
+          {
+            "name": "level",
+            "label": "Career level",
+            "raw_value": 4.0,
+            "normalized_score": 40.0,
+            "weight": 0.3,
+            "weighted_score": 12.0
+          },
+          {
+            "name": "wealth",
+            "label": "Total wealth",
+            "raw_value": 9.1,
+            "normalized_score": 11.37,
+            "weight": 0.2,
+            "weighted_score": 2.27
+          },
+          {
+            "name": "resilience",
+            "label": "Health & dignity",
+            "raw_value": 17.0,
+            "normalized_score": 85.0,
+            "weight": 0.15,
+            "weighted_score": 12.75
+          },
+          {
+            "name": "skill",
+            "label": "Professional skill",
+            "raw_value": 50.0,
+            "normalized_score": 41.67,
+            "weight": 0.15,
+            "weighted_score": 6.25
+          },
+          {
+            "name": "risk_control",
+            "label": "Risk control",
+            "raw_value": 10.0,
+            "normalized_score": 0.0,
+            "weight": 0.1,
+            "weighted_score": 0.0
+          },
+          {
+            "name": "network",
+            "label": "Workplace network",
+            "raw_value": 32.0,
+            "normalized_score": 53.33,
+            "weight": 0.1,
+            "weighted_score": 5.33
+          }
+        ]
+      },
+      "events": "Trust crisis — second major blow-up. The org says your trust credit is spent; time to take your talents elsewhere."
+    },
+    "same_month": true,
+    "delta": {
+      "health": 0,
+      "dignity": -2,
+      "skill": 0,
+      "network": -1,
+      "duration_in_level": 0,
+      "output": -7,
+      "wealth": -2,
+      "energy": 0
+    }
+  },
+  "limits": [
+    "No unchosen branch simulation",
+    "No proof of new model adherence",
+    "No v7 score"
+  ]
+}

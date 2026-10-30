@@ -1,0 +1,11 @@
+{
+  "parent_output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211309Z\\recovery-d83c4319",
+  "original_output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T210307Z\\d83c4319",
+  "old_drive_session": "career-sim-runner-1f7e8b0d111e",
+  "new_drive_session": "career-sim-runner-38629788e28a",
+  "same_simulator_session": "6960db0b9b044b268eb0060f28c0c87e",
+  "prior_wrong_tool_names": 27,
+  "reason": "One clean-context recovery after the old conversation continued repeating wrong names",
+  "mixed_strategy_and_runner_versions": true,
+  "prior_usage_unreported": true
+}

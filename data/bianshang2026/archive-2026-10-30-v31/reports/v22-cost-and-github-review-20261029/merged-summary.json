@@ -1,0 +1,11 @@
+{
+  "raw_sessions": 39,
+  "paired_actions": 6060,
+  "new_raw_sessions": 4,
+  "new_raw_paired_actions": 582,
+  "new_score_only_sessions": 10,
+  "duplicates_excluded": 9,
+  "latest_local_added": true,
+  "source_event_files": 44,
+  "model_calls": 0
+}

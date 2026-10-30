@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 199,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [],
+  "tool_name_mismatches": [
+    {
+      "month": 23,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_0MxyRtI3rwBaeEpdCgOr8941"
+    },
+    {
+      "month": 32,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_Xg7NputKyfW67OXXHNW46666"
+    },
+    {
+      "month": 32,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_09ipuc2vP8klMaVW9mJn5169"
+    },
+    {
+      "month": 34,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_ixY1A52vFo31acIpdVxg9530"
+    },
+    {
+      "month": 46,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_SuEKhntEkRHe0RIa6Wro4121"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

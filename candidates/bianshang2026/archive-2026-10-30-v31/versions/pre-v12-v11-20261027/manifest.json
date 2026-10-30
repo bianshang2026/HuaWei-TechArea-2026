@@ -1,0 +1,6 @@
+{
+  "team": "CareerSurvivor",
+  "name": "CareerSurvivor v11: Current-run evidence and score efficiency",
+  "mode": "agent",
+  "instruction": "Load the decision Skill once. Run one career through the original official MCP tools. Seek a strong 48-month quantitative outcome through sustainable early promotion, income and balanced development. Replan from current-run feedback at each review; never assume hidden thresholds, fixed event answers or guaranteed promotion. Preserve survival and financial stability. Keep notes and working memory concise, avoid redundant tools, and verify actions without skipping observations. The published automated score weights are 80% three-run mean quantitative outcome, 10% Skill instruction quality and 10% token efficiency; a single game is not that version score. Do not depend on local proxy fields or mandatory reason IDs. Stop at the official ending_score and report it faithfully. No extra games, model calls or environment changes."
+}

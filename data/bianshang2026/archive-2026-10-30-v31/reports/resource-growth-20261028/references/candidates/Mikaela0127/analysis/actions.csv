@@ -1,0 +1,1058 @@
+game,month,level,seq,quarterly,event,choice,action,advertised,after_month,health,dignity,skill,network,output,wealth,energy,duration_in_level
+g1,1,L1,17,False,New hire handbook,1,继续,null,1,0,0,0,0,0,0,0,0
+g1,1,L1,25,False,Client makes an inappropriate joke at dinner,1,"Change the subject without a scene, pull the talk back to the work, and give Chloe a way out",null,1,0,1,2,1,0,0,0,0
+g1,1,L1,33,False,A long run at a high-value certification,1,"Set a months-long, steady revision plan and break the goal into daily tasks you can actually finish",null,1,-1,1,2,0,0,0,0,0
+g1,1,L1,41,False,"Escape room: your manager is slowing you down, a quiet colleague is flying",1,"Ask Quinn to take it, and steer Chris: “You hold the overview”",null,2,0,1,1,1,0,0,0,1
+g1,2,L1,49,False,Client makes an inappropriate joke at dinner,1,"Brief your manager privately, factually, and suggest who attends these dinners and where they happen",null,2,0,1,1,0,0,0,0,0
+g1,2,L1,57,False,Raising a technical objection on another team's API design,2,Take their owner aside for a 1:1 and walk through the load-test results privately,null,2,0,0,-1,0,-1,0,0,0
+g1,2,L1,65,False,Raising a technical objection on another team's API design,2,"Anonymise it as a ""performance review lesson"" and share it with both teams",null,3,0,0,2,-2,2,0,0,1
+g1,3,L1,73,False,Remote client keeps sending the work back,1,Skip the blame game: unpack the mismatch and propose prototypes or visual specs before any further build,null,3,0,1,1,1,1,0,0,0
+g1,3,L1,81,False,How blunt to be in a code-review comment,2,Use questions so she spots the issue herself,null,3,0,0,0,1,-1,0,0,0
+g1,3,L1,89,False,A former colleague at a competitor fishes for intel,1,Refuse — keep the chat to personal life,null,3,0,0,0,-1,0,0,0,0
+g1,3,L1,97,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",3,2,0,0,0,0,0,-1,0
+g1,3,L1,105,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",3,0,0,0,1,0,0,-1,0
+g1,3,L1,113,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",3,0,0,0,0,1,0,-1,0
+g1,3,L1,121,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",4,0,0,0,0,1,0,0,1
+g1,4,L1,129,False,Remote client keeps sending the work back,1,"Hard-wire sign-off and a change log into the process, protecting the client and the team",null,4,0,0,0,0,0,0,0,0
+g1,4,L1,137,False,A senior puts their name on an intern’s work,2,Ask Rowan privately to correct the credit,null,4,0,0,0,0,0,0,0,0
+g1,4,L1,145,False,A senior puts their name on an intern’s work,1,Send the weekly update and the git history to your manager,null,5,0,0,0,-1,0,1,0,1
+g1,5,L1,153,False,Hustled on stage at the Christmas party,2,"Decline with a smile, and offer something else: help run a game, or cheer on whoever is performing",null,5,0,0,0,1,0,0,0,0
+g1,5,L1,161,False,"A metrics problem, ten minutes before the briefing",1,Quietly flag the definition gap now and suggest correcting it in the room,null,5,0,0,0,0,0,0,0,0
+g1,5,L1,169,False,"A metrics problem, ten minutes before the briefing",1,Offer to follow up with the VP on how the metric is defined,null,6,-1,0,0,0,0,0,0,-4
+g1,6,L2,177,False,Hustled on stage at the Christmas party,1,Get Jordan off the hook: steer the attention elsewhere and give them a way out,null,6,0,0,1,2,0,0,0,0
+g1,6,L2,185,False,A manager-free channel shares a screenshot of your boss,1,"Urge them to delete it — keep the channel about work, not people",null,6,0,0,0,1,0,0,0,0
+g1,6,L2,193,False,How intensely to mentor a new intern,2,"Keep a light touch, let them explore, and stay focused on your own work",null,6,1,0,1,-2,2,0,3,0
+g1,6,L2,201,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",6,0,0,0,0,1,0,-1,0
+g1,6,L2,209,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",6,0,0,0,0,0,0,-1,0
+g1,6,L2,217,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",6,0,0,0,1,0,0,-1,0
+g1,6,L2,225,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",7,0,0,1,1,0,0,0,1
+g1,7,L2,233,False,In-house kernel versus an open-source stack,2,Adopt the open-source stack and aim for a fast delivery,null,7,0,0,-1,0,0,0,0,0
+g1,7,L2,241,False,Grey-area items on a travel expense claim,1,Claim only the clearly compliant flights and hotels; drop every grey item,null,7,0,0,0,0,0,-1,0,0
+g1,7,L2,249,False,Grey-area items on a travel expense claim,2,Smile it off. Keep your own standard without commenting on anyone else's,null,8,0,0,0,1,0,1,0,1
+g1,8,L2,257,False,In-house kernel versus an open-source stack,1,Tell security and cold-start a fallback in a hurry,null,8,0,0,1,-1,-2,0,0,0
+g1,8,L2,265,False,Health check returning the wrong status,1,Fix the endpoint now and check the other services,null,8,-1,0,2,0,1,0,0,0
+g1,8,L2,273,False,How thorough to be in code review as the team grows,2,Focus on core logic and risk; leave the nits for the author,null,9,1,0,-1,1,1,0,0,1
+g1,9,L2,281,False,Pitching against a cheaper rival,1,Play to your strengths: use technical depth and total cost of ownership to show why the extra spend is worth it,null,9,-1,0,2,0,0,0,0,0
+g1,9,L2,289,False,Who picks up the bill at a client lunch,1,"You already settled it quietly at the desk, and say easily, ""This one's on us — you can host next time""",null,9,0,0,1,0,0,0,0,0
+g1,9,L2,297,False,How to thank a neighbouring colleague who went out of their way,2,Write a formal recognition note and copy their manager,null,9,1,0,1,0,-1,0,3,0
+g1,9,L2,305,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",9,0,0,0,0,0,0,-2,0
+g1,9,L2,313,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",9,2,0,0,0,0,0,-1,0
+g1,9,L2,321,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",10,1,0,0,0,0,0,0,1
+g1,10,L2,329,False,Pitching against a cheaper rival,1,Offer staged payments plus a measurable ROI model procurement can repeat upstairs,null,10,0,0,2,0,1,0,0,0
+g1,10,L2,337,False,A recruiter rings — do you take the call?,1,"Politely arrange a time after work to hear them out — no disruption, no commitment",null,10,0,0,1,0,0,0,0,0
+g1,10,L2,345,False,Forced ranking: scoring a colleague who is also a friend,1,Rate a fair B and write clear improvement points,null,11,0,0,1,-2,0,1,0,1
+g1,11,L2,353,False,Forced ranking: scoring a colleague who is also a friend,1,Help Ethan rework the write-up and keep the friendship,null,11,0,0,0,2,0,0,0,0
+g1,11,L2,361,False,A colleague who comes in ill,1,"Check in privately, ask her to go home, and offer to cover the urgent slice",null,11,-1,0,0,0,0,0,0,0
+g1,11,L2,369,False,"The gym after work, or staying late to get ahead",1,"Go to the gym as planned, keep the physical rhythm, and handle the work efficiently tomorrow",null,12,2,-1,0,-3,-1,0,0,-5
+g1,12,L3,377,False,A colleague who comes in ill,1,"Tell your manager you are covering Faye for now, and ask for a realistic plan",null,12,0,1,1,1,1,0,0,0
+g1,12,L3,385,False,The hired-in manager wants you to inform on the team,1,"Give a fair picture of the team and the work as it stands, without informing on anyone or running them down behind their back",null,12,0,0,1,1,0,0,0,0
+g1,12,L3,393,False,Whether to flag overcommit in sprint planning,1,Use the numbers to show we are over capacity and suggest cutting scope,null,12,0,0,2,0,1,0,3,0
+g1,12,L3,401,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",12,0,0,0,1,0,0,-1,0
+g1,12,L3,409,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",12,0,0,0,0,1,0,-1,0
+g1,12,L3,417,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",12,0,0,0,1,0,0,-1,0
+g1,12,L3,425,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",13,0,0,1,1,2,1,0,1
+g1,13,L3,433,False,Christmas-party rehearsals eating your evenings,1,"Show up, and work with the organiser on a tighter rehearsal plan so the day job still fits",null,13,-1,0,1,2,0,0,0,0
+g1,13,L3,441,False,Forgetting to water the office plants on your rota,1,Water them today and set a calendar reminder,null,13,0,0,0,1,0,0,0,0
+g1,13,L3,449,False,In-house senior architect certification over the weekend,2,Use the weekend to pull the project forward for a Monday-morning delivery,null,14,-2,0,-1,1,2,0,0,1
+g1,14,L3,457,False,Christmas-party rehearsals eating your evenings,1,"Step up, run the last rehearsals and the show-night flow, and get the number on stage cleanly",null,14,-1,0,2,2,1,0,0,0
+g1,14,L3,465,False,A junior asks to pair on your state machine,3,Pair for an hour and do the rest asynchronously,null,14,-1,0,1,2,0,0,0,0
+g1,14,L3,473,False,Should you leave the company a bad Glassdoor review?,3,"Hold off, and turn the frustration into a clear-eyed stay-or-go decision",null,15,1,0,0,0,0,1,0,1
+g1,15,L3,481,False,The annual bonus undershoots; you go to your manager,1,"Check the rating, the bonus rules and last year’s pattern, then book a calm conversation about how it was calculated",null,15,1,0,1,0,0,0,0,0
+g1,15,L3,489,False,Balancing a promising idea against delivery pressure,1,"Ask for 20% of the sprint to explore, and commit to dropping it if there is no breakthrough in two weeks",null,15,0,0,2,1,-1,0,0,0
+g1,15,L3,497,False,Balancing a promising idea against delivery pressure,1,"Be honest about the extra complexity, and ask the team to judge whether it is worth continuing",null,15,0,0,2,1,-1,0,3,0
+g1,15,L3,505,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",15,2,0,0,0,0,0,-1,0
+g1,15,L3,513,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g1,15,L3,521,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g1,15,L3,529,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",16,0,0,1,1,2,0,0,1
+g1,16,L3,537,False,The annual bonus undershoots; you go to your manager,1,"Put the under-weighting on the table with facts, and push for a correction or a catch-up in next year’s rating or pay review",null,16,0,0,1,1,0,1,0,0
+g1,16,L3,545,False,Named on a department award you did not work on,3,"Suggest submitting Lynx Payments instead, with you as the lead author",null,16,0,0,1,-1,1,0,0,0
+g1,16,L3,553,False,Hired-in manager's first team meeting — should you make a showing?,1,"Come prepared: give a clear, professional update on your work and thinking, without hogging the floor",null,17,0,0,1,1,0,1,0,1
+g1,17,L3,561,False,You bring an outside offer back to negotiate pay,1,"Talk straight: you want to stay, here is where the market sits, and would they look at your value",null,17,0,0,1,0,0,0,0,0
+g1,17,L3,569,False,Your manager gives you a rise — with a lot more work attached,1,"Weigh the extra work against the increase: take what is fair, and be honest about the boundary if it would overload you",null,17,0,0,1,0,0,0,0,0
+g1,17,L3,577,False,"After dinner, karaoke with someone on the promotion panel",3,"Show your face for half an hour, then leave",null,18,-1,-1,0,-5,0,1,0,-5
+g1,18,L4,585,False,"After dinner, karaoke with someone on the promotion panel",1,Bring breakfast in the next day for the people who stayed,null,18,0,0,0,2,0,-2,0,0
+g1,18,L4,593,False,You bring an outside offer back to negotiate pay,1,"Give them reasonable time, keep the stay-intent and the ask both clear, and aim for both sides to win",null,18,0,1,1,1,0,1,0,0
+g1,18,L4,601,False,Anonymous feedback — do you own up?,1,"Own it, walk through the feedback in person, and offer constructive suggestions",null,18,0,0,2,1,0,0,3,0
+g1,18,L4,609,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",18,0,0,0,0,1,0,-1,0
+g1,18,L4,617,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",18,0,0,0,0,1,0,-1,0
+g1,18,L4,625,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",18,0,0,0,0,1,0,-1,0
+g1,18,L4,633,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",19,0,0,1,1,2,0,0,1
+g1,19,L4,641,False,Load-test results clash with product's expectations,1,Invite product to review the scripts and scenarios with you,null,19,0,0,2,1,0,0,0,0
+g1,19,L4,649,False,A request to swap on-call over a peak trading bank holiday,2,Decline the swap and ask your manager to rebalance by the rules,null,19,2,0,0,-2,-1,0,0,0
+g1,19,L4,657,False,A colleague hogging the printer,1,Explain politely that you have something urgent and ask to jump in for two pages,null,20,0,0,0,1,1,1,0,1
+g1,20,L4,665,False,Load-test results clash with product's expectations,1,Retest and issue a realistic capacity report,null,20,0,0,2,1,1,0,0,0
+g1,20,L4,673,False,An “anonymous” engagement survey that needs your staff ID,3,"Write constructive suggestions only, and leave personal grievances out",null,20,0,0,1,0,0,0,0,0
+g1,20,L4,681,False,An “anonymous” engagement survey that needs your staff ID,1,Acknowledge the improvement in the meeting and lock it in,null,21,0,0,0,2,1,1,0,1
+g1,21,L4,689,False,A colleague who keeps handing you his work,2,"Decline mildly: 'I'm full — you start it, I'll jump in if you're stuck'",null,21,0,0,0,-1,1,0,0,0
+g1,21,L4,697,False,"Burnout, and the urge to coast",1,"Take the burnout seriously and reset: a few days of annual leave, a saner pace, and a load conversation with your manager if you need one",null,21,0,0,1,0,0,0,0,0
+g1,21,L4,705,False,Cost-cutting hits perks — join the complaining?,1,"Take the wider pressure as given, put your energy into raising your own value, and stay out of the griping",null,21,0,0,1,0,0,0,3,0
+g1,21,L4,713,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",21,0,0,0,0,1,0,-1,0
+g1,21,L4,721,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",21,0,0,0,0,1,0,-1,0
+g1,21,L4,729,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",21,0,0,0,0,0,0,-1,0
+g1,21,L4,737,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",22,0,0,1,1,0,0,0,1
+g1,22,L4,745,False,A colleague who keeps handing you his work,1,"Offer: 'If you're genuinely stuck, come to me' — help is not doing it for him",null,22,0,0,1,2,0,0,0,0
+g1,22,L4,753,False,The pay rise did not come through — coast in protest?,1,"Hold your nerve, keep delivering, build chips for the next conversation, and agree a date to revisit it",null,22,0,0,1,0,0,0,0,0
+g1,22,L4,761,False,Whether to volunteer on another department’s major incident,2,"Offer two hours of remote Q&A in the channel, not an on-site stint",null,23,0,0,1,1,0,1,0,1
+g1,23,L4,769,False,A drunk colleague at the Christmas party,1,"Steer him out, half-coaxing, half-supporting, and get him home with someone to look after him",null,23,-1,0,0,2,0,0,0,0
+g1,23,L4,777,False,Peer review finds a serious bug in a friend's code,1,Block the review and require a fix before merge,null,23,0,0,1,-1,0,0,0,0
+g1,23,L4,785,False,Whether to invest in a CI automation suite,1,Spend two weeks building a full CI automation suite,null,24,0,0,3,-1,-2,1,0,1
+g1,24,L4,793,False,Whether to invest in a CI automation suite,1,Keep the strict gates and make the team meet the higher bar,null,24,0,0,2,-2,-1,0,0,0
+g1,24,L4,801,False,A drunk colleague at the Christmas party,1,"Tell him the truth: it never reached your manager, and suggest he watch his drinking next time",null,24,0,0,1,2,0,0,0,0
+g1,24,L4,809,False,Palpitations after a stretch of overtime — whether to stop,1,"Stop immediately, rest, see a doctor if needed, and reset the pace tomorrow",null,24,1,0,0,0,-1,0,3,0
+g1,24,L4,817,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",24,0,0,0,0,1,0,-1,0
+g1,24,L4,825,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",24,0,0,0,0,1,0,-1,0
+g1,24,L4,833,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",24,0,0,0,0,1,0,-1,0
+g1,24,L4,841,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",25,0,0,1,1,1,1,0,1
+g1,25,L4,849,False,Seated with a senior leader at the Christmas party,1,"Open with something light and decent — an industry anecdote, or an honest take on the evening",null,25,0,0,2,1,0,0,0,0
+g1,25,L4,857,False,Whether to join a cross-team architecture review — and how hard to push,1,"Accept, read the docs properly, and prepare comments",null,25,-1,0,2,3,-2,0,0,0
+g1,25,L4,865,False,Whether to join a cross-team architecture review — and how hard to push,1,Write a full risk assessment and submit it formally to the tech committee,null,26,0,0,2,-1,-1,1,0,1
+g1,26,L4,873,False,Seated with a senior leader at the Christmas party,1,"In a couple of sentences, what you do and why it matters — then stop, and don’t take over the table",null,26,0,0,2,2,1,0,0,0
+g1,26,L4,881,False,You overhear an unpublished project naming you,1,Walk in as if you have just come for water and say a normal hello,null,26,0,0,0,1,0,0,0,0
+g1,26,L4,889,False,Invited to shadow a senior planning meeting,1,Keep it fully confidential. You cannot discuss anything from the meeting,null,27,0,0,0,-2,0,0,0,1
+g1,27,L4,897,False,Invited to shadow a senior planning meeting,1,Explain that confidentiality is a professional duty. You care about them; the boundary still holds,null,27,0,0,0,1,0,0,0,0
+g1,27,L4,905,False,A promotion without a pay rise,1,"Weigh what the title is actually worth, and whether it paves the way for a rise, before you negotiate",null,27,0,0,1,0,1,0,0,0
+g1,27,L4,913,False,Asked where you want to be in five years — and you have no answer,1,"Admit you are still working it out, and use the question as a prompt to think the long-term direction through",null,27,0,0,1,0,0,0,3,0
+g1,27,L4,921,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",27,0,0,0,0,1,0,-1,0
+g1,27,L4,929,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",27,0,0,0,0,0,0,-1,0
+g1,27,L4,937,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",27,0,0,0,1,0,0,-1,0
+g1,27,L4,945,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",28,0,0,1,1,0,1,0,1
+g1,28,L4,953,False,A promotion without a pay rise,1,"Take on the extra responsibility, but press for a clear pay-review date or the resources to match",null,28,0,0,1,1,0,1,0,0
+g1,28,L4,961,False,"You notice promotion going to politics, not craft",2,Refuse to play along and double down on technical output,null,28,0,0,3,-2,0,0,0,0
+g1,28,L4,969,False,"You notice promotion going to politics, not craft",1,Take the move,null,29,0,0,3,2,0,1,0,1
+g1,29,L4,977,False,A new colleague with no sense of privacy,1,Laugh it off and draw a light line: 'Let's not do that — talk about something else',null,29,0,0,1,0,0,0,0,0
+g1,29,L4,985,False,"One umbrella, a downpour, and Jordan at going-home time",1,Offer to share the umbrella and walk to the station together,null,29,-1,0,0,0,0,0,0,0
+g1,29,L4,993,False,"One umbrella, a downpour, and Jordan at going-home time",1,"Accept, and listen to how the project is going",null,30,-1,0,0,0,0,2,0,1
+g1,30,L4,1001,False,A new colleague with no sense of privacy,1,"Steer her kindly: in a new place, less gossip about people, more attention to the work — it will serve her too",null,30,0,0,1,0,0,0,0,0
+g1,30,L4,1009,False,Mentoring an intern as a first taste of management,1,"Mentor them properly: plan, give feedback, and treat it as practice for leading people",null,30,0,0,1,0,0,0,0,0
+g1,30,L4,1017,False,"Lunch with the team, or go home",3,"Compromise: Tuesdays and Thursdays with the team, home the rest",null,30,1,0,0,0,0,0,3,0
+g1,30,L4,1025,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",30,0,0,0,0,0,0,-1,0
+g1,30,L4,1033,True,Quarterly energy action allocation,1,High-intensity work,"{""Output"": 2, ""Health"": -1, ""Dignity"": -1, ""HiddenRisk"": 1}",30,-1,-1,0,0,0,0,-2,0
+g1,30,L4,1041,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",31,0,0,1,0,0,1,0,1
+g1,31,L4,1049,False,The client adds three things 'while we're here',1,Neither accept nor refuse in the room; promise an impact assessment and a proposal after the meeting,null,31,0,1,2,0,0,0,0,0
+g1,31,L4,1057,False,The colleague who buys coffee is collecting favours for a lead vote,1,"Refuse to campaign. In the review, stick to the facts",null,31,0,0,0,-2,0,0,0,0
+g1,31,L4,1065,False,The promotion only comes if you move into leading people — take it?,1,"Weigh properly whether you are suited to leading people and actually want it, then decide yes or no",null,32,0,0,1,1,0,1,0,1
+g1,32,L4,1073,False,The client adds three things 'while we're here',1,"Talk numbers: do the small one at no extra charge; the other two go through change control and the plan, with a trade-off",null,32,0,0,2,1,0,0,0,0
+g1,32,L4,1081,False,A project you wanted going to someone else,1,Accept the plan and give the live project your full attention,null,32,0,0,-1,0,0,0,0,0
+g1,32,L4,1089,False,An internal transfer into a new area opens up,1,"Weigh your interest and transferable skills, then apply — ready to learn from scratch",null,33,-1,0,1,0,0,0,0,1
+g1,33,L4,1097,False,A milestone briefing for the execs,1,"Lead with the conclusion: key results first, then the risk and the plan to deal with it",null,33,0,0,2,0,0,0,0,0
+g1,33,L4,1105,False,Your manager uses 'the climate' to hold down your increase,1,"Acknowledge the climate, then bring it back to your actual contribution and market comparators — anchor on value",null,33,0,0,1,0,0,0,0,0
+g1,33,L4,1113,False,A side project blurs the line with company business,1,"Tell your manager and compliance now, and ask them to assess the boundary",null,33,0,0,0,0,0,-2,3,0
+g1,33,L4,1121,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",33,0,0,0,0,0,0,-2,0
+g1,33,L4,1129,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",33,2,0,0,0,0,0,-1,0
+g1,33,L4,1137,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",34,1,0,0,0,0,1,0,1
+g1,34,L4,1145,False,A milestone briefing for the execs,1,Answer with a quantified worst case and a clear ask for resource,null,34,0,0,2,0,0,0,0,0
+g1,34,L4,1153,False,An intern accidentally emails a rant about the manager,4,Call IT first and ask if there is still a delayed-recall window,null,34,0,0,2,0,0,0,0,0
+g1,34,L4,1161,False,An intern accidentally emails a rant about the manager,1,Take the apology route,null,35,0,0,0,0,0,1,0,1
+g1,35,L4,1169,False,An intern accidentally emails a rant about the manager,1,Help Quinn write a proper wash-up and refer them elsewhere,null,35,0,0,1,0,0,0,0,0
+g1,35,L4,1177,False,Your company is acquired and the culture flips,1,"Learn the new system’s rules and chances, adapt, and find where you still add value",null,35,0,0,1,0,0,0,0,0
+g1,35,L4,1185,False,Building a safety net while pay and energy still allow it,1,"Plan it properly: an emergency fund, and steadily strengthen one transferable skill",null,36,0,0,1,-2,0,3,0,-17
+g1,36,L5,1193,False,Your company is acquired and the culture flips,1,"Take the bridge role, get both sides working together, and bank credibility across the two systems",null,36,-1,0,2,2,1,0,0,0
+g1,36,L5,1201,False,"Lunch with the team, or go home",3,"Compromise: Tuesdays and Thursdays with the team, home the rest",null,36,1,0,0,2,0,0,0,0
+g1,36,L5,1209,False,"Lunch with the team, or go home",1,Keep the current rhythm,null,36,1,0,0,2,1,0,3,0
+g1,36,L5,1217,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,1,0,-1,0
+g1,36,L5,1225,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,1,0,-1,0
+g1,36,L5,1233,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,1,0,-1,0
+g1,36,L5,1241,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",37,0,0,1,1,2,1,0,1
+g1,37,L5,1249,False,"Burnt out on the same work, and whether to reshape the job",1,"Work out where the burnout is coming from, and design a new direction or a reshaped brief for yourself",null,37,0,0,1,0,0,0,0,0
+g1,37,L5,1257,False,A colleague keeps helping themselves to your snacks,1,"Joke lightly: ""Bring some next time — we can swap"" — and leave it there",null,37,0,0,1,1,0,0,0,0
+g1,37,L5,1265,False,Choosing a path for a legacy service hitting its limits,2,Refactor in stages on the current architecture,null,38,-1,0,2,0,1,1,0,1
+g1,38,L5,1273,False,"Burnt out on the same work, and whether to reshape the job",1,"Go after more challenging, growth-heavy work, and turn the burnout into a step up",null,38,0,0,2,1,1,0,0,0
+g1,38,L5,1281,False,Whether to invest seriously in an emerging technology,1,"Treat it as an investment in the future: set a plan, learn it properly, and look for chances to practise",null,38,-1,0,2,0,0,0,0,0
+g1,38,L5,1289,False,"A chatty, skiving colleague eating your time",1,"Say, directly but politely, that you need to focus today and they should come back later",null,39,1,0,0,-1,1,1,0,1
+g1,39,L5,1297,False,"A chatty, skiving colleague eating your time",1,Find them at lunch for ten minutes and spell out both the boundary and the goodwill,null,39,0,0,0,2,0,0,0,0
+g1,39,L5,1305,False,Desk politics in the new office,1,"Propose open allocation principles — nature of the work, how often people need to collaborate, a rotation",null,39,0,0,1,1,0,0,0,0
+g1,39,L5,1313,False,Choosing a stack for a new module,1,Adopt the new framework and use this low-risk module to build experience,null,39,-1,0,3,0,-1,0,3,0
+g1,39,L5,1321,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",39,0,0,0,0,0,0,-2,0
+g1,39,L5,1329,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",39,0,0,0,0,1,0,-1,0
+g1,39,L5,1337,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",40,1,0,0,0,0,1,0,1
+g1,40,L5,1345,False,Desk politics in the new office,1,"Compromise: give tenure some weight, but keep rotation and work-type as priorities",null,40,0,0,0,1,0,0,0,0
+g1,40,L5,1353,False,Whether to volunteer as organiser of the annual team offsite,2,Do not volunteer; keep your energy for the scheduled project,null,40,1,0,-1,-2,2,0,0,0
+g1,40,L5,1361,False,You think the project bonus split is unfair,1,"Take your actual contribution as the basis, raise it calmly with the person who ran it or with your manager, and ask for a fairer adjustment",null,41,0,0,1,0,0,1,0,1
+g1,41,L5,1369,False,Abnormal health-check results: push through or see a doctor,1,"Take leave at once for a proper specialist work-up, and hand over cleanly",null,41,0,0,0,1,-1,0,0,0
+g1,41,L5,1377,False,Cigarette smoke at the neighbouring desk,1,Smile and quietly remind him indoor smoking isn't allowed — the shelter is downstairs,null,41,0,0,1,1,0,0,0,0
+g1,41,L5,1385,False,Asking for remote or a steadier role for family reasons,1,Be clear about the trade-off: make a formal request and commit to proving the work still holds,null,42,0,0,0,0,-1,1,0,1
+g1,42,L5,1393,False,Abnormal health-check results: push through or see a doctor,1,"Use it to reset your working rhythm: fixed hours, and spread the high-intensity work out",null,42,0,0,1,0,0,0,0,0
+g1,42,L5,1401,False,The company wants you full-stack — depth or breadth?,1,"Keep depth as the base and widen on purpose — a T-shaped, one-specialism-plus profile",null,42,0,0,2,0,1,0,0,0
+g1,42,L5,1409,False,An undeclared relationship that looks like a conflict of interest,1,Raise it anonymously with HR as a conflict-of-interest risk and ask them to look into it,null,42,0,0,0,-2,0,0,3,0
+g1,42,L5,1417,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",42,0,0,0,0,1,0,-1,0
+g1,42,L5,1425,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",42,0,0,0,0,0,0,-1,0
+g1,42,L5,1433,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",42,0,0,0,1,0,0,-1,0
+g1,42,L5,1441,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",43,0,0,1,1,0,1,0,1
+g1,43,L5,1449,False,"Admitting you are not coping, and asking for help",1,Ask for two weeks' sick leave and work with a professional,null,43,0,0,0,0,-2,-3,0,0
+g1,43,L5,1457,False,Whether to credit AI-generated code,1,"Note in the PR that it was AI-assisted, and explain what you changed",null,43,0,0,1,1,0,0,0,0
+g1,43,L5,1465,False,Whether to credit AI-generated code,1,Take it on and push for a team standard on AI transparency,null,44,0,0,2,2,-1,1,0,1
+g1,44,L5,1473,False,"Admitting you are not coping, and asking for help",1,"Talk about the leave, and push the team to put a psychological-safety check into how you work",null,44,0,0,0,2,0,0,0,0
+g1,44,L5,1481,False,The person next to you wears very strong perfume,1,"Say, gently and honestly, that strong scent sets you off, and ask if she could go lighter",null,44,0,0,0,1,0,0,0,0
+g1,44,L5,1489,False,A leaver asks you to keep work files off the company systems,1,Refuse the files and tell him to use the proper handover,null,45,0,0,0,-1,0,1,0,1
+g1,45,L5,1497,False,Colleagues invite you on a self-funded conference trip,1,"Sign up, but set a budget cap and learning goals first",null,45,0,0,1,1,0,-3,0,0
+g1,45,L5,1505,False,Your first reaction to finding out a newer hire is paid more,1,"Steady yourself, gather your results, and raise a proper pay-review conversation with your manager when there is a window",null,45,0,0,1,0,1,0,0,0
+g1,45,L5,1513,False,Whether to volunteer as lunch-and-learn speaker,1,Volunteer to speak,null,45,-1,0,2,2,-1,0,3,0
+g1,45,L5,1521,True,Quarterly energy action allocation,1,High-intensity work,"{""Output"": 2, ""Health"": -1, ""Dignity"": -1, ""HiddenRisk"": 1}",45,-1,-1,0,0,2,0,-2,0
+g1,45,L5,1529,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",45,0,1,0,0,1,0,-1,0
+g1,45,L5,1537,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",46,1,0,0,0,0,1,0,1
+g1,46,L5,1545,False,Colleagues invite you on a self-funded conference trip,1,"Hold the budget and the goals, and do not follow the upgrade",null,46,0,0,1,0,0,0,0,0
+g1,46,L5,1553,False,The new manager quietly moves you out of the inner circle,1,Go to your manager and calmly check where you stand and what is expected,null,46,0,0,0,0,0,0,0,0
+g1,46,L5,1561,False,"An unpublished restructure, and a friend about to buy a flat",2,"Say only that the company overall is stable, and share nothing inside",null,47,0,0,0,0,0,1,0,1
+g1,47,L5,1569,False,The company goes all-in on a new bet; your craft is sidelined,1,"Actively go after a seat on the new work, starting at the edges and using what you already know to catch up fast",null,47,-1,0,2,0,0,0,0,0
+g1,47,L5,1577,False,Caffeine dependence and a broken sleep pattern,1,"Commit to a reset: cap caffeine, fix a sleep routine, recover gradually",null,47,2,0,1,0,0,0,0,0
+g1,47,L5,1585,False,Team morale is on the floor — should you step up?,1,"Keep your own rhythm, and privately give nearby colleagues a bit of encouragement and a calmer read of things",null,48,0,0,0,-3,0,3,0,-11
+g1,48,L6,1593,False,The company goes all-in on a new bet; your craft is sidelined,1,"Put your head down, make a genuine contribution, and actually establish yourself on the new work",null,48,-1,0,2,1,2,0,0,0
+g1,48,L6,1601,False,The client praises a feature you did not build,2,Clarify in writing after the meeting rather than pouring cold water in the room,null,48,0,0,1,0,0,0,0,0
+g1,48,L6,1609,False,How you take a job spec from a big tech firm you have always wanted,1,"Treat the spec as a growth ruler, close the gaps, and use your current role to become someone who could actually reach it",null,48,0,0,2,0,1,0,3,0
+g1,48,L6,1617,True,Quarterly energy action allocation,1,High-intensity work,"{""Output"": 2, ""Health"": -1, ""Dignity"": -1, ""HiddenRisk"": 1}",48,-1,-1,0,0,2,0,-2,0
+g1,48,L6,1625,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",48,0,1,0,0,1,0,-1,0
+g1,48,L6,1633,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",49,0,0,1,1,2,1,0,1
+g2,1,L1,17,False,New hire handbook,1,继续,null,1,0,0,0,0,0,0,0,0
+g2,1,L1,25,False,"One conference place, and a question about Jo",2,"Praise Jo, and briefly add your own recent relevant work",null,1,0,0,1,-1,1,0,0,0
+g2,1,L1,33,False,The colleague who buys coffee is collecting favours for a lead vote,1,"Refuse to campaign. In the review, stick to the facts",null,1,0,2,0,0,0,0,0,0
+g2,1,L1,41,False,Choosing a path for a legacy service hitting its limits,2,Refactor in stages on the current architecture,null,2,-1,0,2,0,1,0,0,1
+g2,2,L1,49,False,"One conference place, and a question about Jo",1,"Thank Jo in the share for the earlier groundwork, and go and talk to her afterwards",null,2,0,2,1,2,1,0,0,0
+g2,2,L1,57,False,Choosing a stack for a new module,1,Adopt the new framework and use this low-risk module to build experience,null,2,-1,0,3,0,-1,0,0,0
+g2,2,L1,65,False,A colleague's clutter takes over the aisle,1,"Talk it through: the aisle is too tight, and you can sort the clutter together",null,3,0,1,1,1,0,0,0,1
+g2,3,L1,73,False,A colleague who comes in ill,1,"Check in privately, ask her to go home, and offer to cover the urgent slice",null,3,-1,0,0,0,1,0,0,0
+g2,3,L1,81,False,"One umbrella, a downpour, and Jordan at going-home time",3,Suggest sharing a cab and splitting the fare,null,3,0,0,0,0,0,-1,0,0
+g2,3,L1,89,False,"A chatty, skiving colleague eating your time",1,"Say, directly but politely, that you need to focus today and they should come back later",null,3,1,0,0,-1,0,0,0,0
+g2,3,L1,97,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",3,2,0,0,0,0,0,-1,0
+g2,3,L1,105,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",3,0,0,0,0,0,0,-2,0
+g2,3,L1,113,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",4,1,0,0,0,0,0,0,1
+g2,4,L1,121,False,A colleague who comes in ill,1,"Tell your manager you are covering Faye for now, and ask for a realistic plan",null,4,0,0,0,1,0,0,0,0
+g2,4,L1,129,False,How to thank a neighbouring colleague who went out of their way,2,Write a formal recognition note and copy their manager,null,4,1,0,0,0,-1,0,0,0
+g2,4,L1,137,False,"An unpublished restructure, and a friend about to buy a flat",2,"Say only that the company overall is stable, and share nothing inside",null,5,0,0,0,0,0,1,0,1
+g2,5,L1,145,False,Hustled on stage at the Christmas party,2,"Decline with a smile, and offer something else: help run a game, or cheer on whoever is performing",null,5,0,0,0,0,0,0,0,0
+g2,5,L1,153,False,A colleague keeps handing over late and slipping your timeline,1,"Calmly agree a handoff time, and pull in the schedule if you need it written down",null,5,0,0,0,0,1,0,0,0
+g2,5,L1,161,False,A collaborator shifts the blame in a meeting,1,"Calmly walk through the timeline and the email trail, and clarify who owned what",null,6,0,0,0,-1,0,0,0,1
+g2,6,L1,169,False,A collaborator shifts the blame in a meeting,1,"Draft a joint improvement plan, copy your manager, and invite Chloe to co-author it",null,6,0,0,0,1,0,0,0,0
+g2,6,L1,177,False,Hustled on stage at the Christmas party,1,Get Jordan off the hook: steer the attention elsewhere and give them a way out,null,6,0,0,0,0,0,0,0,0
+g2,6,L1,185,False,Grey-area items on a travel expense claim,1,Claim only the clearly compliant flights and hotels; drop every grey item,null,6,0,0,0,0,0,-1,3,0
+g2,6,L1,193,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",6,0,0,0,0,0,0,-1,0
+g2,6,L1,201,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",6,0,0,0,0,0,0,-1,0
+g2,6,L1,209,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",6,2,0,0,0,0,0,-1,0
+g2,6,L1,217,True,Quarterly main action,2,Report results to your manager,"{""Output"": 1, ""Network"": 1, ""Dignity"": 1}",7,0,0,0,0,0,0,0,1
+g2,7,L1,225,False,Mentoring a graduate who blows up,1,Take it on and make the mentoring arrangement explicit,null,7,0,0,0,0,0,0,0,0
+g2,7,L1,233,False,Whether to invest in a CI automation suite,1,Spend two weeks building a full CI automation suite,null,7,0,0,0,-1,-2,0,0,0
+g2,7,L1,241,False,Whether to invest in a CI automation suite,1,Keep the strict gates and make the team meet the higher bar,null,8,0,0,0,-2,-1,0,0,1
+g2,8,L1,249,False,Mentoring a graduate who blows up,1,Take the lead responsibility — say mentoring oversight failed,null,8,0,0,0,1,-1,0,0,0
+g2,8,L1,257,False,A long run at a high-value certification,1,"Set a months-long, steady revision plan and break the goal into daily tasks you can actually finish",null,8,-1,0,0,0,0,0,0,0
+g2,8,L1,265,False,An “anonymous” engagement survey that needs your staff ID,3,"Write constructive suggestions only, and leave personal grievances out",null,9,0,-1,0,0,0,0,0,1
+g2,9,L1,273,False,An “anonymous” engagement survey that needs your staff ID,1,Acknowledge the improvement in the meeting and lock it in,null,9,0,1,0,2,1,0,0,0
+g2,9,L1,281,False,Mentoring a graduate who blows up,2,"Rewrite it: process gaps, and shared responsibility as mentor and mentee",null,9,0,0,0,-1,-1,0,0,0
+g2,9,L1,289,False,A project you wanted going to someone else,1,Accept the plan and give the live project your full attention,null,9,0,0,-1,0,2,0,3,0
+g2,9,L1,297,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",9,0,0,0,0,0,0,-2,0
+g2,9,L1,305,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",9,0,0,0,0,1,0,-1,0
+g2,9,L1,313,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",10,0,0,1,1,1,0,0,1
+g2,10,L1,321,False,In-house kernel versus an open-source stack,2,Adopt the open-source stack and aim for a fast delivery,null,10,0,0,-1,0,0,0,0,0
+g2,10,L1,329,False,Whether to volunteer on another department’s major incident,2,"Offer two hours of remote Q&A in the channel, not an on-site stint",null,10,0,0,1,0,0,0,0,0
+g2,10,L1,337,False,Palpitations after a stretch of overtime — whether to stop,1,"Stop immediately, rest, see a doctor if needed, and reset the pace tomorrow",null,11,2,0,0,0,-1,0,0,1
+g2,11,L1,345,False,In-house kernel versus an open-source stack,1,Tell security and cold-start a fallback in a hurry,null,11,0,0,0,-1,-2,0,0,0
+g2,11,L1,353,False,"A metrics problem, ten minutes before the briefing",1,Quietly flag the definition gap now and suggest correcting it in the room,null,11,0,0,0,0,0,0,0,0
+g2,11,L1,361,False,"A metrics problem, ten minutes before the briefing",1,Offer to follow up with the VP on how the metric is defined,null,12,-1,-1,0,1,0,0,0,1
+g3,1,L1,17,False,New hire handbook,1,继续,null,1,0,0,0,0,0,0,0,0
+g3,1,L1,25,False,Telling the client the project will be late,1,"Tell them at once, with a cause analysis, a recovery plan and a new timetable",null,1,-1,1,2,1,1,0,0,0
+g3,1,L1,33,False,How to host an important client visit,2,B: Office-café working lunch plus an afternoon demo that covers it in one go,null,1,1,-1,1,1,2,1,0,0
+g3,1,L1,41,False,Named on a department award you did not work on,3,"Suggest submitting Lynx Payments instead, with you as the lead author",null,2,0,1,1,-1,0,0,0,1
+g3,2,L1,49,False,Telling the client the project will be late,1,"After a proper look, offer a feasible phased delivery — core first, then the rest",null,2,0,1,2,1,0,0,0,0
+g3,2,L1,57,False,The client praises a feature you did not build,2,Clarify in writing after the meeting rather than pouring cold water in the room,null,2,0,1,1,0,0,0,0,0
+g3,2,L1,65,False,"One umbrella, a downpour, and Jordan at going-home time",1,Offer to share the umbrella and walk to the station together,null,3,-1,1,0,0,0,0,0,1
+g3,3,L1,73,False,"One umbrella, a downpour, and Jordan at going-home time",1,"Accept, and listen to how the project is going",null,3,-1,0,0,0,0,1,0,0
+g3,3,L1,81,False,Client makes an inappropriate joke at dinner,1,"Change the subject without a scene, pull the talk back to the work, and give Chloe a way out",null,3,0,1,1,0,0,0,0,0
+g3,3,L1,89,False,A leaver asks you to keep work files off the company systems,1,Refuse the files and tell him to use the proper handover,null,3,0,0,0,-1,0,0,0,0
+g3,3,L1,97,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",3,2,0,0,0,0,0,-1,0
+g3,3,L1,105,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",3,0,0,0,1,0,0,-1,0
+g3,3,L1,113,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",3,0,0,0,0,0,0,-1,0
+g3,3,L1,121,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",4,0,0,0,0,0,0,0,1
+g3,4,L1,129,False,Client makes an inappropriate joke at dinner,1,"Brief your manager privately, factually, and suggest who attends these dinners and where they happen",null,4,0,0,0,0,0,0,0,0
+g3,4,L1,137,False,A request to swap on-call over a peak trading bank holiday,2,Decline the swap and ask your manager to rebalance by the rules,null,4,2,0,0,-2,-1,0,0,0
+g3,4,L1,145,False,A dinner that is really a fishing trip for team gossip,2,"Share only what is already public, and hint that you follow your manager’s lead",null,5,0,0,0,1,0,1,0,1
+g3,5,L1,153,False,A dinner that is really a fishing trip for team gossip,1,Admit you sketched a vague direction over dinner,null,5,0,0,0,-2,0,0,0,0
+g3,5,L1,161,False,Pitching against a cheaper rival,1,Play to your strengths: use technical depth and total cost of ownership to show why the extra spend is worth it,null,5,-1,0,0,1,1,0,0,0
+g3,5,L1,169,False,An “anonymous” engagement survey that needs your staff ID,3,"Write constructive suggestions only, and leave personal grievances out",null,6,0,0,0,0,0,0,0,1
+g3,6,L1,177,False,An “anonymous” engagement survey that needs your staff ID,1,Acknowledge the improvement in the meeting and lock it in,null,6,0,0,0,2,0,0,0,0
+g3,6,L1,185,False,Pitching against a cheaper rival,1,Offer staged payments plus a measurable ROI model procurement can repeat upstairs,null,6,0,0,0,0,0,0,0,0
+g3,6,L1,193,False,"The gym after work, or staying late to get ahead",1,"Go to the gym as planned, keep the physical rhythm, and handle the work efficiently tomorrow",null,6,2,0,0,0,-1,0,3,0
+g3,6,L1,201,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",6,0,0,0,0,0,0,-2,0
+g3,6,L1,209,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",6,0,0,0,0,1,0,-1,0
+g3,6,L1,217,True,Quarterly main action,2,Report results to your manager,"{""Output"": 1, ""Network"": 1, ""Dignity"": 1}",7,0,0,0,0,0,0,0,1
+g3,7,L1,225,False,"One conference place, and a question about Jo",2,"Praise Jo, and briefly add your own recent relevant work",null,7,0,0,0,-1,0,0,0,0
+g3,7,L1,233,False,How thorough to be in code review as the team grows,2,Focus on core logic and risk; leave the nits for the author,null,7,1,0,-1,1,0,0,0,0
+g3,7,L1,241,False,You overhear an unpublished project naming you,1,Walk in as if you have just come for water and say a normal hello,null,8,0,0,0,0,0,0,0,1
+g3,8,L1,249,False,"One conference place, and a question about Jo",1,"Thank Jo in the share for the earlier groundwork, and go and talk to her afterwards",null,8,0,0,1,0,0,0,0,0
+g3,8,L1,257,False,The colleague who buys coffee is collecting favours for a lead vote,1,"Refuse to campaign. In the review, stick to the facts",null,8,0,0,0,-2,0,0,0,0
+g3,8,L1,265,False,Palpitations after a stretch of overtime — whether to stop,1,"Stop immediately, rest, see a doctor if needed, and reset the pace tomorrow",null,9,1,0,0,0,-1,1,0,1
+g3,9,L1,273,False,Hustled on stage at the Christmas party,1,"Take it in good humour: a short gag or a simple bit of audience interaction, just enough to lift the room",null,9,-1,0,0,2,0,0,0,0
+g3,9,L1,281,False,How blunt to be in a code-review comment,2,Use questions so she spots the issue herself,null,9,0,0,0,0,-1,0,0,0
+g3,9,L1,289,False,A colleague keeps helping themselves to your snacks,1,"Joke lightly: ""Bring some next time — we can swap"" — and leave it there",null,9,0,0,0,0,0,0,3,0
+g3,9,L1,297,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",9,0,0,0,0,0,0,-2,0
+g3,9,L1,305,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",9,0,0,0,0,1,0,-1,0
+g3,9,L1,313,True,Quarterly main action,2,Report results to your manager,"{""Output"": 1, ""Network"": 1, ""Dignity"": 1}",10,0,0,0,0,1,0,0,1
+g3,10,L1,321,False,Hustled on stage at the Christmas party,1,Quit while you are ahead: hand the stage back and return to your table,null,10,1,0,0,0,0,0,0,0
+g3,10,L1,329,False,A junior asks to pair on your state machine,3,Pair for an hour and do the rest asynchronously,null,10,-1,0,0,0,0,0,0,0
+g3,10,L1,337,False,Late-night work messages and the manager's reaction,2,Reply in the morning and spell out your working hours,null,11,1,0,0,-1,0,0,0,1
+g3,11,L1,345,False,Late-night work messages and the manager's reaction,1,Set up an on-call rota — no replies on days you are not on,null,11,0,0,0,1,0,0,0,0
+g3,11,L1,353,False,A colleague who comes in ill,1,"Check in privately, ask her to go home, and offer to cover the urgent slice",null,11,-1,0,0,0,0,0,0,0
+g3,11,L1,361,False,A colleague @channel-asks questions already in the docs,1,"DM a doc link and suggest checking the wiki, or asking the owner, before @channel",null,12,0,0,0,0,0,0,0,-10
+g3,12,L2,369,False,A colleague who comes in ill,1,"Tell your manager you are covering Faye for now, and ask for a realistic plan",null,12,0,0,1,1,1,0,0,0
+g3,12,L2,377,False,A colleague's sudden hospital admission as a health warning,1,"Rebuild your sleep and exercise plan properly, and treat health as something you actually manage",null,12,1,0,1,0,0,0,0,0
+g3,12,L2,385,False,"Dismissed in a team meeting as ""just engineering work""",1,"Politely challenge that framing on the spot, with data and business impact",null,12,0,0,2,1,0,0,3,0
+g3,12,L2,393,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",12,0,0,0,0,1,0,-1,0
+g3,12,L2,401,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",12,0,0,0,0,1,0,-1,0
+g3,12,L2,409,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",12,0,0,0,1,0,0,-1,0
+g3,12,L2,417,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",13,0,0,1,1,0,1,0,1
+g3,13,L2,425,False,Your company is acquired and the culture flips,1,"Learn the new system’s rules and chances, adapt, and find where you still add value",null,13,0,0,1,0,0,0,0,0
+g3,13,L2,433,False,Neck pain with a deadline — whether to keep the physio appointment,1,Keep the physio appointment and shift delivery by half a day,null,13,0,0,0,0,-1,0,0,0
+g3,13,L2,441,False,Whether to invest in a CI automation suite,1,Spend two weeks building a full CI automation suite,null,14,0,0,3,-1,-2,0,0,1
+g3,14,L2,449,False,Whether to invest in a CI automation suite,1,Keep the strict gates and make the team meet the higher bar,null,14,0,0,2,-2,-1,0,0,0
+g3,14,L2,457,False,Your company is acquired and the culture flips,1,"Take the bridge role, get both sides working together, and bank credibility across the two systems",null,14,-1,0,1,2,1,0,0,0
+g3,14,L2,465,False,Dependency upgrade breaks the build,1,"Revert immediately, pin the version, and find the cause",null,15,0,0,0,0,-1,0,0,1
+g3,15,L2,473,False,Load-test results clash with product's expectations,1,Invite product to review the scripts and scenarios with you,null,15,0,0,0,1,0,0,0,0
+g3,15,L2,481,False,Choosing a path for a legacy service hitting its limits,2,Refactor in stages on the current architecture,null,15,-1,0,0,0,1,0,0,0
+g3,15,L2,489,False,You notice a remote colleague is often offline,1,"Check in privately: ask how they are, and whether they need help or a change to the arrangement",null,15,0,0,0,0,0,0,3,0
+g3,15,L2,497,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g3,15,L2,505,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g3,15,L2,513,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",15,0,0,0,0,0,0,-1,0
+g3,15,L2,521,True,Quarterly main action,2,Report results to your manager,"{""Output"": 1, ""Network"": 1, ""Dignity"": 1}",16,0,0,0,0,1,1,0,1
+g3,16,L2,529,False,Load-test results clash with product's expectations,1,Retest and issue a realistic capacity report,null,16,0,0,0,0,0,0,0,0
+g3,16,L2,537,False,"At the demo, your manager praises Product and not engineering",1,"After the demo, email the client (cc'd) with the technical highlights",null,16,0,0,0,-1,0,0,0,0
+g3,16,L2,545,False,Forced ranking: scoring a colleague who is also a friend,1,Rate a fair B and write clear improvement points,null,17,0,0,0,-2,0,0,0,1
+g3,17,L2,553,False,Forced ranking: scoring a colleague who is also a friend,1,Help Ethan rework the write-up and keep the friendship,null,17,0,0,0,2,0,0,0,0
+g3,17,L2,561,False,Remote client keeps sending the work back,1,Skip the blame game: unpack the mismatch and propose prototypes or visual specs before any further build,null,17,0,0,0,1,0,0,0,0
+g3,17,L2,569,False,Whether to volunteer on another department’s major incident,2,"Offer two hours of remote Q&A in the channel, not an on-site stint",null,18,0,-1,0,-3,0,1,0,-5
+g3,18,L3,577,False,Remote client keeps sending the work back,1,"Hard-wire sign-off and a change log into the process, protecting the client and the team",null,18,0,1,2,1,2,0,0,0
+g3,18,L3,585,False,Whether to credit AI-generated code,1,"Note in the PR that it was AI-assisted, and explain what you changed",null,18,0,0,1,1,0,0,0,0
+g3,18,L3,593,False,Whether to credit AI-generated code,1,Take it on and push for a team standard on AI transparency,null,18,0,0,2,2,-1,0,3,0
+g3,18,L3,601,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",18,0,0,0,0,0,0,-2,0
+g3,18,L3,609,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",18,0,0,0,0,1,0,-1,0
+g3,18,L3,617,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",19,0,0,1,1,2,0,0,1
+g3,19,L3,625,False,Training a model on customer conversations — where the line is,1,"Pass the technical review, but insist the privacy notice is updated first, with a proper opt-out",null,19,0,0,1,0,-2,0,0,0
+g3,19,L3,633,False,Forgetting to water the office plants on your rota,1,Water them today and set a calendar reminder,null,19,0,0,0,1,0,0,0,0
+g3,19,L3,641,False,Anonymous feedback — do you own up?,1,"Own it, walk through the feedback in person, and offer constructive suggestions",null,20,0,0,2,1,0,1,0,1
+g3,20,L3,649,False,Anonymous feedback — do you own up?,1,"Hold to what you observed, admit your view is partial, and suggest more transparent sharing of how decisions are made",null,20,0,0,2,1,0,0,0,0
+g3,20,L3,657,False,Training a model on customer conversations — where the line is,1,"Propose an 'agile compliance' process, to shorten the cycle next time",null,20,0,0,2,1,-1,0,0,0
+g3,20,L3,665,False,Balancing a promising idea against delivery pressure,1,"Ask for 20% of the sprint to explore, and commit to dropping it if there is no breakthrough in two weeks",null,21,0,0,2,1,-1,0,0,1
+g3,21,L3,673,False,Balancing a promising idea against delivery pressure,1,"Be honest about the extra complexity, and ask the team to judge whether it is worth continuing",null,21,0,0,2,1,-1,0,0,0
+g3,21,L3,681,False,The company tries to keep you after you look elsewhere,1,"Go back to why you wanted to leave, and only stay if the package actually fixes that",null,21,0,0,1,1,0,0,0,0
+g3,21,L3,689,False,"A chatty, skiving colleague eating your time",3,"Chat for a few minutes, then steer back to work and mention today's deadline",null,21,-1,0,0,1,0,0,3,0
+g3,21,L3,697,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",21,0,0,0,0,0,0,-2,0
+g3,21,L3,705,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",21,0,0,0,0,1,0,-1,0
+g3,21,L3,713,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",22,0,0,1,1,2,1,0,1
+g3,22,L3,721,False,The company tries to keep you after you look elsewhere,1,"Tell them the real worry, land a proper fix, then stay with a clear head",null,22,0,0,1,1,0,0,0,0
+g3,22,L3,729,False,An undeclared relationship that looks like a conflict of interest,1,Raise it anonymously with HR as a conflict-of-interest risk and ask them to look into it,null,22,0,0,0,-2,0,0,0,0
+g3,22,L3,737,False,An undeclared relationship that looks like a conflict of interest,1,"If confronted, own it and explain you raised an organisational conflict, not a personal attack",null,23,0,0,0,-1,0,0,0,1
+g3,23,L3,745,False,"Admitting you are not coping, and asking for help",1,Ask for two weeks' sick leave and work with a professional,null,23,3,0,0,0,-2,-2,0,0
+g3,23,L3,753,False,Funding and listing rumours — bet on the share options?,1,"Treat share options as a bonus, not the whole story, and decide on the fundamentals",null,23,0,0,1,0,0,0,0,0
+g3,23,L3,761,False,"Lunch with the team, or go home",3,"Compromise: Tuesdays and Thursdays with the team, home the rest",null,24,0,0,0,2,0,1,0,1
+g3,24,L3,769,False,"Lunch with the team, or go home",1,Keep the current rhythm,null,24,0,0,0,2,1,0,0,0
+g3,24,L3,777,False,"Admitting you are not coping, and asking for help",1,"Talk about the leave, and push the team to put a psychological-safety check into how you work",null,24,0,0,0,1,0,0,0,0
+g3,24,L3,785,False,Pushed to sign a settlement as a resignation,1,"Stay calm, refuse to sign, check what you are actually entitled to, and insist on a proper negotiated exit",null,24,0,0,0,0,0,1,3,0
+g3,24,L3,793,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",24,0,0,0,0,0,0,-2,0
+g3,24,L3,801,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",24,0,0,0,0,1,0,-1,0
+g3,24,L3,809,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",25,0,0,0,0,2,1,0,1
+g3,25,L3,817,False,Pay-review pots are tight and you are competing for one,1,"Compete in the open on delivery you can point to, and a clear case for your value",null,25,0,0,0,0,1,0,0,0
+g3,25,L3,825,False,Your manager gives you a rise — with a lot more work attached,1,"Weigh the extra work against the increase: take what is fair, and be honest about the boundary if it would overload you",null,25,0,0,0,0,1,0,0,0
+g3,25,L3,833,False,The company wants you full-stack — depth or breadth?,1,"Keep depth as the base and widen on purpose — a T-shaped, one-specialism-plus profile",null,26,0,0,0,0,1,0,0,1
+g3,26,L3,841,False,Pay-review pots are tight and you are competing for one,1,"Do not return it in kind: keep letting facts and delivery speak, and clear it up if you must without attacking them",null,26,0,0,0,0,0,1,0,0
+g3,26,L3,849,False,A project you wanted going to someone else,1,Accept the plan and give the live project your full attention,null,26,0,0,-1,0,2,0,0,0
+g3,26,L3,857,False,The pay rise did not come through — coast in protest?,1,"Hold your nerve, keep delivering, build chips for the next conversation, and agree a date to revisit it",null,27,0,0,1,0,1,1,0,1
+g3,27,L3,865,False,A colleague accidentally posts internal architecture online,1,"Screenshot it as evidence, and report it formally to security",null,27,0,0,0,-2,0,0,0,0
+g3,27,L3,873,False,A dependent team is late — do you escalate in the open?,1,Escalate the risk to senior leadership and ask for a firm delivery commitment,null,27,0,0,0,-2,0,0,0,0
+g3,27,L3,881,False,A dependent team is late — do you escalate in the open?,1,"Go to their tech lead: explain the escalation was about project risk, and try to repair the relationship",null,27,0,0,0,1,0,0,3,0
+g3,27,L3,889,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",27,0,0,0,0,0,0,-2,0
+g3,27,L3,897,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",27,0,0,0,0,0,0,-1,0
+g3,27,L3,905,True,Quarterly main action,2,Report results to your manager,"{""Output"": 1, ""Network"": 1, ""Dignity"": 1}",28,0,0,0,1,0,0,0,1
+g3,28,L3,913,False,A colleague accidentally posts internal architecture online,1,"Explain to the team how the report worked, and that security lines are not optional",null,28,0,0,0,-1,0,0,0,0
+g3,28,L3,921,False,Hired-in manager's first team meeting — should you make a showing?,1,"Come prepared: give a clear, professional update on your work and thinking, without hogging the floor",null,28,0,0,0,1,0,0,0,0
+g3,28,L3,929,False,Health check returning the wrong status,1,Fix the endpoint now and check the other services,null,29,-1,0,0,0,0,1,0,1
+g3,29,L3,937,False,A new colleague with no sense of privacy,1,Laugh it off and draw a light line: 'Let's not do that — talk about something else',null,29,0,0,0,1,0,0,0,0
+g3,29,L3,945,False,Colleagues want you to join a group pay demand,1,"Decline the group pressure and make your own pay-review case, calmly, on your contribution",null,29,0,0,0,0,0,0,0,0
+g3,29,L3,953,False,Asked where you want to be in five years — and you have no answer,1,"Admit you are still working it out, and use the question as a prompt to think the long-term direction through",null,30,0,0,0,-2,0,0,0,-11
+g3,30,L4,961,False,A new colleague with no sense of privacy,1,"Steer her kindly: in a new place, less gossip about people, more attention to the work — it will serve her too",null,30,0,0,1,2,0,0,0,0
+g3,30,L4,969,False,Whether to join a cross-team architecture review — and how hard to push,1,"Accept, read the docs properly, and prepare comments",null,30,-1,0,2,3,-2,0,0,0
+g3,30,L4,977,False,Whether to join a cross-team architecture review — and how hard to push,1,Write a full risk assessment and submit it formally to the tech committee,null,30,0,0,2,-1,-1,0,3,0
+g3,30,L4,985,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",30,0,0,0,0,0,0,-2,0
+g3,30,L4,993,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",30,0,0,0,0,1,0,-1,0
+g3,30,L4,1001,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",31,0,0,1,1,2,1,0,1
+g3,31,L4,1009,False,The company goes all-in on a new bet; your craft is sidelined,1,"Actively go after a seat on the new work, starting at the edges and using what you already know to catch up fast",null,31,-1,0,2,0,1,0,0,0
+g3,31,L4,1017,False,Whether to share your closely guarded methodology,1,Publish the full version and build a personal brand,null,31,0,0,2,3,1,0,0,0
+g3,31,L4,1025,False,Whether to share your closely guarded methodology,1,Lead training for the whole group and step up as the technical expert,null,32,-1,0,3,2,1,1,0,1
+g3,32,L4,1033,False,The company goes all-in on a new bet; your craft is sidelined,1,"Put your head down, make a genuine contribution, and actually establish yourself on the new work",null,32,-1,0,2,1,2,0,0,0
+g3,32,L4,1041,False,The promotion only comes if you move into leading people — take it?,1,"Weigh properly whether you are suited to leading people and actually want it, then decide yes or no",null,32,0,0,1,1,0,0,0,0
+g3,32,L4,1049,False,Your first reaction to finding out a newer hire is paid more,1,"Steady yourself, gather your results, and raise a proper pay-review conversation with your manager when there is a window",null,33,0,0,1,0,1,0,0,1
+g3,33,L4,1057,False,Seated with a senior leader at the Christmas party,1,"Open with something light and decent — an industry anecdote, or an honest take on the evening",null,33,0,0,2,1,0,0,0,0
+g3,33,L4,1065,False,"Dismissed in a team meeting as ""just engineering work""",1,"Politely challenge that framing on the spot, with data and business impact",null,33,0,0,2,1,0,0,0,0
+g3,33,L4,1073,False,"Dismissed in a team meeting as ""just engineering work""",1,"Reframe updates in business language, but keep the technical value in the write-up",null,33,0,0,2,1,1,0,3,0
+g3,33,L4,1081,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",33,2,0,0,0,0,0,-1,0
+g3,33,L4,1089,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",33,0,0,0,0,1,0,-1,0
+g3,33,L4,1097,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",33,2,0,0,0,0,0,-1,0
+g3,33,L4,1105,True,Quarterly main action,2,Report results to your manager,"{""Output"": 1, ""Network"": 1, ""Dignity"": 1}",34,0,0,0,1,1,1,0,1
+g3,34,L4,1113,False,Seated with a senior leader at the Christmas party,1,"In a couple of sentences, what you do and why it matters — then stop, and don’t take over the table",null,34,0,0,2,2,1,0,0,0
+g3,34,L4,1121,False,A former colleague at a competitor fishes for intel,1,Refuse — keep the chat to personal life,null,34,0,0,0,-1,0,0,0,0
+g3,34,L4,1129,False,A younger new hire stealing the room,1,"Differentiate: focus on architecture, quality, and the hard problems the new joiner cannot yet do",null,35,0,0,2,0,0,1,0,1
+g3,35,L4,1137,False,You bring an outside offer back to negotiate pay,1,"Talk straight: you want to stay, here is where the market sits, and would they look at your value",null,35,0,0,1,1,0,0,0,0
+g3,35,L4,1145,False,"Escape room: your manager is slowing you down, a quiet colleague is flying",1,"Ask Quinn to take it, and steer Chris: “You hold the overview”",null,35,0,0,1,0,0,0,0,0
+g3,35,L4,1153,False,"After dinner, karaoke with someone on the promotion panel",3,"Show your face for half an hour, then leave",null,36,-1,0,0,0,0,1,0,1
+g3,36,L4,1161,False,"After dinner, karaoke with someone on the promotion panel",1,Bring breakfast in the next day for the people who stayed,null,36,0,0,0,0,0,-2,0,0
+g3,36,L4,1169,False,You bring an outside offer back to negotiate pay,1,"Give them reasonable time, keep the stay-intent and the ask both clear, and aim for both sides to win",null,36,0,0,1,0,0,1,0,0
+g3,36,L4,1177,False,You think the project bonus split is unfair,1,"Take your actual contribution as the basis, raise it calmly with the person who ran it or with your manager, and ask for a fairer adjustment",null,36,0,0,1,0,0,0,3,0
+g3,36,L4,1185,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",36,0,0,0,0,0,0,-2,0
+g3,36,L4,1193,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,0,0,-1,0
+g3,36,L4,1201,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",37,0,0,1,0,0,1,0,1
+g3,37,L4,1209,False,Stay or leave a toxic team culture,2,"Keep your head down, and quietly help people who are being hurt to transfer internally",null,37,0,-1,0,0,0,0,0,0
+g3,37,L4,1217,False,Annual bonus cut and paid in instalments,1,Treat it as a real signal: take a clear-eyed look at the company's prospects and adjust your own plans,null,37,0,0,0,0,0,0,0,0
+g3,37,L4,1225,False,Whether to flag overcommit in sprint planning,1,Use the numbers to show we are over capacity and suggest cutting scope,null,38,0,1,2,0,0,1,0,1
+g3,38,L4,1233,False,Stay or leave a toxic team culture,1,Take the 'suggestion' and transfer to the team you had already been helping people into,null,38,0,-1,-1,0,0,0,0,0
+g3,38,L4,1241,False,In-house senior architect certification over the weekend,3,Stick to the family weekend and pick work up next week as planned,null,38,2,1,-1,-1,-1,0,0,0
+g3,38,L4,1249,False,A Glassdoor post about the company is doing the rounds,1,"Stay calm: do not spread it, do not pick a side, and only pay attention to facts that actually affect you",null,39,0,0,0,0,0,1,0,1
+g3,39,L4,1257,False,Writing the core knowledge down — or keeping the craft in your head,1,"Document it fully — design thinking, the traps, and a troubleshooting handbook",null,39,0,0,2,1,0,0,0,0
+g3,39,L4,1265,False,Your manager hints that at your tenure you ought to be leading people,1,"Take the goodwill seriously, say honestly whether you want to stay technical or try leading, and talk through a plan",null,39,0,0,1,0,0,0,0,0
+g3,39,L4,1273,False,A side project blurs the line with company business,1,"Tell your manager and compliance now, and ask them to assess the boundary",null,39,0,0,0,0,0,-2,3,0
+g3,39,L4,1281,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",39,0,0,0,0,1,0,-1,0
+g3,39,L4,1289,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",39,0,0,0,0,0,0,-1,0
+g3,39,L4,1297,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",39,0,0,0,0,0,0,-1,0
+g3,39,L4,1305,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",40,0,0,1,0,0,0,0,1
+g3,40,L4,1313,False,Writing the core knowledge down — or keeping the craft in your head,1,"Take the feedback, and move towards architecture and technical research",null,40,0,0,2,0,0,0,0,0
+g3,40,L4,1321,False,An intern accidentally emails a rant about the manager,1,"Go with Quinn to apologise to Chris in person, now",null,40,-1,0,0,0,0,0,0,0
+g3,40,L4,1329,False,An intern accidentally emails a rant about the manager,1,Help Quinn write a proper wash-up and refer them elsewhere,null,41,0,0,1,0,0,1,0,1
+g3,41,L4,1337,False,A database migration window clashes with peak trading,1,Ask to delay the migration and protect peak trading first,null,41,0,0,0,0,-1,0,0,0
+g3,41,L4,1345,False,Should you leave the company a bad Glassdoor review?,3,"Hold off, and turn the frustration into a clear-eyed stay-or-go decision",null,41,1,0,0,0,0,0,0,0
+g3,41,L4,1353,False,Whether to invest seriously in an emerging technology,1,"Treat it as an investment in the future: set a plan, learn it properly, and look for chances to practise",null,42,-1,0,2,0,0,2,0,1
+g3,42,L4,1361,False,A database migration window clashes with peak trading,1,Set a hard 72-hour migration plan for immediately after peak trading,null,42,0,0,1,0,1,0,0,0
+g3,42,L4,1369,False,Whether to volunteer as lunch-and-learn speaker,1,Volunteer to speak,null,42,-1,0,2,0,-1,0,0,0
+g3,42,L4,1377,False,"You notice promotion going to politics, not craft",1,"Put more into informal occasions, without crossing your own line",null,42,-2,-1,0,0,0,0,3,0
+g3,42,L4,1385,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",42,2,0,0,0,0,0,-1,0
+g3,42,L4,1393,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",42,0,1,0,0,1,0,-1,0
+g3,42,L4,1401,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",42,2,0,0,0,0,0,-1,0
+g3,42,L4,1409,True,Quarterly main action,2,Report results to your manager,"{""Output"": 1, ""Network"": 1, ""Dignity"": 1}",43,0,0,0,0,0,0,0,1
+g3,43,L4,1417,False,"Company-wide AI tools, and the fear of being replaced",1,Lean in: learn the AI tools properly and turn them into leverage,null,43,-1,0,2,0,0,0,0,0
+g3,43,L4,1425,False,Who picks up the bill at a client lunch,1,"You already settled it quietly at the desk, and say easily, ""This one's on us — you can host next time""",null,43,0,0,1,0,0,0,0,0
+g3,43,L4,1433,False,Cost-cutting hits perks — join the complaining?,1,"Take the wider pressure as given, put your energy into raising your own value, and stay out of the griping",null,44,0,0,1,0,0,1,0,1
+g3,44,L4,1441,False,"Company-wide AI tools, and the fear of being replaced",1,"Move up: focus on judgement, design and quality gates that AI cannot replace",null,44,0,0,2,0,0,0,0,0
+g3,44,L4,1449,False,The person next to you wears very strong perfume,1,"Say, gently and honestly, that strong scent sets you off, and ask if she could go lighter",null,44,1,0,0,0,0,0,0,0
+g3,44,L4,1457,False,The company asks for a 'voluntary' pay cut to weather the storm,1,"Respond on terms: you can share some of the load, but you want a written agreement and a clear path back",null,45,0,0,0,0,0,-1,0,1
+g3,45,L4,1465,False,Your manager asks: individual contributor or management?,1,"Weigh your interests, strengths and the long-term prospects of both paths before you choose",null,45,0,0,1,0,0,0,0,0
+g3,45,L4,1473,False,Pay-review percentages are out — dwell on the ranking?,1,"Look once, then put it down, and put your energy into getting better so the next round is stronger",null,45,0,0,1,0,0,0,0,0
+g3,45,L4,1481,False,Building a safety net while pay and energy still allow it,1,"Plan it properly: an emergency fund, and steadily strengthen one transferable skill",null,45,0,0,1,0,0,1,3,0
+g3,45,L4,1489,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",45,0,0,0,0,0,0,-2,0
+g3,45,L4,1497,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",45,0,0,0,0,0,0,-1,0
+g3,45,L4,1505,True,Quarterly main action,2,Report results to your manager,"{""Output"": 1, ""Network"": 1, ""Dignity"": 1}",46,0,0,0,0,0,0,0,1
+g3,46,L4,1513,False,Your manager asks: individual contributor or management?,1,"Choose the path that fits, map the skills you still need, and ask your manager for support to grow into it",null,46,0,0,2,0,0,0,0,0
+g3,46,L4,1521,False,You find out a peer got a bigger increase,1,"Look honestly at the difference in contribution, find what you can improve, and if needed ask your manager calmly how the assessment was done",null,46,0,0,1,0,0,0,0,0
+g3,46,L4,1529,False,Christmas at home clashing with the on-call rota,1,"Negotiate a fair swap with a colleague, and offer to cover them later",null,47,0,0,0,0,0,1,0,1
+g3,47,L4,1537,False,"Your partner's out-of-town offer: distance, stay, or rethink",1,"Talk it through, support your partner, and explore an internal move or remote working towards their city",null,47,0,0,0,0,-1,0,0,0
+g3,47,L4,1545,False,Your manager uses 'the climate' to hold down your increase,1,"Acknowledge the climate, then bring it back to your actual contribution and market comparators — anchor on value",null,47,0,0,1,0,1,0,0,0
+g3,47,L4,1553,False,Stuck on repetitive work — do you go looking for substance?,1,"Volunteer to your manager for harder work, or find a way to make the repetitive work itself more efficient",null,48,0,0,1,-2,0,2,0,-17
+g3,48,L5,1561,False,"Your partner's out-of-town offer: distance, stay, or rethink",2,"The move terms do not work, so you stay and live with the travel",null,48,-1,0,0,0,1,0,0,0
+g3,48,L5,1569,False,A long run at a high-value certification,1,"Set a months-long, steady revision plan and break the goal into daily tasks you can actually finish",null,48,-1,0,2,0,0,0,0,0
+g3,48,L5,1577,False,A hired-in VP talks to you alone for ten minutes on day one,1,Brief Chris on Hale's questions and your answers,null,48,0,0,0,2,0,0,3,0
+g3,48,L5,1585,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",48,2,0,0,0,0,0,-1,0
+g3,48,L5,1593,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",48,0,0,0,0,0,0,-2,0
+g3,48,L5,1601,True,Quarterly main action,2,Report results to your manager,"{""Output"": 1, ""Network"": 1, ""Dignity"": 1}",49,0,0,0,1,1,1,0,1
+g4,1,L1,17,False,New hire handbook,1,继续,null,1,0,0,0,0,0,0,0,0
+g4,1,L1,25,False,A colleague who keeps handing you his work,2,"Decline mildly: 'I'm full — you start it, I'll jump in if you're stuck'",null,1,0,1,0,-1,1,0,0,0
+g4,1,L1,33,False,A long run at a high-value certification,1,"Set a months-long, steady revision plan and break the goal into daily tasks you can actually finish",null,1,-1,1,2,0,0,0,0,0
+g4,1,L1,41,False,How to host an important client visit,2,B: Office-café working lunch plus an afternoon demo that covers it in one go,null,2,1,-1,1,1,2,1,0,1
+g4,2,L1,49,False,A colleague who keeps handing you his work,1,"Offer: 'If you're genuinely stuck, come to me' — help is not doing it for him",null,2,0,1,1,2,0,0,0,0
+g4,2,L1,57,False,A leaver asks you to keep work files off the company systems,1,Refuse the files and tell him to use the proper handover,null,2,0,2,0,-1,0,0,0,0
+g4,2,L1,65,False,The colleague who buys coffee is collecting favours for a lead vote,1,"Refuse to campaign. In the review, stick to the facts",null,3,0,1,0,-2,0,0,0,1
+g4,3,L1,73,False,Telling the client the project will be late,1,"Tell them at once, with a cause analysis, a recovery plan and a new timetable",null,3,-1,0,2,1,0,0,0,0
+g4,3,L1,81,False,Health check returning the wrong status,1,Fix the endpoint now and check the other services,null,3,-1,0,2,0,0,0,0,0
+g4,3,L1,89,False,Named on a department award you did not work on,3,"Suggest submitting Lynx Payments instead, with you as the lead author",null,3,0,0,0,-1,0,0,0,0
+g4,3,L1,97,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",3,2,0,0,0,0,0,-1,0
+g4,3,L1,105,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",3,0,0,0,1,0,0,-1,0
+g4,3,L1,113,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",3,0,0,0,0,0,0,-1,0
+g4,3,L1,121,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",4,0,0,0,1,0,0,0,1
+g4,4,L1,129,False,Telling the client the project will be late,1,"After a proper look, offer a feasible phased delivery — core first, then the rest",null,4,0,0,0,1,0,0,0,0
+g4,4,L1,137,False,Forced ranking: scoring a colleague who is also a friend,1,Rate a fair B and write clear improvement points,null,4,0,0,0,-2,0,0,0,0
+g4,4,L1,145,False,Forced ranking: scoring a colleague who is also a friend,1,Help Ethan rework the write-up and keep the friendship,null,5,0,0,0,2,0,1,0,1
+g4,5,L1,153,False,Seated with a senior leader at the Christmas party,1,"Open with something light and decent — an industry anecdote, or an honest take on the evening",null,5,0,0,0,0,0,0,0,0
+g4,5,L1,161,False,"Dismissed in a team meeting as ""just engineering work""",1,"Politely challenge that framing on the spot, with data and business impact",null,5,0,0,0,0,0,0,0,0
+g4,5,L1,169,False,"Dismissed in a team meeting as ""just engineering work""",1,"Reframe updates in business language, but keep the technical value in the write-up",null,6,0,0,0,0,0,0,0,-4
+g4,6,L2,177,False,Seated with a senior leader at the Christmas party,1,"In a couple of sentences, what you do and why it matters — then stop, and don’t take over the table",null,6,0,0,2,2,1,0,0,0
+g4,6,L2,185,False,A senior puts their name on an intern’s work,2,Ask Rowan privately to correct the credit,null,6,0,0,0,0,0,0,0,0
+g4,6,L2,193,False,A senior puts their name on an intern’s work,1,Send the weekly update and the git history to your manager,null,6,0,0,1,-1,0,0,3,0
+g4,6,L2,201,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",6,0,0,0,0,1,0,-1,0
+g4,6,L2,209,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",6,0,0,0,0,1,0,-1,0
+g4,6,L2,217,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",6,2,0,0,0,0,0,-1,0
+g4,6,L2,225,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",7,1,0,0,0,0,0,0,1
+g4,7,L2,233,False,Remote client keeps sending the work back,1,Skip the blame game: unpack the mismatch and propose prototypes or visual specs before any further build,null,7,0,0,2,1,0,0,0,0
+g4,7,L2,241,False,"An unpublished restructure, and a friend about to buy a flat",2,"Say only that the company overall is stable, and share nothing inside",null,7,0,0,0,0,0,0,0,0
+g4,7,L2,249,False,Cigarette smoke at the neighbouring desk,1,Smile and quietly remind him indoor smoking isn't allowed — the shelter is downstairs,null,8,0,0,1,1,0,1,0,1
+g4,8,L2,257,False,Remote client keeps sending the work back,1,"Hard-wire sign-off and a change log into the process, protecting the client and the team",null,8,0,0,2,1,0,0,0,0
+g4,8,L2,265,False,A request to swap on-call over a peak trading bank holiday,2,Decline the swap and ask your manager to rebalance by the rules,null,8,2,0,0,-2,-1,0,0,0
+g4,8,L2,273,False,A junior asks to pair on your state machine,3,Pair for an hour and do the rest asynchronously,null,9,-1,0,1,2,0,0,0,1
+g4,9,L2,281,False,Hustled on stage at the Christmas party,1,"Take it in good humour: a short gag or a simple bit of audience interaction, just enough to lift the room",null,9,-1,0,0,0,0,0,0,0
+g4,9,L2,289,False,How intensely to mentor a new intern,2,"Keep a light touch, let them explore, and stay focused on your own work",null,9,1,0,1,-2,1,0,0,0
+g4,9,L2,297,False,How blunt to be in a code-review comment,2,Use questions so she spots the issue herself,null,9,0,0,1,2,-1,0,3,0
+g4,9,L2,305,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",9,0,0,0,0,1,0,-1,0
+g4,9,L2,313,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",9,0,0,0,0,0,0,-1,0
+g4,9,L2,321,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",9,0,0,0,0,0,0,-1,0
+g4,9,L2,329,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",10,0,0,1,0,0,0,0,1
+g4,10,L2,337,False,Hustled on stage at the Christmas party,1,Quit while you are ahead: hand the stage back and return to your table,null,10,1,0,0,0,0,0,0,0
+g4,10,L2,345,False,Forgetting to water the office plants on your rota,1,Water them today and set a calendar reminder,null,10,0,0,0,0,0,0,0,0
+g4,10,L2,353,False,Choosing a stack for a new module,2,Stick with the mature stack and put delivery certainty first,null,11,0,0,-1,0,0,1,0,1
+g4,11,L2,361,False,In-house kernel versus an open-source stack,2,Adopt the open-source stack and aim for a fast delivery,null,11,0,0,-1,0,0,0,0,0
+g4,11,L2,369,False,A colleague keeps helping themselves to your snacks,1,"Joke lightly: ""Bring some next time — we can swap"" — and leave it there",null,11,0,0,1,0,0,0,0,0
+g4,11,L2,377,False,Caffeine dependence and a broken sleep pattern,1,"Commit to a reset: cap caffeine, fix a sleep routine, recover gradually",null,12,0,-1,1,-3,0,0,0,-5
+g4,12,L3,385,False,In-house kernel versus an open-source stack,1,Tell security and cold-start a fallback in a hurry,null,12,0,1,1,-1,-2,0,0,0
+g4,12,L3,393,False,An intern accidentally emails a rant about the manager,4,Call IT first and ask if there is still a delayed-recall window,null,12,0,0,2,0,0,0,0,0
+g4,12,L3,401,False,An intern accidentally emails a rant about the manager,1,Take the apology route,null,12,0,0,0,2,0,0,3,0
+g4,12,L3,409,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",12,0,0,0,0,1,0,-1,0
+g4,12,L3,417,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",12,0,0,0,0,1,0,-1,0
+g4,12,L3,425,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",12,0,0,0,1,0,0,-1,0
+g4,12,L3,433,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",13,0,0,0,0,0,1,0,1
+g4,13,L3,441,False,A new colleague with no sense of privacy,1,Laugh it off and draw a light line: 'Let's not do that — talk about something else',null,13,0,0,1,1,0,0,0,0
+g4,13,L3,449,False,A colleague @channel-asks questions already in the docs,1,"DM a doc link and suggest checking the wiki, or asking the owner, before @channel",null,13,0,0,1,2,0,0,0,0
+g4,13,L3,457,False,You find out a peer got a bigger increase,1,"Look honestly at the difference in contribution, find what you can improve, and if needed ask your manager calmly how the assessment was done",null,14,0,0,1,0,1,0,0,1
+g4,14,L3,465,False,A new colleague with no sense of privacy,1,"Steer her kindly: in a new place, less gossip about people, more attention to the work — it will serve her too",null,14,0,0,1,2,0,0,0,0
+g4,14,L3,473,False,An “anonymous” engagement survey that needs your staff ID,3,"Write constructive suggestions only, and leave personal grievances out",null,14,0,0,1,0,0,0,0,0
+g4,14,L3,481,False,An “anonymous” engagement survey that needs your staff ID,1,Acknowledge the improvement in the meeting and lock it in,null,15,0,0,0,2,1,1,0,1
+g4,15,L3,489,False,Your company is acquired and the culture flips,1,"Learn the new system’s rules and chances, adapt, and find where you still add value",null,15,0,0,1,1,1,0,0,0
+g4,15,L3,497,False,A former colleague asks you for internal company material,1,"Hold the confidentiality line, decline, explain it is company property and can't go outside, and keep the relationship civil",null,15,0,0,1,0,0,0,0,0
+g4,15,L3,505,False,Whether to invest in a CI automation suite,1,Spend two weeks building a full CI automation suite,null,15,0,0,3,-1,-2,0,3,0
+g4,15,L3,513,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g4,15,L3,521,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g4,15,L3,529,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g4,15,L3,537,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",16,0,0,1,1,2,0,0,1
+g4,16,L3,545,False,Your company is acquired and the culture flips,1,"Take the bridge role, get both sides working together, and bank credibility across the two systems",null,16,-1,0,2,2,1,0,0,0
+g4,16,L3,553,False,Who picks up the bill at a client lunch,1,"You already settled it quietly at the desk, and say easily, ""This one's on us — you can host next time""",null,16,0,0,1,2,0,0,0,0
+g4,16,L3,561,False,Pay-review percentages are out — dwell on the ranking?,1,"Look once, then put it down, and put your energy into getting better so the next round is stronger",null,17,0,0,1,0,0,1,0,1
+g4,17,L3,569,False,A database migration window clashes with peak trading,3,Propose dual-write with a two-week canary cutover,null,17,0,0,2,1,0,0,0,0
+g4,17,L3,577,False,Anonymous feedback — do you own up?,1,"Own it, walk through the feedback in person, and offer constructive suggestions",null,17,0,0,1,1,0,0,0,0
+g4,17,L3,585,False,Anonymous feedback — do you own up?,1,"Hold to what you observed, admit your view is partial, and suggest more transparent sharing of how decisions are made",null,18,0,0,0,1,0,1,0,1
+g4,18,L3,593,False,A database migration window clashes with peak trading,1,Take it on and ask your manager to drop the other work,null,18,-1,0,0,0,1,0,0,0
+g4,18,L3,601,False,An intern accidentally emails a rant about the manager,4,Call IT first and ask if there is still a delayed-recall window,null,18,0,0,0,0,0,0,0,0
+g4,18,L3,609,False,An intern accidentally emails a rant about the manager,1,Take the apology route,null,18,0,0,0,0,0,0,3,0
+g4,18,L3,617,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",18,0,0,0,0,1,0,-1,0
+g4,18,L3,625,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",18,0,0,0,0,0,0,-2,0
+g4,18,L3,633,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",19,1,0,0,0,0,0,0,1
+g4,19,L3,641,False,A hired-in manager arrives; you have to rebuild trust,1,"Lead with the work: share a clear picture of what you are doing, and find out what they expect, without grovelling or bristling",null,19,0,0,0,0,1,0,0,0
+g4,19,L3,649,False,A collaborator shifts the blame in a meeting,1,"Calmly walk through the timeline and the email trail, and clarify who owned what",null,19,0,0,0,-1,0,0,0,0
+g4,19,L3,657,False,A collaborator shifts the blame in a meeting,1,"Draft a joint improvement plan, copy your manager, and invite Chloe to co-author it",null,20,0,0,0,1,0,1,0,1
+g4,20,L3,665,False,A hired-in manager arrives; you have to rebuild trust,1,"Judge the new ask on its merits, deliver it professionally, and add something useful",null,20,0,0,0,0,0,0,0,0
+g4,20,L3,673,False,Invited to shadow a senior planning meeting,1,Keep it fully confidential. You cannot discuss anything from the meeting,null,20,0,0,0,-2,0,0,0,0
+g4,20,L3,681,False,Invited to shadow a senior planning meeting,1,Explain that confidentiality is a professional duty. You care about them; the boundary still holds,null,21,0,0,0,1,0,0,0,1
+g4,21,L3,689,False,A promotion without a pay rise,1,"Weigh what the title is actually worth, and whether it paves the way for a rise, before you negotiate",null,21,0,0,0,0,0,0,0,0
+g4,21,L3,697,False,Funding and listing rumours — bet on the share options?,1,"Treat share options as a bonus, not the whole story, and decide on the fundamentals",null,21,0,0,0,0,0,0,0,0
+g4,21,L3,705,False,Raising a technical objection on another team's API design,2,Take their owner aside for a 1:1 and walk through the load-test results privately,null,21,0,0,-1,1,-1,0,3,0
+g4,21,L3,713,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",21,0,0,0,0,1,0,-1,0
+g4,21,L3,721,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",21,0,0,0,0,0,0,-1,0
+g4,21,L3,729,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",21,0,0,0,0,0,0,-1,0
+g4,21,L3,737,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",22,0,0,1,0,0,1,0,1
+g4,22,L3,745,False,A promotion without a pay rise,1,"Take on the extra responsibility, but press for a clear pay-review date or the resources to match",null,22,0,0,0,0,0,1,0,0
+g4,22,L3,753,False,A hired-in VP talks to you alone for ten minutes on day one,1,Brief Chris on Hale's questions and your answers,null,22,0,0,0,0,0,0,0,0
+g4,22,L3,761,False,The hired-in manager wants you to inform on the team,1,"Give a fair picture of the team and the work as it stands, without informing on anyone or running them down behind their back",null,23,0,0,0,0,0,0,0,1
+g4,23,L3,769,False,Mentoring a graduate who blows up,1,Take it on and make the mentoring arrangement explicit,null,23,0,0,0,0,0,0,0,0
+g4,23,L3,777,False,Your manager uses 'the climate' to hold down your increase,1,"Acknowledge the climate, then bring it back to your actual contribution and market comparators — anchor on value",null,23,0,0,0,0,0,0,0,0
+g4,23,L3,785,False,A colleague's clutter takes over the aisle,1,"Talk it through: the aisle is too tight, and you can sort the clutter together",null,24,0,0,0,-2,0,1,0,-11
+g4,24,L4,793,False,Mentoring a graduate who blows up,1,Take the lead responsibility — say mentoring oversight failed,null,24,0,0,0,1,-1,0,0,0
+g4,24,L4,801,False,Team morale is on the floor — should you step up?,1,"Keep your own rhythm, and privately give nearby colleagues a bit of encouragement and a calmer read of things",null,24,0,0,0,2,1,0,0,0
+g4,24,L4,809,False,Should you leave the company a bad Glassdoor review?,3,"Hold off, and turn the frustration into a clear-eyed stay-or-go decision",null,24,1,0,0,0,0,0,3,0
+g4,24,L4,817,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",24,0,0,0,0,0,0,-2,0
+g4,24,L4,825,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",24,0,0,0,0,1,0,-1,0
+g4,24,L4,833,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",25,0,0,0,0,0,0,0,1
+g4,25,L4,841,False,Mentoring a graduate who blows up,2,"Rewrite it: process gaps, and shared responsibility as mentor and mentee",null,25,0,0,0,-1,-1,0,0,0
+g4,25,L4,849,False,A project you wanted going to someone else,1,Accept the plan and give the live project your full attention,null,25,0,0,-1,0,2,0,0,0
+g4,25,L4,857,False,Dependency upgrade breaks the build,1,"Revert immediately, pin the version, and find the cause",null,26,0,0,2,0,-1,1,0,1
+g4,26,L4,865,False,"Empty the deposit for a house, or keep cash against career risk",1,Work the numbers: pick a mortgage you can actually live with and keep an emergency cash buffer,null,26,0,0,0,0,0,1,0,0
+g4,26,L4,873,False,Emergency hotfix — do you skip the process?,1,"Stick to the full process, and turn on a degraded mode to limit the impact on the client",null,26,0,0,2,0,-1,0,0,0
+g4,26,L4,881,False,Emergency hotfix — do you skip the process?,1,"In the wash-up, admit the process was too rigid, and propose a graded response for future emergencies",null,27,0,0,2,1,0,1,0,1
+g4,27,L4,889,False,"Empty the deposit for a house, or keep cash against career risk",2,"Play it safe, take steady work, and pay the mortgage down slowly",null,27,0,-1,0,0,-1,0,0,0
+g4,27,L4,897,False,Asked where you want to be in five years — and you have no answer,1,"Admit you are still working it out, and use the question as a prompt to think the long-term direction through",null,27,0,1,1,0,0,0,0,0
+g4,27,L4,905,False,A colleague's sudden hospital admission as a health warning,1,"Rebuild your sleep and exercise plan properly, and treat health as something you actually manage",null,27,0,0,1,0,0,0,3,0
+g4,27,L4,913,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",27,0,0,0,0,1,0,-1,0
+g4,27,L4,921,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",27,0,0,0,0,1,0,-1,0
+g4,27,L4,929,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",27,0,0,0,0,1,0,-1,0
+g4,27,L4,937,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",28,0,0,1,1,2,1,0,1
+g4,28,L4,945,False,The office air-conditioning war,1,"Propose a middle band, plus a small extra for each (a desk fan, a spare blanket)",null,28,0,0,1,2,0,0,0,0
+g4,28,L4,953,False,Annual bonus cut and paid in instalments,1,Treat it as a real signal: take a clear-eyed look at the company's prospects and adjust your own plans,null,28,0,0,0,1,0,0,0,0
+g4,28,L4,961,False,Colleagues want you to join a group pay demand,1,"Decline the group pressure and make your own pay-review case, calmly, on your contribution",null,29,0,0,1,0,0,0,0,1
+g4,29,L4,969,False,The office air-conditioning war,1,Take the lead with facilities and get the extras in,null,29,-1,0,1,1,1,0,0,0
+g4,29,L4,977,False,A manager-free channel shares a screenshot of your boss,1,"Urge them to delete it — keep the channel about work, not people",null,29,0,0,0,1,0,0,0,0
+g4,29,L4,985,False,Raising a technical objection on another team's API design,2,Take their owner aside for a 1:1 and walk through the load-test results privately,null,30,0,0,-1,2,-1,1,0,1
+g4,30,L4,993,False,Raising a technical objection on another team's API design,2,"Anonymise it as a ""performance review lesson"" and share it with both teams",null,30,0,0,2,-2,2,0,0,0
+g4,30,L4,1001,False,A drunk colleague at the Christmas party,1,"Steer him out, half-coaxing, half-supporting, and get him home with someone to look after him",null,30,-1,0,0,2,0,0,0,0
+g4,30,L4,1009,False,How you take a job spec from a big tech firm you have always wanted,1,"Treat the spec as a growth ruler, close the gaps, and use your current role to become someone who could actually reach it",null,30,0,0,2,0,1,0,3,0
+g4,30,L4,1017,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",30,0,0,0,0,1,0,-1,0
+g4,30,L4,1025,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",30,0,0,0,0,1,0,-1,0
+g4,30,L4,1033,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",30,0,0,0,0,1,0,-1,0
+g4,30,L4,1041,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",31,1,0,0,0,0,1,0,1
+g4,31,L4,1049,False,A drunk colleague at the Christmas party,1,"Tell him the truth: it never reached your manager, and suggest he watch his drinking next time",null,31,0,0,1,2,0,0,0,0
+g4,31,L4,1057,False,Whether to build management and communication skills properly,1,Treat soft skills as core capability too — study them and practise on purpose,null,31,0,0,1,1,0,0,0,0
+g4,31,L4,1065,False,A colleague keeps handing over late and slipping your timeline,1,"Calmly agree a handoff time, and pull in the schedule if you need it written down",null,32,0,0,1,0,0,1,0,1
+g4,32,L4,1073,False,"Company-wide AI tools, and the fear of being replaced",1,Lean in: learn the AI tools properly and turn them into leverage,null,32,-1,0,2,0,0,0,0,0
+g4,32,L4,1081,False,An undeclared relationship that looks like a conflict of interest,1,Raise it anonymously with HR as a conflict-of-interest risk and ask them to look into it,null,32,0,0,0,-2,0,0,0,0
+g4,32,L4,1089,False,An undeclared relationship that looks like a conflict of interest,1,"If confronted, own it and explain you raised an organisational conflict, not a personal attack",null,33,0,0,0,-1,0,0,0,1
+g4,33,L4,1097,False,"Company-wide AI tools, and the fear of being replaced",1,"Move up: focus on judgement, design and quality gates that AI cannot replace",null,33,0,0,2,1,0,0,0,0
+g4,33,L4,1105,False,"Build a second curve, or stay focused on the day job?",1,"Pick a second curve that sits alongside your career, and keep investing without letting the day job slip",null,33,-1,0,2,0,0,0,0,0
+g4,33,L4,1113,False,Balancing a promising idea against delivery pressure,1,"Ask for 20% of the sprint to explore, and commit to dropping it if there is no breakthrough in two weeks",null,33,0,0,2,1,-1,0,3,0
+g4,33,L4,1121,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",33,0,0,0,0,0,0,-2,0
+g4,33,L4,1129,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",33,2,0,0,0,0,0,-1,0
+g4,33,L4,1137,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",34,1,0,0,0,0,1,0,1
+g4,34,L4,1145,False,The company goes all-in on a new bet; your craft is sidelined,1,"Actively go after a seat on the new work, starting at the edges and using what you already know to catch up fast",null,34,-1,0,2,0,1,0,0,0
+g4,34,L4,1153,False,A colleague hogging the printer,1,Explain politely that you have something urgent and ask to jump in for two pages,null,34,0,0,0,1,0,0,0,0
+g4,34,L4,1161,False,Hired-in manager's first team meeting — should you make a showing?,1,"Come prepared: give a clear, professional update on your work and thinking, without hogging the floor",null,35,0,0,1,1,0,1,0,1
+g4,35,L4,1169,False,The company goes all-in on a new bet; your craft is sidelined,1,"Put your head down, make a genuine contribution, and actually establish yourself on the new work",null,35,-1,0,2,1,0,0,0,0
+g4,35,L4,1177,False,"The gym after work, or staying late to get ahead",1,"Go to the gym as planned, keep the physical rhythm, and handle the work efficiently tomorrow",null,35,2,0,0,0,-1,0,0,0
+g4,35,L4,1185,False,Peer review finds a serious bug in a friend's code,1,Block the review and require a fix before merge,null,36,0,0,1,0,0,2,0,1
+g4,36,L4,1193,False,Training a model on customer conversations — where the line is,1,"Pass the technical review, but insist the privacy notice is updated first, with a proper opt-out",null,36,0,0,1,0,-2,0,0,0
+g4,36,L4,1201,False,The company wants you full-stack — depth or breadth?,1,"Keep depth as the base and widen on purpose — a T-shaped, one-specialism-plus profile",null,36,0,0,2,0,1,0,0,0
+g4,36,L4,1209,False,Whether to credit AI-generated code,1,"Note in the PR that it was AI-assisted, and explain what you changed",null,36,0,0,1,1,0,0,3,0
+g4,36,L4,1217,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,1,0,-1,0
+g4,36,L4,1225,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,1,0,-1,0
+g4,36,L4,1233,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",36,0,0,0,0,0,0,-1,0
+g4,36,L4,1241,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",37,0,0,1,0,0,0,0,1
+g4,37,L4,1249,False,Training a model on customer conversations — where the line is,1,"Propose an 'agile compliance' process, to shorten the cycle next time",null,37,0,0,2,0,-1,0,0,0
+g4,37,L4,1257,False,You think the project bonus split is unfair,1,"Take your actual contribution as the basis, raise it calmly with the person who ran it or with your manager, and ask for a fairer adjustment",null,37,0,0,1,0,1,0,0,0
+g4,37,L4,1265,False,Pushed to sign a settlement as a resignation,1,"Stay calm, refuse to sign, check what you are actually entitled to, and insist on a proper negotiated exit",null,38,0,0,0,0,0,2,0,1
+g4,38,L4,1273,False,A security hole that would be expensive to fix,1,Block the release until the hole is fully fixed and has passed a security audit,null,38,0,0,2,-1,-2,0,0,0
+g4,38,L4,1281,False,In-house senior architect certification over the weekend,3,Stick to the family weekend and pick work up next week as planned,null,38,0,0,-1,-1,-1,0,0,0
+g4,38,L4,1289,False,How thorough to be in code review as the team grows,2,Focus on core logic and risk; leave the nits for the author,null,39,0,0,-1,2,2,1,0,1
+g4,39,L4,1297,False,A security hole that would be expensive to fix,1,"Start a shift-left process, so similar issues are found much earlier",null,39,0,0,2,0,-1,0,0,0
+g4,39,L4,1305,False,Whether to join a cross-team architecture review — and how hard to push,1,"Accept, read the docs properly, and prepare comments",null,39,-1,0,2,0,-2,0,0,0
+g4,39,L4,1313,False,Whether to join a cross-team architecture review — and how hard to push,1,Write a full risk assessment and submit it formally to the tech committee,null,39,0,0,2,-1,-1,0,3,0
+g4,39,L4,1321,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",39,0,0,0,0,0,0,-2,0
+g4,39,L4,1329,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",39,0,0,0,0,1,0,-1,0
+g4,39,L4,1337,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",40,1,0,0,0,0,0,0,1
+g4,40,L4,1345,False,Pay-review pots are tight and you are competing for one,1,"Compete in the open on delivery you can point to, and a clear case for your value",null,40,0,0,1,1,1,0,0,0
+g4,40,L4,1353,False,"Escape room: your manager is slowing you down, a quiet colleague is flying",1,"Ask Quinn to take it, and steer Chris: “You hold the overview”",null,40,0,0,1,0,0,0,0,0
+g4,40,L4,1361,False,Choosing a path for a legacy service hitting its limits,2,Refactor in stages on the current architecture,null,41,-1,0,2,0,1,1,0,1
+g4,41,L4,1369,False,Pay-review pots are tight and you are competing for one,1,"Do not return it in kind: keep letting facts and delivery speak, and clear it up if you must without attacking them",null,41,0,0,1,0,0,1,0,0
+g4,41,L4,1377,False,Whether to tell your manager about a health problem,1,"Tell your manager, carefully: you need a lighter load for a while, and you will keep the quality up",null,41,1,0,0,0,-1,0,0,0
+g4,41,L4,1385,False,"You notice promotion going to politics, not craft",1,"Put more into informal occasions, without crossing your own line",null,42,-2,0,0,-2,0,2,0,-17
+g4,42,L5,1393,False,"You notice promotion going to politics, not craft",1,Keep working the relationships,null,42,-2,-2,0,2,0,0,0,0
+g4,42,L5,1401,False,Desk politics in the new office,1,"Propose open allocation principles — nature of the work, how often people need to collaborate, a rotation",null,42,0,1,1,1,0,0,0,0
+g4,42,L5,1409,False,Whether to volunteer on another department’s major incident,2,"Offer two hours of remote Q&A in the channel, not an on-site stint",null,42,0,1,1,1,0,0,3,0
+g4,42,L5,1417,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",42,2,0,0,0,0,0,-1,0
+g4,42,L5,1425,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",42,2,0,0,0,0,0,-1,0
+g4,42,L5,1433,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",42,0,0,0,0,1,0,-1,0
+g4,42,L5,1441,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",43,0,0,1,1,2,1,0,1
+g4,43,L5,1449,False,Desk politics in the new office,1,"Compromise: give tenure some weight, but keep rotation and work-type as priorities",null,43,0,0,0,1,0,0,0,0
+g4,43,L5,1457,False,Mentoring an intern as a first taste of management,1,"Mentor them properly: plan, give feedback, and treat it as practice for leading people",null,43,0,0,1,1,0,0,0,0
+g4,43,L5,1465,False,Grey-area items on a travel expense claim,1,Claim only the clearly compliant flights and hotels; drop every grey item,null,44,0,0,0,0,0,-2,0,1
+g4,44,L5,1473,False,Grey-area items on a travel expense claim,2,Smile it off. Keep your own standard without commenting on anyone else's,null,44,0,0,0,1,0,0,0,0
+g4,44,L5,1481,False,You bring an outside offer back to negotiate pay,1,"Talk straight: you want to stay, here is where the market sits, and would they look at your value",null,44,0,0,1,1,0,0,0,0
+g4,44,L5,1489,False,"Stay on hardcore internals, or move to the application layer where results show faster?",1,"Weigh your strengths, interest, and long-term value, then make a clear-eyed choice",null,45,0,0,1,0,1,1,0,1
+g4,45,L5,1497,False,You bring an outside offer back to negotiate pay,1,"Give them reasonable time, keep the stay-intent and the ask both clear, and aim for both sides to win",null,45,0,0,1,1,0,1,0,0
+g4,45,L5,1505,False,A younger new hire stealing the room,1,"Differentiate: focus on architecture, quality, and the hard problems the new joiner cannot yet do",null,45,0,0,2,0,0,0,0,0
+g4,45,L5,1513,False,Your first reaction to finding out a newer hire is paid more,1,"Steady yourself, gather your results, and raise a proper pay-review conversation with your manager when there is a window",null,45,0,0,1,0,1,0,3,0
+g4,45,L5,1521,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",45,0,0,0,0,0,0,-2,0
+g4,45,L5,1529,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",45,0,0,0,0,1,0,-1,0
+g4,45,L5,1537,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",46,0,0,1,1,2,1,0,1
+g4,46,L5,1545,False,Whistleblowing on your manager's fake numbers,1,Secure the evidence and report carefully through compliance or internal audit,null,46,0,0,0,-1,0,0,0,0
+g4,46,L5,1553,False,You overhear an unpublished project naming you,1,Walk in as if you have just come for water and say a normal hello,null,46,0,0,0,1,0,0,0,0
+g4,46,L5,1561,False,The new manager quietly moves you out of the inner circle,1,Go to your manager and calmly check where you stand and what is expected,null,47,0,0,0,1,0,1,0,1
+g4,47,L5,1569,False,Whistleblowing on your manager's fake numbers,1,"Keep delivering solid professional work so the reputation sits on capability, not on taking a side",null,47,0,0,2,0,1,0,0,0
+g4,47,L5,1577,False,A side project blurs the line with company business,1,"Tell your manager and compliance now, and ask them to assess the boundary",null,47,0,0,0,1,0,-3,0,0
+g4,47,L5,1585,False,A side project blurs the line with company business,1,"Accept the terms, so the side project stays inside a legal frame",null,48,0,0,0,1,0,-2,0,1
+g4,48,L5,1593,False,A restrictive covenant on the way out: take the pay or keep your options,1,"Read the clauses properly, take advice if you need it, and decide only once you know the scope and the payment",null,48,0,0,1,0,0,0,0,0
+g4,48,L5,1601,False,"Burnout, and the urge to coast",1,"Take the burnout seriously and reset: a few days of annual leave, a saner pace, and a load conversation with your manager if you need one",null,48,0,0,1,0,0,0,0,0
+g4,48,L5,1609,False,A dinner that is really a fishing trip for team gossip,1,"Say you do not know, every time, and change the subject",null,48,0,0,0,0,0,0,3,0
+g4,48,L5,1617,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",48,0,0,0,0,0,0,-2,0
+g4,48,L5,1625,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",48,0,0,0,0,1,0,-1,0
+g4,48,L5,1633,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",49,0,0,1,1,2,1,0,1
+g5,1,L1,17,False,New hire handbook,1,继续,null,1,0,0,0,0,0,0,0,0
+g5,1,L1,25,False,Client makes an inappropriate joke at dinner,1,"Change the subject without a scene, pull the talk back to the work, and give Chloe a way out",null,1,0,1,2,1,0,0,0,0
+g5,1,L1,33,False,A manager-free channel shares a screenshot of your boss,1,"Urge them to delete it — keep the channel about work, not people",null,1,0,2,0,1,0,0,0,0
+g5,1,L1,41,False,Health check returning the wrong status,1,Fix the endpoint now and check the other services,null,2,-1,0,2,0,1,0,0,1
+g5,2,L1,49,False,Client makes an inappropriate joke at dinner,1,"Brief your manager privately, factually, and suggest who attends these dinners and where they happen",null,2,0,1,1,0,0,0,0,0
+g5,2,L1,57,False,Whether to invest in a CI automation suite,1,Spend two weeks building a full CI automation suite,null,2,0,0,3,-1,-2,0,0,0
+g5,2,L1,65,False,Whether to invest in a CI automation suite,1,Keep the strict gates and make the team meet the higher bar,null,3,0,0,0,-2,0,0,0,1
+g5,3,L1,73,False,Pitching against a cheaper rival,1,Play to your strengths: use technical depth and total cost of ownership to show why the extra spend is worth it,null,3,-1,0,0,1,1,0,0,0
+g5,3,L1,81,False,"Escape room: your manager is slowing you down, a quiet colleague is flying",1,"Ask Quinn to take it, and steer Chris: “You hold the overview”",null,3,0,1,0,2,0,0,0,0
+g5,3,L1,89,False,A long run at a high-value certification,1,"Set a months-long, steady revision plan and break the goal into daily tasks you can actually finish",null,3,-1,0,0,0,0,0,0,0
+g5,3,L1,97,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",3,2,0,0,0,0,0,-1,0
+g5,3,L1,105,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",3,0,0,0,0,1,0,-1,0
+g5,3,L1,113,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",3,2,0,0,0,0,0,-1,0
+g5,3,L1,121,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",4,0,0,0,0,2,0,0,1
+g5,4,L1,129,False,Pitching against a cheaper rival,1,Offer staged payments plus a measurable ROI model procurement can repeat upstairs,null,4,0,0,0,0,0,0,0,0
+g5,4,L1,137,False,A dinner that is really a fishing trip for team gossip,1,"Say you do not know, every time, and change the subject",null,4,0,0,0,0,0,0,0,0
+g5,4,L1,145,False,A senior puts their name on an intern’s work,1,Name Quinn’s specific contribution in the slide lock-in meeting,null,5,0,0,0,-2,0,1,0,1
+g5,5,L1,153,False,A senior puts their name on an intern’s work,1,Walk your manager through the facts and ask for a fair rating,null,5,0,0,0,0,0,0,0,0
+g5,5,L1,161,False,Hustled on stage at the Christmas party,1,"Take it in good humour: a short gag or a simple bit of audience interaction, just enough to lift the room",null,5,-1,0,0,2,0,0,0,0
+g5,5,L1,169,False,How to host an important client visit,2,B: Office-café working lunch plus an afternoon demo that covers it in one go,null,6,1,0,0,0,0,1,0,-4
+g5,6,L2,177,False,Hustled on stage at the Christmas party,1,Quit while you are ahead: hand the stage back and return to your table,null,6,1,0,0,1,0,0,0,0
+g5,6,L2,185,False,Neck pain with a deadline — whether to keep the physio appointment,1,Keep the physio appointment and shift delivery by half a day,null,6,2,0,0,0,-1,0,0,0
+g5,6,L2,193,False,How blunt to be in a code-review comment,1,Name the problem directly and mark it as must-fix,null,6,0,0,1,-1,0,0,3,0
+g5,6,L2,201,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",6,0,0,0,0,1,0,-1,0
+g5,6,L2,209,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",6,0,0,0,1,0,0,-1,0
+g5,6,L2,217,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",6,0,0,0,0,1,0,-1,0
+g5,6,L2,225,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",7,0,0,1,1,2,0,0,1
+g5,7,L2,233,False,A colleague who keeps handing you his work,2,"Decline mildly: 'I'm full — you start it, I'll jump in if you're stuck'",null,7,0,0,0,-1,0,0,0,0
+g5,7,L2,241,False,"An unpublished restructure, and a friend about to buy a flat",2,"Say only that the company overall is stable, and share nothing inside",null,7,0,0,0,0,0,0,0,0
+g5,7,L2,249,False,Whether to flag overcommit in sprint planning,1,Use the numbers to show we are over capacity and suggest cutting scope,null,8,0,0,2,0,0,1,0,1
+g5,8,L2,257,False,A colleague who keeps handing you his work,1,"Offer: 'If you're genuinely stuck, come to me' — help is not doing it for him",null,8,0,0,1,2,0,0,0,0
+g5,8,L2,265,False,Cigarette smoke at the neighbouring desk,1,Smile and quietly remind him indoor smoking isn't allowed — the shelter is downstairs,null,8,0,0,1,1,0,0,0,0
+g5,8,L2,273,False,"You notice promotion going to politics, not craft",1,"Put more into informal occasions, without crossing your own line",null,9,-2,-1,0,0,0,0,0,1
+g5,9,L2,281,False,"You notice promotion going to politics, not craft",2,Go back to the technical path,null,9,0,1,2,0,0,0,0,0
+g5,9,L2,289,False,"You notice promotion going to politics, not craft",1,Take the move,null,9,0,0,3,0,0,0,0,0
+g5,9,L2,297,False,The office air-conditioning war,1,"Propose a middle band, plus a small extra for each (a desk fan, a spare blanket)",null,9,0,0,1,0,0,0,3,0
+g5,9,L2,305,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",9,0,0,0,0,0,0,-1,0
+g5,9,L2,313,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",9,0,0,0,0,0,0,-1,0
+g5,9,L2,321,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",9,2,0,0,0,0,0,-1,0
+g5,9,L2,329,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",10,0,0,0,0,0,0,0,1
+g5,10,L2,337,False,The office air-conditioning war,1,Take the lead with facilities and get the extras in,null,10,-1,0,0,0,0,0,0,0
+g5,10,L2,345,False,A leaver asks you to keep work files off the company systems,1,Refuse the files and tell him to use the proper handover,null,10,0,0,0,-1,0,0,0,0
+g5,10,L2,353,False,Palpitations after a stretch of overtime — whether to stop,1,"Stop immediately, rest, see a doctor if needed, and reset the pace tomorrow",null,11,2,0,0,0,-1,1,0,1
+g5,11,L2,361,False,A merge conflict wrecks release day,1,Halt the release as soon as you notice and roll the merge back,null,11,0,0,0,0,-1,0,0,0
+g5,11,L2,369,False,Named on a department award you did not work on,3,"Suggest submitting Lynx Payments instead, with you as the lead author",null,11,0,0,0,-1,1,0,0,0
+g5,11,L2,377,False,"Burnout, and the urge to coast",1,"Take the burnout seriously and reset: a few days of annual leave, a saner pace, and a load conversation with your manager if you need one",null,12,0,0,0,0,0,0,0,1
+g5,12,L2,385,False,A merge conflict wrecks release day,1,Hold a review and add a release checklist,null,12,0,0,0,1,0,0,0,0
+g5,12,L2,393,False,A junior asks to pair on your state machine,3,Pair for an hour and do the rest asynchronously,null,12,-1,0,0,1,0,0,0,0
+g5,12,L2,401,False,A colleague's sudden hospital admission as a health warning,1,"Rebuild your sleep and exercise plan properly, and treat health as something you actually manage",null,12,1,0,0,0,0,0,3,0
+g5,12,L2,409,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",12,0,0,0,0,1,0,-1,0
+g5,12,L2,417,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",12,0,0,0,0,0,0,-1,0
+g5,12,L2,425,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",12,0,0,0,0,0,0,-1,0
+g5,12,L2,433,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",13,0,0,0,0,0,0,0,1
+g5,13,L2,441,False,A hired-in manager arrives; you have to rebuild trust,1,"Lead with the work: share a clear picture of what you are doing, and find out what they expect, without grovelling or bristling",null,13,0,0,0,0,0,0,0,0
+g5,13,L2,449,False,Forced ranking: scoring a colleague who is also a friend,1,Rate a fair B and write clear improvement points,null,13,0,0,0,-2,0,0,0,0
+g5,13,L2,457,False,Forced ranking: scoring a colleague who is also a friend,1,Help Ethan rework the write-up and keep the friendship,null,14,0,0,0,2,0,1,0,1
+g5,14,L2,465,False,A hired-in manager arrives; you have to rebuild trust,1,"Judge the new ask on its merits, deliver it professionally, and add something useful",null,14,0,0,0,0,0,0,0,0
+g5,14,L2,473,False,The colleague who buys coffee is collecting favours for a lead vote,1,"Refuse to campaign. In the review, stick to the facts",null,14,0,0,0,-2,0,0,0,0
+g5,14,L2,481,False,Emergency hotfix — do you skip the process?,1,"Stick to the full process, and turn on a degraded mode to limit the impact on the client",null,15,0,0,0,0,-1,0,0,1
+g5,15,L2,489,False,Emergency hotfix — do you skip the process?,1,"In the wash-up, admit the process was too rigid, and propose a graded response for future emergencies",null,15,0,0,0,1,0,0,0,0
+g5,15,L2,497,False,Remote client keeps sending the work back,1,Skip the blame game: unpack the mismatch and propose prototypes or visual specs before any further build,null,15,0,0,0,1,1,0,0,0
+g5,15,L2,505,False,The client praises a feature you did not build,1,Politely clarify in the room what is in scope now versus on the roadmap,null,15,0,0,0,-1,-1,0,3,0
+g5,15,L2,513,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g5,15,L2,521,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",15,0,0,0,1,0,0,-1,0
+g5,15,L2,529,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",15,0,0,0,0,0,0,-1,0
+g5,15,L2,537,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",16,0,0,0,0,0,0,0,1
+g5,16,L2,545,False,Remote client keeps sending the work back,1,"Hard-wire sign-off and a change log into the process, protecting the client and the team",null,16,0,0,0,0,0,0,0,0
+g5,16,L2,553,False,Who picks up the bill at a client lunch,1,"You already settled it quietly at the desk, and say easily, ""This one's on us — you can host next time""",null,16,0,0,0,0,0,0,0,0
+g5,16,L2,561,False,Whether to volunteer on another department’s major incident,2,"Offer two hours of remote Q&A in the channel, not an on-site stint",null,17,0,0,0,0,0,1,0,1
+g5,17,L2,569,False,A colleague who comes in ill,1,"Check in privately, ask her to go home, and offer to cover the urgent slice",null,17,-1,0,0,0,0,0,0,0
+g5,17,L2,577,False,You notice a remote colleague is often offline,1,"Check in privately: ask how they are, and whether they need help or a change to the arrangement",null,17,0,0,0,0,0,0,0,0
+g5,17,L2,585,False,You notice a remote colleague is often offline,1,"Help them ask your manager for flexible working, and try to keep them in the team",null,18,0,0,0,0,0,0,0,-11
+g5,18,L3,593,False,A colleague who comes in ill,1,"Tell your manager you are covering Faye for now, and ask for a realistic plan",null,18,0,0,1,1,1,0,0,0
+g5,18,L3,601,False,How thorough to be in code review as the team grows,2,Focus on core logic and risk; leave the nits for the author,null,18,1,0,-1,2,2,0,0,0
+g5,18,L3,609,False,A project you wanted going to someone else,1,Accept the plan and give the live project your full attention,null,18,0,0,-1,0,2,0,3,0
+g5,18,L3,617,True,Quarterly energy action allocation,2,Skill learning,"{""Skill"": 1, ""Health"": -1}",18,-1,0,1,0,0,0,-2,0
+g5,18,L3,625,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",18,0,0,0,0,1,0,-1,0
+g5,18,L3,633,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",19,0,0,1,1,2,1,0,1
+g5,19,L3,641,False,A security hole that would be expensive to fix,1,Block the release until the hole is fully fixed and has passed a security audit,null,19,0,0,2,-1,-2,0,0,0
+g5,19,L3,649,False,Whether to credit AI-generated code,1,"Note in the PR that it was AI-assisted, and explain what you changed",null,19,0,0,1,1,0,0,0,0
+g5,19,L3,657,False,Whether to credit AI-generated code,1,Take it on and push for a team standard on AI transparency,null,20,0,0,2,2,-1,0,0,1
+g5,20,L3,665,False,A security hole that would be expensive to fix,1,"Start a shift-left process, so similar issues are found much earlier",null,20,0,0,2,1,-1,0,0,0
+g5,20,L3,673,False,Asking for remote or a steadier role for family reasons,1,Be clear about the trade-off: make a formal request and commit to proving the work still holds,null,20,1,0,0,0,-1,0,0,0
+g5,20,L3,681,False,You find out a peer got a bigger increase,1,"Look honestly at the difference in contribution, find what you can improve, and if needed ask your manager calmly how the assessment was done",null,21,0,0,1,0,1,1,0,1
+g5,21,L3,689,False,The client adds three things 'while we're here',1,Neither accept nor refuse in the room; promise an impact assessment and a proposal after the meeting,null,21,0,0,2,1,0,0,0,0
+g5,21,L3,697,False,You overhear an unpublished project naming you,1,Walk in as if you have just come for water and say a normal hello,null,21,0,0,0,1,0,0,0,0
+g5,21,L3,705,False,Late-night work messages and the manager's reaction,2,Reply in the morning and spell out your working hours,null,21,0,0,0,-1,0,0,3,0
+g5,21,L3,713,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",21,0,0,0,0,0,0,-2,0
+g5,21,L3,721,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",21,0,0,0,0,1,0,-1,0
+g5,21,L3,729,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",22,0,0,0,0,0,0,0,1
+g5,22,L3,737,False,The client adds three things 'while we're here',1,"Talk numbers: do the small one at no extra charge; the other two go through change control and the plan, with a trade-off",null,22,0,0,2,1,2,0,0,0
+g5,22,L3,745,False,In-house senior architect certification over the weekend,2,Use the weekend to pull the project forward for a Monday-morning delivery,null,22,-2,0,-1,1,2,0,0,0
+g5,22,L3,753,False,Your idea is pitched first by someone else,1,"Speak to them privately afterwards, mention the discussion two weeks ago, and check where the idea came from",null,23,0,0,0,1,0,1,0,1
+g5,23,L3,761,False,Your idea is pitched first by someone else,1,Take the promise. Credit in the docs is enough,null,23,0,0,0,2,0,0,0,0
+g5,23,L3,769,False,A new colleague with no sense of privacy,1,Laugh it off and draw a light line: 'Let's not do that — talk about something else',null,23,0,0,1,1,0,0,0,0
+g5,23,L3,777,False,A request to swap on-call over a peak trading bank holiday,2,Decline the swap and ask your manager to rebalance by the rules,null,24,2,0,0,-2,-1,1,0,1
+g5,24,L3,785,False,A new colleague with no sense of privacy,1,"Steer her kindly: in a new place, less gossip about people, more attention to the work — it will serve her too",null,24,0,0,1,2,0,0,0,0
+g5,24,L3,793,False,Caffeine dependence and a broken sleep pattern,1,"Commit to a reset: cap caffeine, fix a sleep routine, recover gradually",null,24,0,0,1,0,0,0,0,0
+g5,24,L3,801,False,A Glassdoor post about the company is doing the rounds,1,"Stay calm: do not spread it, do not pick a side, and only pay attention to facts that actually affect you",null,24,0,0,0,0,0,0,3,0
+g5,24,L3,809,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",24,0,0,0,0,0,0,-2,0
+g5,24,L3,817,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",24,0,0,0,0,1,0,-1,0
+g5,24,L3,825,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",25,0,0,0,0,0,0,0,1
+g5,25,L3,833,False,A promotion without a pay rise,1,"Weigh what the title is actually worth, and whether it paves the way for a rise, before you negotiate",null,25,0,0,1,0,1,0,0,0
+g5,25,L3,841,False,"After dinner, karaoke with someone on the promotion panel",3,"Show your face for half an hour, then leave",null,25,-1,0,0,0,0,0,0,0
+g5,25,L3,849,False,"After dinner, karaoke with someone on the promotion panel",1,Bring breakfast in the next day for the people who stayed,null,26,0,0,0,0,0,-1,0,1
+g5,26,L3,857,False,A promotion without a pay rise,1,"Take on the extra responsibility, but press for a clear pay-review date or the resources to match",null,26,0,0,1,0,0,1,0,0
+g5,26,L3,865,False,The client praises a feature you did not build,1,Politely clarify in the room what is in scope now versus on the roadmap,null,26,0,0,1,-1,-1,0,0,0
+g5,26,L3,873,False,The client praises a feature you did not build,1,Help sales revise the annex and push a phase-two forecasting proof of concept,null,27,-1,0,2,1,1,0,0,1
+g5,27,L3,881,False,A live demo blows up in front of the client,1,"Say plainly it is a demo-environment glitch, and switch to a fallback or a recording to show the core value",null,27,0,0,1,0,0,0,0,0
+g5,27,L3,889,False,How to thank a neighbouring colleague who went out of their way,2,Write a formal recognition note and copy their manager,null,27,1,0,0,0,-1,0,0,0
+g5,27,L3,897,False,Pay-review percentages are out — dwell on the ranking?,1,"Look once, then put it down, and put your energy into getting better so the next round is stronger",null,27,0,0,0,0,0,0,3,0
+g5,27,L3,905,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",27,0,0,0,0,1,0,-1,0
+g5,27,L3,913,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",27,0,0,0,0,0,0,-1,0
+g5,27,L3,921,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",27,1,0,0,0,0,0,-1,0
+g5,27,L3,929,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",28,0,0,0,0,0,1,0,1
+g5,28,L3,937,False,A live demo blows up in front of the client,1,"Give a straight root cause, and promise a write-up of the investigation and the fix after the meeting",null,28,0,0,0,0,0,0,0,0
+g5,28,L3,945,False,Pushed to sign a settlement as a resignation,1,"Stay calm, refuse to sign, check what you are actually entitled to, and insist on a proper negotiated exit",null,28,0,0,0,0,0,1,0,0
+g5,28,L3,953,False,Invited to shadow a senior planning meeting,1,Keep it fully confidential. You cannot discuss anything from the meeting,null,29,0,0,0,-2,0,0,0,1
+g5,29,L3,961,False,Invited to shadow a senior planning meeting,1,Explain that confidentiality is a professional duty. You care about them; the boundary still holds,null,29,0,0,0,1,0,0,0,0
+g5,29,L3,969,False,"One conference place, and a question about Jo",2,"Praise Jo, and briefly add your own recent relevant work",null,29,0,0,0,-1,0,0,0,0
+g5,29,L3,977,False,Choosing a stack for a new module,1,Adopt the new framework and use this low-risk module to build experience,null,30,-1,0,0,-2,-1,1,0,-11
+g5,30,L4,985,False,"One conference place, and a question about Jo",1,"Thank Jo in the share for the earlier groundwork, and go and talk to her afterwards",null,30,0,0,1,2,1,0,0,0
+g5,30,L4,993,False,An internal transfer into a new area opens up,1,"Weigh your interest and transferable skills, then apply — ready to learn from scratch",null,30,-1,0,1,1,0,0,0,0
+g5,30,L4,1001,False,"Build a second curve, or stay focused on the day job?",1,"Pick a second curve that sits alongside your career, and keep investing without letting the day job slip",null,30,-1,0,2,0,0,0,3,0
+g5,30,L4,1009,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",30,0,0,0,0,0,0,-2,0
+g5,30,L4,1017,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",30,2,0,0,0,0,0,-1,0
+g5,30,L4,1025,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",31,1,0,0,0,0,0,0,1
+g5,31,L4,1033,False,A colleague accidentally posts internal architecture online,1,"Screenshot it as evidence, and report it formally to security",null,31,0,0,1,-2,0,0,0,0
+g5,31,L4,1041,False,A former colleague at a competitor fishes for intel,1,Refuse — keep the chat to personal life,null,31,0,0,0,-1,0,0,0,0
+g5,31,L4,1049,False,Your manager hints that at your tenure you ought to be leading people,1,"Take the goodwill seriously, say honestly whether you want to stay technical or try leading, and talk through a plan",null,32,0,0,1,1,0,1,0,1
+g5,32,L4,1057,False,A colleague accidentally posts internal architecture online,1,"Explain to the team how the report worked, and that security lines are not optional",null,32,0,0,1,-1,0,0,0,0
+g5,32,L4,1065,False,Your first reaction to finding out a newer hire is paid more,1,"Steady yourself, gather your results, and raise a proper pay-review conversation with your manager when there is a window",null,32,0,0,1,0,1,0,0,0
+g5,32,L4,1073,False,Grey-area items on a travel expense claim,1,Claim only the clearly compliant flights and hotels; drop every grey item,null,33,0,0,0,0,0,-1,0,1
+g5,33,L4,1081,False,Grey-area items on a travel expense claim,1,"Say it is a personal choice, and remind people where the policy line actually sits",null,33,0,0,0,-1,0,0,0,0
+g5,33,L4,1089,False,A milestone briefing for the execs,1,"Lead with the conclusion: key results first, then the risk and the plan to deal with it",null,33,0,0,2,0,1,0,0,0
+g5,33,L4,1097,False,A colleague keeps handing over late and slipping your timeline,1,"Calmly agree a handoff time, and pull in the schedule if you need it written down",null,33,0,0,1,0,1,0,3,0
+g5,33,L4,1105,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",33,0,0,0,0,1,0,-1,0
+g5,33,L4,1113,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",33,0,0,0,1,0,0,-1,0
+g5,33,L4,1121,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",33,0,0,0,0,1,0,-1,0
+g5,33,L4,1129,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",34,0,0,1,1,2,1,0,1
+g5,34,L4,1137,False,A milestone briefing for the execs,1,Answer with a quantified worst case and a clear ask for resource,null,34,0,0,2,1,2,0,0,0
+g5,34,L4,1145,False,Should you leave the company a bad Glassdoor review?,1,"If you write, stick to facts: no exaggeration, no confidential detail, no personal attacks",null,34,0,0,0,0,0,0,0,0
+g5,34,L4,1153,False,The pay rise did not come through — coast in protest?,1,"Hold your nerve, keep delivering, build chips for the next conversation, and agree a date to revisit it",null,35,0,0,1,0,1,0,0,1
+g5,35,L4,1161,False,A database migration window clashes with peak trading,1,Ask to delay the migration and protect peak trading first,null,35,0,0,0,1,-1,0,0,0
+g5,35,L4,1169,False,Annual bonus cut and paid in instalments,1,Treat it as a real signal: take a clear-eyed look at the company's prospects and adjust your own plans,null,35,0,0,0,1,0,0,0,0
+g5,35,L4,1177,False,A colleague @channel-asks questions already in the docs,1,"DM a doc link and suggest checking the wiki, or asking the owner, before @channel",null,36,0,0,1,2,0,1,0,1
+g5,36,L4,1185,False,A database migration window clashes with peak trading,1,Set a hard 72-hour migration plan for immediately after peak trading,null,36,0,0,1,0,1,0,0,0
+g5,36,L4,1193,False,"Dismissed in a team meeting as ""just engineering work""",1,"Politely challenge that framing on the spot, with data and business impact",null,36,0,0,2,1,0,0,0,0
+g5,36,L4,1201,False,"Dismissed in a team meeting as ""just engineering work""",1,"Reframe updates in business language, but keep the technical value in the write-up",null,36,0,0,2,1,0,0,3,0
+g5,36,L4,1209,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,0,0,-1,0
+g5,36,L4,1217,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",36,0,0,0,1,0,0,-1,0
+g5,36,L4,1225,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",36,0,0,0,1,0,0,-1,0
+g5,36,L4,1233,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",37,0,0,1,1,0,1,0,1
+g5,37,L4,1241,False,Stuck on the ladder: move into management or go deeper?,1,"Look coldly at the ceiling on each path, how well you fit, and how the company actually promotes, then choose on evidence",null,37,0,0,1,1,0,0,0,0
+g5,37,L4,1249,False,The hired-in manager wants you to inform on the team,1,"Give a fair picture of the team and the work as it stands, without informing on anyone or running them down behind their back",null,37,0,0,1,1,0,0,0,0
+g5,37,L4,1257,False,An undeclared relationship that looks like a conflict of interest,1,Raise it anonymously with HR as a conflict-of-interest risk and ask them to look into it,null,38,0,0,0,-2,0,1,0,1
+g5,38,L4,1265,False,An undeclared relationship that looks like a conflict of interest,1,"If confronted, own it and explain you raised an organisational conflict, not a personal attack",null,38,0,0,0,-1,0,0,0,0
+g5,38,L4,1273,False,Stuck on the ladder: move into management or go deeper?,1,"Commit: either go after a management seat, or go deep enough to build real technical influence",null,38,0,0,2,1,0,0,0,0
+g5,38,L4,1281,False,An intern accidentally emails a rant about the manager,1,"Go with Quinn to apologise to Chris in person, now",null,39,-1,0,0,2,0,0,0,1
+g5,39,L4,1289,False,An intern accidentally emails a rant about the manager,1,Help Quinn write a proper wash-up and refer them elsewhere,null,39,0,0,1,3,0,0,0,0
+g5,39,L4,1297,False,In-house kernel versus an open-source stack,2,Adopt the open-source stack and aim for a fast delivery,null,39,0,0,-1,0,0,0,0,0
+g5,39,L4,1305,False,The company asks for a 'voluntary' pay cut to weather the storm,1,"Respond on terms: you can share some of the load, but you want a written agreement and a clear path back",null,39,0,0,0,0,0,-2,3,0
+g5,39,L4,1313,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",39,0,0,0,0,0,0,-2,0
+g5,39,L4,1321,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",39,1,0,0,0,0,0,-1,0
+g5,39,L4,1329,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",40,0,0,0,0,0,1,0,1
+g5,40,L4,1337,False,In-house kernel versus an open-source stack,1,Tell security and cold-start a fallback in a hurry,null,40,0,0,1,-1,-2,0,0,0
+g5,40,L4,1345,False,A colleague's clutter takes over the aisle,1,"Talk it through: the aisle is too tight, and you can sort the clutter together",null,40,0,0,1,1,0,0,0,0
+g5,40,L4,1353,False,A side project blurs the line with company business,1,"Tell your manager and compliance now, and ask them to assess the boundary",null,41,0,0,0,1,0,-1,0,1
+g5,41,L4,1361,False,A side project blurs the line with company business,1,"Accept the terms, so the side project stays inside a legal frame",null,41,0,0,0,1,0,-2,0,0
+g5,41,L4,1369,False,"Company-wide AI tools, and the fear of being replaced",1,Lean in: learn the AI tools properly and turn them into leverage,null,41,-1,0,2,0,1,0,0,0
+g5,41,L4,1377,False,Cost-cutting hits perks — join the complaining?,1,"Take the wider pressure as given, put your energy into raising your own value, and stay out of the griping",null,42,0,0,1,1,0,2,0,1
+g5,42,L4,1385,False,"Company-wide AI tools, and the fear of being replaced",1,"Move up: focus on judgement, design and quality gates that AI cannot replace",null,42,0,0,2,0,0,0,0,0
+g5,42,L4,1393,False,Choosing a path for a legacy service hitting its limits,2,Refactor in stages on the current architecture,null,42,-1,0,2,0,1,0,0,0
+g5,42,L4,1401,False,Whether to take a hybrid tech-and-people holding role,1,"Take it as a low-risk trial of management, and plan how you will split your time",null,42,0,0,1,0,0,0,3,0
+g5,42,L4,1409,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",42,0,0,0,0,0,0,-1,0
+g5,42,L4,1417,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",42,0,0,0,0,0,0,-1,0
+g5,42,L4,1425,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",42,2,0,0,0,0,0,-1,0
+g5,42,L4,1433,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",43,0,0,1,0,0,0,0,1
+g5,43,L4,1441,False,Your manager asks: individual contributor or management?,1,"Weigh your interests, strengths and the long-term prospects of both paths before you choose",null,43,0,0,1,0,0,0,0,0
+g5,43,L4,1449,False,"A metrics problem, ten minutes before the briefing",1,Quietly flag the definition gap now and suggest correcting it in the room,null,43,0,0,1,0,0,0,0,0
+g5,43,L4,1457,False,"A metrics problem, ten minutes before the briefing",1,Offer to follow up with the VP on how the metric is defined,null,44,-1,0,2,0,0,1,0,1
+g5,44,L4,1465,False,Your manager asks: individual contributor or management?,1,"Choose the path that fits, map the skills you still need, and ask your manager for support to grow into it",null,44,0,0,2,0,0,0,0,0
+g5,44,L4,1473,False,You overhear a redundancy list that includes a friend,1,Tell no one and act as if you never heard it,null,44,0,0,0,0,0,0,0,0
+g5,44,L4,1481,False,Whether to invest seriously in an emerging technology,1,"Treat it as an investment in the future: set a plan, learn it properly, and look for chances to practise",null,45,-1,0,2,0,0,1,0,1
+g5,45,L4,1489,False,You survive a round of cuts and inherit the work,1,"Rank the new work, talk resources and boundaries with your manager, and push for proper support or a return",null,45,0,0,1,0,0,0,0,0
+g5,45,L4,1497,False,How you take a job spec from a big tech firm you have always wanted,1,"Treat the spec as a growth ruler, close the gaps, and use your current role to become someone who could actually reach it",null,45,0,0,2,0,0,0,0,0
+g5,45,L4,1505,False,"One umbrella, a downpour, and Jordan at going-home time",1,Offer to share the umbrella and walk to the station together,null,45,-1,0,0,0,0,0,3,0
+g5,45,L4,1513,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",45,0,0,0,0,0,0,-1,0
+g5,45,L4,1521,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",45,2,0,0,0,0,0,-1,0
+g5,45,L4,1529,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",45,0,0,0,0,0,0,-1,0
+g5,45,L4,1537,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",46,0,0,1,0,0,0,0,1
+g5,46,L4,1545,False,You survive a round of cuts and inherit the work,1,"Carry the critical cover well, and turn “stepping up” into a case for promotion and a rise",null,46,-1,0,2,0,0,0,0,0
+g5,46,L4,1553,False,Anonymous feedback — do you own up?,1,"Own it, walk through the feedback in person, and offer constructive suggestions",null,46,0,0,2,0,0,0,0,0
+g5,46,L4,1561,False,Anonymous feedback — do you own up?,1,"Hold to what you observed, admit your view is partial, and suggest more transparent sharing of how decisions are made",null,47,0,0,2,0,0,1,0,1
+g5,47,L4,1569,False,Whistleblowing on your manager's fake numbers,1,Secure the evidence and report carefully through compliance or internal audit,null,47,0,0,0,-1,0,0,0,0
+g5,47,L4,1577,False,Whether to share your closely guarded methodology,1,Publish the full version and build a personal brand,null,47,0,0,2,1,0,0,0,0
+g5,47,L4,1585,False,Whether to share your closely guarded methodology,1,Lead training for the whole group and step up as the technical expert,null,48,-1,0,3,-2,0,2,0,-17
+g5,48,L5,1593,False,Whistleblowing on your manager's fake numbers,1,"Keep delivering solid professional work so the reputation sits on capability, not on taking a side",null,48,0,0,2,0,1,0,0,0
+g5,48,L5,1601,False,Colleagues want you to join a group pay demand,1,"Decline the group pressure and make your own pay-review case, calmly, on your contribution",null,48,0,0,1,0,0,0,0,0
+g5,48,L5,1609,False,Dependency upgrade breaks the build,1,"Revert immediately, pin the version, and find the cause",null,48,0,0,2,0,-1,0,3,0
+g5,48,L5,1617,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",48,0,0,0,0,1,0,-1,0
+g5,48,L5,1625,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",48,2,0,0,0,0,0,-1,0
+g5,48,L5,1633,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",48,0,0,0,1,0,0,-1,0
+g5,48,L5,1641,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",49,0,0,1,1,2,1,0,1
+g6,1,L1,17,False,New hire handbook,1,继续,null,1,0,0,0,0,0,0,0,0
+g6,1,L1,25,False,Christmas-party rehearsals eating your evenings,1,"Show up, and work with the organiser on a tighter rehearsal plan so the day job still fits",null,1,-1,1,1,2,0,0,0,0
+g6,1,L1,33,False,A colleague hogging the printer,1,Explain politely that you have something urgent and ask to jump in for two pages,null,1,0,1,0,0,1,0,0,0
+g6,1,L1,41,False,A leaver asks you to keep work files off the company systems,1,Refuse the files and tell him to use the proper handover,null,2,0,2,0,-1,0,0,0,1
+g6,2,L1,49,False,Christmas-party rehearsals eating your evenings,1,"Step up, run the last rehearsals and the show-night flow, and get the number on stage cleanly",null,2,-1,1,2,1,1,0,0,0
+g6,2,L1,57,False,An intern accidentally emails a rant about the manager,1,"Go with Quinn to apologise to Chris in person, now",null,2,-1,0,0,0,0,0,0,0
+g6,2,L1,65,False,An intern accidentally emails a rant about the manager,2,Step back and stay out,null,3,0,0,0,0,0,0,0,1
+g6,3,L1,73,False,Client makes an inappropriate joke at dinner,1,"Change the subject without a scene, pull the talk back to the work, and give Chloe a way out",null,3,0,0,2,0,0,0,0,0
+g6,3,L1,81,False,Who picks up the bill at a client lunch,1,"You already settled it quietly at the desk, and say easily, ""This one's on us — you can host next time""",null,3,0,0,1,0,0,0,0,0
+g6,3,L1,89,False,"An unpublished restructure, and a friend about to buy a flat",2,"Say only that the company overall is stable, and share nothing inside",null,3,0,0,0,0,0,0,0,0
+g6,3,L1,97,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",3,2,0,0,0,0,0,-1,0
+g6,3,L1,105,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",3,2,0,0,0,0,0,-1,0
+g6,3,L1,113,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",3,0,0,0,0,1,0,-1,0
+g6,3,L1,121,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",4,0,0,1,0,0,0,0,1
+g6,4,L1,129,False,Client makes an inappropriate joke at dinner,1,"Brief your manager privately, factually, and suggest who attends these dinners and where they happen",null,4,0,0,1,0,0,0,0,0
+g6,4,L1,137,False,Late-night work messages and the manager's reaction,2,Reply in the morning and spell out your working hours,null,4,1,0,0,-1,0,0,0,0
+g6,4,L1,145,False,Late-night work messages and the manager's reaction,1,Set up an on-call rota — no replies on days you are not on,null,5,1,0,0,1,0,1,0,1
+g6,5,L1,153,False,Seated with a senior leader at the Christmas party,1,"Open with something light and decent — an industry anecdote, or an honest take on the evening",null,5,0,0,0,0,0,0,0,0
+g6,5,L1,161,False,An “anonymous” engagement survey that needs your staff ID,3,"Write constructive suggestions only, and leave personal grievances out",null,5,0,0,0,0,0,0,0,0
+g6,5,L1,169,False,An “anonymous” engagement survey that needs your staff ID,1,Acknowledge the improvement in the meeting and lock it in,null,6,0,0,0,0,0,0,0,-4
+g6,6,L2,177,False,Seated with a senior leader at the Christmas party,1,"In a couple of sentences, what you do and why it matters — then stop, and don’t take over the table",null,6,0,0,2,2,1,0,0,0
+g6,6,L2,185,False,The colleague who buys coffee is collecting favours for a lead vote,1,"Refuse to campaign. In the review, stick to the facts",null,6,0,0,0,-2,0,0,0,0
+g6,6,L2,193,False,How thorough to be in code review as the team grows,2,Focus on core logic and risk; leave the nits for the author,null,6,1,0,-1,2,2,0,3,0
+g6,6,L2,201,True,Quarterly energy action allocation,1,High-intensity work,"{""Output"": 2, ""Health"": -1, ""Dignity"": -1, ""HiddenRisk"": 1}",6,-1,-1,0,0,0,0,-2,0
+g6,6,L2,209,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",6,0,1,0,1,0,0,-1,0
+g6,6,L2,217,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",7,0,0,1,1,0,0,0,1
+g6,7,L2,225,False,Pitching against a cheaper rival,1,Play to your strengths: use technical depth and total cost of ownership to show why the extra spend is worth it,null,7,-1,0,2,0,0,0,0,0
+g6,7,L2,233,False,Choosing a stack for a new module,1,Adopt the new framework and use this low-risk module to build experience,null,7,-1,0,3,0,-1,0,0,0
+g6,7,L2,241,False,"A chatty, skiving colleague eating your time",1,"Say, directly but politely, that you need to focus today and they should come back later",null,8,1,0,0,-1,1,1,0,1
+g6,8,L2,249,False,"A chatty, skiving colleague eating your time",1,Find them at lunch for ten minutes and spell out both the boundary and the goodwill,null,8,0,0,0,1,0,0,0,0
+g6,8,L2,257,False,Pitching against a cheaper rival,1,Offer staged payments plus a measurable ROI model procurement can repeat upstairs,null,8,0,0,2,0,0,0,0,0
+g6,8,L2,265,False,A junior asks to pair on your state machine,3,Pair for an hour and do the rest asynchronously,null,9,-1,0,1,0,0,0,0,1
+g6,9,L2,273,False,The client adds three things 'while we're here',1,Neither accept nor refuse in the room; promise an impact assessment and a proposal after the meeting,null,9,0,0,2,0,0,0,0,0
+g6,9,L2,281,False,Whether to join a cross-team architecture review — and how hard to push,2,Decline and keep the time for your own team's delivery,null,9,1,0,-1,-2,0,0,0,0
+g6,9,L2,289,False,"Burnout, and the urge to coast",1,"Take the burnout seriously and reset: a few days of annual leave, a saner pace, and a load conversation with your manager if you need one",null,9,1,0,1,0,0,0,3,0
+g6,9,L2,297,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",9,0,0,0,0,0,0,-2,0
+g6,9,L2,305,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",9,0,0,0,1,0,0,-1,0
+g6,9,L2,313,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",10,1,0,0,0,0,0,0,1
+g6,10,L2,321,False,The client adds three things 'while we're here',1,"Talk numbers: do the small one at no extra charge; the other two go through change control and the plan, with a trade-off",null,10,0,0,0,1,0,0,0,0
+g6,10,L2,329,False,How you take a job spec from a big tech firm you have always wanted,1,"Treat the spec as a growth ruler, close the gaps, and use your current role to become someone who could actually reach it",null,10,0,0,0,0,0,0,0,0
+g6,10,L2,337,False,A senior puts their name on an intern’s work,1,Name Quinn’s specific contribution in the slide lock-in meeting,null,11,0,0,0,-2,0,1,0,1
+g6,11,L2,345,False,A senior puts their name on an intern’s work,1,Walk your manager through the facts and ask for a fair rating,null,11,0,0,0,0,0,0,0,0
+g6,11,L2,353,False,Remote client keeps sending the work back,1,Skip the blame game: unpack the mismatch and propose prototypes or visual specs before any further build,null,11,0,0,0,1,0,0,0,0
+g6,11,L2,361,False,A colleague @channel-asks questions already in the docs,1,"DM a doc link and suggest checking the wiki, or asking the owner, before @channel",null,12,0,-1,0,-2,0,0,0,-5
+g6,12,L3,369,False,Remote client keeps sending the work back,1,"Hard-wire sign-off and a change log into the process, protecting the client and the team",null,12,0,1,2,1,2,0,0,0
+g6,12,L3,377,False,Funding and listing rumours — bet on the share options?,1,"Treat share options as a bonus, not the whole story, and decide on the fundamentals",null,12,0,0,1,0,0,0,0,0
+g6,12,L3,385,False,Forgetting to water the office plants on your rota,1,Water them today and set a calendar reminder,null,12,0,0,0,1,0,0,3,0
+g6,12,L3,393,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",12,0,0,0,0,0,0,-2,0
+g6,12,L3,401,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",12,0,0,0,1,0,0,-1,0
+g6,12,L3,409,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",13,0,0,1,1,2,1,0,1
+g6,13,L3,417,False,A live demo blows up in front of the client,1,"Say plainly it is a demo-environment glitch, and switch to a fallback or a recording to show the core value",null,13,0,0,2,1,1,0,0,0
+g6,13,L3,425,False,Whether to volunteer as organiser of the annual team offsite,1,Volunteer as organiser,null,13,-2,0,1,3,-2,0,0,0
+g6,13,L3,433,False,A colleague keeps helping themselves to your snacks,1,"Joke lightly: ""Bring some next time — we can swap"" — and leave it there",null,14,0,0,1,1,0,0,0,1
+g6,14,L3,441,False,A live demo blows up in front of the client,1,"Give a straight root cause, and promise a write-up of the investigation and the fix after the meeting",null,14,0,0,2,1,1,0,0,0
+g6,14,L3,449,False,Grey-area items on a travel expense claim,1,Claim only the clearly compliant flights and hotels; drop every grey item,null,14,0,0,0,0,0,-2,0,0
+g6,14,L3,457,False,Grey-area items on a travel expense claim,2,Smile it off. Keep your own standard without commenting on anyone else's,null,15,0,0,0,1,0,1,0,1
+g6,15,L3,465,False,Telling the client the project will be late,1,"Tell them at once, with a cause analysis, a recovery plan and a new timetable",null,15,-1,0,2,1,1,0,0,0
+g6,15,L3,473,False,A former colleague at a competitor fishes for intel,1,Refuse — keep the chat to personal life,null,15,0,0,0,-1,0,0,0,0
+g6,15,L3,481,False,The hired-in manager wants you to inform on the team,1,"Give a fair picture of the team and the work as it stands, without informing on anyone or running them down behind their back",null,15,0,0,1,1,0,0,3,0
+g6,15,L3,489,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",15,2,0,0,0,0,0,-1,0
+g6,15,L3,497,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g6,15,L3,505,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",15,0,0,0,0,1,0,-1,0
+g6,15,L3,513,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",16,0,0,1,1,2,0,0,1
+g6,16,L3,521,False,Telling the client the project will be late,1,"After a proper look, offer a feasible phased delivery — core first, then the rest",null,16,0,0,2,1,1,0,0,0
+g6,16,L3,529,False,Whether to credit AI-generated code,1,"Note in the PR that it was AI-assisted, and explain what you changed",null,16,0,0,1,1,0,0,0,0
+g6,16,L3,537,False,Whether to credit AI-generated code,1,Take it on and push for a team standard on AI transparency,null,17,0,0,2,2,-1,1,0,1
+g6,17,L3,545,False,The company tries to keep you after you look elsewhere,1,"Go back to why you wanted to leave, and only stay if the package actually fixes that",null,17,0,0,1,0,0,0,0,0
+g6,17,L3,553,False,Your manager gives you a rise — with a lot more work attached,1,"Weigh the extra work against the increase: take what is fair, and be honest about the boundary if it would overload you",null,17,0,0,1,0,1,0,0,0
+g6,17,L3,561,False,The client praises a feature you did not build,1,Politely clarify in the room what is in scope now versus on the roadmap,null,18,0,-1,0,-6,-1,1,0,-5
+g6,18,L4,569,False,The client praises a feature you did not build,1,Help sales revise the annex and push a phase-two forecasting proof of concept,null,18,-1,0,2,1,1,0,0,0
+g6,18,L4,577,False,The company tries to keep you after you look elsewhere,1,"Tell them the real worry, land a proper fix, then stay with a clear head",null,18,0,1,1,1,0,0,0,0
+g6,18,L4,585,False,The person next to you wears very strong perfume,1,"Say, gently and honestly, that strong scent sets you off, and ask if she could go lighter",null,18,1,0,0,1,0,0,3,0
+g6,18,L4,593,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",18,0,0,0,0,1,0,-1,0
+g6,18,L4,601,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",18,0,0,0,0,1,0,-1,0
+g6,18,L4,609,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",18,0,0,0,1,0,0,-1,0
+g6,18,L4,617,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",19,0,0,1,1,2,0,0,1
+g6,19,L4,625,False,A new colleague with no sense of privacy,1,Laugh it off and draw a light line: 'Let's not do that — talk about something else',null,19,0,0,1,1,0,0,0,0
+g6,19,L4,633,False,An undeclared relationship that looks like a conflict of interest,1,Raise it anonymously with HR as a conflict-of-interest risk and ask them to look into it,null,19,0,0,0,-2,0,0,0,0
+g6,19,L4,641,False,An undeclared relationship that looks like a conflict of interest,1,"If confronted, own it and explain you raised an organisational conflict, not a personal attack",null,20,0,0,0,-1,0,1,0,1
+g6,20,L4,649,False,A new colleague with no sense of privacy,1,"Steer her kindly: in a new place, less gossip about people, more attention to the work — it will serve her too",null,20,0,0,1,2,0,0,0,0
+g6,20,L4,657,False,"You notice promotion going to politics, not craft",1,"Put more into informal occasions, without crossing your own line",null,20,-2,-1,0,3,0,0,0,0
+g6,20,L4,665,False,"You notice promotion going to politics, not craft",1,Keep working the relationships,null,21,-2,-2,0,2,0,1,0,1
+g6,21,L4,673,False,Your company is acquired and the culture flips,1,"Learn the new system’s rules and chances, adapt, and find where you still add value",null,21,0,1,1,1,1,0,0,0
+g6,21,L4,681,False,You think the project bonus split is unfair,1,"Take your actual contribution as the basis, raise it calmly with the person who ran it or with your manager, and ask for a fairer adjustment",null,21,0,1,1,0,1,0,0,0
+g6,21,L4,689,False,"At the demo, your manager praises Product and not engineering",1,"After the demo, email the client (cc'd) with the technical highlights",null,21,0,1,0,-1,1,0,3,0
+g6,21,L4,697,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",21,2,0,0,0,0,0,-1,0
+g6,21,L4,705,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",21,0,0,0,0,0,0,-2,0
+g6,21,L4,713,True,Quarterly main action,8,Lay low and reduce risk,"{""Health"": 1, ""HiddenRisk"": -1}",22,1,0,0,0,0,0,0,1
+g6,22,L4,721,False,Your company is acquired and the culture flips,1,"Take the bridge role, get both sides working together, and bank credibility across the two systems",null,22,-1,0,2,2,1,0,0,0
+g6,22,L4,729,False,Raising a technical objection on another team's API design,2,Take their owner aside for a 1:1 and walk through the load-test results privately,null,22,0,0,-1,2,-1,0,0,0
+g6,22,L4,737,False,Raising a technical objection on another team's API design,1,Respect their wish and close it out one-to-one,null,23,0,0,-1,2,-1,1,0,1
+g6,23,L4,745,False,A drunk colleague at the Christmas party,1,"Steer him out, half-coaxing, half-supporting, and get him home with someone to look after him",null,23,-1,0,0,2,0,0,0,0
+g6,23,L4,753,False,Balancing a promising idea against delivery pressure,1,"Ask for 20% of the sprint to explore, and commit to dropping it if there is no breakthrough in two weeks",null,23,0,0,2,1,-1,0,0,0
+g6,23,L4,761,False,Balancing a promising idea against delivery pressure,1,"Be honest about the extra complexity, and ask the team to judge whether it is worth continuing",null,24,0,0,2,1,-1,1,0,1
+g6,24,L4,769,False,A drunk colleague at the Christmas party,1,"Tell him the truth: it never reached your manager, and suggest he watch his drinking next time",null,24,0,0,1,1,0,0,0,0
+g6,24,L4,777,False,Health check returning the wrong status,1,Fix the endpoint now and check the other services,null,24,-1,0,2,0,1,0,0,0
+g6,24,L4,785,False,Palpitations after a stretch of overtime — whether to stop,1,"Stop immediately, rest, see a doctor if needed, and reset the pace tomorrow",null,24,2,0,0,0,-1,0,3,0
+g6,24,L4,793,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",24,2,0,0,0,0,0,-1,0
+g6,24,L4,801,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",24,0,0,0,0,1,0,-1,0
+g6,24,L4,809,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",24,0,0,0,0,1,0,-1,0
+g6,24,L4,817,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",25,0,0,1,0,2,1,0,1
+g6,25,L4,825,False,Hustled on stage at the Christmas party,2,"Decline with a smile, and offer something else: help run a game, or cheer on whoever is performing",null,25,0,0,1,0,0,0,0,0
+g6,25,L4,833,False,Stuck on repetitive work — do you go looking for substance?,1,"Volunteer to your manager for harder work, or find a way to make the repetitive work itself more efficient",null,25,0,0,1,0,1,0,0,0
+g6,25,L4,841,False,Anonymous feedback — do you own up?,1,"Own it, walk through the feedback in person, and offer constructive suggestions",null,26,0,0,2,0,0,1,0,1
+g6,26,L4,849,False,Anonymous feedback — do you own up?,1,"Hold to what you observed, admit your view is partial, and suggest more transparent sharing of how decisions are made",null,26,0,0,2,0,0,0,0,0
+g6,26,L4,857,False,Hustled on stage at the Christmas party,1,Get Jordan off the hook: steer the attention elsewhere and give them a way out,null,26,0,0,1,0,0,0,0,0
+g6,26,L4,865,False,How intensely to mentor a new intern,2,"Keep a light touch, let them explore, and stay focused on your own work",null,27,1,0,1,-2,1,0,0,1
+g6,27,L4,873,False,The annual bonus undershoots; you go to your manager,1,"Check the rating, the bonus rules and last year’s pattern, then book a calm conversation about how it was calculated",null,27,1,0,1,0,0,0,0,0
+g6,27,L4,881,False,Forced ranking: scoring a colleague who is also a friend,1,Rate a fair B and write clear improvement points,null,27,0,0,1,-2,0,0,0,0
+g6,27,L4,889,False,Forced ranking: scoring a colleague who is also a friend,1,Help Ethan rework the write-up and keep the friendship,null,27,0,0,1,2,0,0,3,0
+g6,27,L4,897,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",27,0,0,0,0,0,0,-1,0
+g6,27,L4,905,True,Quarterly energy action allocation,4,Defuse legacy risk,"{""HiddenRisk"": -1}",27,0,0,0,0,0,0,-2,0
+g6,27,L4,913,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",28,0,0,1,1,0,1,0,1
+g6,28,L4,921,False,The annual bonus undershoots; you go to your manager,1,"Put the under-weighting on the table with facts, and push for a correction or a catch-up in next year’s rating or pay review",null,28,0,0,1,1,0,1,0,0
+g6,28,L4,929,False,Pushed to sign a settlement as a resignation,1,"Stay calm, refuse to sign, check what you are actually entitled to, and insist on a proper negotiated exit",null,28,0,0,0,0,0,1,0,0
+g6,28,L4,937,False,"One umbrella, a downpour, and Jordan at going-home time",1,Offer to share the umbrella and walk to the station together,null,29,-1,0,0,0,0,1,0,1
+g6,29,L4,945,False,"One umbrella, a downpour, and Jordan at going-home time",1,"Accept, and listen to how the project is going",null,29,-1,0,0,0,0,1,0,0
+g6,29,L4,953,False,The office air-conditioning war,1,"Propose a middle band, plus a small extra for each (a desk fan, a spare blanket)",null,29,0,0,1,0,0,0,0,0
+g6,29,L4,961,False,The company asks for a 'voluntary' pay cut to weather the storm,1,"Respond on terms: you can share some of the load, but you want a written agreement and a clear path back",null,30,0,0,0,0,0,-1,0,1
+g6,30,L4,969,False,The office air-conditioning war,1,Take the lead with facilities and get the extras in,null,30,-1,0,1,0,0,0,0,0
+g6,30,L4,977,False,A colleague's clutter takes over the aisle,1,"Talk it through: the aisle is too tight, and you can sort the clutter together",null,30,0,0,1,0,0,0,0,0
+g6,30,L4,985,False,A colleague keeps handing over late and slipping your timeline,1,"Calmly agree a handoff time, and pull in the schedule if you need it written down",null,30,0,0,1,0,0,0,3,0
+g6,30,L4,993,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",30,0,0,0,0,0,0,-1,0
+g6,30,L4,1001,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",30,2,0,0,0,0,0,-1,0
+g6,30,L4,1009,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",30,0,0,0,0,0,0,-1,0
+g6,30,L4,1017,True,Quarterly main action,6,Build a mentorship,"{""Skill"": 1, ""Network"": 2}",31,0,0,1,0,0,1,0,1
+g6,31,L4,1025,False,"One conference place, and a question about Jo",2,"Praise Jo, and briefly add your own recent relevant work",null,31,0,0,1,-1,0,0,0,0
+g6,31,L4,1033,False,A colleague's sudden hospital admission as a health warning,1,"Rebuild your sleep and exercise plan properly, and treat health as something you actually manage",null,31,1,0,1,0,0,0,0,0
+g6,31,L4,1041,False,Whether to share your closely guarded methodology,1,Publish the full version and build a personal brand,null,32,0,0,2,1,0,1,0,1
+g6,32,L4,1049,False,Whether to share your closely guarded methodology,1,Lead training for the whole group and step up as the technical expert,null,32,-1,0,3,0,0,0,0,0
+g6,32,L4,1057,False,"One conference place, and a question about Jo",1,"Thank Jo in the share for the earlier groundwork, and go and talk to her afterwards",null,32,0,0,1,0,0,0,0,0
+g6,32,L4,1065,False,A collaborator shifts the blame in a meeting,1,"Calmly walk through the timeline and the email trail, and clarify who owned what",null,33,0,0,1,-1,0,0,0,1
+g6,33,L4,1073,False,A collaborator shifts the blame in a meeting,1,"Draft a joint improvement plan, copy your manager, and invite Chloe to co-author it",null,33,0,0,1,1,0,0,0,0
+g6,33,L4,1081,False,Pay-review pots are tight and you are competing for one,1,"Compete in the open on delivery you can point to, and a clear case for your value",null,33,0,0,1,0,0,0,0,0
+g6,33,L4,1089,False,How blunt to be in a code-review comment,1,Name the problem directly and mark it as must-fix,null,33,0,0,1,-1,0,0,3,0
+g6,33,L4,1097,True,Quarterly energy action allocation,6,Health recovery,"{""Health"": 2}",33,1,0,0,0,0,0,-1,0
+g6,33,L4,1105,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",33,0,0,0,1,0,0,-1,0
+g6,33,L4,1113,True,Quarterly energy action allocation,3,Network maintenance,"{""Network"": 1, ""Dignity"": 1}",33,0,0,0,0,0,0,-1,0
+g6,33,L4,1121,True,Quarterly main action,6,Build a mentorship,"{""Skill"": 1, ""Network"": 2}",34,0,0,1,0,0,1,0,1
+g6,34,L4,1129,False,Pay-review pots are tight and you are competing for one,1,"Do not return it in kind: keep letting facts and delivery speak, and clear it up if you must without attacking them",null,34,0,0,1,0,0,1,0,0
+g6,34,L4,1137,False,How long the old stack will last — and whether to switch now,1,Use the remaining demand — and a calmer head — to start learning a new direction now,null,34,-1,0,2,0,0,0,0,0
+g6,34,L4,1145,False,"Stay on hardcore internals, or move to the application layer where results show faster?",1,"Weigh your strengths, interest, and long-term value, then make a clear-eyed choice",null,35,0,0,1,0,0,1,0,1
+g6,35,L4,1153,False,A restrictive covenant on the way out: take the pay or keep your options,1,"Read the clauses properly, take advice if you need it, and decide only once you know the scope and the payment",null,35,0,0,1,0,0,0,0,0
+g6,35,L4,1161,False,An internal transfer into a new area opens up,1,"Weigh your interest and transferable skills, then apply — ready to learn from scratch",null,35,-1,0,1,0,0,0,0,0
+g6,35,L4,1169,False,Pay-review percentages are out — dwell on the ranking?,1,"Look once, then put it down, and put your energy into getting better so the next round is stronger",null,36,0,0,1,-2,0,2,0,-17
+g6,36,L5,1177,False,A restrictive covenant on the way out: take the pay or keep your options,1,"Negotiate a narrower scope or a better payment, and sign a version both sides can live with",null,36,0,0,0,1,0,1,0,0
+g6,36,L5,1185,False,Peer review finds a serious bug in a friend's code,1,Block the review and require a fix before merge,null,36,0,0,1,-1,0,0,0,0
+g6,36,L5,1193,False,Hired-in manager's first team meeting — should you make a showing?,1,"Come prepared: give a clear, professional update on your work and thinking, without hogging the floor",null,36,0,0,1,1,1,0,3,0
+g6,36,L5,1201,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,1,0,-1,0
+g6,36,L5,1209,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,1,0,-1,0
+g6,36,L5,1217,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",36,0,0,0,0,1,0,-1,0
+g6,36,L5,1225,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",37,0,0,1,1,2,1,0,1
+g6,37,L5,1233,False,"Your partner's out-of-town offer: distance, stay, or rethink",1,"Talk it through, support your partner, and explore an internal move or remote working towards their city",null,37,0,0,0,1,-1,0,0,0
+g6,37,L5,1241,False,A long run at a high-value certification,1,"Set a months-long, steady revision plan and break the goal into daily tasks you can actually finish",null,37,-1,0,2,0,0,0,0,0
+g6,37,L5,1249,False,Invited to shadow a senior planning meeting,1,Keep it fully confidential. You cannot discuss anything from the meeting,null,38,0,0,0,-2,0,1,0,1
+g6,38,L5,1257,False,Invited to shadow a senior planning meeting,1,Explain that confidentiality is a professional duty. You care about them; the boundary still holds,null,38,0,0,0,1,0,0,0,0
+g6,38,L5,1265,False,"Your partner's out-of-town offer: distance, stay, or rethink",2,"The move terms do not work, so you stay and live with the travel",null,38,-1,0,0,0,1,0,0,0
+g6,38,L5,1273,False,Asking for remote or a steadier role for family reasons,1,Be clear about the trade-off: make a formal request and commit to proving the work still holds,null,39,2,0,0,0,-1,1,0,1
+g6,39,L5,1281,False,Who owns a side-project algorithm,1,"Go along with the company filing, but ask to be named as inventor with a personal licence to use it",null,39,0,0,0,1,0,1,0,0
+g6,39,L5,1289,False,The new manager quietly moves you out of the inner circle,1,Go to your manager and calmly check where you stand and what is expected,null,39,0,0,0,1,0,0,0,0
+g6,39,L5,1297,False,A request to swap on-call over a peak trading bank holiday,2,Decline the swap and ask your manager to rebalance by the rules,null,39,2,0,0,-2,-1,0,3,0
+g6,39,L5,1305,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",39,0,0,0,0,1,0,-1,0
+g6,39,L5,1313,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",39,0,0,0,0,1,0,-1,0
+g6,39,L5,1321,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",39,0,0,0,0,1,0,-1,0
+g6,39,L5,1329,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",40,0,0,1,1,2,1,0,1
+g6,40,L5,1337,False,Who owns a side-project algorithm,2,"Negotiate a waiver of the restrictive covenant, or compensation, for after you leave",null,40,0,0,0,-1,0,2,0,0
+g6,40,L5,1345,False,Building a safety net while pay and energy still allow it,1,"Plan it properly: an emergency fund, and steadily strengthen one transferable skill",null,40,0,0,1,0,0,1,0,0
+g6,40,L5,1353,False,Choosing a path for a legacy service hitting its limits,2,Refactor in stages on the current architecture,null,41,-1,0,2,0,1,1,0,1
+g6,41,L5,1361,False,Writing the core knowledge down — or keeping the craft in your head,1,"Document it fully — design thinking, the traps, and a troubleshooting handbook",null,41,0,0,2,2,0,0,0,0
+g6,41,L5,1369,False,Emergency hotfix — do you skip the process?,2,"Ship on a shortened path, but have the team prepare a rollback in parallel and complete the review within an hour",null,41,0,-3,1,0,-10,-2,0,0
+g6,41,L5,1377,False,Emergency hotfix — do you skip the process?,1,"Be honest about the risk, and suggest a pre-authorised emergency path that says when the process can be shortened",null,42,0,2,2,1,0,0,0,1
+g6,42,L5,1385,False,Writing the core knowledge down — or keeping the craft in your head,1,"Take the feedback, and move towards architecture and technical research",null,42,0,0,2,1,0,0,0,0
+g6,42,L5,1393,False,Neck pain with a deadline — whether to keep the physio appointment,1,Keep the physio appointment and shift delivery by half a day,null,42,1,0,0,0,-1,0,0,0
+g6,42,L5,1401,False,Where personal use of work kit stops,1,"Stop using work kit for the personal project immediately, and move it onto your own machines",null,42,0,1,1,0,0,-3,3,0
+g6,42,L5,1409,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",42,0,0,0,0,1,0,-1,0
+g6,42,L5,1417,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",42,0,0,0,0,1,0,-1,0
+g6,42,L5,1425,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",42,0,0,0,0,1,0,-1,0
+g6,42,L5,1433,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",43,0,0,1,1,2,1,0,1
+g6,43,L5,1441,False,In-house kernel versus an open-source stack,2,Adopt the open-source stack and aim for a fast delivery,null,43,0,0,-1,0,2,0,0,0
+g6,43,L5,1449,False,Dependency upgrade breaks the build,1,"Revert immediately, pin the version, and find the cause",null,43,0,0,2,0,-1,0,0,0
+g6,43,L5,1457,False,A dinner that is really a fishing trip for team gossip,1,"Say you do not know, every time, and change the subject",null,44,0,0,0,0,0,1,0,1
+g6,44,L5,1465,False,In-house kernel versus an open-source stack,1,Tell security and cold-start a fallback in a hurry,null,44,0,0,1,-1,-2,0,0,0
+g6,44,L5,1473,False,A hired-in VP talks to you alone for ten minutes on day one,1,Brief Chris on Hale's questions and your answers,null,44,0,0,0,2,0,0,0,0
+g6,44,L5,1481,False,Mentoring an intern as a first taste of management,1,"Mentor them properly: plan, give feedback, and treat it as practice for leading people",null,45,0,0,1,1,0,1,0,1
+g6,45,L5,1489,False,A merge conflict wrecks release day,1,Halt the release as soon as you notice and roll the merge back,null,45,0,0,2,0,-1,0,0,0
+g6,45,L5,1497,False,A recruiter rings — do you take the call?,1,"Politely arrange a time after work to hear them out — no disruption, no commitment",null,45,0,0,1,1,0,0,0,0
+g6,45,L5,1505,False,Annual bonus cut and paid in instalments,1,Treat it as a real signal: take a clear-eyed look at the company's prospects and adjust your own plans,null,45,0,0,0,1,0,0,3,0
+g6,45,L5,1513,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",45,0,0,0,0,1,0,-1,0
+g6,45,L5,1521,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",45,0,0,0,0,1,0,-1,0
+g6,45,L5,1529,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",45,0,0,0,0,1,0,-1,0
+g6,45,L5,1537,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",46,0,0,1,1,2,1,0,1
+g6,46,L5,1545,False,A merge conflict wrecks release day,1,Hold a review and add a release checklist,null,46,0,0,2,1,0,0,0,0
+g6,46,L5,1553,False,"Lunch with the team, or go home",3,"Compromise: Tuesdays and Thursdays with the team, home the rest",null,46,0,0,0,2,0,0,0,0
+g6,46,L5,1561,False,"Lunch with the team, or go home",1,Keep the current rhythm,null,47,0,0,0,2,1,1,0,1
+g6,47,L5,1569,False,Mentoring a graduate who blows up,1,Take it on and make the mentoring arrangement explicit,null,47,0,0,1,1,0,0,0,0
+g6,47,L5,1577,False,Should you leave the company a bad Glassdoor review?,3,"Hold off, and turn the frustration into a clear-eyed stay-or-go decision",null,47,0,0,0,0,0,0,0,0
+g6,47,L5,1585,False,A Glassdoor post about the company is doing the rounds,1,"Stay calm: do not spread it, do not pick a side, and only pay attention to facts that actually affect you",null,48,0,0,0,0,0,1,0,1
+g6,48,L5,1593,False,Mentoring a graduate who blows up,1,Take the lead responsibility — say mentoring oversight failed,null,48,0,0,0,1,-1,0,0,0
+g6,48,L5,1601,False,Caffeine dependence and a broken sleep pattern,1,"Commit to a reset: cap caffeine, fix a sleep routine, recover gradually",null,48,0,0,1,0,0,0,0,0
+g6,48,L5,1609,False,A former colleague asks you for internal company material,1,"Hold the confidentiality line, decline, explain it is company property and can't go outside, and keep the relationship civil",null,48,0,0,1,0,0,0,3,0
+g6,48,L5,1617,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",48,0,0,0,0,1,0,-1,0
+g6,48,L5,1625,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",48,0,0,0,0,1,0,-1,0
+g6,48,L5,1633,True,Quarterly energy action allocation,7,Prepare report materials,"{""Output"": 1, ""Dignity"": 1}",48,0,0,0,0,1,0,-1,0
+g6,48,L5,1641,True,Quarterly main action,1,Apply for a key project,"{""Output"": 2, ""Skill"": 1, ""Network"": 1}",49,0,0,1,1,2,1,0,1

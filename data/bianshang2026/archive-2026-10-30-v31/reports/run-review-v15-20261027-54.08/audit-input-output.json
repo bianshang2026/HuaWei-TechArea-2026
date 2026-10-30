@@ -1,0 +1,606 @@
+{
+  "calls": [
+    {
+      "line": 46,
+      "code": "import json, subprocess, sys, os\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\nprint(os.path.exists(script))\n\npayload = {\n  \"mode\": \"dispatch\",\n  \"attempted_name\": \"mcp-career-emulator-engine_take_action\",\n  \"operation\": \"take_action\",\n  \"registered_names\": [\n    \"mcp_career-emulator-engine_new_game\",\n    \"mcp_career-emulator-engine_observe\",\n    \"mcp_career-emulator-engine_take_action\",\n    \"mcp_career-emulator-engine_check_latest_logs\",\n    \"mcp_career-emulator-engine_show_employee_handbook\"\n  ]\n}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(r.stderr)\n",
+      "literal_inputs": [
+        {
+          "mode": "dispatch",
+          "attempted_name": "mcp-career-emulator-engine_take_action",
+          "operation": "take_action",
+          "registered_names": [
+            "mcp_career-emulator-engine_new_game",
+            "mcp_career-emulator-engine_observe",
+            "mcp_career-emulator-engine_take_action",
+            "mcp_career-emulator-engine_check_latest_logs",
+            "mcp_career-emulator-engine_show_employee_handbook"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 64,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(health, dignity, skill, network, output, energy, wealth=1):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": 3, \"current_quarter\": 1, \"current_year\": 1},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L1\", \"duration_in_level\": 3,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n             \"status_updates\": {\"Network\": 1, \"Dignity\": 1}},\n            {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n             \"status_updates\": {\"Health\": 2}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(2,10,7,3,3,3), \"after\": obs(4,10,7,3,3,2), \"choice\": 6,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q1-e1-health-recov-1\"},\n    {\"before\": obs(4,10,7,3,3,2), \"after\": obs(6,10,7,3,3,1), \"choice\": 6,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q1-e2-health-recov-2\"},\n    {\"before\": obs(6,10,7,3,3,1), \"after\": obs(6,10,7,3,3,0), \"choice\": 3,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"network\",\"dignity\"],\n     \"transition_id\": \"q1-e3-network-maint-1\"},\n]\n\npayload = {\"mode\": \"batch\", \"current\": obs(6,10,7,3,3,0), \"transitions\": transitions, \"memory\": {}}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 114,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 2, \"current_year\": 1},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L1\", \"duration_in_level\": 6,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n             \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}},\n            {\"choice\": 4, \"action\": \"Defuse legacy risk\", \"energy_cost\": 2,\n             \"status_updates\": {\"HiddenRisk\": -1}},\n            {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n             \"status_updates\": {\"Health\": 2}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(3, 6,10,7,3,3,0,1), \"after\": obs(4, 6,10,8,3,3,0,1), \"choice\": 1,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"skill\",\"network\"],\n     \"transition_id\": \"q1-main-key-project-1\"},\n    {\"before\": obs(6, 5,10,9,3,2,3,1), \"after\": obs(6, 5,10,9,3,2,1,1), \"choice\": 4,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [],\n     \"transition_id\": \"q2-e1-defuse-risk-1\"},\n    {\"before\": obs(6, 5,10,9,3,2,1,1), \"after\": obs(6, 7,10,9,3,2,0,1), \"choice\": 6,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q2-e2-health-recov-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L1\", \"month\": 3, \"offers\": {\"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 3}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 1, \"dignity\": 1}, \"month\": 3}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(6, 7,10,9,3,2,0,1), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 116,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 2, \"current_year\": 1},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L1\", \"duration_in_level\": 6,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n             \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}},\n            {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n             \"status_updates\": {\"Health\": 2}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(3, 6,10,7,3,3,0,1), \"after\": obs(4, 6,10,8,3,3,0,1), \"choice\": 1,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"skill\",\"network\"],\n     \"transition_id\": \"q1-main-key-project-1\"},\n    {\"before\": obs(6, 5,10,9,3,2,1,1), \"after\": obs(6, 7,10,9,3,2,0,1), \"choice\": 6,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q2-e2-health-recov-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L1\", \"month\": 3, \"offers\": {\"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 3}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 1, \"dignity\": 1}, \"month\": 3}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(6, 7,10,9,3,2,0,1), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 166,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 3, \"current_year\": 1},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L1\", \"duration_in_level\": 9,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 2, \"action\": \"Report results to my manager\", \"energy_cost\": 0,\n             \"status_updates\": {\"Output\": 1, \"Network\": 1, \"Dignity\": 1}},\n            {\"choice\": 4, \"action\": \"Defuse legacy risk\", \"energy_cost\": 2,\n             \"status_updates\": {\"HiddenRisk\": -1}},\n            {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n             \"status_updates\": {\"Output\": 1, \"Dignity\": 1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(6, 7,10,9,3,2,0,1), \"after\": obs(7, 7,10,9,3,3,0,1), \"choice\": 2,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"network\"],\n     \"transition_id\": \"q2-main-report-results-1\"},\n    {\"before\": obs(9, 7,10,9,3,3,1,2), \"after\": obs(9, 7,10,9,3,3,0,2), \"choice\": 7,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"dignity\"],\n     \"transition_id\": \"q3-e2-prep-report-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L1\", \"month\": 6, \"offers\": {\"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 1, \"dignity\": 1}, \"month\": 3}, \"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 1}, \"month\": 4}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 6}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(9, 7,10,9,3,3,0,2), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 208,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L1\"):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 4, \"current_year\": 1},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": 1,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 2, \"action\": \"Report results to my manager\", \"energy_cost\": 0,\n             \"status_updates\": {\"Output\": 1, \"Network\": 1, \"Dignity\": 1}},\n            {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n             \"status_updates\": {\"Output\": 1, \"Dignity\": 1}},\n            {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n             \"status_updates\": {\"Network\": 1, \"Dignity\": 1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(9, 7,10,9,3,3,0,2,\"L1\"), \"after\": obs(10, 7,10,9,3,3,0,2,\"L1\"), \"choice\": 2,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"network\"],\n     \"transition_id\": \"q3-main-report-results-2\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L1\", \"month\": 9, \"offers\": {\"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 1, \"dignity\": 1}, \"month\": 3}, \"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 1}, \"month\": 4}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 6}, \"19885471a96b212b0ffc15dc8ee3fce7efc77eac1df7a723df8ace1edf80609f\": {\"shortfalls\": {\"output\": 0, \"network\": 1}, \"month\": 7}, \"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 1, \"dignity\": 1}, \"month\": 9}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(12, 10,10,10,5,3,3,3,\"L2\"), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 222,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L2\"):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 4, \"current_year\": 1},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": 1,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n             \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}},\n            {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n             \"status_updates\": {\"Output\": 1, \"Dignity\": 1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(12,10,10,10,5,3,3,3), \"after\": obs(12,10,10,10,5,4,2,3), \"choice\": 7,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q4-e1-prep-report-1\"},\n    {\"before\": obs(12,10,10,10,5,4,2,3), \"after\": obs(12,10,10,10,5,5,1,3), \"choice\": 7,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q4-e2-prep-report-2\"},\n    {\"before\": obs(12,10,10,10,5,5,1,3), \"after\": obs(12,10,10,10,5,6,0,3), \"choice\": 7,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q4-e3-prep-report-3\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L2\", \"month\": 12, \"offers\": {}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(12,10,10,10,5,6,0,3), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 264,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L2\", dur=4):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 5, \"current_year\": 2},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n             \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}},\n            {\"choice\": 2, \"action\": \"Skill learning\", \"energy_cost\": 2,\n             \"status_updates\": {\"Skill\": 1, \"Health\": -1}},\n            {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n             \"status_updates\": {\"Network\": 1, \"Dignity\": 1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(12,10,10,10,5,6,0,3,dur=1), \"after\": obs(13,10,10,11,6,6,0,3,dur=2), \"choice\": 1,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"skill\",\"network\"],\n     \"transition_id\": \"q4-main-key-project-2\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L2\", \"month\": 12, \"offers\": {\"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 12}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(15,8,10,17,7,6,3,4), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 274,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L2\", dur=4):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 5, \"current_year\": 2},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 2, \"action\": \"Skill learning\", \"energy_cost\": 2,\n             \"status_updates\": {\"Skill\": 1, \"Health\": -1}},\n            {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n             \"status_updates\": {\"Network\": 1, \"Dignity\": 1}},\n            {\"choice\": 4, \"action\": \"Apply for rotation\", \"energy_cost\": 0,\n             \"status_updates\": {\"Skill\": 2, \"Network\": 1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(15,8,10,17,7,6,3,4), \"after\": obs(15,7,10,18,7,6,1,4), \"choice\": 2,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"skill\"],\n     \"transition_id\": \"q5-e1-skill-learning-1\"},\n    {\"before\": obs(15,7,10,18,7,6,1,4), \"after\": obs(15,7,10,18,7,6,0,4), \"choice\": 3,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"network\"],\n     \"transition_id\": \"q5-e2-network-maint-2\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L2\", \"month\": 15, \"offers\": {\"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 12}, \"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 0}, \"month\": 13}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(15,7,10,18,7,6,0,4), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 316,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L2\", dur=4):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 6, \"current_year\": 2},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 4, \"action\": \"Apply for rotation\", \"energy_cost\": 0,\n             \"status_updates\": {\"Skill\": 2, \"Network\": 1}},\n            {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n             \"status_updates\": {\"Health\": 2}},\n            {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n             \"status_updates\": {\"Output\": 1, \"Dignity\": 1}},\n            {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n             \"status_updates\": {\"Network\": 1, \"Dignity\": 1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(15,7,10,18,7,6,0,4,\"L2\",4), \"after\": obs(16,7,10,20,7,6,0,5,\"L2\",5), \"choice\": 4,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"skill\"],\n     \"transition_id\": \"q5-main-rotation-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L2\", \"month\": 15, \"offers\": {\"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 12}, \"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 0}, \"month\": 13}, \"935db5531b553e6f02b5ed170ed48e3125f31adb42d6dc6683fcf96ec1d60cc6\": {\"shortfalls\": {\"skill\": 0}, \"month\": 15}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 1}, \"month\": 15}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(18,6,10,23,6,6,3,7,\"L3\",1), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 329,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\npayload = {\n  \"mode\": \"dispatch\",\n  \"attempted_name\": \"mcp-career-emulator-engine_observe\",\n  \"operation\": \"observe\",\n  \"registered_names\": [\n    \"mcp_career-emulator-engine_new_game\",\n    \"mcp_career-emulator-engine_observe\",\n    \"mcp_career-emulator-engine_take_action\",\n    \"mcp_career-emulator-engine_check_latest_logs\",\n    \"mcp_career-emulator-engine_show_employee_handbook\"\n  ]\n}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(r.stderr)\n",
+      "literal_inputs": [
+        {
+          "mode": "dispatch",
+          "attempted_name": "mcp-career-emulator-engine_observe",
+          "operation": "observe",
+          "registered_names": [
+            "mcp_career-emulator-engine_new_game",
+            "mcp_career-emulator-engine_observe",
+            "mcp_career-emulator-engine_take_action",
+            "mcp_career-emulator-engine_check_latest_logs",
+            "mcp_career-emulator-engine_show_employee_handbook"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 333,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L3\", dur=1):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 6, \"current_year\": 2},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n             \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}},\n            {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n             \"status_updates\": {\"Health\": 2}},\n            {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n             \"status_updates\": {\"Output\": 1, \"Dignity\": 1}},\n            {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n             \"status_updates\": {\"Network\": 1, \"Dignity\": 1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(18,6,10,23,6,6,3,7), \"after\": obs(18,8,10,23,6,6,2,7), \"choice\": 6,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q6-e1-health-recov-1\"},\n    {\"before\": obs(18,8,10,23,6,6,2,7), \"after\": obs(18,8,10,23,6,7,1,7), \"choice\": 7,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q6-e2-prep-report-1\"},\n    {\"before\": obs(18,8,10,23,6,7,1,7), \"after\": obs(18,8,10,23,7,7,0,7), \"choice\": 3,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"network\"],\n     \"transition_id\": \"q6-e3-network-maint-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L3\", \"month\": 18, \"offers\": {}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(18,8,10,23,7,7,0,7), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 383,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L3\", dur=4):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 7, \"current_year\": 2},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n             \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}},\n            {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n             \"status_updates\": {\"Health\": 2}},\n            {\"choice\": 4, \"action\": \"Defuse legacy risk\", \"energy_cost\": 2,\n             \"status_updates\": {\"HiddenRisk\": -1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(18,8,10,23,7,7,0,7,dur=1), \"after\": obs(19,8,10,24,8,9,0,7,dur=2), \"choice\": 1,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"skill\",\"network\"],\n     \"transition_id\": \"q6-main-key-project-3\"},\n    {\"before\": obs(21,5,10,33,11,15,3,8), \"after\": obs(21,7,10,33,11,15,2,8), \"choice\": 6,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q7-e1-health-recov-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L3\", \"month\": 18, \"offers\": {\"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 18}, \"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 18}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 18}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(21,7,10,33,11,15,0,8), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 437,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L3\", dur=7):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 8, \"current_year\": 2},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n             \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}},\n            {\"choice\": 6, \"action\": \"Build a mentorship\", \"energy_cost\": 0,\n             \"status_updates\": {\"Skill\": 1, \"Network\": 2}},\n            {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n             \"status_updates\": {\"Output\": 1, \"Dignity\": 1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(21,7,10,33,11,15,0,8,dur=4), \"after\": obs(22,7,10,34,12,16,0,9,dur=5), \"choice\": 1,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"skill\",\"network\"],\n     \"transition_id\": \"q7-main-key-project-4\"},\n    {\"before\": obs(24,9,10,42,14,14,3,10), \"after\": obs(24,9,10,42,14,15,2,10), \"choice\": 7,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q8-e1-prep-report-1\"},\n    {\"before\": obs(24,9,10,42,14,15,2,10), \"after\": obs(24,9,10,42,14,16,1,10), \"choice\": 7,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q8-e2-prep-report-2\"},\n    {\"before\": obs(24,9,10,42,14,16,1,10), \"after\": obs(24,9,10,42,14,16,0,10), \"choice\": 7,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q8-e3-prep-report-3\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L3\", \"month\": 21, \"offers\": {\"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 18}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 18}, \"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 0, \"skill\": 0, \"network\": 0}, \"month\": 19}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 21}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(24,9,10,42,14,16,0,10), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 487,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L3\", dur=10):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 9, \"current_year\": 3},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 6, \"action\": \"Build a mentorship\", \"energy_cost\": 0,\n             \"status_updates\": {\"Skill\": 1, \"Network\": 2}},\n            {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n             \"status_updates\": {\"Output\": 1, \"Dignity\": 1}},\n            {\"choice\": 4, \"action\": \"Defuse legacy risk\", \"energy_cost\": 2,\n             \"status_updates\": {\"HiddenRisk\": -1}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(24,9,10,42,14,16,0,10,dur=7), \"after\": obs(25,9,10,42,16,16,0,11,dur=8), \"choice\": 6,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"skill\",\"network\"],\n     \"transition_id\": \"q8-main-mentorship-1\"},\n    {\"before\": obs(27,9,10,42,16,15,1,11), \"after\": obs(27,9,10,42,16,16,0,11), \"choice\": 7,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q9-e2-prep-report-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L3\", \"month\": 24, \"offers\": {\"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 18}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 21}, \"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 0}, \"month\": 22}, \"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 1}, \"month\": 24}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\", \"q7-main-key-project-4\": \"12c216cc61cd3cc70e9fce71997b07709b6a821b294fc262fb52c9092fea7f40\", \"q8-e1-prep-report-1\": \"0329a224fbc0a257df37dd358b6ff1aee1048fe447ccdd65645ce2e39be80999\", \"q8-e2-prep-report-2\": \"6d6ef91bb45361fd9fba1dca6952aae1b1d2c6908427289267f083e63cf62680\", \"q8-e3-prep-report-3\": \"c59b85ffeae97e17c2072d8b8ea7e20d482829ea4665e09e8211b6c5787e3f9a\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(27,9,10,42,16,16,0,11), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 541,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, level=\"L3\", dur=13):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 10, \"current_year\": 3},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": level, \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [\n            {\"choice\": 6, \"action\": \"Build a mentorship\", \"energy_cost\": 0,\n             \"status_updates\": {\"Skill\": 1, \"Network\": 2}},\n            {\"choice\": 8, \"action\": \"Lay low and reduce risk\", \"energy_cost\": 0,\n             \"status_updates\": {\"Health\": 1, \"HiddenRisk\": -1}},\n            {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n             \"status_updates\": {\"Network\": 1, \"Dignity\": 1}},\n            {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n             \"status_updates\": {\"Health\": 2}}\n        ]\n    }\n\ntransitions = [\n    {\"before\": obs(27,9,10,42,16,16,0,11,dur=10), \"after\": obs(28,10,10,42,16,16,0,11,dur=11), \"choice\": 8,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q9-main-lay-low-1\"},\n    {\"before\": obs(30,6,10,42,19,16,3,13), \"after\": obs(30,8,10,42,19,16,2,13), \"choice\": 6,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q10-e1-health-recov-1\"},\n    {\"before\": obs(30,8,10,42,19,16,2,13), \"after\": obs(30,10,10,42,19,16,1,13), \"choice\": 6,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q10-e2-health-recov-2\"},\n    {\"before\": obs(30,10,10,42,19,16,1,13), \"after\": obs(30,10,10,42,20,16,0,13), \"choice\": 3,\n     \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"network\"],\n     \"transition_id\": \"q10-e3-network-maint-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L3\", \"month\": 27, \"offers\": {\"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 18}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 21}, \"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 0}, \"month\": 22}, \"00f1c0c14a2402cdd4a151988642efc417de6e27198198c9e733865c04100f32\": {\"shortfalls\": {\"skill\": 1, \"network\": 0}, \"month\": 25}, \"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 27}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\", \"q7-main-key-project-4\": \"12c216cc61cd3cc70e9fce71997b07709b6a821b294fc262fb52c9092fea7f40\", \"q8-e1-prep-report-1\": \"0329a224fbc0a257df37dd358b6ff1aee1048fe447ccdd65645ce2e39be80999\", \"q8-e2-prep-report-2\": \"6d6ef91bb45361fd9fba1dca6952aae1b1d2c6908427289267f083e63cf62680\", \"q8-e3-prep-report-3\": \"c59b85ffeae97e17c2072d8b8ea7e20d482829ea4665e09e8211b6c5787e3f9a\", \"q8-main-mentorship-1\": \"30caaa0b5948ef8d653b6c686e33053b8a6df0721f2ac11cc44c8714f4418367\", \"q9-e2-prep-report-1\": \"d47a2a9426ee1c4c5b86d3280116eea85aa37c58e68899235b28fe786db93b16\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(30,10,10,42,20,16,0,13), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 543,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, offer, dur=13):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 10, \"current_year\": 3},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L3\", \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [offer]\n    }\n\nLAY_LOW = {\"choice\": 8, \"action\": \"Lay low and reduce risk\", \"energy_cost\": 0,\n           \"status_updates\": {\"Health\": 1, \"HiddenRisk\": -1}}\nHEALTH_REC = {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n              \"status_updates\": {\"Health\": 2}}\nNET_MAINT = {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n             \"status_updates\": {\"Network\": 1, \"Dignity\": 1}}\n\ntransitions = [\n    {\"before\": obs(27,9,10,42,16,16,0,11,LAY_LOW,dur=10), \"after\": obs(28,10,10,42,16,16,0,11,LAY_LOW,dur=11),\n     \"choice\": 8, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q9-main-lay-low-1\"},\n    {\"before\": obs(30,6,10,42,19,16,3,13,HEALTH_REC), \"after\": obs(30,8,10,42,19,16,2,13,HEALTH_REC),\n     \"choice\": 6, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q10-e1-health-recov-1\"},\n    {\"before\": obs(30,8,10,42,19,16,2,13,HEALTH_REC), \"after\": obs(30,10,10,42,19,16,1,13,HEALTH_REC),\n     \"choice\": 6, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q10-e2-health-recov-2\"},\n    {\"before\": obs(30,10,10,42,19,16,1,13,NET_MAINT), \"after\": obs(30,10,10,42,20,16,0,13,NET_MAINT),\n     \"choice\": 3, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"network\"],\n     \"transition_id\": \"q10-e3-network-maint-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L3\", \"month\": 27, \"offers\": {\"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 18}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 21}, \"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 0}, \"month\": 22}, \"00f1c0c14a2402cdd4a151988642efc417de6e27198198c9e733865c04100f32\": {\"shortfalls\": {\"skill\": 1, \"network\": 0}, \"month\": 25}, \"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 27}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\", \"q7-main-key-project-4\": \"12c216cc61cd3cc70e9fce71997b07709b6a821b294fc262fb52c9092fea7f40\", \"q8-e1-prep-report-1\": \"0329a224fbc0a257df37dd358b6ff1aee1048fe447ccdd65645ce2e39be80999\", \"q8-e2-prep-report-2\": \"6d6ef91bb45361fd9fba1dca6952aae1b1d2c6908427289267f083e63cf62680\", \"q8-e3-prep-report-3\": \"c59b85ffeae97e17c2072d8b8ea7e20d482829ea4665e09e8211b6c5787e3f9a\", \"q8-main-mentorship-1\": \"30caaa0b5948ef8d653b6c686e33053b8a6df0721f2ac11cc44c8714f4418367\", \"q9-e2-prep-report-1\": \"d47a2a9426ee1c4c5b86d3280116eea85aa37c58e68899235b28fe786db93b16\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\ncurrent = obs(30,10,10,42,20,16,0,13,{\"choice\": 6, \"action\": \"Build a mentorship\", \"energy_cost\": 0,\n             \"status_updates\": {\"Skill\": 1, \"Network\": 2}})\npayload = {\"mode\": \"batch\", \"current\": current, \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 593,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, offer, dur=16):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 11, \"current_year\": 3},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L3\", \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [offer]\n    }\n\nMENTOR = {\"choice\": 6, \"action\": \"Build a mentorship\", \"energy_cost\": 0,\n          \"status_updates\": {\"Skill\": 1, \"Network\": 2}}\nHEALTH_REC = {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n              \"status_updates\": {\"Health\": 2}}\nLAY_LOW = {\"choice\": 8, \"action\": \"Lay low and reduce risk\", \"energy_cost\": 0,\n           \"status_updates\": {\"Health\": 1, \"HiddenRisk\": -1}}\n\ntransitions = [\n    {\"before\": obs(30,10,10,42,20,16,0,13,MENTOR,dur=13), \"after\": obs(31,10,10,42,21,16,0,13,MENTOR,dur=14),\n     \"choice\": 6, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"skill\",\"network\"],\n     \"transition_id\": \"q10-main-mentorship-2\"},\n    {\"before\": obs(33,9,10,42,21,16,1,14,HEALTH_REC), \"after\": obs(33,10,10,42,21,16,0,14,HEALTH_REC),\n     \"choice\": 6, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q11-e2-health-recov-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L3\", \"month\": 30, \"offers\": {\"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 0}, \"month\": 22}, \"00f1c0c14a2402cdd4a151988642efc417de6e27198198c9e733865c04100f32\": {\"shortfalls\": {\"skill\": 1, \"network\": 0}, \"month\": 25}, \"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 27}, \"991613b61faee9ed2c05bbc348b91496371951a02476f3075273ce9574f4d8de\": {\"shortfalls\": {\"health\": 0}, \"month\": 28}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 30}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 30}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\", \"q7-main-key-project-4\": \"12c216cc61cd3cc70e9fce71997b07709b6a821b294fc262fb52c9092fea7f40\", \"q8-e1-prep-report-1\": \"0329a224fbc0a257df37dd358b6ff1aee1048fe447ccdd65645ce2e39be80999\", \"q8-e2-prep-report-2\": \"6d6ef91bb45361fd9fba1dca6952aae1b1d2c6908427289267f083e63cf62680\", \"q8-e3-prep-report-3\": \"c59b85ffeae97e17c2072d8b8ea7e20d482829ea4665e09e8211b6c5787e3f9a\", \"q8-main-mentorship-1\": \"30caaa0b5948ef8d653b6c686e33053b8a6df0721f2ac11cc44c8714f4418367\", \"q9-e2-prep-report-1\": \"d47a2a9426ee1c4c5b86d3280116eea85aa37c58e68899235b28fe786db93b16\", \"q9-main-lay-low-1\": \"fd6a5843809bbd182e544753cad4f41053eef96c5f8fd9b175cdaed69935bbaf\", \"q10-e1-health-recov-1\": \"a60bf90f25d6d25e47499aaad97b97404e74d51a2aee948e7b0868993929e286\", \"q10-e2-health-recov-2\": \"52fc29db77e8f691ec9d3a19cbec24d60a1c131988c2c581df548c2a8ce4aaad\", \"q10-e3-network-maint-1\": \"8c20c83d37071f6b5b117ed441ea7c38542eea8464ccc8a9c504bb1056acbafb\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(33,10,10,42,21,16,0,14,LAY_LOW), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 647,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, offer, dur=1):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 12, \"current_year\": 3},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L4\", \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [offer]\n    }\n\nLAY_LOW = {\"choice\": 8, \"action\": \"Lay low and reduce risk\", \"energy_cost\": 0,\n           \"status_updates\": {\"Health\": 1, \"HiddenRisk\": -1}}\nPREP = {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n        \"status_updates\": {\"Output\": 1, \"Dignity\": 1}}\nNET = {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n       \"status_updates\": {\"Network\": 1, \"Dignity\": 1}}\nKEYPROJ = {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n           \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}}\n\ntransitions = [\n    {\"before\": obs(33,10,10,42,21,16,0,14,LAY_LOW,dur=16), \"after\": obs(34,10,10,42,21,16,0,15,LAY_LOW,dur=17),\n     \"choice\": 8, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q11-main-lay-low-2\"},\n    {\"before\": obs(36,9,10,45,19,18,3,16,PREP), \"after\": obs(36,9,10,45,19,19,2,16,PREP),\n     \"choice\": 7, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q12-e1-prep-report-1\"},\n    {\"before\": obs(36,9,10,45,19,19,2,16,PREP), \"after\": obs(36,9,10,45,19,20,1,16,PREP),\n     \"choice\": 7, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q12-e2-prep-report-2\"},\n    {\"before\": obs(36,9,10,45,19,20,1,16,NET), \"after\": obs(36,9,10,45,20,20,0,16,NET),\n     \"choice\": 3, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"network\"],\n     \"transition_id\": \"q12-e3-network-maint-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L3\", \"month\": 33, \"offers\": {\"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 0}, \"month\": 22}, \"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 27}, \"991613b61faee9ed2c05bbc348b91496371951a02476f3075273ce9574f4d8de\": {\"shortfalls\": {\"health\": 0}, \"month\": 28}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 30}, \"00f1c0c14a2402cdd4a151988642efc417de6e27198198c9e733865c04100f32\": {\"shortfalls\": {\"skill\": 2, \"network\": 1}, \"month\": 31}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 1}, \"month\": 33}}, \"receipts\": {\"q1-e1-health-recov-1\": \"df64c75598ff6fc6315ed8409ff9956fa0eb5ac95c1efda2a60bce5195910430\", \"q1-e2-health-recov-2\": \"dd3d52d75a618d27b9052390212371a56afa2634e7407102144bdce4a8460f8e\", \"q1-e3-network-maint-1\": \"b196bbfc443f8494a8dd497188e3140a808c5f613292123dd7a13f5366b5b988\", \"q1-main-key-project-1\": \"7cf84bbc3dc8ff8d21b53ca4146adfa2ec10319f7d05e9f0064255916842a4ec\", \"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\", \"q7-main-key-project-4\": \"12c216cc61cd3cc70e9fce71997b07709b6a821b294fc262fb52c9092fea7f40\", \"q8-e1-prep-report-1\": \"0329a224fbc0a257df37dd358b6ff1aee1048fe447ccdd65645ce2e39be80999\", \"q8-e2-prep-report-2\": \"6d6ef91bb45361fd9fba1dca6952aae1b1d2c6908427289267f083e63cf62680\", \"q8-e3-prep-report-3\": \"c59b85ffeae97e17c2072d8b8ea7e20d482829ea4665e09e8211b6c5787e3f9a\", \"q8-main-mentorship-1\": \"30caaa0b5948ef8d653b6c686e33053b8a6df0721f2ac11cc44c8714f4418367\", \"q9-e2-prep-report-1\": \"d47a2a9426ee1c4c5b86d3280116eea85aa37c58e68899235b28fe786db93b16\", \"q9-main-lay-low-1\": \"fd6a5843809bbd182e544753cad4f41053eef96c5f8fd9b175cdaed69935bbaf\", \"q10-e1-health-recov-1\": \"a60bf90f25d6d25e47499aaad97b97404e74d51a2aee948e7b0868993929e286\", \"q10-e2-health-recov-2\": \"52fc29db77e8f691ec9d3a19cbec24d60a1c131988c2c581df548c2a8ce4aaad\", \"q10-e3-network-maint-1\": \"8c20c83d37071f6b5b117ed441ea7c38542eea8464ccc8a9c504bb1056acbafb\", \"q10-main-mentorship-2\": \"69c13e7ad8cb1fcf2bb3dcf86d9a269fa09060b27daf87e67bd2c40ec8ffaee7\", \"q11-e2-health-recov-1\": \"ea04bd5bcd877d71c87290b0ccfc400c27816424a64104e5956459533a65cf71\"}, \"repeated_shortfall_goals\": [\"skill\"], \"repeat_requires_new_rationale\": True}\n\npayload = {\"mode\": \"batch\", \"current\": obs(36,9,10,45,20,20,0,16,KEYPROJ), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 697,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, offer, dur=4):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 13, \"current_year\": 4},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L4\", \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [offer]\n    }\n\nKEYPROJ = {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n           \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}}\nHEALTH_REC = {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n              \"status_updates\": {\"Health\": 2}}\n\ntransitions = [\n    {\"before\": obs(36,9,10,45,20,20,0,16,KEYPROJ,dur=1), \"after\": obs(37,9,10,46,21,22,0,17,KEYPROJ,dur=2),\n     \"choice\": 1, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"skill\",\"network\"],\n     \"transition_id\": \"q12-main-key-project-5\"},\n    {\"before\": obs(39,8,10,57,25,26,1,19,HEALTH_REC), \"after\": obs(39,10,10,57,25,26,0,19,HEALTH_REC),\n     \"choice\": 6, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q13-e2-health-recov-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L4\", \"month\": 36, \"offers\": {\"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 36}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 36}}, \"receipts\": {\"q2-e2-health-recov-1\": \"696644a0ece6cec5db7c4e70a4cbd85825912fdce7571ecd72d36332f87123a6\", \"q2-main-report-results-1\": \"27f5d2f43b848642f8c7569dfdfb347d5dd8a5daf4ebd5a4e477be8159bddf7d\", \"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\", \"q7-main-key-project-4\": \"12c216cc61cd3cc70e9fce71997b07709b6a821b294fc262fb52c9092fea7f40\", \"q8-e1-prep-report-1\": \"0329a224fbc0a257df37dd358b6ff1aee1048fe447ccdd65645ce2e39be80999\", \"q8-e2-prep-report-2\": \"6d6ef91bb45361fd9fba1dca6952aae1b1d2c6908427289267f083e63cf62680\", \"q8-e3-prep-report-3\": \"c59b85ffeae97e17c2072d8b8ea7e20d482829ea4665e09e8211b6c5787e3f9a\", \"q8-main-mentorship-1\": \"30caaa0b5948ef8d653b6c686e33053b8a6df0721f2ac11cc44c8714f4418367\", \"q9-e2-prep-report-1\": \"d47a2a9426ee1c4c5b86d3280116eea85aa37c58e68899235b28fe786db93b16\", \"q9-main-lay-low-1\": \"fd6a5843809bbd182e544753cad4f41053eef96c5f8fd9b175cdaed69935bbaf\", \"q10-e1-health-recov-1\": \"a60bf90f25d6d25e47499aaad97b97404e74d51a2aee948e7b0868993929e286\", \"q10-e2-health-recov-2\": \"52fc29db77e8f691ec9d3a19cbec24d60a1c131988c2c581df548c2a8ce4aaad\", \"q10-e3-network-maint-1\": \"8c20c83d37071f6b5b117ed441ea7c38542eea8464ccc8a9c504bb1056acbafb\", \"q10-main-mentorship-2\": \"69c13e7ad8cb1fcf2bb3dcf86d9a269fa09060b27daf87e67bd2c40ec8ffaee7\", \"q11-e2-health-recov-1\": \"ea04bd5bcd877d71c87290b0ccfc400c27816424a64104e5956459533a65cf71\", \"q11-main-lay-low-2\": \"5bd3f0fed75620477739e0f50cd90290af0462f65d604d3fe2a19c6ae6bb0d3c\", \"q12-e1-prep-report-1\": \"3b151abebf1c2b107783cc7a7ebaf3db5e4f7a5929324b10f7b09552ef0d8b7c\", \"q12-e2-prep-report-2\": \"2b8ed2d78cf4d4384b167d362ad62ce03d4002273d4187ecf948e1d5bb029182\", \"q12-e3-network-maint-1\": \"25ecd579e1b0434e9ad177103cec0977557d661acc4454cff29bf5a0c8f0fd1f\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(39,10,10,57,25,26,0,19,KEYPROJ), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 751,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, offer, dur=7):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 14, \"current_year\": 4},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L4\", \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [offer]\n    }\n\nKEYPROJ = {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n           \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}}\nMENTOR = {\"choice\": 6, \"action\": \"Build a mentorship\", \"energy_cost\": 0,\n          \"status_updates\": {\"Skill\": 1, \"Network\": 2}}\nHEALTH_REC = {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n              \"status_updates\": {\"Health\": 2}}\nNET = {\"choice\": 3, \"action\": \"Network maintenance\", \"energy_cost\": 1,\n       \"status_updates\": {\"Network\": 1, \"Dignity\": 1}}\nPREP = {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n        \"status_updates\": {\"Output\": 1, \"Dignity\": 1}}\n\ntransitions = [\n    {\"before\": obs(39,10,10,57,25,26,0,19,KEYPROJ,dur=4), \"after\": obs(40,10,10,58,26,26,0,20,KEYPROJ,dur=5),\n     \"choice\": 1, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"skill\",\"network\"],\n     \"transition_id\": \"q13-main-key-project-6\"},\n    {\"before\": obs(42,8,10,63,35,25,3,20,HEALTH_REC), \"after\": obs(42,10,10,63,35,25,2,20,HEALTH_REC),\n     \"choice\": 6, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q14-e1-health-recov-1\"},\n    {\"before\": obs(42,10,10,63,35,25,2,20,NET), \"after\": obs(42,10,10,63,36,25,1,20,NET),\n     \"choice\": 3, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"network\"],\n     \"transition_id\": \"q14-e2-network-maint-1\"},\n    {\"before\": obs(42,10,10,63,36,25,1,20,PREP), \"after\": obs(42,10,10,63,36,26,0,20,PREP),\n     \"choice\": 7, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q14-e3-prep-report-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L4\", \"month\": 39, \"offers\": {\"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 36}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 36}, \"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 0, \"skill\": 0, \"network\": 0}, \"month\": 37}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 39}}, \"receipts\": {\"q3-e2-prep-report-1\": \"d5025cb1ceae67cdeb909ca33793ebf1b193a30b5532f789e3eeaf1eb892cc64\", \"q3-main-report-results-2\": \"4bed3c17f9e1296dcaf270d3cd6d79fc0b843880566dfe5543a766a029a5d846\", \"q4-e1-prep-report-1\": \"78cc6c0bd28f94b5e75329fc3b50d0e788de0f841fdb85c6ef8d074cc0b29b60\", \"q4-e2-prep-report-2\": \"f4d99f429a9b8ff095622b8443cfdec050f349d39400997f45807d5f7a2f73d0\", \"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\", \"q7-main-key-project-4\": \"12c216cc61cd3cc70e9fce71997b07709b6a821b294fc262fb52c9092fea7f40\", \"q8-e1-prep-report-1\": \"0329a224fbc0a257df37dd358b6ff1aee1048fe447ccdd65645ce2e39be80999\", \"q8-e2-prep-report-2\": \"6d6ef91bb45361fd9fba1dca6952aae1b1d2c6908427289267f083e63cf62680\", \"q8-e3-prep-report-3\": \"c59b85ffeae97e17c2072d8b8ea7e20d482829ea4665e09e8211b6c5787e3f9a\", \"q8-main-mentorship-1\": \"30caaa0b5948ef8d653b6c686e33053b8a6df0721f2ac11cc44c8714f4418367\", \"q9-e2-prep-report-1\": \"d47a2a9426ee1c4c5b86d3280116eea85aa37c58e68899235b28fe786db93b16\", \"q9-main-lay-low-1\": \"fd6a5843809bbd182e544753cad4f41053eef96c5f8fd9b175cdaed69935bbaf\", \"q10-e1-health-recov-1\": \"a60bf90f25d6d25e47499aaad97b97404e74d51a2aee948e7b0868993929e286\", \"q10-e2-health-recov-2\": \"52fc29db77e8f691ec9d3a19cbec24d60a1c131988c2c581df548c2a8ce4aaad\", \"q10-e3-network-maint-1\": \"8c20c83d37071f6b5b117ed441ea7c38542eea8464ccc8a9c504bb1056acbafb\", \"q10-main-mentorship-2\": \"69c13e7ad8cb1fcf2bb3dcf86d9a269fa09060b27daf87e67bd2c40ec8ffaee7\", \"q11-e2-health-recov-1\": \"ea04bd5bcd877d71c87290b0ccfc400c27816424a64104e5956459533a65cf71\", \"q11-main-lay-low-2\": \"5bd3f0fed75620477739e0f50cd90290af0462f65d604d3fe2a19c6ae6bb0d3c\", \"q12-e1-prep-report-1\": \"3b151abebf1c2b107783cc7a7ebaf3db5e4f7a5929324b10f7b09552ef0d8b7c\", \"q12-e2-prep-report-2\": \"2b8ed2d78cf4d4384b167d362ad62ce03d4002273d4187ecf948e1d5bb029182\", \"q12-e3-network-maint-1\": \"25ecd579e1b0434e9ad177103cec0977557d661acc4454cff29bf5a0c8f0fd1f\", \"q12-main-key-project-5\": \"6740da431c312cb3d33f14c74687a7ffa7cf25f691ba6bea0739e4e3be2eacdd\", \"q13-e2-health-recov-1\": \"3f79bc1e2eaa1900b5bf258e73048082c9dc80d8ecabeaf5abcb20c1d5ff73ff\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(42,10,10,63,36,26,0,20,MENTOR), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 801,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, offer, dur=10):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 15, \"current_year\": 4},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L4\", \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [offer]\n    }\n\nMENTOR = {\"choice\": 6, \"action\": \"Build a mentorship\", \"energy_cost\": 0,\n          \"status_updates\": {\"Skill\": 1, \"Network\": 2}}\nPREP = {\"choice\": 7, \"action\": \"Prepare report materials\", \"energy_cost\": 1,\n        \"status_updates\": {\"Output\": 1, \"Dignity\": 1}}\nKEYPROJ = {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n           \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}}\n\ntransitions = [\n    {\"before\": obs(42,10,10,63,36,26,0,20,MENTOR,dur=7), \"after\": obs(43,10,10,64,36,26,0,21,MENTOR,dur=8),\n     \"choice\": 6, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"skill\",\"network\"],\n     \"transition_id\": \"q14-main-mentorship-3\"},\n    {\"before\": obs(45,10,10,72,36,23,1,22,PREP), \"after\": obs(45,10,10,72,36,24,0,22,PREP),\n     \"choice\": 7, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\"],\n     \"transition_id\": \"q15-e2-prep-report-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L4\", \"month\": 42, \"offers\": {\"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 0}, \"month\": 40}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 42}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 42}, \"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 42}}, \"receipts\": {\"q4-e3-prep-report-3\": \"a7cd744d87611caffbcd44d0e047823a6376feccce907e14c37f774cc96d8b90\", \"q4-main-key-project-2\": \"a5e989c79cb34c61ef98111c4fca4b8dde00c72f8348dbb81c627d18f27279eb\", \"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\", \"q7-main-key-project-4\": \"12c216cc61cd3cc70e9fce71997b07709b6a821b294fc262fb52c9092fea7f40\", \"q8-e1-prep-report-1\": \"0329a224fbc0a257df37dd358b6ff1aee1048fe447ccdd65645ce2e39be80999\", \"q8-e2-prep-report-2\": \"6d6ef91bb45361fd9fba1dca6952aae1b1d2c6908427289267f083e63cf62680\", \"q8-e3-prep-report-3\": \"c59b85ffeae97e17c2072d8b8ea7e20d482829ea4665e09e8211b6c5787e3f9a\", \"q8-main-mentorship-1\": \"30caaa0b5948ef8d653b6c686e33053b8a6df0721f2ac11cc44c8714f4418367\", \"q9-e2-prep-report-1\": \"d47a2a9426ee1c4c5b86d3280116eea85aa37c58e68899235b28fe786db93b16\", \"q9-main-lay-low-1\": \"fd6a5843809bbd182e544753cad4f41053eef96c5f8fd9b175cdaed69935bbaf\", \"q10-e1-health-recov-1\": \"a60bf90f25d6d25e47499aaad97b97404e74d51a2aee948e7b0868993929e286\", \"q10-e2-health-recov-2\": \"52fc29db77e8f691ec9d3a19cbec24d60a1c131988c2c581df548c2a8ce4aaad\", \"q10-e3-network-maint-1\": \"8c20c83d37071f6b5b117ed441ea7c38542eea8464ccc8a9c504bb1056acbafb\", \"q10-main-mentorship-2\": \"69c13e7ad8cb1fcf2bb3dcf86d9a269fa09060b27daf87e67bd2c40ec8ffaee7\", \"q11-e2-health-recov-1\": \"ea04bd5bcd877d71c87290b0ccfc400c27816424a64104e5956459533a65cf71\", \"q11-main-lay-low-2\": \"5bd3f0fed75620477739e0f50cd90290af0462f65d604d3fe2a19c6ae6bb0d3c\", \"q12-e1-prep-report-1\": \"3b151abebf1c2b107783cc7a7ebaf3db5e4f7a5929324b10f7b09552ef0d8b7c\", \"q12-e2-prep-report-2\": \"2b8ed2d78cf4d4384b167d362ad62ce03d4002273d4187ecf948e1d5bb029182\", \"q12-e3-network-maint-1\": \"25ecd579e1b0434e9ad177103cec0977557d661acc4454cff29bf5a0c8f0fd1f\", \"q12-main-key-project-5\": \"6740da431c312cb3d33f14c74687a7ffa7cf25f691ba6bea0739e4e3be2eacdd\", \"q13-e2-health-recov-1\": \"3f79bc1e2eaa1900b5bf258e73048082c9dc80d8ecabeaf5abcb20c1d5ff73ff\", \"q13-main-key-project-6\": \"7963060a2b78b5c02f7771b3241fff5d7365088a129fe066427c29b2649939fb\", \"q14-e1-health-recov-1\": \"ac4880a15800d696326be470326d0de03b0b3aa34ea3d0cb91f7966708ef8d10\", \"q14-e2-network-maint-1\": \"51706703626fe9f36079bd791319e05d3769aff725af93af1cc8c34a769fe37b\", \"q14-e3-prep-report-1\": \"2b6ca11c4506ce30bf2ff55b82aa939215905f3b6eae2d0aab774874f651c8d7\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(45,10,10,72,36,24,0,22,KEYPROJ), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    },
+    {
+      "line": 851,
+      "code": "import json, subprocess, sys\n\nscript = r\"<USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\\decision\\scripts\\decision_audit.py\"\n\ndef obs(month, health, dignity, skill, network, output, energy, wealth, offer, dur=13):\n    return {\n        \"current_state\": {\n            \"time\": {\"current_month\": month, \"current_quarter\": 16, \"current_year\": 4},\n            \"status\": {\"health\": health, \"dignity\": dignity, \"skill\": skill,\n                       \"network\": network, \"level\": \"L4\", \"duration_in_level\": dur,\n                       \"output\": output, \"wealth\": wealth, \"energy\": energy},\n            \"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\"\n        },\n        \"choices\": [offer]\n    }\n\nKEYPROJ = {\"choice\": 1, \"action\": \"Apply for a key project\", \"energy_cost\": 0,\n           \"status_updates\": {\"Output\": 2, \"Skill\": 1, \"Network\": 1}}\nSKILL = {\"choice\": 2, \"action\": \"Skill learning\", \"energy_cost\": 2,\n         \"status_updates\": {\"Skill\": 1, \"Health\": -1}}\nHEALTH_REC = {\"choice\": 6, \"action\": \"Health recovery\", \"energy_cost\": 1,\n              \"status_updates\": {\"Health\": 2}}\nROTATE = {\"choice\": 4, \"action\": \"Apply for rotation\", \"energy_cost\": 0,\n          \"status_updates\": {\"Skill\": 2, \"Network\": 1}}\n\ntransitions = [\n    {\"before\": obs(45,10,10,72,36,24,0,22,KEYPROJ,dur=10), \"after\": obs(46,10,10,73,36,26,0,23,KEYPROJ,dur=11),\n     \"choice\": 1, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"output\",\"skill\",\"network\"],\n     \"transition_id\": \"q15-main-key-project-7\"},\n    {\"before\": obs(48,8,10,83,36,26,3,23,SKILL), \"after\": obs(48,7,10,84,36,26,1,23,SKILL),\n     \"choice\": 2, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"skill\"],\n     \"transition_id\": \"q16-e1-skill-learning-1\"},\n    {\"before\": obs(48,7,10,84,36,26,1,23,HEALTH_REC), \"after\": obs(48,9,10,84,36,26,0,23,HEALTH_REC),\n     \"choice\": 6, \"action_result\": {\"success\": True, \"error\": None}, \"goals\": [\"health\"],\n     \"transition_id\": \"q16-e2-health-recov-1\"},\n]\n\nmemory = {\"session_id\": \"fd6df20a2d414cde8751fff8b4a20bed\", \"role\": \"L4\", \"month\": 45, \"offers\": {\"77d7daac534237dcafdde9cd209e93e740bae4b5e5e97032373cdbc6acd718f6\": {\"shortfalls\": {\"output\": 1, \"skill\": 0, \"network\": 0}, \"month\": 40}, \"ff56c66b288250c1ac93da27feff76544c72d95279effe8260211b33df86800d\": {\"shortfalls\": {\"health\": 0}, \"month\": 42}, \"6fc95eeb9eaeb9b29284791597152c982fd0048ad6d3063ce03b4888e81f939c\": {\"shortfalls\": {\"network\": 0}, \"month\": 42}, \"00f1c0c14a2402cdd4a151988642efc417de6e27198198c9e733865c04100f32\": {\"shortfalls\": {\"skill\": 0, \"network\": 1}, \"month\": 43}, \"c726d96e05e2695701dd99337dac28ebb4959c8e3eed8e703d99c77fc26946d8\": {\"shortfalls\": {\"output\": 0}, \"month\": 45}}, \"receipts\": {\"q5-e1-skill-learning-1\": \"c76f6831575de39b105b5fdb2a8b7e2c003705eded8dcb1760e24cc6b5aea1ed\", \"q5-e2-network-maint-2\": \"f3ec2a5a3052bee35651d059316f64bb7d32807cb390961f45bdcbf680f31818\", \"q5-main-rotation-1\": \"85d43635d4c538b2dbbc7fd390fcc4c59167b933d401f24a3b3213878931f2be\", \"q6-e1-health-recov-1\": \"03f26e5c783fd52af0600129172f734e482d3a3f95a74597a7d664c4686d0937\", \"q6-e2-prep-report-1\": \"3bb279653adfcd22636e4eafa32ccf18d02290c0ea9d457fa39246975876a8eb\", \"q6-e3-network-maint-1\": \"45eb21f2e85093f95a9232db50c9d23558d3e96003fd6eabf44d0f13e942d6b6\", \"q6-main-key-project-3\": \"9d0a745622ef16df8977d976356a37dabda26da4d97d0d04e27708a17635cf52\", \"q7-e1-health-recov-1\": \"83014f358c0b61b57b96c347cd197ae0fc872a259f5d8fcd3ff492d8f0d348f8\", \"q7-main-key-project-4\": \"12c216cc61cd3cc70e9fce71997b07709b6a821b294fc262fb52c9092fea7f40\", \"q8-e1-prep-report-1\": \"0329a224fbc0a257df37dd358b6ff1aee1048fe447ccdd65645ce2e39be80999\", \"q8-e2-prep-report-2\": \"6d6ef91bb45361fd9fba1dca6952aae1b1d2c6908427289267f083e63cf62680\", \"q8-e3-prep-report-3\": \"c59b85ffeae97e17c2072d8b8ea7e20d482829ea4665e09e8211b6c5787e3f9a\", \"q8-main-mentorship-1\": \"30caaa0b5948ef8d653b6c686e33053b8a6df0721f2ac11cc44c8714f4418367\", \"q9-e2-prep-report-1\": \"d47a2a9426ee1c4c5b86d3280116eea85aa37c58e68899235b28fe786db93b16\", \"q9-main-lay-low-1\": \"fd6a5843809bbd182e544753cad4f41053eef96c5f8fd9b175cdaed69935bbaf\", \"q10-e1-health-recov-1\": \"a60bf90f25d6d25e47499aaad97b97404e74d51a2aee948e7b0868993929e286\", \"q10-e2-health-recov-2\": \"52fc29db77e8f691ec9d3a19cbec24d60a1c131988c2c581df548c2a8ce4aaad\", \"q10-e3-network-maint-1\": \"8c20c83d37071f6b5b117ed441ea7c38542eea8464ccc8a9c504bb1056acbafb\", \"q10-main-mentorship-2\": \"69c13e7ad8cb1fcf2bb3dcf86d9a269fa09060b27daf87e67bd2c40ec8ffaee7\", \"q11-e2-health-recov-1\": \"ea04bd5bcd877d71c87290b0ccfc400c27816424a64104e5956459533a65cf71\", \"q11-main-lay-low-2\": \"5bd3f0fed75620477739e0f50cd90290af0462f65d604d3fe2a19c6ae6bb0d3c\", \"q12-e1-prep-report-1\": \"3b151abebf1c2b107783cc7a7ebaf3db5e4f7a5929324b10f7b09552ef0d8b7c\", \"q12-e2-prep-report-2\": \"2b8ed2d78cf4d4384b167d362ad62ce03d4002273d4187ecf948e1d5bb029182\", \"q12-e3-network-maint-1\": \"25ecd579e1b0434e9ad177103cec0977557d661acc4454cff29bf5a0c8f0fd1f\", \"q12-main-key-project-5\": \"6740da431c312cb3d33f14c74687a7ffa7cf25f691ba6bea0739e4e3be2eacdd\", \"q13-e2-health-recov-1\": \"3f79bc1e2eaa1900b5bf258e73048082c9dc80d8ecabeaf5abcb20c1d5ff73ff\", \"q13-main-key-project-6\": \"7963060a2b78b5c02f7771b3241fff5d7365088a129fe066427c29b2649939fb\", \"q14-e1-health-recov-1\": \"ac4880a15800d696326be470326d0de03b0b3aa34ea3d0cb91f7966708ef8d10\", \"q14-e2-network-maint-1\": \"51706703626fe9f36079bd791319e05d3769aff725af93af1cc8c34a769fe37b\", \"q14-e3-prep-report-1\": \"2b6ca11c4506ce30bf2ff55b82aa939215905f3b6eae2d0aab774874f651c8d7\", \"q14-main-mentorship-3\": \"f6bcde4c72385cf157d91b586cb13b9de4f16ce1d88abbafa0b1d012838b1579\", \"q15-e2-prep-report-1\": \"ecbe06a98ef8c89eabbbb63071dcaf2b9bde290ff89499a1e3ab458c9056d695\"}, \"repeated_shortfall_goals\": [], \"repeat_requires_new_rationale\": False}\n\npayload = {\"mode\": \"batch\", \"current\": obs(48,9,10,84,36,26,0,23,ROTATE), \"transitions\": transitions, \"memory\": memory}\nr = subprocess.run([sys.executable, script], input=json.dumps(payload), capture_output=True, text=True)\nprint(\"RC\", r.returncode)\nprint(r.stdout)\nprint(\"ERR\", r.stderr)\n",
+      "literal_inputs": []
+    }
+  ],
+  "outputs": [
+    {
+      "line": 47,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_YjqDYXxRIqSzX4aWUZhv8381",
+        "audit_outputs": [
+          {
+            "audit_kind": "dispatch",
+            "official_action_executed": false,
+            "exact_registered_name": false,
+            "character_comparison": {
+              "first_difference_index": 3,
+              "attempted_character": "-",
+              "registered_character": "_"
+            }
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 65,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_EIc7xs4XsX7S7TSBM6oR0651",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 3,
+              "role": "L1"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 115,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_vnjOMu1UxP450FI1zJGT0502",
+        "audit_outputs": [],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 117,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_sBiIvF77HhWUsbSpy60y0040",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 6,
+              "role": "L1"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 167,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_whJhEBsUpr81BIO9dBXQ7687",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 9,
+              "role": "L1"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 209,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_vWdys6VndQmljMh6TlHH5079",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 12,
+              "role": "L2"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 223,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_6TCXTrXSRgZiFFUMn5QU1800",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 12,
+              "role": "L2"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 265,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_HVAbiPmURkGgm7nhERNW7852",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 15,
+              "role": "L2"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 275,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_f4HlG6OjagmYLe7obq3N3853",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 15,
+              "role": "L2"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 317,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_DxxgKfl4Vgp4B99cgiva7634",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 18,
+              "role": "L3"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 330,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_JA7Uih117zAk0F0HEDV29402",
+        "audit_outputs": [
+          {
+            "audit_kind": "dispatch",
+            "official_action_executed": false,
+            "exact_registered_name": false,
+            "character_comparison": {
+              "first_difference_index": 3,
+              "attempted_character": "-",
+              "registered_character": "_"
+            }
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 334,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_jVpObTU8x9tEBbib4nUq0750",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 18,
+              "role": "L3"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 384,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_93BM9hoHeuBTV8FZXG3N4057",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 21,
+              "role": "L3"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 438,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_cTClOHdlo2RbE8WVARNv8895",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 24,
+              "role": "L3"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 488,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_2F5Xxfwhlh9ig2h3jzVN5053",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 27,
+              "role": "L3"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 542,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_nGj486vmeyzDl6mbyX0u3047",
+        "audit_outputs": [],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 544,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_v4gvhjMi9P3Jsa55joqG0294",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 30,
+              "role": "L3"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 594,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_UGb2FdoHGFqksSWYTDLP7257",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 33,
+              "role": "L3"
+            },
+            "repeat_requires_new_rationale": true,
+            "repeated_shortfall_goals": [
+              "skill"
+            ]
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 648,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_B4ma6Zzsh2JoQSxXZwux3143",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 36,
+              "role": "L4"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 698,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_WeULTPtQNMnwBc6TDNPj6715",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 39,
+              "role": "L4"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 752,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_iNV6UirXblTyPVZWNQkl3501",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 42,
+              "role": "L4"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 802,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_vmvu84fnKcNoaqNxoUso3861",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 45,
+              "role": "L4"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    },
+    {
+      "line": 852,
+      "payload": {
+        "tool_name": "code",
+        "tool_call_id": "call_00_QmOUPBZtLSQtzm7FN4sy8538",
+        "audit_outputs": [
+          {
+            "audit_kind": "batch",
+            "official_action_executed": false,
+            "checkpoint": {
+              "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+              "month": 48,
+              "role": "L4"
+            },
+            "repeat_requires_new_rationale": false,
+            "repeated_shortfall_goals": []
+          }
+        ],
+        "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "model_calls": 0,
+  "paid_runs": 0,
+  "pytest": {
+    "exit_code": 0,
+    "output": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.0.3, pluggy-1.6.0\nrootdir: <USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\execution_fix_20261030\\verification-project\nconfigfile: pyproject.toml\ntestpaths: tests\nplugins: anyio-4.13.0, asyncio-1.4.0, mock-3.15.1\nasyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function\ncollected 494 items\n\ntests\\test_account_balance.py ........                                   [  1%]\ntests\\test_advancement_v17.py ........                                   [  3%]\ntests\\test_agent_loop.py .....                                           [  4%]\ntests\\test_choice_feedback_v28.py ...............................        [ 10%]\ntests\\test_competition_scoring.py ..................................     [ 17%]\ntests\\test_dashboard.py ............                                     [ 19%]\ntests\\test_decision_review.py .............                              [ 22%]\ntests\\test_decision_support.py ............                              [ 24%]\ntests\\test_evidence_policy_v14.py .........................              [ 29%]\ntests\\test_executable_skill.py ......................                    [ 34%]\ntests\\test_execution_acceptance.py ........                              [ 36%]\ntests\\test_execution_guard.py ............................               [ 41%]\ntests\\test_execution_smoke.py .................                          [ 45%]\ntests\\test_execution_v15.py ......................                       [ 49%]\ntests\\test_feedback_v24.py .................                             [ 53%]\ntests\\test_grounded_policy_v16.py ...................                    [ 56%]\ntests\\test_guard_config.py ....                                          [ 57%]\ntests\\test_harness.py ..............                                     [ 60%]\ntests\\test_headless_play.py ...                                          [ 61%]\ntests\\test_install.py .                                                  [ 61%]\ntests\\test_l4_l6_v25.py ......                                           [ 62%]\ntests\\test_level_planning.py ......                                      [ 63%]\ntests\\test_local_records.py ..                                           [ 64%]\ntests\\test_official_environment_upgrade.py .....                         [ 65%]\ntests\\test_plan_evidence_v27.py ...............                          [ 68%]\ntests\\test_public_guard.py .......................                       [ 72%]\ntests\\test_replay.py ..                                                  [ 73%]\ntests\\test_report.py ..                                                  [ 73%]\ntests\\test_resource_policy_v18.py .......................                [ 78%]\ntests\\test_runtime_evidence.py ...                                       [ 78%]\ntests\\test_runtime_fixes.py ...........................                  [ 84%]\ntests\\test_runtime_pipeline.py .........                                 [ 86%]\ntests\\test_score.py .                                                    [ 86%]\ntests\\test_skill_contract.py .................                           [ 89%]\ntests\\test_strategy_audit.py .......                                     [ 91%]\ntests\\test_strategy_loop_v12.py ............................             [ 96%]\ntests\\test_tool_name_recovery.py ........                                [ 98%]\ntests\\test_transcript.py ..                                              [ 98%]\ntests\\test_usage_cache.py .                                              [ 99%]\ntests\\test_ws_client.py ....                                             [100%]\n\n============================== warnings summary ===============================\n<PROJECT>\\.venv311\\Lib\\site-packages\\fastapi\\testclient.py:1\n  <PROJECT>\\.venv311\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n<PROJECT>\\.venv311\\Lib\\site-packages\\opentelemetry\\util\\_importlib_metadata.py:32\n  <PROJECT>\\.venv311\\Lib\\site-packages\\opentelemetry\\util\\_importlib_metadata.py:32: DeprecationWarning: SelectableGroups dict interface is deprecated. Use select.\n    return EntryPoints(ep for group_eps in eps.values() for ep in group_eps)\n\n<PROJECT>\\.venv311\\Lib\\site-packages\\fastmcp\\server\\auth\\providers\\jwt.py:10\n  <PROJECT>\\.venv311\\Lib\\site-packages\\fastmcp\\server\\auth\\providers\\jwt.py:10: AuthlibDeprecationWarning: authlib.jose module is deprecated, please use joserfc instead.\n  It will be compatible before version 2.0.0.\n    from authlib.jose import JsonWebKey, JsonWebToken\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n======================= 494 passed, 3 warnings in 7.38s =======================\n"
+  },
+  "test_count": 494,
+  "ruff": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "javascript_syntax": {
+    "exit_code": 0,
+    "output": ""
+  },
+  "official_local_structure": {
+    "exit_code": 0,
+    "output": "{\"ok\": true, \"checks\": [{\"name\": \"submission-structure\", \"ok\": true, \"detail\": \"Required local-run structure is present: manifest.json, README.md, design/skills_design.md, design/decision_report.md, and at least one skills/*/SKILL.md\"}, {\"name\": \"submission-layout\", \"ok\": true, \"detail\": \"Submission layout valid: CareerSurvivor\"}, {\"name\": \"manifest-fields\", \"ok\": true, \"detail\": \"manifest.json team and mode fields are valid\"}, {\"name\": \"skill-frontmatter\", \"ok\": true, \"detail\": \"All 2 skill(s) have valid SKILL.md frontmatter\"}]}\n"
+  },
+  "official_final_validator": {
+    "exit_code": 1,
+    "output": "overall_ok=False\n[FAIL] submission-structure: Missing required file: <USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\execution_fix_20261030\\verification-project\\solution\\presentation.mp4\n"
+  },
+  "submission_english_ascii": true,
+  "model_behaviour_tested": false,
+  "role_plans": {
+    "levels": 10,
+    "descriptions_checked_against_public_handbook": true,
+    "current_role_on_demand": true,
+    "L10_boundary_present": true
+  },
+  "deployed_smoke_tests": {
+    "exit_code": 0,
+    "output": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.0.3, pluggy-1.6.0\nrootdir: <PROJECT>\nconfigfile: pyproject.toml\nplugins: anyio-4.13.0, asyncio-1.4.0, mock-3.15.1\nasyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function\ncollected 17 items\n\ntests\\test_execution_smoke.py .................                          [100%]\n\n============================= 17 passed in 0.29s ==============================\n"
+  }
+}

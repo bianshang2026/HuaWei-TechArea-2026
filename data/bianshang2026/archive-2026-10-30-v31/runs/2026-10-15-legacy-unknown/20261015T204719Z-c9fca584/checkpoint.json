@@ -1,0 +1,43 @@
+{
+  "drive_session_id": "career-sim-runner-a307a87764ec",
+  "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+  "status": "stopped",
+  "action_calls": 8,
+  "tool_calls": 23,
+  "successful_actions": 8,
+  "last_month": 3,
+  "last_year": 1,
+  "stats": {
+    "health": 5,
+    "dignity": 10,
+    "skill": 8,
+    "network": 3,
+    "level": "L1",
+    "duration_in_level": 3,
+    "output": 2,
+    "wealth": 1,
+    "energy": 3
+  },
+  "phase": "How to host an important client visit",
+  "ending_score": null,
+  "stop_status": "acknowledged",
+  "updated_at": "2026-10-15T20:47:57.560090+00:00",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "total_cost": 0.0,
+    "cache_tokens": 0,
+    "by_model": {}
+  },
+  "usage_available": false,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-15T20:47:57.529402+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "",
+  "last_choice": 1,
+  "last_note": "Engage director naturally with light honest small talk; build network without flattery.",
+  "termination_reason": "exception:PermissionError"
+}

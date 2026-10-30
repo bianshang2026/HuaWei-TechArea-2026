@@ -1,0 +1,130 @@
+{
+  "github_repository": "bianshang2026/222",
+  "retrieved_date": "2026-10-28",
+  "reference_files": [
+    {
+      "path": "candidates/Mikaela0127/HANDOVER-2026-10-20.md",
+      "git_blob_sha": "b05727625aa69ec59c48cac3b22674b311f71000",
+      "sha256": "e612c22b573b54f76e6a1efafe48fcde7a5845ba46d0686eff386034989186d2",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/HANDOVER-2026-10-20.md"
+    },
+    {
+      "path": "candidates/Mikaela0127/README.md",
+      "git_blob_sha": "7f9610921569f86e895ab1086e7ba607fdd01e66",
+      "sha256": "73fb7115191c328af7781587e07b9487112efb0c2f19201d8203af4207943496",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/README.md"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/REPORT.md",
+      "git_blob_sha": "41cbb3a5391e20faa7bc19b80a42ae115bce99aa",
+      "sha256": "9211e8e124d399e498c5d82a2350b893a6c598521519f3ab01cb465302625ff2",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/analysis/REPORT.md"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/BRIEF.md",
+      "git_blob_sha": "6f1a3a210af11827ce7c914faba4d614ab176b68",
+      "sha256": "0abd143900f8022f49da98aec23bb726a52f6a370366fe68bc03a7bb9958360f",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/analysis/BRIEF.md"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/actions.csv",
+      "git_blob_sha": "8d08cfb6c28f21e1b9436393be4eb3444959f8e2",
+      "sha256": "7f03a3e78a25aab0c396be324c628c8113888442fc447119c9aedbb59d186c33",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/analysis/actions.csv"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/reviews.csv",
+      "git_blob_sha": "d32228257045015355fb0d3896c9b312207d6221",
+      "sha256": "fb1b24bf6096cbab33d3a64021df47b65c79436a03ce413e16725a3f9b8fb2f0",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/analysis/reviews.csv"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/plateaus.csv",
+      "git_blob_sha": "20a090633c2fa366a38f2647c6fa131b61c50e81",
+      "sha256": "50b97277b09d726723cc50d9fa1be40a8e3d4fc4043a77553f72904f07685897",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/analysis/plateaus.csv"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/rule_fit.csv",
+      "git_blob_sha": "7d770cf4f6d70c8d8274f73bbeaa25f3d4a31111",
+      "sha256": "485fbef930fb75a33c72a14fba329f4c39cac8e00c220ff8d3c8073865de3c8e",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/analysis/rule_fit.csv"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/monthly.csv",
+      "git_blob_sha": "9b81822ad02044a46d7c84ccf06a0990ca8f91a6",
+      "sha256": "37d0ef3749e43b8bdd49a74c30dcc93d47ed055ba6daf510f9552ccc06fa1acf",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/analysis/monthly.csv"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/analyze.py",
+      "git_blob_sha": "faf341ea553abd02d90af539990e55a15534bb51",
+      "sha256": "f9652e937f275d6dcd617ab4f06c22086562480f16ab1d1e41bed9aadb14d8b3",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/analysis/analyze.py"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/TESTS.md",
+      "git_blob_sha": "bd04c0c6aef73e8e71f7b30b6f342ae8778ef89d",
+      "sha256": "fdbe80184e2f09618e1c6f405135ed7a92a88b4f7fd412a81f5998c4ff1040dd",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/career-survival-v3/TESTS.md"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/TESTS.md",
+      "git_blob_sha": "dc88f8dd2f6b83d63fc547dbb1c507ea86c2f787",
+      "sha256": "2e1b88606894398c6b874fea8d57583d1181c2907d4319232118fe797d551859",
+      "url": "https://github.com/bianshang2026/222/blob/main/candidates/Mikaela0127/career-survival-v4/TESTS.md"
+    },
+    {
+      "path": "official/TESTS.md",
+      "git_blob_sha": "297c12784ed9635dd697b3e0a31d05b7cf1a2ec7",
+      "sha256": "af300ada808502180a813822da0bcc2a7b9855c7ae0d0dcfb2c29051ad343971",
+      "url": "https://github.com/bianshang2026/222/blob/main/official/TESTS.md"
+    }
+  ],
+  "original_event_hashes": {
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T164546Z\\events-20261020T164546Z.jsonl": "3e7bddea5860017b31fbeb8ae4f023ae8b23e73240405d7b653719bdb4810944",
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T171553Z\\events-20261020T171553Z.jsonl": "e7e0a8b7a0dd3aab6da1058c2614c55537ff6347722b10a26e7462c048842697",
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T164837Z\\events-20261020T164837Z.jsonl": "1aeb439b6fcf7203b78944b4b1e4eb815fb5e68228660df0b274229640d1cbcc",
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T172944Z\\events-20261020T172944Z.jsonl": "aa9b42c1127cea4d1d17f691dea3b4c6e7b89a299f43461856e05702ce5da2da",
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-MergedV2\\20261020T180827Z\\events-20261020T180827Z.jsonl": "ae768195fb34445cc391e8cd326020f7255015e6dc63d0a264ea4fa6e548a993",
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-Merged\\20261020T174930Z\\events-20261020T174930Z.jsonl": "8c037acf82a8d6fb8a0712da1971afeefcc4807a3f59075bb1190869a3f00f32",
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T163144Z\\events-20261020T163144Z.jsonl": "ddf2f0b23d332feface2ff7123771433f2f2c86ab635657c82661c32ed3d94fe",
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T170157Z\\events-20261020T170157Z.jsonl": "b75ad4670d90a2460870fc3f7f2842c927c4c6a39c4325d7d08442591e68704b",
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor\\20261020T155114Z\\events-20261020T155114Z.jsonl": "b82a12b60ae1bd9481c8fd1a8308f1baf039c646e497c3acf8cc55ccb454d963",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z\\events-20261015T170540Z.jsonl": "b308e944d85c77170b4882671988b7768f8f0ea08a410cdf8612a4b8215d015b",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl": "5190171b551e51e12fa46c739c4e5e290f15a26a7966af881acd5ad40047f3cf",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8\\events-20261015T205449Z.jsonl": "f8199040ab2cdf974c26a1c487d40cd1b6d2316311081c505e971f9e44a0d836",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\events-20261019T220652Z.jsonl": "94101fb5e8b8a57594d34ee6f10e9458ed802f91023b56a3c99f2cea8a71251e",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\events-20261020T192048Z.jsonl": "dbb46cc41e52a020fa66a5e70cc4b809b6a3cbe983a90ac069556cda2de98c8b",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\events-20261020T195634Z.jsonl": "5228c7197de9b97e9d628de849d58a4159dd10bb45ef7d425a1ccd4433665356",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\events-20261020T215549Z.jsonl": "9183b4c767152ba1e86e050fa8c0c8a0a12ce56e38eef9dcdd75ea27692bbb7e",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\events-20261020T222552Z.jsonl": "43d5c40f1bc75710cb6b505b21d40d4966555c8a801c7f3555e7d13a52a3bae2",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\events-20261021T003427Z.jsonl": "f176d5dddc867571dac83b33aa82c8c0c9f484cc0947e437c3417fc3c1497ace",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\events-20261021T005952Z.jsonl": "2d27bbab0f74ec7a68a53328dd406a13fd81f34b0e25c76d1ea890a165a10f98",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\events-20261021T152746Z.jsonl": "51779e939b10a8b00e6c025b9042fc7dc69c42083d096fc19f9901b89476f307",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\events-20261021T172918Z.jsonl": "ae9cc55ce14d5dc709abf5de395e03e20df4713cb0f4b332cc67071dae5c4eb9",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\events-20261022T142428Z.jsonl": "00aa953754a3a3bdeae17b9f0c4e1eb6c2932ec8c2303cd4dbd97510af47fdb1",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\events-20261022T172309Z.jsonl": "ed9a8206c998f26e38883d56a32dc1a628363b746b05aed5fafd07bba585dea0",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T210307Z\\d83c4319\\events-20261027T210307Z-0802d48b.jsonl": "aba75d05d8673a0a077a0b50c2f89d337b2154fb46ff524dbe87d9ec69ab7896",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211309Z\\recovery-d83c4319\\events-20261027T210307Z-0802d48b.jsonl": "aba75d05d8673a0a077a0b50c2f89d337b2154fb46ff524dbe87d9ec69ab7896",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211309Z\\recovery-d83c4319\\events-20261027T211404Z-b5d44942.jsonl": "c4e8fd770a8e1035150b69de782a06d290000142bb77776718f9f5789cd39cf8",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T210307Z-0802d48b.jsonl": "aba75d05d8673a0a077a0b50c2f89d337b2154fb46ff524dbe87d9ec69ab7896",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T211404Z-b5d44942.jsonl": "c4e8fd770a8e1035150b69de782a06d290000142bb77776718f9f5789cd39cf8",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T211801Z-5326d074.jsonl": "b0886d5353c33ae6df7b1a720311834b3dc358f5f5266a8ed69e2ba9e2e884bf",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl": "b6322c1fc8e56c8564ebe44706ea130c18550db009e4fd42ea3f717401c16d6a",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl": "a07a92c81cad1eb39f1769d59bbb9fc819c0472419d8528c96410658587892e5",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3\\events-20261027T232649Z-df5d84bc.jsonl": "f66aa54c8dd9e2f836d388e8c574dfb765cd2d4f2fc5534c5bff88bd8f35147f",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl": "0583520c34b1df788e6d45a3ba567bd771a55ae14195dd394bef291322a723fc"
+  },
+  "current_submission_files_unchanged": {
+    "<PROJECT>\\solution\\manifest.json": "0d3c569c0d1f3dc3f287f5b844d255c18f6f18eea65d0f2e62aaedcb20fcac30",
+    "<PROJECT>\\solution\\README.md": "b3599acbe51d3fb233800d1eefba9f62d268efd9436ce7f3605bb969b6b92a1d",
+    "<PROJECT>\\solution\\design\\decision_report.md": "2a4e664b1b5e08f9e51bcc31d52dccc0a63aec052281a8fa0d7dae412c46ce88",
+    "<PROJECT>\\solution\\design\\skills_design.md": "fa2654d4d84f1615bb018cf29ae463949099cdb81ae4af12953166aa43f0dc47",
+    "<PROJECT>\\solution\\skills\\decision\\SKILL.md": "401a350eb1863824098f7a9f1ce8d7646e578c40544d8e177c17394c51f93a7c",
+    "<PROJECT>\\solution\\skills\\decision\\reference\\audit_inputs.md": "849305f0952daedc345f6835b1c5be5d5c8aef383a603a5efef3502f7d81d9f8",
+    "<PROJECT>\\solution\\skills\\decision\\scripts\\compare_public.py": "0edabdce8cb8a65a479dfdfb2d192ed2a7522908f1d5e3756ff169a981ab2b10",
+    "<PROJECT>\\solution\\skills\\decision\\scripts\\decision_audit.py": "805c295cff8bdbf30baf39ac7649b645a0eb6067801f576ae42b2a7690634a27",
+    "<PROJECT>\\solution\\skills\\decision\\scripts\\review_memory.py": "cdffe97d0433fa839e48a2ed11914433de8f57c38e9dde19c36c9709058b87b3"
+  }
+}

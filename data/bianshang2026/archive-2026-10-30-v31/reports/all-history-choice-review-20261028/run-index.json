@@ -1,0 +1,324 @@
+[
+  {
+    "session_id": "c8f13436a51e42daa60146205272b6a2",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T164546Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 28.3,
+    "outcome": "eliminated",
+    "actions": 44
+  },
+  {
+    "session_id": "bdeb7a87f7304ae481ba42a0dacd0948",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T171553Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 64.3,
+    "outcome": "completed",
+    "actions": 204
+  },
+  {
+    "session_id": "13dc7fc61b3b4639afeaadbf8104271b",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T164837Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 65.74,
+    "outcome": "completed",
+    "actions": 199
+  },
+  {
+    "session_id": "914062030a8e49edb2030c3423f327d9",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T172944Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 67.88,
+    "outcome": "completed",
+    "actions": 204
+  },
+  {
+    "session_id": "4c625256d7364718a3988fcaab1dfc62",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-MergedV2\\20261020T180827Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 63.53,
+    "outcome": "completed",
+    "actions": 198
+  },
+  {
+    "session_id": "cca9f325be4145f293291a47a3de379e",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-Merged\\20261020T174930Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 64.86,
+    "outcome": "completed",
+    "actions": 198
+  },
+  {
+    "session_id": "b21aa8fc10254919bd45688fdaec48e9",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T163144Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 72.46,
+    "outcome": "completed",
+    "actions": 203
+  },
+  {
+    "session_id": "f8069e44e167467c89d6759189a97880",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T170157Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 69.34,
+    "outcome": "completed",
+    "actions": 203
+  },
+  {
+    "session_id": "3f32d19ccf0d48aba356ac241787b814",
+    "folders": [
+      "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor\\20261020T155114Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 16.12,
+    "outcome": "eliminated",
+    "actions": 51
+  },
+  {
+    "session_id": "c53e7c49e8304840a6bf839273966f5a",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z"
+    ],
+    "environment": "engine=?;data=?",
+    "score": 70.16,
+    "outcome": "completed",
+    "actions": 207
+  },
+  {
+    "session_id": "129ecc5e569d47059a549fd9f1bb06c0",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584"
+    ],
+    "environment": "engine=1.0.4;data=1.0.4",
+    "score": null,
+    "outcome": null,
+    "actions": 8
+  },
+  {
+    "session_id": "b0a7d97a31254643901ecc1397e2f261",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8"
+    ],
+    "environment": "engine=1.0.4;data=1.0.4",
+    "score": 26.89,
+    "outcome": "eliminated",
+    "actions": 97
+  },
+  {
+    "session_id": "b432ef5d2014488abce675e47fe21747",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 60.1,
+    "outcome": "completed",
+    "actions": 195
+  },
+  {
+    "session_id": "d4857279211348149a1d8d8f83db0357",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 58.48,
+    "outcome": "completed",
+    "actions": 202
+  },
+  {
+    "session_id": "a68a981e8e8a4ac289d9d3c88385b291",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 70.67,
+    "outcome": "completed",
+    "actions": 199
+  },
+  {
+    "session_id": "3c45766b405544bfa90d04a6b241de26",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 69.78,
+    "outcome": "completed",
+    "actions": 199
+  },
+  {
+    "session_id": "e54136611a104dfc8ab1455c615263af",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 63.57,
+    "outcome": "completed",
+    "actions": 200
+  },
+  {
+    "session_id": "3b28ec7609cb436791fb2a522ed73224",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 35.46,
+    "outcome": "eliminated",
+    "actions": 102
+  },
+  {
+    "session_id": "ea293987019e418e854503b4b9bab6e8",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 38.61,
+    "outcome": "eliminated",
+    "actions": 171
+  },
+  {
+    "session_id": "0702c8751dc84c5195edce4a75548e2f",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 63.27,
+    "outcome": "completed",
+    "actions": 203
+  },
+  {
+    "session_id": "11e419a932894246b1864d97eef78d25",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 25.73,
+    "outcome": "eliminated",
+    "actions": 93
+  },
+  {
+    "session_id": "474b38bae5d8459599ede654c3188359",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 64.39,
+    "outcome": "completed",
+    "actions": 205
+  },
+  {
+    "session_id": "61f637610e714a9d846309a430c9fa7e",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": 22.37,
+    "outcome": "eliminated",
+    "actions": 28
+  },
+  {
+    "session_id": "5ee2fb8267e249388b9784db279c194d",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228"
+    ],
+    "environment": "engine=1.0.5;data=1.0.5",
+    "score": null,
+    "outcome": null,
+    "actions": 107
+  },
+  {
+    "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T210307Z\\d83c4319",
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211309Z\\recovery-d83c4319",
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319"
+    ],
+    "environment": "engine=1.0.6;data=1.0.8",
+    "score": 73.12,
+    "outcome": "completed",
+    "actions": 200
+  },
+  {
+    "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b"
+    ],
+    "environment": "engine=1.0.6;data=1.0.8",
+    "score": 73.07,
+    "outcome": "completed",
+    "actions": 199
+  },
+  {
+    "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512"
+    ],
+    "environment": "engine=1.0.6;data=1.0.8",
+    "score": 54.08,
+    "outcome": "completed",
+    "actions": 200
+  },
+  {
+    "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3"
+    ],
+    "environment": "engine=1.0.6;data=1.0.8",
+    "score": 16.98,
+    "outcome": "eliminated",
+    "actions": 94
+  },
+  {
+    "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e"
+    ],
+    "environment": "engine=1.0.6;data=1.0.8",
+    "score": 60.68,
+    "outcome": "completed",
+    "actions": 199
+  },
+  {
+    "session_id": "7c7bc7f73c0c4d54af7e854554eb155a",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T012958Z\\3b21f8d2"
+    ],
+    "environment": "engine=1.0.6;data=1.0.8",
+    "score": null,
+    "outcome": null,
+    "actions": 81
+  },
+  {
+    "session_id": "5077570ecbc8409cabbbd3a41acf1edf",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T154541Z\\1baf78b2"
+    ],
+    "environment": "engine=1.0.6;data=1.0.8",
+    "score": 24.18,
+    "outcome": "eliminated",
+    "actions": 70
+  },
+  {
+    "session_id": "c556eedf84504993a3bf5bdedaf7bf30",
+    "folders": [
+      "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T162752Z\\dd5d9a0d"
+    ],
+    "environment": "engine=1.0.6;data=1.0.8",
+    "score": 48.33,
+    "outcome": "completed",
+    "actions": 192
+  }
+]

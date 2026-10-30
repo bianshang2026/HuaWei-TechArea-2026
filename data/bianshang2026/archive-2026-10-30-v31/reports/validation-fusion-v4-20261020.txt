@@ -1,0 +1,19 @@
+<PROJECT>\.venv311\Lib\site-packages\fastmcp\server\auth\providers\jwt.py:10: AuthlibDeprecationWarning: authlib.jose module is deprecated, please use joserfc instead.
+It will be compatible before version 2.0.0.
+  from authlib.jose import JsonWebKey, JsonWebToken
+overall_ok=True
+[OK] submission-layout: Submission layout valid: CareerSurvivor
+[OK] manifest-fields: manifest.json team and mode fields are valid
+[OK] skill-frontmatter: All 2 skill(s) have valid SKILL.md frontmatter
+[OK] career-emulator-engine-mcp: career-emulator-engine-mcp is available on PATH
+[OK] jiuwenswarm-start: jiuwenswarm-start is available on PATH
+[OK] career-emulator-engine-dataset: Installed career-emulator-engine dataset is available at <PROJECT>\.venv311\Lib\site-packages\career_emulator\data\dataset\failure_conditions
+[OK] jiuwenswarm-instance: Found named instance career_emu at <USER_HOME>\.jiuwenswarm-instances\career_emu
+[OK] jiuwenswarm-config: Found JiuwenSwarm config at <USER_HOME>\.jiuwenswarm-instances\career_emu\config\config.yaml
+[OK] jiuwenswarm-env: Found JiuwenSwarm env at <USER_HOME>\.jiuwenswarm-instances\career_emu\config\.env
+[OK] mcp-server-configured: JiuwenSwarm config mentions the career-emulator-engine MCP server
+[OK] db-config-aligned: JiuwenSwarm config mentions <PROJECT>\.career_sim_runner\career_emu\career_emulator.sqlite3
+[OK] db-writable: Writable DB parent directory: <PROJECT>\.career_sim_runner\career_emu
+[OK] skills-dir: JiuwenSwarm skill root is <USER_HOME>\.jiuwenswarm-instances\career_emu\agent\workspace\skills
+[OK] backend-reachable: AgentServer reachable at ws://127.0.0.1:19092
+

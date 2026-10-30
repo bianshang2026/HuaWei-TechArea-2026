@@ -1,0 +1,869 @@
+{
+  "raw_sessions": 40,
+  "paired_actions": 6152,
+  "source_files": 45,
+  "duplicate_raw_copies_not_counted": [
+    {
+      "session_id": "3f32d19ccf0d48aba356ac241787b814",
+      "ignored_duplicate_folder": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-20-bianshang-main-0b29c65\\20261020T155114Z"
+    },
+    {
+      "session_id": "b21aa8fc10254919bd45688fdaec48e9",
+      "ignored_duplicate_folder": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-20-A-risk-first\\20261020T163144Z"
+    },
+    {
+      "session_id": "c8f13436a51e42daa60146205272b6a2",
+      "ignored_duplicate_folder": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-20-codex-B\\20261020T164546Z"
+    }
+  ],
+  "environment_sessions": {
+    "engine=?;data=?": 10,
+    "engine=1.0.4;data=1.0.4": 2,
+    "engine=1.0.5;data=1.0.5": 12,
+    "engine=1.0.6;data=1.0.8": 16
+  },
+  "score_only_remote_sessions": 10,
+  "new_variants_summary_rows": 8,
+  "additional_v2_scores_without_raw": 2,
+  "legacy_summary_rows_kept_separate": 4,
+  "review_windows": 236,
+  "window_status": {
+    "observed_review": 236,
+    "not_reached": 76,
+    "review_not_recorded": 8
+  },
+  "current_role_stats": [
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L1",
+      "n": 31,
+      "sessions": 16,
+      "promoted": 12,
+      "grade_outcome": {
+        "C/promoted": 12,
+        "C/stayed": 13,
+        "D/stayed": 6
+      }
+    },
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L2",
+      "n": 19,
+      "sessions": 12,
+      "promoted": 11,
+      "grade_outcome": {
+        "B/promoted": 9,
+        "C/stayed": 7,
+        "D/stayed": 1,
+        "C/promoted": 2
+      }
+    },
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L3",
+      "n": 18,
+      "sessions": 10,
+      "promoted": 10,
+      "grade_outcome": {
+        "B/stayed": 8,
+        "B/promoted": 10
+      }
+    },
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L4",
+      "n": 25,
+      "sessions": 10,
+      "promoted": 6,
+      "grade_outcome": {
+        "B/stayed": 11,
+        "A/stayed": 8,
+        "A/promoted": 6
+      }
+    },
+    {
+      "environment": "engine=1.0.6;data=1.0.8",
+      "level": "L5",
+      "n": 4,
+      "sessions": 4,
+      "promoted": 0,
+      "grade_outcome": {
+        "A/stayed": 1,
+        "B/stayed": 3
+      }
+    }
+  ],
+  "current_completed": 9,
+  "current_finished_level_counts": {
+    "L5": 6,
+    "L4": 3
+  },
+  "current_early_L2_completed_comparison": {
+    "L2_by_m6": {
+      "n": 5,
+      "scores": [
+        73.12,
+        65.51,
+        68.63,
+        53.73,
+        71.96
+      ],
+      "mean": 66.59,
+      "sessions": [
+        "6960db0b9b044b268eb0060f28c0c87e",
+        "18d1d01eeefa493faeeb6ebfd6a2ff3c",
+        "a1bcda6e36a74e69a218ad3581cc46a4",
+        "e08f554ae6cf48c49d6c308a89b5e1e0",
+        "314cd5c0dc7046b59557afe0eb04e33c"
+      ]
+    },
+    "L2_after_m6": {
+      "n": 4,
+      "scores": [
+        73.07,
+        54.08,
+        60.68,
+        48.33
+      ],
+      "mean": 59.04,
+      "sessions": [
+        "7009e3ffcec94f0583bee1bd0af2a0f2",
+        "fd6df20a2d414cde8751fff8b4a20bed",
+        "a622bf45c5d04080a92f25717dd9fa69",
+        "c556eedf84504993a3bf5bdedaf7bf30"
+      ]
+    }
+  },
+  "L1_postquarter_loss_comparison": [
+    {
+      "growth_stat_fell": true,
+      "windows": 21,
+      "promoted": 6,
+      "sessions": 12,
+      "records": [
+        {
+          "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+              "line": 61,
+              "seq": 61
+            },
+            "delta": {
+              "skill": 2,
+              "network": -1,
+              "output": 2
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+          "review_month": 12,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 10,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+              "line": 169,
+              "seq": 169
+            },
+            "delta": {
+              "skill": -1,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+              "line": 69,
+              "seq": 69
+            },
+            "delta": {
+              "skill": 1,
+              "network": -1,
+              "output": -2
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+          "review_month": 12,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 10,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+              "line": 171,
+              "seq": 171
+            },
+            "delta": {
+              "skill": -1,
+              "network": -1,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3\\events-20261027T232649Z-df5d84bc.jsonl",
+              "line": 63,
+              "seq": 63
+            },
+            "delta": {
+              "skill": 0,
+              "network": -3,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+          "review_month": 12,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 10,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3\\events-20261027T232649Z-df5d84bc.jsonl",
+              "line": 172,
+              "seq": 172
+            },
+            "delta": {
+              "skill": 0,
+              "network": -1,
+              "output": -2
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+          "review_month": 18,
+          "grade": "D",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 16,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3\\events-20261027T232649Z-df5d84bc.jsonl",
+              "line": 276,
+              "seq": 276
+            },
+            "delta": {
+              "skill": 0,
+              "network": -1,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+          "review_month": 24,
+          "grade": "D",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 22,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3\\events-20261027T232649Z-df5d84bc.jsonl",
+              "line": 379,
+              "seq": 379
+            },
+            "delta": {
+              "skill": 0,
+              "network": -1,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+              "line": 59,
+              "seq": 59
+            },
+            "delta": {
+              "skill": 0,
+              "network": -1,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+          "review_month": 12,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 10,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+              "line": 159,
+              "seq": 159
+            },
+            "delta": {
+              "skill": -1,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "7c7bc7f73c0c4d54af7e854554eb155a",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T012958Z\\3b21f8d2\\events-20261028T012958Z-ab6ba6a5.jsonl",
+              "line": 63,
+              "seq": 63
+            },
+            "delta": {
+              "skill": 0,
+              "network": -2,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "c556eedf84504993a3bf5bdedaf7bf30",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T162752Z\\dd5d9a0d\\events-20261028T162752Z-0287788a.jsonl",
+              "line": 59,
+              "seq": 59
+            },
+            "delta": {
+              "skill": -3,
+              "network": -1,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "3e452959876e41ce89ea2cb2d833e178",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T175017Z\\fff71766\\events-20261028T175017Z-f1a1a254.jsonl",
+              "line": 72,
+              "seq": 72
+            },
+            "delta": {
+              "skill": 0,
+              "network": -1,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "18d1d01eeefa493faeeb6ebfd6a2ff3c",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T184315Z\\da64b563\\events-20261028T184315Z-b3962c7f.jsonl",
+              "line": 65,
+              "seq": 65
+            },
+            "delta": {
+              "skill": 0,
+              "network": -1,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+              "line": 83,
+              "seq": 83
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": -1
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "d7bff700027b4dcc8575e6b818fb2327",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-bianshang-v11-ecf91df\\20261027T201829Z\\events-remote.jsonl",
+              "line": 127,
+              "seq": 127
+            },
+            "delta": {
+              "skill": 1,
+              "network": -2,
+              "output": -1
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "d7bff700027b4dcc8575e6b818fb2327",
+          "review_month": 12,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 10,
+            "reference_source": {
+              "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-bianshang-v11-ecf91df\\20261027T201829Z\\events-remote.jsonl",
+              "line": 319,
+              "seq": 319
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": -1
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "5343c2016f3a4805b91396bab00440f8",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-bianshang-v11-ecf91df\\20261027T202507Z\\events-remote.jsonl",
+              "line": 119,
+              "seq": 119
+            },
+            "delta": {
+              "skill": 1,
+              "network": -1,
+              "output": -2
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "5343c2016f3a4805b91396bab00440f8",
+          "review_month": 18,
+          "grade": "D",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 16,
+            "reference_source": {
+              "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-bianshang-v11-ecf91df\\20261027T202507Z\\events-remote.jsonl",
+              "line": 511,
+              "seq": 511
+            },
+            "delta": {
+              "skill": -1,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "dcb2c20e670240b4bafc637799a7aef6",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\events-20261029T155203Z-20d685c5.jsonl",
+              "line": 64,
+              "seq": 64
+            },
+            "delta": {
+              "skill": 0,
+              "network": -3,
+              "output": 0
+            },
+            "any_growth_stat_fell": true
+          }
+        },
+        {
+          "session_id": "dcb2c20e670240b4bafc637799a7aef6",
+          "review_month": 12,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 10,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\events-20261029T155203Z-20d685c5.jsonl",
+              "line": 160,
+              "seq": 160
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": -1
+            },
+            "any_growth_stat_fell": true
+          }
+        }
+      ]
+    },
+    {
+      "growth_stat_fell": false,
+      "windows": 10,
+      "promoted": 6,
+      "sessions": 9,
+      "records": [
+        {
+          "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T211404Z-b5d44942.jsonl",
+              "line": 29,
+              "seq": 29
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        },
+        {
+          "session_id": "7c7bc7f73c0c4d54af7e854554eb155a",
+          "review_month": 12,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 10,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T012958Z\\3b21f8d2\\events-20261028T012958Z-ab6ba6a5.jsonl",
+              "line": 171,
+              "seq": 171
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        },
+        {
+          "session_id": "5077570ecbc8409cabbbd3a41acf1edf",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T154541Z\\1baf78b2\\events-20261028T154541Z-21b9f862.jsonl",
+              "line": 64,
+              "seq": 64
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        },
+        {
+          "session_id": "c556eedf84504993a3bf5bdedaf7bf30",
+          "review_month": 12,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 10,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T162752Z\\dd5d9a0d\\events-20261028T162752Z-0287788a.jsonl",
+              "line": 153,
+              "seq": 153
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        },
+        {
+          "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+              "line": 127,
+              "seq": 127
+            },
+            "delta": {
+              "skill": 3,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        },
+        {
+          "session_id": "d7bff700027b4dcc8575e6b818fb2327",
+          "review_month": 18,
+          "grade": "D",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 16,
+            "reference_source": {
+              "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-bianshang-v11-ecf91df\\20261027T201829Z\\events-remote.jsonl",
+              "line": 511,
+              "seq": 511
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        },
+        {
+          "session_id": "5343c2016f3a4805b91396bab00440f8",
+          "review_month": 12,
+          "grade": "C",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 10,
+            "reference_source": {
+              "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-bianshang-v11-ecf91df\\20261027T202507Z\\events-remote.jsonl",
+              "line": 311,
+              "seq": 311
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        },
+        {
+          "session_id": "314cd5c0dc7046b59557afe0eb04e33c",
+          "review_month": 6,
+          "grade": "C",
+          "promoted": true,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 4,
+            "reference_source": {
+              "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+              "line": 127,
+              "seq": 127
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        },
+        {
+          "session_id": "dcb2c20e670240b4bafc637799a7aef6",
+          "review_month": 18,
+          "grade": "D",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 16,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\events-20261029T155203Z-20d685c5.jsonl",
+              "line": 256,
+              "seq": 256
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        },
+        {
+          "session_id": "dcb2c20e670240b4bafc637799a7aef6",
+          "review_month": 24,
+          "grade": "D",
+          "promoted": false,
+          "after_last_quarter_to_pre_review": {
+            "reference_month": 22,
+            "reference_source": {
+              "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\events-20261029T155203Z-20d685c5.jsonl",
+              "line": 352,
+              "seq": 352
+            },
+            "delta": {
+              "skill": 0,
+              "network": 0,
+              "output": 0
+            },
+            "any_growth_stat_fell": false
+          }
+        }
+      ]
+    }
+  ],
+  "matched_different_choice_promotion_groups": 43,
+  "matched_current_environment_groups": 18,
+  "new_variants": {
+    "v5": {
+      "runs": [
+        {
+          "run": "1",
+          "score": 19.23,
+          "outcome": "eliminated, 24 months",
+          "level": "L1",
+          "grades": "C, C, D, D",
+          "input_tokens": "18.5M"
+        },
+        {
+          "run": "2",
+          "score": 57.84,
+          "outcome": "completed, 48 months",
+          "level": "L5",
+          "grades": "C, C, B, B, B, B, B, A",
+          "input_tokens": "43.3M"
+        }
+      ],
+      "n": 2,
+      "mean": 38.535,
+      "eliminated": 1,
+      "evidence_type": "author_test_summary_only_no_new_raw_log"
+    },
+    "v6": {
+      "runs": [
+        {
+          "run": "1",
+          "score": 58.33,
+          "outcome": "completed, 48 months",
+          "level": "L4",
+          "grades": "C, C, C, B, B, B, A, B",
+          "input_tokens": "61.8M"
+        },
+        {
+          "run": "2",
+          "score": 54.2,
+          "outcome": "completed, 48 months",
+          "level": "L5",
+          "grades": "C, C, B, B, B, B, B, A",
+          "input_tokens": "62.2M"
+        }
+      ],
+      "n": 2,
+      "mean": 56.265,
+      "eliminated": 0,
+      "evidence_type": "author_test_summary_only_no_new_raw_log"
+    },
+    "v7": {
+      "runs": [
+        {
+          "run": "20261029T111436Z",
+          "score": 58.8,
+          "outcome": "completed",
+          "progression": "m18 / m30 / -",
+          "final_skill_network_risk": "89 / 36 / 2",
+          "input_tokens": "38.5M"
+        },
+        {
+          "run": "20261029T114639Z",
+          "score": 64.55,
+          "outcome": "completed",
+          "progression": "m12 / m18 / m42",
+          "final_skill_network_risk": "124 / 54 / 8",
+          "input_tokens": "56.9M"
+        },
+        {
+          "run": "20261029T123536Z",
+          "score": 51.36,
+          "outcome": "completed",
+          "progression": "m30 / m48 / -",
+          "final_skill_network_risk": "46 / 26 / 1",
+          "input_tokens": "37.7M"
+        },
+        {
+          "run": "20261029T130801Z",
+          "score": 44.3,
+          "outcome": "eliminated at m48 (second major blow-up)",
+          "progression": "m30 / m36 / -",
+          "final_skill_network_risk": "70 / 36 / 10",
+          "input_tokens": "43.3M"
+        }
+      ],
+      "n": 4,
+      "mean": 54.7525,
+      "eliminated": 1,
+      "evidence_type": "author_test_summary_only_no_new_raw_log"
+    }
+  },
+  "model_calls": 0,
+  "paid_runs": 0
+}

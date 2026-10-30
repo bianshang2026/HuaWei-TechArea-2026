@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 202,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 18,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L3",
+      "note": "Last energy -> Health recovery (7->9): event stream keeps draining Health by 1-2; buffer protects survival to month 48.",
+      "call_id": "call_00_yYm5th2KjIySQfxbiJXu8496"
+    },
+    {
+      "month": 21,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L3",
+      "note": "Last energy -> Health recovery (9->10) for maximum survival buffer; Output 12 / Network 11 / Skill 30 are already strong.",
+      "call_id": "call_00_CptMxAm9vVGW6zKi9D4w1354"
+    },
+    {
+      "month": 30,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L4",
+      "note": "Last energy -> Health recovery (7->9). Risk is defused this quarter; a health buffer matters more than Dignity (capped) or marginal Output.",
+      "call_id": "call_00_C9my9EAnBSTMU0qSY31C3639"
+    },
+    {
+      "month": 36,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L4",
+      "note": "Last energy -> Health recovery (9->10): events keep shaving 1-2 Health and blackout is a hard fail; Output 24 is already competitive.",
+      "call_id": "call_00_qOq1dr71pQ2OI4LEo57t2677"
+    },
+    {
+      "month": 39,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Report materials returned no Output gain (26->26), so Output looks capped ~26 at L4. Pivot: Health recovery 8->10, then Network maintenance.",
+      "call_id": "call_00_o1dYolEVmIyO6sdG9eay5199"
+    }
+  ],
+  "tool_name_mismatches": [
+    {
+      "month": 1,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_2LpPodHED0PBgCvNZHa13793"
+    },
+    {
+      "month": 1,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_aeBkkOZ7FFQdWXAqQmJr3762"
+    },
+    {
+      "month": 2,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_bfOC6XVdrih2dwQIXfOz7790"
+    },
+    {
+      "month": 2,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_gnrNvTFQLU1vtnvLcUDD5882"
+    },
+    {
+      "month": 3,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_cBavPXLJop8Gi5zEVEYZ5085"
+    },
+    {
+      "month": 5,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_sOUrl4YrOWl7LPtlzTH17224"
+    },
+    {
+      "month": 6,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_O1A28J4cLmmOt6KTOzh88476"
+    },
+    {
+      "month": 12,
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_VEr4KRobAdrzmG7IqzFw4735"
+    },
+    {
+      "month": 35,
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_vwfGjgllODYFU3ELMn7t3805"
+    },
+    {
+      "month": 45,
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_iK3WoqBiyskouINkDPOT4678"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

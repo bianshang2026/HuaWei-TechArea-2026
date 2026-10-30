@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "authorisation": "User explicitly authorised one bounded paid execution test on 2026-10-30",
+  "candidate": "<PROJECT>\\strategy_candidates\\v29-execution-first-20261030",
+  "candidate_digest": "bbc41518f2fcc4f03356204d40fcd40d0bf47e701ed7056cc299f2ef8cd0fbdc",
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\v29-live-smoke-20261030T023023Z",
+  "trial_invocations": 1,
+  "default_original": "CareerSurvivor v28: Outcome-led choices and bounded feedback",
+  "original_default_restored": true,
+  "limits": {
+    "target_observed_month": 7,
+    "max_actions": 45,
+    "max_tools": 140,
+    "max_wall_seconds": 900,
+    "max_reported_tokens": 1000000,
+    "provider_billing_hard_cap": false
+  },
+  "loaded_at": "2026-10-30T02:30:24.399875+00:00",
+  "started_at": "2026-10-30T02:30:24.404445+00:00",
+  "output_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261030T023025Z\\15655b33",
+  "result": {
+    "status": "minimum_execution_evidence_observed",
+    "output_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261030T023025Z\\15655b33",
+    "termination_reason": "execution_smoke:scope_reached",
+    "stop_status": "acknowledged",
+    "last_month": 7,
+    "observed_role": "L1",
+    "checks": {
+      "visible_skill_read_requests_before_game": true,
+      "current_state_before_each_action": true,
+      "no_nominal_budget_or_phase_conflict": true,
+      "plan_write_request_observed": true,
+      "quarterly_main_scope_observed": true,
+      "matching_main_checkpoints": true,
+      "formal_review_scope_observed": true,
+      "review_check_returns_cover_observed_reviews": true,
+      "prior_window_feedback_observed": true
+    },
+    "full_48_months_validated": false,
+    "promotion_score_or_billing_verified": false,
+    "limits_notice": "Month/action/tool/time limits request interruption after observation; in-flight work may exist. Reported-token limit depends on provider reporting. These are not a provider billing cap.",
+    "candidate_install_restored": true
+  },
+  "new_paid_runs_started": 1,
+  "restored_at": "2026-10-30T02:40:55.907885+00:00",
+  "stop_status": "acknowledged",
+  "default_solution_and_api_unchanged": true,
+  "restore_assertion_note": "Original restore passed solution/API hashes then stopped at a vanished .prewarm temporary session file. Independent recovery confirms all backed-up Skill and control bytes restored. Complete historical session hash comparison was not finished; no historical user session files were restored or removed.",
+  "old_user_session_directory_present": true,
+  "full_old_session_hash_audit_completed": false
+}

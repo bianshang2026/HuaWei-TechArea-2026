@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 205,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 21,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L3",
+      "note": "Network also flat (21) — both capped at L3. Last 1E to Health recovery: H8->10 is real value for terminal wellbeing.",
+      "call_id": "call_00_yBy882uRt1fIBprp7dY78311"
+    },
+    {
+      "month": 24,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L3",
+      "note": "Output back at its 16 ceiling. Network maintenance tested flat at 21, so last 1E to Health recovery (H8->10) for terminal wellbeing.",
+      "call_id": "call_00_jRRahLvtstvDkJ8M5PIV1051"
+    },
+    {
+      "month": 42,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "Output back at its 26 L4 ceiling. Last 1E to Health recovery (H8->10): wellbeing is 15% of the ending score and no development gain remains.",
+      "call_id": "call_00_DDIpQHRi732JSPCtoWIh3700"
+    }
+  ],
+  "tool_name_mismatches": [],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

@@ -1,0 +1,8 @@
+{
+  "recorded_at": "2026-10-19T21:47:40.416875+00:00",
+  "dashboard_test_job": "2103ce3e612d451f94b3d37f87bd347d",
+  "status": "passed",
+  "tests_passed": 82,
+  "model_calls_started": 0,
+  "cause": "CAREER_RUN_CONTROL leaked into pytest child process; isolated to agent/resume jobs now."
+}

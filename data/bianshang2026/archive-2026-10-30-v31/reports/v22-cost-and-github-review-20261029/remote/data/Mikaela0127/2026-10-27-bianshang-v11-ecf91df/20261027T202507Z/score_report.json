@@ -1,0 +1,84 @@
+{
+  "submission_name": "CareerSurvivor",
+  "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/v11/test-solution",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-a1110194b7cc",
+  "session_id": "5343c2016f3a4805b91396bab00440f8",
+  "play_exit_code": 0,
+  "termination_reason": null,
+  "token_usage": {
+    "input_tokens": 11385032,
+    "output_tokens": 27699,
+    "total_tokens": 11412731,
+    "total_cost": 0.0,
+    "by_model": {
+      "deepseek-flash": {
+        "input_tokens": 11385032,
+        "output_tokens": 27699,
+        "total_tokens": 11412731,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {
+    "competition_partial_score": 12.06,
+    "completed": false,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 10.0,
+        "raw_value": 1.0,
+        "weight": 0.3,
+        "weighted_score": 3.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 3.62,
+        "raw_value": 2.9,
+        "weight": 0.2,
+        "weighted_score": 0.72
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 80.0,
+        "raw_value": 16.0,
+        "weight": 0.15,
+        "weighted_score": 12.0
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 6.67,
+        "raw_value": 8.0,
+        "weight": 0.15,
+        "weighted_score": 1.0
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 0.0,
+        "raw_value": 10.0,
+        "weight": 0.1,
+        "weighted_score": 0.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 5.0,
+        "raw_value": 3.0,
+        "weight": 0.1,
+        "weighted_score": 0.5
+      }
+    ],
+    "outcome": "eliminated",
+    "quantitative_score": 17.23,
+    "survival_months": 20
+  },
+  "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor/20261027T202507Z",
+  "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor/20261027T202507Z/events-20261027T202507Z.jsonl",
+  "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor/20261027T202507Z/transcript-20261027T202507Z.log",
+  "scored_at": "2026-10-27T20:30:58.635935+00:00"
+}

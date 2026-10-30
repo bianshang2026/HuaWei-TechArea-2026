@@ -1,0 +1,83 @@
+{
+  "environment_and_tools": {
+    "v19.1": {
+      "environment": {
+        "jiuwenswarm": "0.2.4b3",
+        "career-emulator-engine": "1.0.6",
+        "career-emulator-techarena": "1.0.8",
+        "fastmcp": "2.14.7"
+      },
+      "tool_names": {
+        "skill_tool": 1,
+        "mcp_career-emulator-engine_show_employee_handbook": 1,
+        "mcp_career-emulator-engine_new_game": 1,
+        "mcp_career-emulator-engine_observe": 198,
+        "mcp_career-emulator-engine_take_action": 194,
+        "mcp-career-emulator-engine_take_action": 4
+      },
+      "strategy_digest": "9fe1c2d964371f9c470bf5d4314fcdb2b788b09bb9104b458236cbc86c672286"
+    },
+    "v14": {
+      "environment": {
+        "jiuwenswarm": "0.2.4b3",
+        "career-emulator-engine": "1.0.6",
+        "career-emulator-techarena": "1.0.8",
+        "fastmcp": "2.14.7"
+      },
+      "tool_names": {
+        "read_file": 2,
+        "mcp_career-emulator-engine_show_employee_handbook": 1,
+        "mcp_career-emulator-engine_new_game": 1,
+        "list_files": 1,
+        "mcp_career-emulator-engine_observe": 201,
+        "mcp_career-emulator-engine_take_action": 199,
+        "mcp-career-emulator-engine_take_action": 1,
+        "code": 1
+      },
+      "strategy_digest": "bc8602a9b1695b041727d453fdde875251a1571401524db85b57610c5108fe9c"
+    },
+    "v17": {
+      "environment": {
+        "jiuwenswarm": "0.2.4b3",
+        "career-emulator-engine": "1.0.6",
+        "career-emulator-techarena": "1.0.8",
+        "fastmcp": "2.14.7"
+      },
+      "tool_names": {
+        "read_file": 1,
+        "mcp_career-emulator-engine_show_employee_handbook": 1,
+        "mcp_career-emulator-engine_new_game": 1,
+        "mcp_career-emulator-engine_observe": 201,
+        "mcp_career-emulator-engine_take_action": 199,
+        "mcp-career-emulator-engine_take_action": 1
+      },
+      "strategy_digest": "c397872d5eac33e65cc7093be374a3e0432d3186d211f7bc00670cb378a171ae"
+    },
+    "v15": {
+      "environment": {
+        "jiuwenswarm": "0.2.4b3",
+        "career-emulator-engine": "1.0.6",
+        "career-emulator-techarena": "1.0.8",
+        "fastmcp": "2.14.7"
+      },
+      "tool_names": {
+        "read_file": 2,
+        "mcp_career-emulator-engine_show_employee_handbook": 1,
+        "mcp_career-emulator-engine_new_game": 1,
+        "mcp_career-emulator-engine_observe": 201,
+        "mcp_career-emulator-engine_take_action": 200,
+        "mcp-career-emulator-engine_take_action": 1,
+        "code": 23,
+        "mcp-career-emulator-engine_observe": 1
+      },
+      "strategy_digest": "79e4b4845f0fe8d082827fb7e6d3bf9b74ebbf7ad8dd85869b3a53a992753b15"
+    }
+  },
+  "source_hashes": {
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T162752Z\\dd5d9a0d\\events-20261028T162752Z-0287788a.jsonl": "97aa6a6f89ed2cd0f707266544f62c5d547b57d83eeb40653cfcd7d65627d191",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl": "b6322c1fc8e56c8564ebe44706ea130c18550db009e4fd42ea3f717401c16d6a",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl": "0583520c34b1df788e6d45a3ba567bd771a55ae14195dd394bef291322a723fc",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl": "a07a92c81cad1eb39f1769d59bbb9fc819c0472419d8528c96410658587892e5"
+  },
+  "new_model_calls": 0
+}

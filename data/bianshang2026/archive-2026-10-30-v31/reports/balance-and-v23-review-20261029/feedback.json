@@ -1,0 +1,658 @@
+[
+  {
+    "month": 2,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+    "line": 24,
+    "status": {
+      "health": 4,
+      "dignity": 7,
+      "skill": 6,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 2,
+      "output": 2,
+      "wealth": 1,
+      "energy": 3
+    },
+    "phase": "A live demo blows up in front of the client",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Give the root cause straight, and promise a write-up of the investigation and fix afterwards"
+      },
+      {
+        "choice": 2,
+        "action": "Fudge it: 'Small issue, doesn't affect anything'"
+      }
+    ]
+  },
+  {
+    "month": 3,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+    "line": 36,
+    "status": {
+      "health": 5,
+      "dignity": 10,
+      "skill": 8,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 3,
+      "output": 3,
+      "wealth": 1,
+      "energy": 3
+    },
+    "phase": "Remote client keeps sending the work back",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Skip the blame game: work out the mismatch and propose prototypes or visual specs before building more"
+      },
+      {
+        "choice": 2,
+        "action": "Pull up the chat log and argue that they already confirmed it"
+      },
+      {
+        "choice": 3,
+        "action": "Rework the lot without question, doing whatever they say"
+      }
+    ]
+  },
+  {
+    "month": 4,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+    "line": 64,
+    "status": {
+      "health": 5,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 4,
+      "output": 3,
+      "wealth": 2,
+      "energy": 0
+    },
+    "phase": "Remote client keeps sending the work back",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Build sign-off and a change log into the process to protect both the client and the team"
+      },
+      {
+        "choice": 2,
+        "action": "Fix how you communicate, ignore the timeline, and just work longer hours"
+      }
+    ]
+  },
+  {
+    "month": 5,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+    "line": 76,
+    "status": {
+      "health": 4,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 5,
+      "output": 3,
+      "wealth": 2,
+      "energy": 0
+    },
+    "phase": "A colleague who keeps handing you his work",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Help this time, and be clear: next time he drafts it first and you review"
+      },
+      {
+        "choice": 2,
+        "action": "Decline gently: 'I'm swamped. You start it and I'll jump in if you're stuck'"
+      },
+      {
+        "choice": 3,
+        "action": "Quietly take it on again so as not to sour the relationship"
+      }
+    ]
+  },
+  {
+    "month": 6,
+    "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in silence.” The tone is neutral.\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nA senior colleague takes you aside: “You’ve dropped a few balls lately. That’s normal for a newcomer. I’ll have a word with people about your KPI targets.”",
+    "line": 88,
+    "status": {
+      "health": 4,
+      "dignity": 10,
+      "skill": 9,
+      "network": 2,
+      "level": "L1",
+      "duration_in_level": 6,
+      "output": 2,
+      "wealth": 2,
+      "energy": 0
+    },
+    "phase": "A colleague who keeps handing you his work",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Tell him, 'If you're really stuck, come to me', and help without doing it for him"
+      },
+      {
+        "choice": 2,
+        "action": "Keep your distance. You are done being used as spare capacity"
+      }
+    ]
+  },
+  {
+    "month": 7,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+    "line": 112,
+    "status": {
+      "health": 5,
+      "dignity": 9,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 7,
+      "output": 3,
+      "wealth": 2,
+      "energy": 0
+    },
+    "phase": "Christmas-party rehearsals eating your evenings",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Show up, and work with the organiser on a tighter rehearsal plan so the day job still fits"
+      },
+      {
+        "choice": 2,
+        "action": "Attend every rehearsal and let the day job pile up"
+      },
+      {
+        "choice": 3,
+        "action": "Skip a lot of sessions — “I’m not here to dance when there’s real work”"
+      }
+    ]
+  },
+  {
+    "month": 8,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+    "line": 124,
+    "status": {
+      "health": 4,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 8,
+      "output": 3,
+      "wealth": 3,
+      "energy": 0
+    },
+    "phase": "Christmas-party rehearsals eating your evenings",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Step up, run the last rehearsals and the night itself, and get the number on stage cleanly"
+      },
+      {
+        "choice": 2,
+        "action": "Decline the lead: “I’ll keep rehearsing, but I’m not running the thing”"
+      }
+    ]
+  },
+  {
+    "month": 9,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself.",
+    "line": 136,
+    "status": {
+      "health": 2,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 9,
+      "output": 2,
+      "wealth": 3,
+      "energy": 0
+    },
+    "phase": "Pushed on stage at the Christmas party",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Take it in good humour: a quick gag or a bit of audience interaction, just enough to lift the room"
+      },
+      {
+        "choice": 2,
+        "action": "Smile and say, ‘Thanks, but not tonight’"
+      },
+      {
+        "choice": 3,
+        "action": "Shut it down flat with “I’m not doing that”, and let the room go quiet"
+      }
+    ]
+  },
+  {
+    "month": 10,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+    "line": 160,
+    "status": {
+      "health": 3,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 10,
+      "output": 3,
+      "wealth": 2,
+      "energy": 0
+    },
+    "phase": "Pushed on stage at the Christmas party",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Quit while you are ahead: hand the stage back and return to your table"
+      },
+      {
+        "choice": 2,
+        "action": "Ride the moment and keep hosting, even as you start to run out of steam"
+      }
+    ]
+  },
+  {
+    "month": 11,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+    "line": 172,
+    "status": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 11,
+      "output": 2,
+      "wealth": 3,
+      "energy": 0
+    },
+    "phase": "A drunk colleague at the Christmas party",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Steer him out, half-coaxing, half-supporting, and get him home with someone to look after him"
+      },
+      {
+        "choice": 2,
+        "action": "Stay and watch, joining the crowd treating it as entertainment"
+      },
+      {
+        "choice": 3,
+        "action": "Get well away so none of it lands on you, and leave him to it"
+      }
+    ]
+  },
+  {
+    "month": 12,
+    "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: “This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.”\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nAfter standup your manager keeps you back: “Output is thin, but I argued for context in your review, as a new hire.”",
+    "line": 184,
+    "status": {
+      "health": 4,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 12,
+      "output": 2,
+      "wealth": 3,
+      "energy": 0
+    },
+    "phase": "A drunk colleague at the Christmas party",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Tell him the truth: it never reached your manager, and suggest he watch his drinking next time"
+      },
+      {
+        "choice": 2,
+        "action": "Turn it into a story and tell it round the office in full colour"
+      }
+    ]
+  },
+  {
+    "month": 13,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself.",
+    "line": 208,
+    "status": {
+      "health": 3,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 13,
+      "output": 3,
+      "wealth": 3,
+      "energy": 0
+    },
+    "phase": "Abnormal health-check results: push through or see a doctor",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Take leave now for specialist tests and hand over your work cleanly"
+      },
+      {
+        "choice": 2,
+        "action": "Push through this delivery and book the follow-up for the end of the month"
+      },
+      {
+        "choice": 3,
+        "action": "Decide health checks always scare people, and ignore it"
+      }
+    ]
+  },
+  {
+    "month": 14,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself.",
+    "line": 220,
+    "status": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 8,
+      "network": 1,
+      "level": "L1",
+      "duration_in_level": 14,
+      "output": 3,
+      "wealth": 4,
+      "energy": 0
+    },
+    "phase": "Abnormal health-check results: push through or see a doctor",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Reset how you work: fixed hours, with the high-intensity work spread out"
+      },
+      {
+        "choice": 2,
+        "action": "Nothing serious showed up, so you fall back into late-night sprints"
+      }
+    ]
+  },
+  {
+    "month": 15,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+    "line": 232,
+    "status": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 9,
+      "network": 2,
+      "level": "L1",
+      "duration_in_level": 15,
+      "output": 3,
+      "wealth": 4,
+      "energy": 0
+    },
+    "phase": "Balancing a promising idea against delivery pressure",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Compare the two on depth and long-term return, and argue yours is worth the bigger investment"
+      },
+      {
+        "choice": 2,
+        "action": "Back the quicker option, and get your work put on the roadmap for later"
+      }
+    ]
+  },
+  {
+    "month": 16,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+    "line": 256,
+    "status": {
+      "health": 8,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 16,
+      "output": 3,
+      "wealth": 4,
+      "energy": 0
+    },
+    "phase": "The company tries to keep you after you look elsewhere",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Tell them what is really bothering you, agree a fix, then stay with a clear head"
+      },
+      {
+        "choice": 2,
+        "action": "Feel too awkward to be honest, take the rise and leave the real problem unsolved"
+      }
+    ]
+  },
+  {
+    "month": 17,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+    "line": 268,
+    "status": {
+      "health": 7,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 17,
+      "output": 3,
+      "wealth": 5,
+      "energy": 0
+    },
+    "phase": "One conference place, and a question about Jo",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Give Jo fair credit for her strengths and say she would be a good fit"
+      },
+      {
+        "choice": 2,
+        "action": "Praise Jo, and briefly add your own recent relevant work"
+      },
+      {
+        "choice": 3,
+        "action": "Say you each have strengths, and suggest choosing whoever fits the brief best"
+      },
+      {
+        "choice": 4,
+        "action": "Hint at gaps in Jo's recent work"
+      }
+    ]
+  },
+  {
+    "month": 18,
+    "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nHR marks the note for follow-up. You get a list of issues: collaboration, warning signs on risk, and output measured against your level. “This isn’t a formality. It counts in this half-year’s review, for both performance and promotion. Be clear on that.”\n\nHalf-year performance bonus (D): 0.0\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, angry, what were you waiting for? Everything you buried is about to go off.\n\nThis half-year review fell short. Your manager makes it clear the next one has to be better.",
+    "line": 280,
+    "status": {
+      "health": 7,
+      "dignity": 5,
+      "skill": 9,
+      "network": 2,
+      "level": "L1",
+      "duration_in_level": 18,
+      "output": 3,
+      "wealth": 5,
+      "energy": 0
+    },
+    "phase": "One conference place, and a question about Jo",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Thank Jo in the talk for her earlier groundwork, then go and speak to her afterwards"
+      },
+      {
+        "choice": 2,
+        "action": "Keep the talk on what you got out of it and reinforce your manager's good impression"
+      }
+    ]
+  },
+  {
+    "month": 19,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+    "line": 304,
+    "status": {
+      "health": 7,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 19,
+      "output": 3,
+      "wealth": 5,
+      "energy": 0
+    },
+    "phase": "Telling the client the project will be late",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Tell them at once, with a cause analysis, a recovery plan and a new timetable"
+      },
+      {
+        "choice": 2,
+        "action": "Wait until delivery day in case you still make it"
+      },
+      {
+        "choice": 3,
+        "action": "Report 'on time', then quietly work late and try to catch up"
+      }
+    ]
+  },
+  {
+    "month": 20,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+    "line": 316,
+    "status": {
+      "health": 8,
+      "dignity": 10,
+      "skill": 8,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 20,
+      "output": 2,
+      "wealth": 5,
+      "energy": 0
+    },
+    "phase": "Raising a technical objection on another team's API design",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Agree the fix in the 1:1, then record the problem and the decision in the design doc"
+      },
+      {
+        "choice": 2,
+        "action": "Anonymise it as a \"performance review lesson\" and share it with both teams"
+      }
+    ]
+  },
+  {
+    "month": 21,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+    "line": 328,
+    "status": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 21,
+      "output": 2,
+      "wealth": 6,
+      "energy": 0
+    },
+    "phase": "Load-test results clash with what product expected",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Invite product to review the scripts and scenarios with you"
+      },
+      {
+        "choice": 2,
+        "action": "Stand by the numbers and ask to cut scope or slip the date"
+      },
+      {
+        "choice": 3,
+        "action": "Tweak the test parameters until they 'pass', as product asked"
+      }
+    ]
+  },
+  {
+    "month": 22,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.",
+    "line": 352,
+    "status": {
+      "health": 8,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 22,
+      "output": 3,
+      "wealth": 6,
+      "energy": 0
+    },
+    "phase": "Load-test results clash with what product expected",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Retest and issue a realistic capacity report"
+      },
+      {
+        "choice": 2,
+        "action": "Compromise: ship, but with rate limits"
+      }
+    ]
+  },
+  {
+    "month": 23,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, angry, what were you waiting for? Everything you buried is about to go off.",
+    "line": 364,
+    "status": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 23,
+      "output": 3,
+      "wealth": 6,
+      "energy": 0
+    },
+    "phase": "Client makes an inappropriate joke at dinner",
+    "choices": [
+      {
+        "choice": 1,
+        "action": "Change the subject without a scene, pull the talk back to the work, and give Chloe a way out"
+      },
+      {
+        "choice": 2,
+        "action": "Join in and laugh along, to keep the ‘atmosphere’"
+      },
+      {
+        "choice": 3,
+        "action": "Say firmly that the remark is not on, and bring the talk back to the work"
+      }
+    ]
+  },
+  {
+    "month": 24,
+    "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“I had hopes.” Their voice cools. “Recent incidents mean I have to reset my view. Work got dropped and updates went missing. When leadership asks, I report the facts. Decide whether you still want to fight on this track.”\n\nHalf-year performance bonus (D): 0.0\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, angry, what were you waiting for? Everything you buried is about to go off.\n\nDismissed for capability — a second weak half-year review. HR walks you out. You hand the badge in.",
+    "line": 376,
+    "status": {
+      "health": 8,
+      "dignity": 5,
+      "skill": 9,
+      "network": 2,
+      "level": "L1",
+      "duration_in_level": 24,
+      "output": 2,
+      "wealth": 7,
+      "energy": 0
+    },
+    "phase": null,
+    "choices": []
+  }
+]

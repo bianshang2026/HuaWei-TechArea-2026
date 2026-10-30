@@ -1,0 +1,13 @@
+{
+  "solution/manifest.json": "15efc735e8c6b953008d5969b228315b17b27778e3b81d6444e82d09f18a97fa",
+  "solution/skills/decision/SKILL.md": "aae1e8b4665789e06cb3b718002927fc55d3f0d4a84fc299ce243ab52023e572",
+  "solution/skills/follow-through/SKILL.md": "9da810bbb58839de585522fac2e7a305a0ea71b969cf325263e3a693e8e686b4",
+  "solution/skills/decision/reference/current_plan.md": null,
+  "solution/README.md": "b91add62b52b5d03d3b37698b6cc45ed1b539810984ad791e1f0f72f2441f458",
+  "solution/design/skills_design.md": "5f4c3dd24d2b49d504b11c2c8964731b0c8c42d669bea1a8cd52367cf0a98f0e",
+  "solution/design/decision_report.md": "a9abcc0e326a6cd36cfc0bf908810b009e4b9be913984e27b2f42f71c09a3e8d",
+  "career_sim_runner/plan_evidence.py": null,
+  "career_sim_runner/execution_evidence.py": "b5bafa94c475d87334610f96b31471d48ce9d2ec5943f4af33bde4b8c08d17b5",
+  "dashboard/index.html": "f87367bb654975727d51de86bcc27ba1154b6b31780f47e29c27a44faf9227ba",
+  "tests/test_plan_evidence_v27.py": null
+}

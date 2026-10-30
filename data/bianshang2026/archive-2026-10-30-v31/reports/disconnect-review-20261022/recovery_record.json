@@ -1,0 +1,17 @@
+{
+  "new_model_calls": 0,
+  "automatic_resume": false,
+  "game_new_or_action_calls": 0,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\disconnect-review-20261022T174617Z",
+  "original_month": 26,
+  "original_level": "L3",
+  "backend_stop_acknowledged": true,
+  "evidence_hashes": {
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\events-20261022T172655Z.jsonl": "00bd313cc9953789cbefb462e1376ff51b4a5f91a9de8caed4c886aaebe548ed",
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\transcript-20261022T172655Z.log": "b5024bfcaaf84bd4010a5357d9538169252b2dd2bb717d48b544d07608b1fe3c"
+  },
+  "resume_binding_valid": true,
+  "raw_events_and_transcript_unchanged": true,
+  "web_restored": true,
+  "resume_button_available": true
+}

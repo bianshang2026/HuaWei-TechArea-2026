@@ -1,0 +1,606 @@
+{
+  "action_requests": 169,
+  "accepted_actions": 118,
+  "follow_through_read_requests": 0,
+  "accepted_labels": {
+    "checked": 0,
+    "revised": 0,
+    "uncertain": 0
+  },
+  "missing_labels": [
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 9,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 13,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 17,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 21,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 28,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 35,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 42,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 46,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 53,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 57,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 61,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 65,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 69,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 76,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 83,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 90,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 97,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 104,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 111,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 119,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 126,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 133,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 140,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 144,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 151,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 158,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 162,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 169,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 176,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 180,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 187,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 194,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 201,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 205,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 209,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 213,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 220,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 224,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 231,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 238,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 242,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 246,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 253,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 260,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 267,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 271,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 275,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 279,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 286,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 293,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 297,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 301,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 308,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 315,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 322,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 326,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 333,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 340,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 347,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 351,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 358,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 362,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 369,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 376,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 383,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 387,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 391,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 398,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 402,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 409,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 413,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 417,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 421,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 428,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 435,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 439,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 443,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 447,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 454,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 461,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 468,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 472,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 476,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 480,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 484,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 488,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 495,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 499,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 503,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 507,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 511,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 515,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 519,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 523,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 527,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 531,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 535,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 539,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 546,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 553,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 557,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 561,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 565,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 569,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 573,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 580,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 584,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 588,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 592,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 596,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 600,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 607,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 611,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 618,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 625,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 629,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 633,
+      "label": null
+    },
+    {
+      "source": "events-20261028T175017Z-f1a1a254.jsonl",
+      "line": 637,
+      "label": null
+    }
+  ],
+  "trace_coverage": 0.0,
+  "policy_adherence_measured": false,
+  "model_calls": 0,
+  "limitation": "Trace coverage and read requests do not prove review, correctness, or adherence."
+}

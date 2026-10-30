@@ -1,0 +1,86 @@
+{
+  "submission_name": "CareerSurvivor-Merged",
+  "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/merged/solution",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-2ef1c32412c0",
+  "session_id": "cca9f325be4145f293291a47a3de379e",
+  "play_exit_code": 0,
+  "termination_reason": null,
+  "token_usage": {
+    "input_tokens": 37289446,
+    "output_tokens": 60485,
+    "total_tokens": 37349931,
+    "total_cost": 0.0,
+    "by_model": {
+      "deepseek-flash": {
+        "input_tokens": 37289446,
+        "output_tokens": 60485,
+        "total_tokens": 37349931,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {
+    "competition_partial_score": 45.4,
+    "completed": true,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 50.0,
+        "raw_value": 5.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 30.12,
+        "raw_value": 24.1,
+        "weight": 0.2,
+        "weighted_score": 6.03
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 100.0,
+        "raw_value": 20.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 100.0,
+        "raw_value": 127.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 50.0,
+        "raw_value": 5.0,
+        "weight": 0.1,
+        "weighted_score": 5.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 88.33,
+        "raw_value": 53.0,
+        "weight": 0.1,
+        "weighted_score": 8.83
+      }
+    ],
+    "grade": "B",
+    "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+    "outcome": "completed",
+    "quantitative_score": 64.86,
+    "survival_months": 48
+  },
+  "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor-Merged/20261020T174930Z",
+  "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor-Merged/20261020T174930Z/events-20261020T174930Z.jsonl",
+  "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor-Merged/20261020T174930Z/transcript-20261020T174930Z.log",
+  "scored_at": "2026-10-20T18:03:34.050219+00:00"
+}

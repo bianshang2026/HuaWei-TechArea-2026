@@ -1,0 +1,1052 @@
+[
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v1",
+    "run_id": "20261027T132112Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "eliminated",
+    "months": "24",
+    "score": "24.73",
+    "level": "L1",
+    "grades": "C C D D",
+    "input_tokens": "17834571",
+    "output_tokens": "37950",
+    "events": "no",
+    "note": "event log withheld: the agent ran shell commands that listed local files",
+    "session_id": "205835dff73f4b138b80b1f20b75bf1f",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/final-v1/solution",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-a4ea7a04d583",
+      "session_id": "205835dff73f4b138b80b1f20b75bf1f",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 17834571,
+        "output_tokens": 37950,
+        "total_tokens": 17872521,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 17834571,
+            "output_tokens": 37950,
+            "total_tokens": 17872521,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 17.31,
+        "completed": false,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 10.0,
+            "raw_value": 1.0,
+            "weight": 0.3,
+            "weighted_score": 3.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 8.88,
+            "raw_value": 7.1,
+            "weight": 0.2,
+            "weighted_score": 1.78
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 70.0,
+            "raw_value": 14.0,
+            "weight": 0.15,
+            "weighted_score": 10.5
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 7.5,
+            "raw_value": 9.0,
+            "weight": 0.15,
+            "weighted_score": 1.12
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 80.0,
+            "raw_value": 2.0,
+            "weight": 0.1,
+            "weighted_score": 8.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 3.33,
+            "raw_value": 2.0,
+            "weight": 0.1,
+            "weighted_score": 0.33
+          }
+        ],
+        "outcome": "eliminated",
+        "quantitative_score": 24.73,
+        "survival_months": 24
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T132112Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T132112Z/events-20261027T132112Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T132112Z/transcript-20261027T132112Z.log",
+      "scored_at": "2026-10-27T13:30:06.037389+00:00"
+    }
+  },
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v1",
+    "run_id": "20261027T133007Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "completed",
+    "months": "48",
+    "score": "66.42",
+    "level": "L5",
+    "grades": "C C B B B A A A",
+    "input_tokens": "38007732",
+    "output_tokens": "57360",
+    "events": "no",
+    "note": "",
+    "session_id": "7b89013c4cda457c80f2e46c7fe18091",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/final-v1/solution",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-4d7a28e82f14",
+      "session_id": "7b89013c4cda457c80f2e46c7fe18091",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 38007732,
+        "output_tokens": 57360,
+        "total_tokens": 38065092,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 38007732,
+            "output_tokens": 57360,
+            "total_tokens": 38065092,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 46.49,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.3,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 34.38,
+            "raw_value": 27.5,
+            "weight": 0.2,
+            "weighted_score": 6.88
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 100.0,
+            "raw_value": 20.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 89.17,
+            "raw_value": 107.0,
+            "weight": 0.15,
+            "weighted_score": 13.38
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 100.0,
+            "raw_value": 0.0,
+            "weight": 0.1,
+            "weighted_score": 10.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 61.67,
+            "raw_value": 37.0,
+            "weight": 0.1,
+            "weighted_score": 6.17
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 66.42,
+        "survival_months": 48
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T133007Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T133007Z/events-20261027T133007Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T133007Z/transcript-20261027T133007Z.log",
+      "scored_at": "2026-10-27T13:45:50.942130+00:00"
+    }
+  },
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v2",
+    "run_id": "20261027T134805Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "completed",
+    "months": "48",
+    "score": "67.87",
+    "level": "L5",
+    "grades": "C B B B B A B B",
+    "input_tokens": "37895961",
+    "output_tokens": "58661",
+    "events": "no",
+    "note": "before two review edits to the Skill wording",
+    "session_id": "a9d212fbd18c4e4fa72f7ed9076b08ab",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/final-v2/solution",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-4adecbffcdda",
+      "session_id": "a9d212fbd18c4e4fa72f7ed9076b08ab",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 37895961,
+        "output_tokens": 58661,
+        "total_tokens": 37954622,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 37895961,
+            "output_tokens": 58661,
+            "total_tokens": 37954622,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 47.51,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.3,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 37.25,
+            "raw_value": 29.8,
+            "weight": 0.2,
+            "weighted_score": 7.45
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 95.0,
+            "raw_value": 19.0,
+            "weight": 0.15,
+            "weighted_score": 14.25
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 96.67,
+            "raw_value": 116.0,
+            "weight": 0.15,
+            "weighted_score": 14.5
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 90.0,
+            "raw_value": 1.0,
+            "weight": 0.1,
+            "weighted_score": 9.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 76.67,
+            "raw_value": 46.0,
+            "weight": 0.1,
+            "weighted_score": 7.67
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 67.87,
+        "survival_months": 48
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T134805Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T134805Z/events-20261027T134805Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T134805Z/transcript-20261027T134805Z.log",
+      "scored_at": "2026-10-27T14:03:51.086085+00:00"
+    }
+  },
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v2",
+    "run_id": "20261027T140352Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "completed",
+    "months": "48",
+    "score": "68.41",
+    "level": "L5",
+    "grades": "C B B B B A B B",
+    "input_tokens": "37667128",
+    "output_tokens": "56144",
+    "events": "no",
+    "note": "before two review edits to the Skill wording",
+    "session_id": "e1c6f0f164d54bdda92dd79664b3409f",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/final-v2/solution",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-4600f11c54af",
+      "session_id": "e1c6f0f164d54bdda92dd79664b3409f",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 37667128,
+        "output_tokens": 56144,
+        "total_tokens": 37723272,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 37667128,
+            "output_tokens": 56144,
+            "total_tokens": 37723272,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 47.89,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.3,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 47.87,
+            "raw_value": 38.3,
+            "weight": 0.2,
+            "weighted_score": 9.57
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 100.0,
+            "raw_value": 20.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 100.0,
+            "raw_value": 126.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.1,
+            "weighted_score": 5.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 88.33,
+            "raw_value": 53.0,
+            "weight": 0.1,
+            "weighted_score": 8.83
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 68.41,
+        "survival_months": 48
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T140352Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T140352Z/events-20261027T140352Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T140352Z/transcript-20261027T140352Z.log",
+      "scored_at": "2026-10-27T14:18:53.580609+00:00"
+    }
+  },
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v3",
+    "run_id": "20261027T175857Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "completed",
+    "months": "48",
+    "score": "65.34",
+    "level": "L5",
+    "grades": "C B B A A A B B",
+    "input_tokens": "37428933",
+    "output_tokens": "57765",
+    "events": "no",
+    "note": "",
+    "session_id": "2b83afe8ad61412eab3bb4cf9498c26d",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/final-v3/test-solution",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-084127d79585",
+      "session_id": "2b83afe8ad61412eab3bb4cf9498c26d",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 37428933,
+        "output_tokens": 57765,
+        "total_tokens": 37486698,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 37428933,
+            "output_tokens": 57765,
+            "total_tokens": 37486698,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 45.74,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.3,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 33.38,
+            "raw_value": 26.7,
+            "weight": 0.2,
+            "weighted_score": 6.68
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 100.0,
+            "raw_value": 20.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 100.0,
+            "raw_value": 131.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.1,
+            "weighted_score": 5.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 86.67,
+            "raw_value": 52.0,
+            "weight": 0.1,
+            "weighted_score": 8.67
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 65.34,
+        "survival_months": 48
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T175857Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T175857Z/events-20261027T175857Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T175857Z/transcript-20261027T175857Z.log",
+      "scored_at": "2026-10-27T18:13:04.381874+00:00"
+    }
+  },
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v3",
+    "run_id": "20261027T181305Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "completed",
+    "months": "48",
+    "score": "55.48",
+    "level": "L4",
+    "grades": "C C C C B B B B",
+    "input_tokens": "37106882",
+    "output_tokens": "59253",
+    "events": "no",
+    "note": "",
+    "session_id": "fdddf2c5acd04c108df33504e5771e8b",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/final-v3/test-solution",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-bb035cb65738",
+      "session_id": "fdddf2c5acd04c108df33504e5771e8b",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 37106882,
+        "output_tokens": 59253,
+        "total_tokens": 37166135,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 37106882,
+            "output_tokens": 59253,
+            "total_tokens": 37166135,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 38.83,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 40.0,
+            "raw_value": 4.0,
+            "weight": 0.3,
+            "weighted_score": 12.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 31.12,
+            "raw_value": 24.9,
+            "weight": 0.2,
+            "weighted_score": 6.22
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 95.0,
+            "raw_value": 19.0,
+            "weight": 0.15,
+            "weighted_score": 14.25
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 46.67,
+            "raw_value": 56.0,
+            "weight": 0.15,
+            "weighted_score": 7.0
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 100.0,
+            "raw_value": 0.0,
+            "weight": 0.1,
+            "weighted_score": 10.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 60.0,
+            "raw_value": 36.0,
+            "weight": 0.1,
+            "weighted_score": 6.0
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 55.48,
+        "survival_months": 48
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T181305Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T181305Z/events-20261027T181305Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T181305Z/transcript-20261027T181305Z.log",
+      "scored_at": "2026-10-27T18:27:06.656705+00:00"
+    }
+  },
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v4",
+    "run_id": "20261027T182929Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "completed",
+    "months": "48",
+    "score": "61.99",
+    "level": "L5",
+    "grades": "C C B B B B B A",
+    "input_tokens": "38122774",
+    "output_tokens": "54521",
+    "events": "no",
+    "note": "",
+    "session_id": "0d96635cc989435ea7f181c7219d52bf",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/final-v4/test-solution",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-1838be9b7234",
+      "session_id": "0d96635cc989435ea7f181c7219d52bf",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 38122774,
+        "output_tokens": 54521,
+        "total_tokens": 38177295,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 38122774,
+            "output_tokens": 54521,
+            "total_tokens": 38177295,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 43.39,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.3,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 41.62,
+            "raw_value": 33.3,
+            "weight": 0.2,
+            "weighted_score": 8.32
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 95.0,
+            "raw_value": 19.0,
+            "weight": 0.15,
+            "weighted_score": 14.25
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 85.0,
+            "raw_value": 102.0,
+            "weight": 0.15,
+            "weighted_score": 12.75
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.1,
+            "weighted_score": 5.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 66.67,
+            "raw_value": 40.0,
+            "weight": 0.1,
+            "weighted_score": 6.67
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 61.99,
+        "survival_months": 48
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T182929Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T182929Z/events-20261027T182929Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T182929Z/transcript-20261027T182929Z.log",
+      "scored_at": "2026-10-27T18:42:58.983396+00:00"
+    }
+  },
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v4",
+    "run_id": "20261027T184300Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "completed",
+    "months": "48",
+    "score": "65.55",
+    "level": "L5",
+    "grades": "C C B B B B B A",
+    "input_tokens": "37534555",
+    "output_tokens": "54257",
+    "events": "no",
+    "note": "",
+    "session_id": "08e273b1fd9f4782af418f5446af0860",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/proposals/final-v4/test-solution",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-1fed34fb5466",
+      "session_id": "08e273b1fd9f4782af418f5446af0860",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 37534555,
+        "output_tokens": 54257,
+        "total_tokens": 37588812,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 37534555,
+            "output_tokens": 54257,
+            "total_tokens": 37588812,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 45.88,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.3,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 35.88,
+            "raw_value": 28.7,
+            "weight": 0.2,
+            "weighted_score": 7.18
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 100.0,
+            "raw_value": 20.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 82.5,
+            "raw_value": 99.0,
+            "weight": 0.15,
+            "weighted_score": 12.38
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 100.0,
+            "raw_value": 0.0,
+            "weight": 0.1,
+            "weighted_score": 10.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 60.0,
+            "raw_value": 36.0,
+            "weight": 0.1,
+            "weighted_score": 6.0
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 65.55,
+        "survival_months": 48
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T184300Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T184300Z/events-20261027T184300Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T184300Z/transcript-20261027T184300Z.log",
+      "scored_at": "2026-10-27T18:55:25.318244+00:00"
+    }
+  },
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v2",
+    "run_id": "20261027T192624Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "completed",
+    "months": "48",
+    "score": "66.91",
+    "level": "L5",
+    "grades": "C C B B B A A A",
+    "input_tokens": "37353586",
+    "output_tokens": "58889",
+    "events": "no",
+    "note": "exact submitted ZIP",
+    "session_id": "f3aa669fe78a4bc8b16ed9ff4a570323",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<tmp>",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-9af63cc91c3a",
+      "session_id": "f3aa669fe78a4bc8b16ed9ff4a570323",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 37353586,
+        "output_tokens": 58889,
+        "total_tokens": 37412475,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 37353586,
+            "output_tokens": 58889,
+            "total_tokens": 37412475,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 46.84,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.3,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 47.25,
+            "raw_value": 37.8,
+            "weight": 0.2,
+            "weighted_score": 9.45
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 95.0,
+            "raw_value": 19.0,
+            "weight": 0.15,
+            "weighted_score": 14.25
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 85.83,
+            "raw_value": 103.0,
+            "weight": 0.15,
+            "weighted_score": 12.87
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 90.0,
+            "raw_value": 1.0,
+            "weight": 0.1,
+            "weighted_score": 9.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 63.33,
+            "raw_value": 38.0,
+            "weight": 0.1,
+            "weighted_score": 6.33
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 66.91,
+        "survival_months": 48
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T192624Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T192624Z/events-20261027T192624Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T192624Z/transcript-20261027T192624Z.log",
+      "scored_at": "2026-10-27T19:41:00.734029+00:00"
+    }
+  },
+  {
+    "owner": "Mikaela0127",
+    "version": "career-survival-v2",
+    "run_id": "20261027T210518Z",
+    "date": "2026-10-27",
+    "kit": "00b084a",
+    "engine": "1.0.6",
+    "data": "1.0.8",
+    "model": "DeepSeek V4.1 Flash (team's own key)",
+    "outcome": "completed",
+    "months": "48",
+    "score": "60.92",
+    "level": "L4",
+    "grades": "C C C B B B A A",
+    "input_tokens": "42268519",
+    "output_tokens": "66349",
+    "events": "no",
+    "note": "exact submitted ZIP",
+    "session_id": "fa743b68ea224035b78fe73dd9c16d88",
+    "previously_in_local_raw": false,
+    "score_report": {
+      "submission_name": "Hachimi Mambo",
+      "submission_dir": "<tmp>",
+      "skill_name": "submission-skills",
+      "drive_session_id": "career-sim-runner-5bd0b393d8e9",
+      "session_id": "fa743b68ea224035b78fe73dd9c16d88",
+      "play_exit_code": 0,
+      "termination_reason": null,
+      "token_usage": {
+        "input_tokens": 42268519,
+        "output_tokens": 66349,
+        "total_tokens": 42334868,
+        "total_cost": 0.0,
+        "by_model": {
+          "deepseek-flash": {
+            "input_tokens": 42268519,
+            "output_tokens": 66349,
+            "total_tokens": 42334868,
+            "total_cost": 0.0
+          }
+        }
+      },
+      "ending_score": {
+        "competition_partial_score": 42.65,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 40.0,
+            "raw_value": 4.0,
+            "weight": 0.3,
+            "weighted_score": 12.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 34.62,
+            "raw_value": 27.7,
+            "weight": 0.2,
+            "weighted_score": 6.93
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 100.0,
+            "raw_value": 20.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 73.33,
+            "raw_value": 88.0,
+            "weight": 0.15,
+            "weighted_score": 11.0
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 100.0,
+            "raw_value": 0.0,
+            "weight": 0.1,
+            "weighted_score": 10.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 60.0,
+            "raw_value": 36.0,
+            "weight": 0.1,
+            "weighted_score": 6.0
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 60.92,
+        "survival_months": 48
+      },
+      "output_dir": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T210518Z",
+      "events_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T210518Z/events-20261027T210518Z.jsonl",
+      "transcript_log": "<home>/Documents/Claude/Huawei_Tech_Arena_UK_2026/upstream/.career_sim_runner/career_emu/outputs/Hachimi Mambo/20261027T210518Z/transcript-20261027T210518Z.log",
+      "scored_at": "2026-10-27T21:21:13.022426+00:00"
+    }
+  }
+]

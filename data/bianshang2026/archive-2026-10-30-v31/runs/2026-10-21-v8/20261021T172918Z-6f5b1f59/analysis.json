@@ -1,0 +1,382 @@
+{
+  "tool_calls": 210,
+  "action_calls": 103,
+  "successful_actions": 93,
+  "observations": 104,
+  "duplicates_ignored": 0,
+  "promotions": [],
+  "months": [
+    {
+      "month": 1,
+      "stats": {
+        "health": 5,
+        "dignity": 7,
+        "skill": 4,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 2,
+      "stats": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 7,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 2,
+        "wealth": 1,
+        "energy": 3
+      },
+      "feedback": ""
+    },
+    {
+      "month": 3,
+      "stats": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 2,
+        "wealth": 1,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 4,
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 2,
+        "wealth": 1,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 5,
+      "stats": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 6,
+      "stats": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 7,
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 8,
+      "stats": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 8,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 9,
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 10,
+      "stats": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 10,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 11,
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 11,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 12,
+      "stats": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 13,
+      "stats": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 8,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 13,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 14,
+      "stats": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 14,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 15,
+      "stats": {
+        "health": 9,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 16,
+      "stats": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 16,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 17,
+      "stats": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 17,
+        "output": 3,
+        "wealth": 7,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 18,
+      "stats": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 19,
+      "stats": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 19,
+        "output": 3,
+        "wealth": 7,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 20,
+      "stats": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 20,
+        "output": 3,
+        "wealth": 7,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 21,
+      "stats": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 3,
+        "wealth": 7,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 22,
+      "stats": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 22,
+        "output": 3,
+        "wealth": 8,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 23,
+      "stats": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 23,
+        "output": 1,
+        "wealth": 7,
+        "energy": 0
+      },
+      "feedback": ""
+    },
+    {
+      "month": 24,
+      "stats": {
+        "health": 9,
+        "dignity": 5,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 24,
+        "output": 0,
+        "wealth": 7,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nThe room feels tight. “Your name showed up too often this half — slips, friction, attitude questions. This is your last adjustment window; show real change or I cannot shield you in review.”\n\nHalf-year performance bonus (D): -0.6\n\nMonthly base salary: +0.3 (L1)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。\n\nFired — two weak half-year reviews in a row. No deck saves you now. Your manager invites you for “coffee” — after that cup, you do not go back to your desk."
+    }
+  ],
+  "usage_reports": [
+    {
+      "model": "deepseek-v4-flash",
+      "input_tokens": 16853357,
+      "output_tokens": 37019,
+      "total_tokens": 16890376,
+      "cache_tokens": 16677376,
+      "cache_hit_rate": "99.0%"
+    }
+  ],
+  "source": "public_mcp_events",
+  "cost_status": "provider_bill_required"
+}

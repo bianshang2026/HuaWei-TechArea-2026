@@ -1,0 +1,31 @@
+{
+  "status": "loaded_as_default_unvalidated_model_execution",
+  "candidate": "<PROJECT>\\strategy_candidates\\v30-ownership-window-20261030",
+  "candidate_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+  "source_v29_digest": "bbc41518f2fcc4f03356204d40fcd40d0bf47e701ed7056cc299f2ef8cd0fbdc",
+  "manual_session": "c84a7f568b534c19acef5387d9c6064f",
+  "manual_promotion_confirmed": true,
+  "manual_no_incident_claim": false,
+  "related_offline_tests": 71,
+  "candidate_real_execution": "minimum_evidence_present_with_semantic_issues",
+  "candidate_promotion_effect": "first_real_run_month6_C_no_promotion_user_stopped",
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "default_and_install_unchanged": false,
+  "installed_verification": {
+    "verified": true,
+    "design_name": "CareerSurvivor v30 candidate: Ownership, follow-through and review windows",
+    "strategy_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+    "files_verified": 20,
+    "identity_verified": true,
+    "model_calls": 0
+  },
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\manual-chain-v30-20261030T034650Z",
+  "official_final_pending": [
+    "presentation.mp4"
+  ],
+  "default_version": "v30",
+  "activation_report": "<PROJECT>\\docs\\v30-activation-20261030\\activation.json",
+  "latest_run": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261030T140119Z\\41d82845",
+  "latest_review_report": "<PROJECT>\\docs\\run-review-v30-20261030\\v30第6月未升L2与决策落实复盘.md"
+}

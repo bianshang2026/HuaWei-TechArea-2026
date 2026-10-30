@@ -1,0 +1,67 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "official_commit": "00b084a88732d81e595db88b26dde90d44e72d87",
+  "planned_packages": [
+    {
+      "name": "career_emulator_techarena",
+      "version": "1.0.8"
+    },
+    {
+      "name": "career_emulator_engine",
+      "version": "1.0.6"
+    }
+  ],
+  "legacy_proxy_active": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\official-environment-20261026T180355Z",
+  "old_versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.5",
+    "career-emulator-techarena": "1.0.5",
+    "fastmcp": "2.14.7"
+  },
+  "protected_run_file_count": 241,
+  "rollback_method": "installed_distribution_copy_old_wheels_unavailable",
+  "new_versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8",
+    "fastmcp": "2.14.7"
+  },
+  "changed_files": [
+    "career_sim_runner/cli.py",
+    "career_sim_runner/constants.py",
+    "career_sim_runner/guard_config.py",
+    "career_sim_runner/validate.py",
+    "dashboard/server.py",
+    "Makefile",
+    "pyproject.toml",
+    "scripts/offline_mcp_smoke.py",
+    "scripts/prepare_official.py",
+    "scripts/validate_current_official.py",
+    "tests/test_guard_config.py",
+    "tests/test_official_environment_upgrade.py",
+    "tests/test_runtime_pipeline.py",
+    "uv.lock"
+  ],
+  "new_database": "<PROJECT>\\.career_sim_runner\\career_emu\\career_emulator_20261026.sqlite3",
+  "submission_validation": "expected_failure_missing_presentation_video",
+  "completed_at_utc": "2026-10-26T18:04:30.606898+00:00",
+  "registered_official_tools": [
+    "check_latest_logs",
+    "new_game",
+    "observe",
+    "show_employee_handbook",
+    "take_action"
+  ],
+  "web_available": true,
+  "original_api_env_unchanged": true,
+  "historical_artifacts_unchanged": true,
+  "old_databases_unchanged": true,
+  "old_databases": {
+    "<PROJECT>\\.career_sim_runner\\career_emu\\career_emulator.sqlite3": "96fe13b9d28de99d51affa08a80f2bc6a2e2344c4002b20336ee922106f0b1e6",
+    "<PROJECT>\\.career_sim_runner\\dashboard\\manual.sqlite3": "d673ce0d155d1d418074a0f557a9dfc1af4424aa000760e3a13f9476472bec41"
+  },
+  "solution_unchanged": true,
+  "old_resume_disabled_due_to_environment_change": true
+}

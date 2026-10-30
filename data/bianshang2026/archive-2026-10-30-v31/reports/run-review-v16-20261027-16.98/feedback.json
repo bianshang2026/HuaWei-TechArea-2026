@@ -1,0 +1,843 @@
+[
+  {
+    "month": 2,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet."
+    ],
+    "state": {
+      "time": {
+        "current_month": 2,
+        "current_quarter": 1,
+        "current_year": 1
+      },
+      "status": {
+        "health": 5,
+        "dignity": 5,
+        "skill": 5,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 23
+    }
+  },
+  {
+    "month": 3,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 3,
+        "current_quarter": 1,
+        "current_year": 1
+      },
+      "status": {
+        "health": 4,
+        "dignity": 7,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 0,
+        "wealth": 1,
+        "energy": 3
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 3
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 35
+    }
+  },
+  {
+    "month": 4,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 4,
+        "current_quarter": 2,
+        "current_year": 1
+      },
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 1,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 63
+    }
+  },
+  {
+    "month": 5,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 5,
+        "current_quarter": 2,
+        "current_year": 1
+      },
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 4
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 75
+    }
+  },
+  {
+    "month": 6,
+    "events": [
+      "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nThe team’s old hand claps you on the shoulder: “Relax. I put in a good word at the review. Watch yourself next quarter.”"
+    ],
+    "state": {
+      "time": {
+        "current_month": 6,
+        "current_quarter": 2,
+        "current_year": 1
+      },
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 87
+    }
+  },
+  {
+    "month": 7,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet."
+    ],
+    "state": {
+      "time": {
+        "current_month": 7,
+        "current_quarter": 3,
+        "current_year": 1
+      },
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 3
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 124
+    }
+  },
+  {
+    "month": 8,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself."
+    ],
+    "state": {
+      "time": {
+        "current_month": 8,
+        "current_quarter": 3,
+        "current_year": 1
+      },
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 8,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 136
+    }
+  },
+  {
+    "month": 9,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet."
+    ],
+    "state": {
+      "time": {
+        "current_month": 9,
+        "current_quarter": 3,
+        "current_year": 1
+      },
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 3
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 148
+    }
+  },
+  {
+    "month": 10,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 10,
+        "current_quarter": 4,
+        "current_year": 1
+      },
+      "status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 10,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 172
+    }
+  },
+  {
+    "month": 11,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 11,
+        "current_quarter": 4,
+        "current_year": 1
+      },
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 11,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 185
+    }
+  },
+  {
+    "month": 12,
+    "events": [
+      "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: “This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.”\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself.\n\nAfter standup your manager keeps you back: “Output is thin, but I argued for context in your review, as a new hire.”"
+    ],
+    "state": {
+      "time": {
+        "current_month": 12,
+        "current_quarter": 4,
+        "current_year": 1
+      },
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 2,
+        "wealth": 4,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 197
+    }
+  },
+  {
+    "month": 12,
+    "events": [
+      "Old landmines all go off at once, and half a year of work goes up in smoke!"
+    ],
+    "state": {
+      "time": {
+        "current_month": 12,
+        "current_quarter": 4,
+        "current_year": 1
+      },
+      "status": {
+        "health": 6,
+        "dignity": 8,
+        "skill": 6,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 2,
+        "energy": 3
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 8
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 212
+    }
+  },
+  {
+    "month": 13,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 13,
+        "current_quarter": 5,
+        "current_year": 2
+      },
+      "status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 6,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 13,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 224
+    }
+  },
+  {
+    "month": 14,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 14,
+        "current_quarter": 5,
+        "current_year": 2
+      },
+      "status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 7,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 14,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 3
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 236
+    }
+  },
+  {
+    "month": 15,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 15,
+        "current_quarter": 5,
+        "current_year": 2
+      },
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 248
+    }
+  },
+  {
+    "month": 16,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 16,
+        "current_quarter": 6,
+        "current_year": 2
+      },
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 16,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 3
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 276
+    }
+  },
+  {
+    "month": 17,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 17,
+        "current_quarter": 6,
+        "current_year": 2
+      },
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 17,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 288
+    }
+  },
+  {
+    "month": 18,
+    "events": [
+      "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“I had hopes.” Their voice cools. “Recent incidents mean I have to reset my view. Work got dropped and updates went missing. When leadership asks, I report the facts. Decide whether you still want to fight on this track.”\n\nHalf-year performance bonus (D): 0.0\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.\n\nThis half-year review fell short. Your manager makes it clear the next one has to be better."
+    ],
+    "state": {
+      "time": {
+        "current_month": 18,
+        "current_quarter": 6,
+        "current_year": 2
+      },
+      "status": {
+        "health": 7,
+        "dignity": 5,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 3
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 300
+    }
+  },
+  {
+    "month": 19,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up."
+    ],
+    "state": {
+      "time": {
+        "current_month": 19,
+        "current_quarter": 7,
+        "current_year": 2
+      },
+      "status": {
+        "health": 10,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 19,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 331
+    }
+  },
+  {
+    "month": 20,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now."
+    ],
+    "state": {
+      "time": {
+        "current_month": 20,
+        "current_quarter": 7,
+        "current_year": 2
+      },
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 20,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 3
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 343
+    }
+  },
+  {
+    "month": 21,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself."
+    ],
+    "state": {
+      "time": {
+        "current_month": 21,
+        "current_quarter": 7,
+        "current_year": 2
+      },
+      "status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 0,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 355
+    }
+  },
+  {
+    "month": 22,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now."
+    ],
+    "state": {
+      "time": {
+        "current_month": 22,
+        "current_quarter": 8,
+        "current_year": 2
+      },
+      "status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 22,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 3
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 379
+    }
+  },
+  {
+    "month": 23,
+    "events": [
+      "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself."
+    ],
+    "state": {
+      "time": {
+        "current_month": 23,
+        "current_quarter": 8,
+        "current_year": 2
+      },
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 23,
+        "output": 2,
+        "wealth": 5,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": true,
+        "failed": false,
+        "failure_reason": null
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "available_choice_count": 2
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 391
+    }
+  },
+  {
+    "month": 24,
+    "events": [
+      "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nHR marks the note for follow-up. You get a list of issues: collaboration, warning signs on risk, and output measured against your level. “This isn’t a formality. It counts in this half-year’s review, for both performance and promotion. Be clear on that.”\n\nHalf-year performance bonus (D): 0.0\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.\n\nDismissed for capability — a second weak half-year review. HR walks you out. You hand the badge in."
+    ],
+    "state": {
+      "time": {
+        "current_month": 24,
+        "current_quarter": 8,
+        "current_year": 2
+      },
+      "status": {
+        "health": 7,
+        "dignity": 5,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 24,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "simulation_flags": {
+        "alive": false,
+        "failed": true,
+        "failure_reason": "Dismissed for capability — a second weak half-year review. HR walks you out. You hand the badge in."
+      },
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "error": "GAME OVER: Dismissed for capability — a second weak half-year review. HR walks you out. You hand the badge in.",
+      "available_choice_count": 0
+    },
+    "source": {
+      "file": "events-20261027T232649Z-df5d84bc.jsonl",
+      "line": 403
+    }
+  }
+]

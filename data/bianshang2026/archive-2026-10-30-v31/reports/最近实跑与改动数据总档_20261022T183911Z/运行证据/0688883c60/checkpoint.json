@@ -1,0 +1,109 @@
+{
+  "drive_session_id": "career-sim-runner-ecefbcdf6ed4",
+  "session_id": "3c45766b405544bfa90d04a6b241de26",
+  "status": "finished",
+  "action_calls": 202,
+  "tool_calls": 408,
+  "successful_actions": 199,
+  "last_month": 49,
+  "last_year": 5,
+  "stats": {
+    "health": 10,
+    "dignity": 10,
+    "skill": 125,
+    "network": 54,
+    "level": "L5",
+    "duration_in_level": 8,
+    "output": 37,
+    "wealth": 35,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "outcome": "completed",
+    "survival_months": 48,
+    "completed": true,
+    "quantitative_score": 69.78,
+    "competition_partial_score": 48.84,
+    "grade": "B",
+    "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 5.0,
+        "normalized_score": 50.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 35.1,
+        "normalized_score": 43.88,
+        "weight": 0.2,
+        "weighted_score": 8.78
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 20.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 125.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 3.0,
+        "normalized_score": 70.0,
+        "weight": 0.1,
+        "weighted_score": 7.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 54.0,
+        "normalized_score": 90.0,
+        "weight": 0.1,
+        "weighted_score": 9.0
+      }
+    ]
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-20T22:11:11.815647+00:00",
+  "usage": {
+    "input_tokens": 48134290,
+    "output_tokens": 67111,
+    "total_tokens": 48201401,
+    "total_cost": 0.0,
+    "cache_tokens": 47830912,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 48134290,
+        "output_tokens": 67111,
+        "total_tokens": 48201401,
+        "cache_tokens": 47830912,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-20T22:11:11.808592+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "Monthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR神情复杂地说，你自求多福吧...",
+  "last_choice": 1,
+  "last_note": "Final main action: key project -> O37, S125, N55. Best joint terminal gain with Health/Dignity already maxed.",
+  "termination_reason": null
+}

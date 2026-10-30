@@ -1,0 +1,10 @@
+{
+  "parent_output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T210307Z\\d83c4319",
+  "parent_manifest_sha256": "c749b0049fb638413b653f8db300490ee19abcb26bd2b11f09ad136f45221142",
+  "parent_strategy_digest": "53f234b6f36efff56e6513835d048e1c5ecf16822c58bef47598c802ac402c40",
+  "parent_runner_revision": "bda0fecbe2fc03eb14b3b042569c0eaa9dcdea81832ca0573ec0262946c4fca5",
+  "continued_simulator_session": "6960db0b9b044b268eb0060f28c0c87e",
+  "reason": "User-authorised repair and continuation after repeated wrong tool names",
+  "mixed_strategy_and_runner_versions": true,
+  "prior_usage_unreported": true
+}

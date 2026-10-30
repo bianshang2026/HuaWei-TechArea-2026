@@ -1,0 +1,51 @@
+[
+  {
+    "check": 0,
+    "result": {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "de05e6",
+        "wall_time_seconds": 2.5647867,
+        "exit_code": 0,
+        "original_token_count": 698,
+        "output": "============================= test session starts =============================\r\nplatform win32 -- Python 3.11.9, pytest-9.0.3, pluggy-1.6.0\r\nrootdir: <drive>\\techarena-career-sim\r\nconfigfile: pyproject.toml\r\ntestpaths: tests\r\nplugins: anyio-4.13.0, asyncio-1.4.0, mock-3.15.1\r\nasyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function\r\ncollected 118 items\r\n\r\ntests\\test_agent_loop.py .....                                           [  4%]\r\ntests\\test_dashboard.py ......                                           [  9%]\r\ntests\\test_decision_support.py ............                              [ 19%]\r\ntests\\test_harness.py ..............                                     [ 31%]\r\ntests\\test_headless_play.py ...                                          [ 33%]\r\ntests\\test_install.py .                                                  [ 34%]\r\ntests\\test_level_planning.py ......                                      [ 39%]\r\ntests\\test_local_records.py ..                                           [ 41%]\r\ntests\\test_public_guard.py .......................                       [ 61%]\r\ntests\\test_replay.py ..                                                  [ 62%]\r\ntests\\test_report.py ..                                                  [ 64%]\r\ntests\\test_runtime_pipeline.py .........                                 [ 72%]\r\ntests\\test_score.py .                                                    [ 72%]\r\ntests\\test_skill_contract.py ..................                          [ 88%]\r\ntests\\test_strategy_audit.py .......                                     [ 94%]\r\ntests\\test_transcript.py ..                                              [ 95%]\r\ntests\\test_usage_cache.py .                                              [ 96%]\r\ntests\\test_ws_client.py ....                                             [100%]\r\n\r\n============================== warnings summary ===============================\r\n.venv311\\Lib\\site-packages\\fastapi\\testclient.py:1\r\n  <drive>\\techarena-career-sim\\.venv311\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\r\n    from starlette.testclient import TestClient as TestClient  # noqa\r\n\r\ntests/test_harness.py::test_cross_process_lock_rejects_second_run_before_execution\r\n  <drive>\\techarena-career-sim\\.venv311\\Lib\\site-packages\\opentelemetry\\util\\_importlib_metadata.py:32: DeprecationWarning: SelectableGroups dict interface is deprecated. Use select.\r\n    return EntryPoints(ep for group_eps in eps.values() for ep in group_eps)\r\n\r\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\r\n======================= 118 passed, 2 warnings in 1.44s =======================\r\n"
+      }
+    }
+  },
+  {
+    "check": 1,
+    "result": {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "1805b6",
+        "wall_time_seconds": 2.173046,
+        "exit_code": 0,
+        "original_token_count": 433,
+        "output": "<PROJECT>\\.venv311\\Lib\\site-packages\\fastmcp\\server\\auth\\providers\\jwt.py:10: AuthlibDeprecationWarning: authlib.jose module is deprecated, please use joserfc instead.\r\nIt will be compatible before version 2.0.0.\r\n  from authlib.jose import JsonWebKey, JsonWebToken\r\noverall_ok=True\r\n[OK] submission-layout: Submission layout valid: CareerSurvivor\r\n[OK] manifest-fields: manifest.json team and mode fields are valid\r\n[OK] skill-frontmatter: All 1 skill(s) have valid SKILL.md frontmatter\r\n[OK] career-emulator-engine-mcp: career-emulator-engine-mcp is available on PATH\r\n[OK] jiuwenswarm-start: jiuwenswarm-start is available on PATH\r\n[OK] career-emulator-engine-dataset: Installed career-emulator-engine dataset is available at <PROJECT>\\.venv311\\Lib\\site-packages\\career_emulator\\data\\dataset\\failure_conditions\r\n[OK] jiuwenswarm-instance: Found named instance career_emu at <USER_HOME>\\.jiuwenswarm-instances\\career_emu\r\n[OK] jiuwenswarm-config: Found JiuwenSwarm config at <USER_HOME>\\.jiuwenswarm-instances\\career_emu\\config\\config.yaml\r\n[OK] jiuwenswarm-env: Found JiuwenSwarm env at <USER_HOME>\\.jiuwenswarm-instances\\career_emu\\config\\.env\r\n[OK] mcp-server-configured: JiuwenSwarm config mentions the career-emulator-engine MCP server\r\n[OK] db-config-aligned: JiuwenSwarm config mentions <PROJECT>\\.career_sim_runner\\career_emu\\career_emulator.sqlite3\r\n[OK] db-writable: Writable DB parent directory: <PROJECT>\\.career_sim_runner\\career_emu\r\n[OK] skills-dir: JiuwenSwarm skill root is <USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\r\n[OK] backend-reachable: AgentServer reachable at ws://127.0.0.1:19092\r\n"
+      }
+    }
+  },
+  {
+    "check": 2,
+    "result": {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "79ab45",
+        "wall_time_seconds": 35.9438967,
+        "exit_code": 1,
+        "original_token_count": 170,
+        "output": "Traceback (most recent call last):\r\n  File \"<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py\", line 125, in <module>\r\n    valid, message = validate_skill(sys.argv[1])\r\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py\", line 23, in validate_skill\r\n    content = skill_md.read_text()\r\n              ^^^^^^^^^^^^^^^^^^^^\r\n  File \"<USER_HOME>\\AppData\\Local\\Python\\pythoncore-3.11-64\\Lib\\pathlib.py\", line 1059, in read_text\r\n    return f.read()\r\n           ^^^^^^^^\r\nUnicodeDecodeError: 'gbk' codec can't decode byte 0x94 in position 214: illegal multibyte sequence\r\n"
+      }
+    }
+  },
+  {
+    "check": "skill_utf8_retry",
+    "result": {
+      "chunk_id": "70234b",
+      "wall_time_seconds": 0.4666157,
+      "exit_code": 0,
+      "original_token_count": 5,
+      "output": "Skill is valid!\r\n"
+    }
+  }
+]

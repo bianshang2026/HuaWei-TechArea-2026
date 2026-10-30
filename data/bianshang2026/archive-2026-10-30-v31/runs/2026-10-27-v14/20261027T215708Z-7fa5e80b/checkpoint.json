@@ -1,0 +1,202 @@
+{
+  "drive_session_id": "career-sim-runner-9b208ba90e6c",
+  "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+  "status": "finished",
+  "action_calls": 200,
+  "tool_calls": 407,
+  "successful_actions": 199,
+  "last_month": 49,
+  "last_year": 5,
+  "stats": {
+    "health": 10,
+    "dignity": 10,
+    "skill": 130,
+    "network": 52,
+    "level": "L5",
+    "duration_in_level": 8,
+    "output": 31,
+    "wealth": 37,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "outcome": "completed",
+    "survival_months": 48,
+    "completed": true,
+    "quantitative_score": 73.07,
+    "competition_partial_score": 51.15,
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 5.0,
+        "normalized_score": 50.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 37.6,
+        "normalized_score": 47.0,
+        "weight": 0.2,
+        "weighted_score": 9.4
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 20.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 130.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 0.0,
+        "normalized_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 52.0,
+        "normalized_score": 86.67,
+        "weight": 0.1,
+        "weighted_score": 8.67
+      }
+    ]
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-27T22:13:22.324355+00:00",
+  "usage": {
+    "input_tokens": 50446575,
+    "output_tokens": 75140,
+    "total_tokens": 50521715,
+    "total_cost": 0.0,
+    "cache_tokens": 50133120,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 50446575,
+        "output_tokens": 75140,
+        "total_tokens": 50521715,
+        "cache_tokens": 50133120,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-27T22:13:22.315669+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "wrong_tool_names": 1,
+  "consecutive_wrong_tool_names": 0,
+  "feedback_is_fresh": true,
+  "public_memory": {
+    "baseline": {
+      "month": 42,
+      "role": "L5",
+      "stats": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 105,
+        "network": 34,
+        "output": 26,
+        "wealth": 29,
+        "energy": 0
+      }
+    },
+    "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+    "month": 49,
+    "role": "L5",
+    "stats": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 130,
+      "network": 52,
+      "output": 31,
+      "wealth": 37,
+      "energy": 0
+    },
+    "feedback": [
+      {
+        "month": 44,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+        "truncated": false
+      },
+      {
+        "month": 45,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself.",
+        "truncated": false
+      },
+      {
+        "month": 46,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 47,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 48,
+        "role": "L5",
+        "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in sil",
+        "truncated": true
+      },
+      {
+        "month": 49,
+        "role": "L5",
+        "text": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      }
+    ],
+    "event": "",
+    "last_net_change": {
+      "output": 2,
+      "energy": 0,
+      "network": 1,
+      "health": 0,
+      "skill": 1,
+      "wealth": 1,
+      "dignity": 0
+    },
+    "month_changed": true,
+    "role_changed": false,
+    "attribution": "Net change only; action causation and review confirmation are unverified"
+  },
+  "last_action": {
+    "call_id": "call_00_7YrzLnN4HqtuT2k8QLXg9051",
+    "choice": 1,
+    "notes": "Final main action of the run (month 48): Apply for a key project (Output+2, Skill+1, Network+1). Health and Dignity are capped at 10, so the largest remaining gains are Output/Skil",
+    "pending": false,
+    "accepted": true
+  },
+  "last_choice": 1,
+  "last_note": "Final main action of the run (month 48): Apply for a key project (Output+2, Skill+1, Network+1). Health and Dignity are capped at 10, so the largest remaining gains are Output/Skill/Network, which is what the closing review measures.",
+  "last_decision_review": null,
+  "feedback": "Monthly base salary: +1.0 (L5)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+  "loop": {
+    "turns_in_segment": 1,
+    "stalled_turns_in_segment": 0,
+    "ignored_frames": 0,
+    "local_operational_limits_not_simulator_rules": true
+  },
+  "termination_reason": null
+}

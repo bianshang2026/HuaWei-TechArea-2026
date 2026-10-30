@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\follow-through-v21-20261028T184139Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v21-v20-20261028T184139Z",
+  "active_version": "v21",
+  "tests": 392,
+  "new_tests": 0,
+  "completed_at_utc": "2026-10-28T18:41:42.935424+00:00",
+  "strategy_digest": "af8dd2890110ade20eaa6347b3269335e595daa90e819ef72124789a2d0781a2",
+  "runner_revision": "4ed54028f107765817eb5cb5ac33080324ecfde84c0758b31755a6232ea40485",
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v21: Action follow-through review",
+    "strategy_digest": "af8dd2890110ade20eaa6347b3269335e595daa90e819ef72124789a2d0781a2",
+    "files_verified": 6,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\follow-through-v21-20261028T184139Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "source_files": [
+    "solution/skills/follow-through/SKILL.md",
+    "solution/skills/decision/SKILL.md",
+    "solution/manifest.json",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md"
+  ],
+  "original_run_files": 439,
+  "original_run_files_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "web_available": true,
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "policy_performance_measured": false,
+  "final_submission_validation": "missing_video",
+  "official_runtime_interception": false,
+  "source_of_main_changes": "submitted_manifest_skill_and_consolidated_local_prompts",
+  "registered_skills": [
+    "decision",
+    "follow-through"
+  ],
+  "submission_runtime_python_unchanged": true,
+  "helper_algorithms_unchanged": true,
+  "independent_interception": false,
+  "model_adherence_percentage": null,
+  "local_auditor_tests": 3
+}

@@ -1,0 +1,13 @@
+# Decision reasoning and correction
+
+Earlier development evidence includes a 64.39-point 48-month L5 run with missed feedback in an old proxy, an eight-month 22.37-point financial elimination, and an interrupted month-26 L3 run without a terminal score. These findings distinguish execution faults, survival failure and missing evidence. They do not prove a promotion threshold, an optimal unchosen branch or an improved result for v12.
+
+This revision makes the decision process operational: check visible resources and obligations; compare useful progression with a concrete downside; select one offered affordable action; verify actual changes; preserve feedback; revise the window hypothesis after an actual review. Expected progression is never booked as available income. Saving energy is considered when immediate spending has weak evidence or would prevent an explicitly documented later step.
+
+Reviews produce different questions. Poor performance requires repairing the expressed problem. Positive performance without promotion does not prove that another report or skill point will suffice; the agent reassesses useful scope and available opportunities. An absent review notice leaves the outcome unconfirmed. The agent does not force a hidden answer onto a story or assume that a project application is a successful delivery.
+
+The bounded memory helper prevents later empty event lists from erasing prior feedback, while clearly identifying stale facts and truncation. Role changes invalidate the previous role baseline. Net changes are not pure action rewards, especially across months. The helper does arithmetic and bookkeeping; the model remains responsible for judgement and can still make mistakes.
+
+The active local continuation path previously skipped a completion using an unconditional toggle, discarded cumulative usage on resume, and requested logs routinely. It now identifies completed requests, handles duplicate and unrelated frames, carries prior reported totals forward and resumes from concise public facts plus one fresh observation. A local unproductive-turn budget stops repeated empty continuation cycles; it is an operational cost limit, not an elimination or game rule. An ambiguous last action is never automatically replayed.
+
+Tests and public-interface protocol probes are not a strategy score. A subsequent authorised evaluation should keep one fixed version and environment, retain every ending including early exits, and compare three-run quantitative and token-efficiency means. Actual document quality remains organiser-assessed. L10, improved survival, a higher score and reduced bills are not promised. The genuine English final video is still missing.

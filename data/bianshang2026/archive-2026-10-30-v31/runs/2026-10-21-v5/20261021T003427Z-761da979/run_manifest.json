@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-21T00:34:27.513593+00:00",
+  "drive_session_id": "career-sim-runner-288324a6219d",
+  "submission_dir": "<PROJECT>\\solution",
+  "strategy_digest": "3f374a44d2a6041bd1a164003ae7ed041240e1fd825f8c253f29050453d280bb",
+  "db_path": "<PROJECT>\\.career_sim_runner\\career_emu\\career_emulator.sqlite3",
+  "environment": {
+    "python": "3.11.9",
+    "packages": {
+      "jiuwenswarm": "0.2.4b3",
+      "career-emulator-engine": "1.0.5",
+      "career-emulator-techarena": "1.0.5",
+      "fastmcp": "2.14.7"
+    }
+  },
+  "limits": {
+    "max_actions": 300,
+    "max_tool_calls": 1000,
+    "max_reported_tokens": 0,
+    "idle_timeout_s": 180.0,
+    "no_progress_timeout_s": 600.0
+  },
+  "model": "deepseek-v4-flash",
+  "sampling_parameters_verified": false,
+  "random_seed_controlled": false,
+  "installation_generation": 1792542866324906900,
+  "status": "finished",
+  "session_id": "3b28ec7609cb436791fb2a522ed73224",
+  "termination_reason": null,
+  "strategy_audit_status": "written"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "strategy_changed": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\balance-20261029T161240Z",
+  "completed_at_utc": "2026-10-29T16:12:52.092668+00:00",
+  "changed_files": [
+    "dashboard/account.py",
+    "dashboard/server.py",
+    "dashboard/index.html",
+    "tests/test_account_balance.py"
+  ],
+  "tests": 400,
+  "web_available": true,
+  "backend_restarted": false,
+  "api_config_unchanged": true,
+  "raw_records_and_strategy_unchanged": true,
+  "balance_read_query": "passed",
+  "key_usage_usd": 10.673538008,
+  "key_remaining_usd": 39.326461992
+}

@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 200,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 12,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L2",
+      "note": "FT:checked One defuse answers the escalated warning proportionately; the last Energy goes to Health recovery because a landmine that fires would drain the physical buffer, while Output has plateaued at 6 and Dignity is capped. Check Health and any risk follow-up before the next events.",
+      "call_id": "call_00_7YIaL3Qi3YJmEP4MLZF63819"
+    },
+    {
+      "month": 15,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L2",
+      "note": "FT:revised Skill learning cost Health (9->8) with no Skill gain, so Skill is now flat too (21) alongside Output 6 and Network 7: at L2 every growth stat is at its ceiling and only promotion lifts them. Spend the last Energy on Health recovery and use the main action for visibility, the documented re",
+      "call_id": "call_00_UnyTpY1NvtwFvA0D5S5Q1654"
+    },
+    {
+      "month": 21,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L3",
+      "note": "FT:checked Defuse is done for this quarter; the last Energy goes to Health recovery so the buffer is maximal if the warned buried risk fires, since Output is already 10 and Dignity is capped. Check Health and the risk follow-up before the next events.",
+      "call_id": "call_00_2m0SP68mXk7uVMEIQKp82324"
+    },
+    {
+      "month": 24,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L3",
+      "note": "FT:checked Defuse is done for this quarter; the last Energy goes to Health recovery so the buffer is full if the warned buried risk fires, since Output 11 is not the constraint and Dignity is capped. Check Health and the risk follow-up.",
+      "call_id": "call_00_Z2U8UrOvOyckXmHqd8pK6266"
+    },
+    {
+      "month": 27,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L3",
+      "note": "FT:checked The social push cost Health (9->7) and Dignity (10->9), and Health is the failure mode that ends a run, so repair it first before any growth spend; Output 16 and Network 21 are already strong. Check Health, then decide the remaining two Energy.",
+      "call_id": "call_00_GiEFrj42CFEoCHkpfnZW5124"
+    },
+    {
+      "month": 27,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L3",
+      "note": "FT:revised Report materials lifted Dignity to 10 but left Output at 16, so Output is again at its level ceiling; the last Energy fills the Health buffer (9->10) rather than a stat that may also be capped. Check Health, then pick a main whose gains are still live.",
+      "call_id": "call_00_U9Xe3x1YMo1O9ustyo975346"
+    },
+    {
+      "month": 30,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L4",
+      "note": "FT:checked Output is now 16 (two report blocks landed at L4), matching the manager's \"clearer results\" ask; the last Energy fills Health to 10 rather than a capped Dignity point, keeping the buffer maximal ahead of the next half-year. Check Health, then take the main action.",
+      "call_id": "call_00_nAx5SNsLt8tVnnPcLMML6376"
+    },
+    {
+      "month": 39,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L4",
+      "note": "FT:checked Skill learning landed (70->71) at the cost of one Health point; with the last Energy, Health 8 is the lowest buffer and blackout is a hard ending, so restore it to 10 rather than adding a Network point. Check Health, then take the main action.",
+      "call_id": "call_00_zvvH6jRWL0bV2k8QR9nr7641"
+    }
+  ],
+  "tool_name_mismatches": [
+    {
+      "month": 15,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_vrx86fYnwIhilV4NhNPE8542"
+    },
+    {
+      "month": 16,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_TJz46O25A20F6p5ktwPQ2593"
+    },
+    {
+      "month": 16,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_KXe9XzYCoduqaQmXSg7k3739"
+    },
+    {
+      "month": 16,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_2bpAKMrVSloUFnrnpq3I0491"
+    },
+    {
+      "month": 17,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_WdYyujha67uxCzbkykuu7434"
+    },
+    {
+      "month": 17,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_apJ4u7T3dNZjxrw9Ss070423"
+    },
+    {
+      "month": 17,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_VTonHzQwTVBrhtX9pZRF4799"
+    },
+    {
+      "month": 18,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_6ToG6hSedd4FNGZLdabz4037"
+    },
+    {
+      "month": 19,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_jaDkQSazWREvLbxTWPrI3875"
+    },
+    {
+      "month": 19,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_LTf2mdwqoMwNMW4uqOqS0224"
+    },
+    {
+      "month": 19,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_f2qfUKMAMOkgYqgE5Rmo5290"
+    },
+    {
+      "month": 20,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_Blfs3LEN5qVj7zAY1JVo0435"
+    },
+    {
+      "month": 20,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_dNiBphP1GuZVMOALfJ193632"
+    },
+    {
+      "month": 21,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_YoKPeTrbFMslMOmy6pHD0929"
+    },
+    {
+      "month": 22,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_8ZFCw2fUmI2MiyOhsY6o8591"
+    },
+    {
+      "month": 22,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_wa1DPonZ1qSIwwf2ltBM1104"
+    },
+    {
+      "month": 23,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_CqjJbENgmKR54QY5H5oj7152"
+    },
+    {
+      "month": 23,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_iJpVNhlDM8cVuxQiBdDw1802"
+    },
+    {
+      "month": 24,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_VnAjKHhvPOo1IPZmM7og7011"
+    },
+    {
+      "month": 25,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_jsICTJc8xZatw4X4xuYQ3995"
+    },
+    {
+      "month": 26,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_IB42eOyO9n5cFUbFcxLx5641"
+    },
+    {
+      "month": 28,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_QMhgcJpOkGi2mRPVD0cx6461"
+    },
+    {
+      "month": 29,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_vvZJpcPFCjRDc1W5koSj7402"
+    },
+    {
+      "month": 30,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_Wf0N992I5maWh79hJUOY6400"
+    },
+    {
+      "month": 31,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_rylmsjKcbXbV0JInXuby8062"
+    },
+    {
+      "month": 32,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_gU3U9vr6fbnsm5i7a3rq9248"
+    },
+    {
+      "month": 32,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_D5n7OGI9iuwcAu0bADGt1560"
+    },
+    {
+      "month": 33,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_mP1pfQfj3DIc4iMYnNHl0853"
+    },
+    {
+      "month": 34,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_l9YcTzBT3pMHgBXuqGnl0496"
+    },
+    {
+      "month": 35,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_awDeTEsjmPSwJi68sbeS5735"
+    },
+    {
+      "month": 37,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_7P2Ezdt86Wz9wveYSh1h8801"
+    },
+    {
+      "month": 39,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_6Plursfks5YPkOcv8yZb6827"
+    },
+    {
+      "month": 39,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_LLBGMtJnmiCb7ne8aYh59033"
+    },
+    {
+      "month": 42,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_htPyqNImRF9MATdZyLXu2029"
+    },
+    {
+      "month": 43,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_aHW9ZFvrLfmHm4wxhJ212342"
+    },
+    {
+      "month": 44,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_vr0sLyxS1nzUMO7OCb3f9054"
+    },
+    {
+      "month": 47,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_Zi5dnI5bZhWXmGbcGiTt3479"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

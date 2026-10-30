@@ -1,0 +1,109 @@
+{
+  "drive_session_id": "career-sim-runner-288324a6219d",
+  "session_id": "3b28ec7609cb436791fb2a522ed73224",
+  "status": "finished",
+  "action_calls": 104,
+  "tool_calls": 219,
+  "successful_actions": 102,
+  "last_month": 26,
+  "last_year": 3,
+  "stats": {
+    "health": 10,
+    "dignity": 8,
+    "skill": 45,
+    "network": 20,
+    "level": "L4",
+    "duration_in_level": 3,
+    "output": 13,
+    "wealth": 4,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "outcome": "eliminated",
+    "survival_months": 26,
+    "completed": false,
+    "quantitative_score": 35.46,
+    "competition_partial_score": 24.82,
+    "grade": "D",
+    "grade_meaning": "Mid-course exit — your resume gains a chapter you would rather skip; in interviews you say the role was not the right fit.",
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 4.0,
+        "normalized_score": 40.0,
+        "weight": 0.3,
+        "weighted_score": 12.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 4.0,
+        "normalized_score": 5.0,
+        "weight": 0.2,
+        "weighted_score": 1.0
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 18.0,
+        "normalized_score": 90.0,
+        "weight": 0.15,
+        "weighted_score": 13.5
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 45.0,
+        "normalized_score": 37.5,
+        "weight": 0.15,
+        "weighted_score": 5.62
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 10.0,
+        "normalized_score": 0.0,
+        "weight": 0.1,
+        "weighted_score": 0.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 20.0,
+        "normalized_score": 33.33,
+        "weight": 0.1,
+        "weighted_score": 3.33
+      }
+    ]
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-21T00:42:40.379013+00:00",
+  "usage": {
+    "input_tokens": 18340844,
+    "output_tokens": 34221,
+    "total_tokens": 18375065,
+    "total_cost": 0.0,
+    "cache_tokens": 18158720,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 18340844,
+        "output_tokens": 34221,
+        "total_tokens": 18375065,
+        "cache_tokens": 18158720,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-21T00:42:40.372787+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "Trust crisis — second major blow-up. The org says your trust credit is spent; time to take your talents elsewhere.",
+  "last_choice": 1,
+  "last_note": "Own the report if confronted: it was an organisational conflict-of-interest concern, not a personal attack.",
+  "termination_reason": null
+}

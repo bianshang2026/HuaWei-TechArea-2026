@@ -1,0 +1,21 @@
+# Decision rationale and validation limits
+
+## Problem addressed
+
+A role reference or persistent plan can preserve intent without improving actual choices. An agent may accept every attractive responsibility, call it impact before delivery, repeat menu-advertised gains and neglect the work or protection displaced. Neutral feedback alone does not explain whether promotion is possible; high grades and role changes are separate observations.
+
+## Proposed method
+
+Each material choice compares a current useful result, explicit costs, displaced work/protection and a verification condition against the strongest feasible alternative. The responsibility scale follows the observed role. Optional exposure can be valuable when supported and affordable; it is neither universally accepted nor banned. Weak delivery requires an attainable repair mechanism rather than more promises. Cooperation and relevant applied capability remain active, and concrete due risks are not erased by growth or praise.
+
+At an actual review, preserve the literal grade and observed role outcome, then revise the relevant mechanism. Develop early enough to apply a capability, bring commitments to a verifiable state before the actual last opportunity, and verify event order. A later allocation cannot retroactively repair a review that already occurred. As the known career horizon shortens, compare benefits that can actually materialise while preserving due protection and financial commitments.
+
+## Bounded feedback implementation
+
+Resource mode supplies one small public-stat snapshot for the next quarterly main decision. This adds actual interval feedback without requiring repeated reconstruction of old action histories. Lack of net progress calls for reassessment; it is not an isolated action return or a hidden promotion rule. Missing evidence remains unknown, role changes reset comparability, and goals retain separate units. The official host todo can retain this snapshot with the concise current-run plan.
+
+## Verification and uncertainty
+
+Offline tests cover snapshot bounds and invalid inputs, cross-run/future rejection, same-month/role-change distinctions, net-change calculations, input immutability, menu/state matching and source reproducibility. Public checkpoint fixtures test diagnostics only; historical story trajectories and answers are not embedded in the submitted Skills. Exact representation and core status/menu agreement are separate measurements, with full-input and semantic limits explicit.
+
+The official loop and scoring remain unchanged. No new paid simulation or model-driven performance comparison is claimed for this revision. Tests and saved plans do not guarantee model adherence, survival, promotion at any window, score or lower cost. Final submission validation still requires the English presentation.mp4.

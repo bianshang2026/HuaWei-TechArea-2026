@@ -1,0 +1,19 @@
+{
+  "status": "acknowledged",
+  "at_utc": "2026-10-27T21:14:03.450272+00:00",
+  "recovery_output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211309Z\\recovery-d83c4319",
+  "user_authorised": true,
+  "options": {
+    "kind": "resume",
+    "confirm_install": true,
+    "max_actions": 300,
+    "max_tool_calls": 1000,
+    "max_reported_tokens": 0,
+    "max_stalled_turns": 3,
+    "timeout_minutes": 120,
+    "idle_seconds": 180,
+    "no_progress_seconds": 600,
+    "update_before_run": false
+  },
+  "job_id": "ed874ccee413480ebbb2a495812a1bc5"
+}

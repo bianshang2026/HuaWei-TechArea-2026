@@ -1,0 +1,109 @@
+{
+  "drive_session_id": "career-sim-runner-a0a12a1f2fcf",
+  "session_id": "0702c8751dc84c5195edce4a75548e2f",
+  "status": "finished",
+  "action_calls": 203,
+  "tool_calls": 410,
+  "successful_actions": 203,
+  "last_month": 49,
+  "last_year": 5,
+  "stats": {
+    "health": 10,
+    "dignity": 10,
+    "skill": 98,
+    "network": 39,
+    "level": "L5",
+    "duration_in_level": 2,
+    "output": 26,
+    "wealth": 22,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "outcome": "completed",
+    "survival_months": 48,
+    "completed": true,
+    "quantitative_score": 63.27,
+    "competition_partial_score": 44.29,
+    "grade": "B",
+    "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 5.0,
+        "normalized_score": 50.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 22.1,
+        "normalized_score": 27.62,
+        "weight": 0.2,
+        "weighted_score": 5.53
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 20.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 98.0,
+        "normalized_score": 81.67,
+        "weight": 0.15,
+        "weighted_score": 12.25
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 1.0,
+        "normalized_score": 90.0,
+        "weight": 0.1,
+        "weighted_score": 9.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 39.0,
+        "normalized_score": 65.0,
+        "weight": 0.1,
+        "weighted_score": 6.5
+      }
+    ]
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-21T15:44:54.307315+00:00",
+  "usage": {
+    "input_tokens": 48594625,
+    "output_tokens": 66366,
+    "total_tokens": 48660991,
+    "total_cost": 0.0,
+    "cache_tokens": 48283648,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 48594625,
+        "output_tokens": 66366,
+        "total_tokens": 48660991,
+        "cache_tokens": 48283648,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-21T15:44:54.299767+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "Monthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。",
+  "last_choice": 6,
+  "last_note": "Final main action: Output is capped at 26, so mentorship gives the largest usable gain (Skill+1, Network+2) for the closing snapshot.",
+  "termination_reason": null
+}

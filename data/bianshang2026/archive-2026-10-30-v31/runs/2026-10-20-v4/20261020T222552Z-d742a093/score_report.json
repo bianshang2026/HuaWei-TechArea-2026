@@ -1,0 +1,88 @@
+{
+  "submission_name": "CareerSurvivor",
+  "submission_dir": "<PROJECT>\\solution",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-ed8a16947200",
+  "session_id": "e54136611a104dfc8ab1455c615263af",
+  "play_exit_code": 0,
+  "termination_reason": null,
+  "token_usage": {
+    "input_tokens": 49860129,
+    "output_tokens": 67869,
+    "total_tokens": 49927998,
+    "total_cost": 0.0,
+    "cache_tokens": 49550464,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 49860129,
+        "output_tokens": 67869,
+        "total_tokens": 49927998,
+        "cache_tokens": 49550464,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {
+    "competition_partial_score": 44.5,
+    "completed": true,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 50.0,
+        "raw_value": 5.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 27.62,
+        "raw_value": 22.1,
+        "weight": 0.2,
+        "weighted_score": 5.53
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 95.0,
+        "raw_value": 19.0,
+        "weight": 0.15,
+        "weighted_score": 14.25
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 84.17,
+        "raw_value": 101.0,
+        "weight": 0.15,
+        "weighted_score": 12.62
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 100.0,
+        "raw_value": 0.0,
+        "weight": 0.1,
+        "weighted_score": 10.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 61.67,
+        "raw_value": 37.0,
+        "weight": 0.1,
+        "weighted_score": 6.17
+      }
+    ],
+    "grade": "B",
+    "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+    "outcome": "completed",
+    "quantitative_score": 63.57,
+    "survival_months": 48
+  },
+  "output_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093",
+  "events_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\events-20261020T222552Z.jsonl",
+  "transcript_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\transcript-20261020T222552Z.log",
+  "scored_at": "2026-10-20T22:41:29.373906+00:00"
+}

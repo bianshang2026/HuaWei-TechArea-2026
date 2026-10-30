@@ -1,0 +1,103 @@
+{
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\decision-contract-20261022T153349Z",
+  "old_strategy_digest": "c46f6bd69d811c7a7d30c77d764813eeb45ba3ac2a4eac591771e941084eee36",
+  "new_strategy_digest": "c485d4374af5b322aa702e61b4a1096e8dd6e2333529944380ee0e8e488f8a24",
+  "changed_files": [
+    "career_sim_runner\\execution_guard.py",
+    "career_sim_runner\\guarded_mcp.py",
+    "career_sim_runner\\guard_config.py",
+    "career_sim_runner\\decision_review.py",
+    "career_sim_runner\\harness.py",
+    "career_sim_runner\\headless_play.py",
+    "career_sim_runner\\ws_client.py",
+    "tests\\test_execution_guard.py",
+    "tests\\test_guard_config.py",
+    "tests\\test_decision_review.py",
+    "tests\\test_runtime_evidence.py",
+    "scripts\\execution_guard_smoke.py",
+    "dashboard\\index.html",
+    "solution\\manifest.json",
+    "solution\\skills\\decision\\SKILL.md",
+    "solution\\README.md",
+    "solution\\design\\decision_report.md",
+    "solution\\design\\skills_design.md",
+    "solution\\design\\optimization_report.md"
+  ],
+  "new_model_calls": 0,
+  "new_score": null,
+  "validation": {
+    "pytest_passed": 165,
+    "new_tests": 16,
+    "ruff": "passed",
+    "official_stdio": "passed",
+    "official_validator": "overall_ok=True",
+    "backend_revision": "confirmed",
+    "installed_skill_files": "match",
+    "ui_html_and_js": "passed",
+    "new_model_calls": 0,
+    "new_score": null
+  },
+  "configuration_activated": true,
+  "iterations": [
+    {
+      "changed_files": [
+        "career_sim_runner\\ws_client.py"
+      ],
+      "time": "2026-10-22T16:20:07.052169+00:00"
+    },
+    {
+      "changed_files": [
+        "tests\\test_runtime_evidence.py"
+      ],
+      "time": "2026-10-22T16:21:04.109256+00:00"
+    },
+    {
+      "changed_files": [
+        "tests\\test_runtime_evidence.py"
+      ],
+      "time": "2026-10-22T16:21:52.278161+00:00"
+    },
+    {
+      "changed_files": [
+        "tests\\test_decision_review.py"
+      ],
+      "time": "2026-10-22T16:22:12.919309+00:00"
+    },
+    {
+      "changed_files": [
+        "scripts\\execution_guard_smoke.py"
+      ],
+      "time": "2026-10-22T16:24:13.371180+00:00"
+    },
+    {
+      "changed_files": [
+        "scripts\\execution_guard_smoke.py"
+      ],
+      "time": "2026-10-22T16:25:37.366594+00:00"
+    },
+    {
+      "changed_files": [
+        "dashboard\\index.html"
+      ],
+      "time": "2026-10-22T16:38:14.620650+00:00"
+    }
+  ],
+  "backend_current_revision_registered": true,
+  "execution_guard": {
+    "enabled": true,
+    "version": "execution-guard-1",
+    "implementation_sha256": "26e95ea6eb55df39e4a463c28e0b3f2d3f005ea17003efa3072498d1ed33b399",
+    "scope": "local_mcp_boundary",
+    "cloud_deployment_verified": false,
+    "decision_contract": "quarterly-review-1"
+  },
+  "installed_skill_files_match": true,
+  "instance_backup": "<PROJECT>\\.career_sim_runner\\change_backups\\decision-contract-20261022T153349Z\\activation",
+  "env_files_unchanged": true,
+  "installed_name": "CareerSurvivor v9: Evidence and Review Windows",
+  "web_serves_updated_ui": true,
+  "javascript_syntax_ok": true,
+  "official_overall_ok": true,
+  "finalized_at_utc": "2026-10-22T16:43:05.101212+00:00",
+  "raw_latest_events_hash_unchanged": true
+}

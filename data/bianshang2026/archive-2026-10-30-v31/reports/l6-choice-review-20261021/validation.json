@@ -1,0 +1,14 @@
+{
+  "recorded_at_utc": "2026-10-21T16:30:08.852103+00:00",
+  "source_run": "outputs/CareerSurvivor-RiskFirst/20261020T163144Z",
+  "verified_score": 72.46,
+  "source_events_sha256": "ddf2f0b23d332feface2ff7123771433f2f2c86ab635657c82661c32ed3d94fe",
+  "source_files_unchanged_from_public_ending_verification": true,
+  "accepted_actions": 203,
+  "unique_action_call_ids": 203,
+  "examples": 20,
+  "new_77_21_run_raw_logs_available": false,
+  "no_counterfactual_claim": true,
+  "paid_model_calls": 0,
+  "active_strategy_before": "fddb69c58da6a45de825594470ac6ef3f41f77b8e8cb1398b80bd4c5dcdf0e01"
+}

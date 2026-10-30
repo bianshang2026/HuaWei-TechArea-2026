@@ -1,0 +1,667 @@
+{
+  "requests": {
+    "transition": 0,
+    "dispatch": 0,
+    "batch": 0,
+    "review": 1,
+    "compact": 0,
+    "resource": 4
+  },
+  "returns": {
+    "transition": 0,
+    "dispatch": 0,
+    "batch": 0,
+    "review": 1,
+    "compact": 0,
+    "resource": 4
+  },
+  "main_actions": 2,
+  "main_actions_after_batch": 0,
+  "main_actions_without_batch": 2,
+  "main_actions_after_resource": 0,
+  "main_actions_without_resource": 2,
+  "resource_verified": [],
+  "resource_core_verified": [
+    [
+      "405800b93045491a9b3eae00f09aacc3",
+      3,
+      "L1",
+      "3ac1ee2f7cfb53a068a2016faf824b331c903dd1bcfb3c073f4237562daacb2f"
+    ],
+    [
+      "405800b93045491a9b3eae00f09aacc3",
+      6,
+      "L1",
+      "862f1f2bda206fc2187ec6c39d20f58c7aa59107d13783e7b12016b571f271c6"
+    ]
+  ],
+  "main_actions_after_core_resource": 2,
+  "main_actions_without_core_resource": 0,
+  "resource_returns_with_window_history": 3,
+  "unclassified_helper_requests": 0,
+  "pending": {},
+  "verified_months": [],
+  "context": {
+    "session_id": "405800b93045491a9b3eae00f09aacc3",
+    "month": 7,
+    "role": "L1",
+    "phase": "A drunk colleague at the Christmas party",
+    "decision_fingerprint": "292a24d1109498038dd81f2d72bc81e32f0016716a4a47dff7e1ad7f8b36bcd3",
+    "decision_core_fingerprint": "b68183b73a1b6dba81b1edd5086a032797f6ac1f1f5533fff26b7946b3236911"
+  },
+  "role_plan_requests": {
+    "requests": 3,
+    "matching_requests": 3,
+    "mismatched_requests": 0,
+    "main_with_current_plan_request": 2,
+    "main_without_current_plan_request": 0,
+    "review_revision": 1,
+    "context": {
+      "session_id": "405800b93045491a9b3eae00f09aacc3",
+      "role": "L1",
+      "month": 7,
+      "phase": "A drunk colleague at the Christmas party"
+    },
+    "seen_reviews": [
+      [
+        "405800b93045491a9b3eae00f09aacc3",
+        6,
+        "Half-year performance bonus (C): +0.075"
+      ]
+    ],
+    "request_only": true,
+    "last_request": {
+      "plan": {
+        "session_id": "405800b93045491a9b3eae00f09aacc3",
+        "role": "L1",
+        "month": 6,
+        "delivery": "Produce concrete visible wins (output evidence), not just effort; CI suite live is a win to protect.",
+        "capability": "Skill 9; apply it to finish visible deliverables.",
+        "cooperation": "Network dropped to 2; peer gave context to boss; rebuild relationships and support new joiners.",
+        "protection": "Health 7 ok; no specific risk. Watch output slippage from displaced projects.",
+        "feedback": "Grade C at month 6: 'don't look like someone who works hard and never wins. Same bar in six months.'",
+        "reassess": "Next formal review at month 12; material new evidence.",
+        "resource_window": {
+          "schema_version": 1,
+          "session_id": "405800b93045491a9b3eae00f09aacc3",
+          "role": "L1",
+          "month": 3,
+          "stats": {
+            "health": 7,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "output": 3,
+            "wealth": 1,
+            "energy": 0
+          }
+        }
+      },
+      "matched": true,
+      "review_revision": 1
+    }
+  },
+  "last_window_progress": {
+    "status": "same_role_interval",
+    "interval_only": true,
+    "single_action_effect_identified": false,
+    "independently_authenticated": false,
+    "net_changes": {
+      "health": -1,
+      "dignity": 0,
+      "skill": 0,
+      "network": 0,
+      "output": 0,
+      "wealth": 1,
+      "energy": 0
+    },
+    "nonpositive_goals": [
+      "output",
+      "network",
+      "skill"
+    ],
+    "reassessment_requested": true,
+    "from_month": 3,
+    "to_month": 6,
+    "month_span": 3,
+    "before_role": "L1",
+    "after_role": "L1",
+    "notice": "All intervening choices and settlements may contribute; compare another feasible mechanism or justify the current purpose. No action ban, role cap, hidden threshold, confirmed execution or risk clearance follows."
+  },
+  "processed": [
+    [
+      "auxiliary_tool_result",
+      "call_0a218101dd9c4096ad9a3e19"
+    ],
+    [
+      "auxiliary_tool_result",
+      "call_1a8af53ede2144d18db74cda"
+    ],
+    [
+      "auxiliary_tool_result",
+      "call_4a9327af5b16481bafc17839"
+    ],
+    [
+      "auxiliary_tool_result",
+      "call_4db294762c024f649bb00066"
+    ],
+    [
+      "auxiliary_tool_result",
+      "call_80841063cdcc4462a571e658"
+    ],
+    [
+      "tool_call",
+      "call_03afe72ab16043a7a55ecc7b"
+    ],
+    [
+      "tool_call",
+      "call_06b6fa84d9b2442994ae9381"
+    ],
+    [
+      "tool_call",
+      "call_07a96a0cca204b63ac491d16"
+    ],
+    [
+      "tool_call",
+      "call_0a218101dd9c4096ad9a3e19"
+    ],
+    [
+      "tool_call",
+      "call_0be036009e5e4ece95025106"
+    ],
+    [
+      "tool_call",
+      "call_127855041b554451be811373"
+    ],
+    [
+      "tool_call",
+      "call_131214662e6d4d82844c086e"
+    ],
+    [
+      "tool_call",
+      "call_14ff262e6c0b461fbad0b485"
+    ],
+    [
+      "tool_call",
+      "call_15b0902c43fb488b9e3391f9"
+    ],
+    [
+      "tool_call",
+      "call_1722c8ebaa3e475597025d79"
+    ],
+    [
+      "tool_call",
+      "call_1a8af53ede2144d18db74cda"
+    ],
+    [
+      "tool_call",
+      "call_2063c0f185004f9ea65c2b04"
+    ],
+    [
+      "tool_call",
+      "call_21f310a430864996acc37f2d"
+    ],
+    [
+      "tool_call",
+      "call_290b19401bdb4538bfb47d85"
+    ],
+    [
+      "tool_call",
+      "call_3106b14f75b840cf971bc938"
+    ],
+    [
+      "tool_call",
+      "call_3120160c4c17441d9e1bf741"
+    ],
+    [
+      "tool_call",
+      "call_4145b2cd310b41758ad4fc2d"
+    ],
+    [
+      "tool_call",
+      "call_41f85154148545f38e8fb4e6"
+    ],
+    [
+      "tool_call",
+      "call_43b6340509e74efaae988d12"
+    ],
+    [
+      "tool_call",
+      "call_4590071d790c4efebcc16759"
+    ],
+    [
+      "tool_call",
+      "call_4a9327af5b16481bafc17839"
+    ],
+    [
+      "tool_call",
+      "call_4db294762c024f649bb00066"
+    ],
+    [
+      "tool_call",
+      "call_4dfec117ff234348a0cab816"
+    ],
+    [
+      "tool_call",
+      "call_51a3e2bbf4704074836258f2"
+    ],
+    [
+      "tool_call",
+      "call_52166563193c41d3af1c7e68"
+    ],
+    [
+      "tool_call",
+      "call_559bde2f91a74d3581479f54"
+    ],
+    [
+      "tool_call",
+      "call_5701218668014cffa2071ea0"
+    ],
+    [
+      "tool_call",
+      "call_6a4ab064117249828631b3d9"
+    ],
+    [
+      "tool_call",
+      "call_6d18b7b9a38f4dbb8f99bc4e"
+    ],
+    [
+      "tool_call",
+      "call_759c0fa3c4674fb385433014"
+    ],
+    [
+      "tool_call",
+      "call_77f3f7bd52794dffa2ebdd25"
+    ],
+    [
+      "tool_call",
+      "call_79deca4491be4eddbc383084"
+    ],
+    [
+      "tool_call",
+      "call_7a8bf455429945b29696a230"
+    ],
+    [
+      "tool_call",
+      "call_80450ac5ba64487695a8631b"
+    ],
+    [
+      "tool_call",
+      "call_80841063cdcc4462a571e658"
+    ],
+    [
+      "tool_call",
+      "call_86c35e2b3e964e7b80290826"
+    ],
+    [
+      "tool_call",
+      "call_86f8a715ebf642998ebb6b83"
+    ],
+    [
+      "tool_call",
+      "call_8dfe7395afef4295bc2e986a"
+    ],
+    [
+      "tool_call",
+      "call_923fc0df8ca94e0bbb354639"
+    ],
+    [
+      "tool_call",
+      "call_932f98d11ca747ed9dd45579"
+    ],
+    [
+      "tool_call",
+      "call_945c8c3669c147beab59bda8"
+    ],
+    [
+      "tool_call",
+      "call_9b25742dc5a043eabb873e06"
+    ],
+    [
+      "tool_call",
+      "call_9c4044729e6f4c379c463dce"
+    ],
+    [
+      "tool_call",
+      "call_9f7409b7798a428a8ed6d501"
+    ],
+    [
+      "tool_call",
+      "call_a38416d41d984fdb9cddafbc"
+    ],
+    [
+      "tool_call",
+      "call_a38424c9453646e5ac074669"
+    ],
+    [
+      "tool_call",
+      "call_a9d9df8f52da46018bc776f3"
+    ],
+    [
+      "tool_call",
+      "call_aeb37bbd41a148e99f1d66a8"
+    ],
+    [
+      "tool_call",
+      "call_b1d542bf7efb42efb143b82b"
+    ],
+    [
+      "tool_call",
+      "call_b4a89d0534f84af4a0218ecf"
+    ],
+    [
+      "tool_call",
+      "call_be03a1fcb79647b2ae00a45e"
+    ],
+    [
+      "tool_call",
+      "call_c3384c10f5c7422e9841f2c4"
+    ],
+    [
+      "tool_call",
+      "call_ccf2266c21c346658846b1db"
+    ],
+    [
+      "tool_call",
+      "call_d0c683569a284bb4876c9e07"
+    ],
+    [
+      "tool_call",
+      "call_d43c741c4d7e4325897ec6cb"
+    ],
+    [
+      "tool_call",
+      "call_d54b1fed85f5403b85aa5a2e"
+    ],
+    [
+      "tool_call",
+      "call_d7b3c186c8064085991d3587"
+    ],
+    [
+      "tool_call",
+      "call_e0b54f0cea7e42c6ac1c805c"
+    ],
+    [
+      "tool_call",
+      "call_e1b881947b3046c1907ab3ca"
+    ],
+    [
+      "tool_call",
+      "call_e3dd6c52416846549d11e67f"
+    ],
+    [
+      "tool_call",
+      "call_e4dc280c98174ca39cdb8650"
+    ],
+    [
+      "tool_call",
+      "call_e5471de65d9143179a0a61a8"
+    ],
+    [
+      "tool_call",
+      "call_e55ebed41ea34e89812d7e54"
+    ],
+    [
+      "tool_call",
+      "call_e713ceb149c048f2897532a1"
+    ],
+    [
+      "tool_call",
+      "call_ef1dade28138424bb7baa4ad"
+    ],
+    [
+      "tool_call",
+      "call_efd7484e4eb446d4bd6b7b86"
+    ],
+    [
+      "tool_call",
+      "call_f21f80fd52754a5181833748"
+    ],
+    [
+      "tool_call",
+      "call_f3aa11c481a348fd94ea30b9"
+    ],
+    [
+      "tool_call",
+      "call_f4ee0f8d91b04dde89def14b"
+    ],
+    [
+      "tool_call",
+      "call_f7a6192b697d4145b642a7a7"
+    ],
+    [
+      "tool_result",
+      "call_03afe72ab16043a7a55ecc7b"
+    ],
+    [
+      "tool_result",
+      "call_07a96a0cca204b63ac491d16"
+    ],
+    [
+      "tool_result",
+      "call_0be036009e5e4ece95025106"
+    ],
+    [
+      "tool_result",
+      "call_127855041b554451be811373"
+    ],
+    [
+      "tool_result",
+      "call_131214662e6d4d82844c086e"
+    ],
+    [
+      "tool_result",
+      "call_14ff262e6c0b461fbad0b485"
+    ],
+    [
+      "tool_result",
+      "call_15b0902c43fb488b9e3391f9"
+    ],
+    [
+      "tool_result",
+      "call_2063c0f185004f9ea65c2b04"
+    ],
+    [
+      "tool_result",
+      "call_21f310a430864996acc37f2d"
+    ],
+    [
+      "tool_result",
+      "call_290b19401bdb4538bfb47d85"
+    ],
+    [
+      "tool_result",
+      "call_3120160c4c17441d9e1bf741"
+    ],
+    [
+      "tool_result",
+      "call_4145b2cd310b41758ad4fc2d"
+    ],
+    [
+      "tool_result",
+      "call_41f85154148545f38e8fb4e6"
+    ],
+    [
+      "tool_result",
+      "call_43b6340509e74efaae988d12"
+    ],
+    [
+      "tool_result",
+      "call_4590071d790c4efebcc16759"
+    ],
+    [
+      "tool_result",
+      "call_4dfec117ff234348a0cab816"
+    ],
+    [
+      "tool_result",
+      "call_51a3e2bbf4704074836258f2"
+    ],
+    [
+      "tool_result",
+      "call_52166563193c41d3af1c7e68"
+    ],
+    [
+      "tool_result",
+      "call_559bde2f91a74d3581479f54"
+    ],
+    [
+      "tool_result",
+      "call_5701218668014cffa2071ea0"
+    ],
+    [
+      "tool_result",
+      "call_6a4ab064117249828631b3d9"
+    ],
+    [
+      "tool_result",
+      "call_759c0fa3c4674fb385433014"
+    ],
+    [
+      "tool_result",
+      "call_77f3f7bd52794dffa2ebdd25"
+    ],
+    [
+      "tool_result",
+      "call_79deca4491be4eddbc383084"
+    ],
+    [
+      "tool_result",
+      "call_7a8bf455429945b29696a230"
+    ],
+    [
+      "tool_result",
+      "call_80450ac5ba64487695a8631b"
+    ],
+    [
+      "tool_result",
+      "call_86c35e2b3e964e7b80290826"
+    ],
+    [
+      "tool_result",
+      "call_86f8a715ebf642998ebb6b83"
+    ],
+    [
+      "tool_result",
+      "call_8dfe7395afef4295bc2e986a"
+    ],
+    [
+      "tool_result",
+      "call_923fc0df8ca94e0bbb354639"
+    ],
+    [
+      "tool_result",
+      "call_932f98d11ca747ed9dd45579"
+    ],
+    [
+      "tool_result",
+      "call_945c8c3669c147beab59bda8"
+    ],
+    [
+      "tool_result",
+      "call_9b25742dc5a043eabb873e06"
+    ],
+    [
+      "tool_result",
+      "call_9c4044729e6f4c379c463dce"
+    ],
+    [
+      "tool_result",
+      "call_9f7409b7798a428a8ed6d501"
+    ],
+    [
+      "tool_result",
+      "call_a38416d41d984fdb9cddafbc"
+    ],
+    [
+      "tool_result",
+      "call_a38424c9453646e5ac074669"
+    ],
+    [
+      "tool_result",
+      "call_a9d9df8f52da46018bc776f3"
+    ],
+    [
+      "tool_result",
+      "call_aeb37bbd41a148e99f1d66a8"
+    ],
+    [
+      "tool_result",
+      "call_be03a1fcb79647b2ae00a45e"
+    ],
+    [
+      "tool_result",
+      "call_c3384c10f5c7422e9841f2c4"
+    ],
+    [
+      "tool_result",
+      "call_ccf2266c21c346658846b1db"
+    ],
+    [
+      "tool_result",
+      "call_d0c683569a284bb4876c9e07"
+    ],
+    [
+      "tool_result",
+      "call_d43c741c4d7e4325897ec6cb"
+    ],
+    [
+      "tool_result",
+      "call_d54b1fed85f5403b85aa5a2e"
+    ],
+    [
+      "tool_result",
+      "call_d7b3c186c8064085991d3587"
+    ],
+    [
+      "tool_result",
+      "call_e0b54f0cea7e42c6ac1c805c"
+    ],
+    [
+      "tool_result",
+      "call_e3dd6c52416846549d11e67f"
+    ],
+    [
+      "tool_result",
+      "call_e4dc280c98174ca39cdb8650"
+    ],
+    [
+      "tool_result",
+      "call_e5471de65d9143179a0a61a8"
+    ],
+    [
+      "tool_result",
+      "call_e55ebed41ea34e89812d7e54"
+    ],
+    [
+      "tool_result",
+      "call_e713ceb149c048f2897532a1"
+    ],
+    [
+      "tool_result",
+      "call_ef1dade28138424bb7baa4ad"
+    ],
+    [
+      "tool_result",
+      "call_efd7484e4eb446d4bd6b7b86"
+    ],
+    [
+      "tool_result",
+      "call_f21f80fd52754a5181833748"
+    ],
+    [
+      "tool_result",
+      "call_f3aa11c481a348fd94ea30b9"
+    ],
+    [
+      "tool_result",
+      "call_f4ee0f8d91b04dde89def14b"
+    ],
+    [
+      "tool_result",
+      "call_f7a6192b697d4145b642a7a7"
+    ]
+  ],
+  "local_observer_only": true,
+  "notice": "Observed requests and structured outputs; not proof of all inputs, adherence or an official runtime interceptor"
+}

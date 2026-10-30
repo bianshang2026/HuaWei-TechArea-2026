@@ -1,0 +1,109 @@
+{
+  "drive_session_id": "career-sim-runner-b22f6c58c91b",
+  "session_id": "d4857279211348149a1d8d8f83db0357",
+  "status": "finished",
+  "action_calls": 212,
+  "tool_calls": 428,
+  "successful_actions": 202,
+  "last_month": 49,
+  "last_year": 5,
+  "stats": {
+    "health": 10,
+    "dignity": 10,
+    "skill": 91,
+    "network": 36,
+    "level": "L4",
+    "duration_in_level": 20,
+    "output": 24,
+    "wealth": 16,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "outcome": "completed",
+    "survival_months": 48,
+    "completed": true,
+    "quantitative_score": 58.48,
+    "competition_partial_score": 40.93,
+    "grade": "C",
+    "grade_meaning": "Barely hanging on — not being cut counts as a win; bonus barely covers delivery dinners. Round two starts now.",
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 4.0,
+        "normalized_score": 40.0,
+        "weight": 0.3,
+        "weighted_score": 12.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 16.4,
+        "normalized_score": 20.5,
+        "weight": 0.2,
+        "weighted_score": 4.1
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 20.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 91.0,
+        "normalized_score": 75.83,
+        "weight": 0.15,
+        "weighted_score": 11.37
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 0.0,
+        "normalized_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 36.0,
+        "normalized_score": 60.0,
+        "weight": 0.1,
+        "weighted_score": 6.0
+      }
+    ]
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-20T19:36:36.268922+00:00",
+  "usage": {
+    "input_tokens": 51528276,
+    "output_tokens": 67706,
+    "total_tokens": 51595982,
+    "total_cost": 0.0,
+    "cache_tokens": 51213440,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 51528276,
+        "output_tokens": 67706,
+        "total_tokens": 51595982,
+        "cache_tokens": 51213440,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-20T19:36:36.263958+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "Monthly base salary: +0.7 (L4)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+  "last_choice": 6,
+  "last_note": "Final main action: mentorship adds Network+2 (weighted, and only 36) plus Skill+1. Key project's Output+2 carries no ending weight, so this is the better marginal gain.",
+  "termination_reason": null
+}

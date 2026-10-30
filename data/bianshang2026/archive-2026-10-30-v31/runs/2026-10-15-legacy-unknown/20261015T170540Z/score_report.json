@@ -1,0 +1,86 @@
+{
+  "submission_name": "CareerSurvivor",
+  "submission_dir": "<PROJECT>\\solution",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-2c3ea41da182",
+  "session_id": "c53e7c49e8304840a6bf839273966f5a",
+  "play_exit_code": 0,
+  "termination_reason": null,
+  "token_usage": {
+    "input_tokens": 61363416,
+    "output_tokens": 111270,
+    "total_tokens": 61474686,
+    "total_cost": 0.0,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 61363416,
+        "output_tokens": 111270,
+        "total_tokens": 61474686,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {
+    "competition_partial_score": 49.11,
+    "completed": true,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 50.0,
+        "raw_value": 5.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 42.88,
+        "raw_value": 34.3,
+        "weight": 0.2,
+        "weighted_score": 8.58
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 95.0,
+        "raw_value": 19.0,
+        "weight": 0.15,
+        "weighted_score": 14.25
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 100.0,
+        "raw_value": 131.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 90.0,
+        "raw_value": 1.0,
+        "weight": 0.1,
+        "weighted_score": 9.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 83.33,
+        "raw_value": 50.0,
+        "weight": 0.1,
+        "weighted_score": 8.33
+      }
+    ],
+    "grade": "A",
+    "grade_meaning": "Steady climb — promotions and pay bumps are on track; in mid-year reviews your manager finally says your name without hesitation.",
+    "outcome": "completed",
+    "quantitative_score": 70.16,
+    "survival_months": 48
+  },
+  "output_dir": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z",
+  "events_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z\\events-20261015T170540Z.jsonl",
+  "transcript_log": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z\\transcript-20261015T170540Z.log",
+  "scored_at": "2026-10-15T17:25:12.005371+00:00"
+}

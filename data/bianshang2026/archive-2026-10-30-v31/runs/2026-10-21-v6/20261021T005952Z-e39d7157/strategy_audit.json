@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 171,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 9,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L2",
+      "note": "CORRECT evidence=2nd report materials gave Output 6->6 zero gain; revoke=reports keep stacking Output; change=Health+2 verifiable buffer instead.",
+      "call_id": "call_00_clFyGgWPBSvwjeGpNFcx1379"
+    },
+    {
+      "month": 18,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L2",
+      "note": "Output now at the observed 6 ceiling; last energy on Health recovery (9->10) instead of a likely-zero report block.",
+      "call_id": "call_00_dLDmq2wgkqFhZOMYiD5E9877"
+    },
+    {
+      "month": 21,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L2",
+      "note": "Output at 6 ceiling; last energy to Health 9->10 so the review month is entered with no survival risk.",
+      "call_id": "call_00_2VPG9VcDkPyZAkB7gpDF2146"
+    },
+    {
+      "month": 27,
+      "action": "Health recovery",
+      "before": 8,
+      "level": "L3",
+      "note": "Output 7->9 confirmed; last energy to Health 8->10 so the review month is entered with full survival buffer.",
+      "call_id": "call_00_SSca0QBDBrHYGh6XHkgZ4214"
+    },
+    {
+      "month": 39,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L4",
+      "note": "Output 19->21 confirmed; last energy to Health 9->10 so the review month and final stretch carry no survival risk.",
+      "call_id": "call_00_VpyZmCxPjwH0lTfq96CX8130"
+    }
+  ],
+  "tool_name_mismatches": [
+    {
+      "month": 5,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_BWBCM3QqqevRwVkRd5GK9679"
+    },
+    {
+      "month": 19,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_Ndzgbfguo7525wUTSWru6656"
+    },
+    {
+      "month": 28,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_GDeetOMOW42K755COgHF6949"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

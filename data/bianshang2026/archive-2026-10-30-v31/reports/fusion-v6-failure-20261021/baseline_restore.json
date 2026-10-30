@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-10-21T02:20:49.979583+01:00",
+  "active_strategy": "Fusion v2 (restored exact historical snapshot)",
+  "active_digest": "c46f6bd69d811c7a7d30c77d764813eeb45ba3ac2a4eac591771e941084eee36",
+  "source_run": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c",
+  "archived_experimental_solution": "<PROJECT>\\strategy_candidates\\fusion-v6-86ea2795",
+  "restored_run_score": 70.67,
+  "restored_run_survival_months": 48,
+  "new_paid_runs_started": 0,
+  "stability_proven": false,
+  "validation": {
+    "pytest_failed": 0,
+    "official_validation_overall_ok": true,
+    "includes_archived_experimental_checker_tests": true,
+    "pytest_passed": 118,
+    "ruff_passed": true
+  }
+}

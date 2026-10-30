@@ -1,0 +1,42 @@
+{
+  "source_folders": 34,
+  "distinct_sessions": 32,
+  "paired_actions": 4955,
+  "story_actions": 3595,
+  "matched_groups": 2086,
+  "different_choice_groups": 84,
+  "same_choice_groups": 871,
+  "environments": {
+    "engine=1.0.4;data=1.0.4": {
+      "sessions": 2,
+      "story_actions": 78,
+      "groups": 75,
+      "different_choice_groups": 0
+    },
+    "engine=1.0.5;data=1.0.5": {
+      "sessions": 12,
+      "story_actions": 1376,
+      "groups": 729,
+      "different_choice_groups": 38
+    },
+    "engine=1.0.6;data=1.0.8": {
+      "sessions": 8,
+      "story_actions": 910,
+      "groups": 569,
+      "different_choice_groups": 16
+    },
+    "engine=?;data=?": {
+      "sessions": 10,
+      "story_actions": 1231,
+      "groups": 713,
+      "different_choice_groups": 30
+    }
+  },
+  "excluded_conflicts": [],
+  "issues": {
+    "rejected_action": 2,
+    "accepted_without_followup": 2,
+    "multiple_accepted_before_observe": 1
+  },
+  "folders_without_session": []
+}

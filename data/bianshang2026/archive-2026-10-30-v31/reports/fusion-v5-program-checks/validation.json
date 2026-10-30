@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-10-20T23:19:00.357736+00:00",
+  "version": "Fusion v5",
+  "strategy_digest": "3f374a44d2a6041bd1a164003ae7ed041240e1fd825f8c253f29050453d280bb",
+  "pytest": {
+    "passed": 108,
+    "failed": 0,
+    "warnings": 2
+  },
+  "ruff": "passed",
+  "official_validation_overall_ok": true,
+  "model_game_runs_started": 0,
+  "live_model_compliance_verified": false,
+  "score_improvement_verified": false,
+  "integration": "public MCP stream -> snapshot checker -> session feedback file -> Agent read instruction",
+  "local_automatic_adapter_in_skill_only_cloud_submission": false,
+  "portable_request_cli_verified": true,
+  "limitations": [
+    "Feedback does not intercept tool execution.",
+    "File/script calls may consume additional model tokens.",
+    "Local automatic adapter is not automatically installed by cloud Skill submission."
+  ]
+}

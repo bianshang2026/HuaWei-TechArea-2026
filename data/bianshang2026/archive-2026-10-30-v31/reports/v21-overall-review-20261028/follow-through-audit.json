@@ -1,0 +1,15 @@
+{
+  "action_requests": 237,
+  "accepted_actions": 200,
+  "follow_through_read_requests": 1,
+  "accepted_labels": {
+    "checked": 190,
+    "revised": 10,
+    "uncertain": 0
+  },
+  "missing_labels": [],
+  "trace_coverage": 1.0,
+  "policy_adherence_measured": false,
+  "model_calls": 0,
+  "limitation": "Trace coverage and read requests do not prove review, correctness, or adherence."
+}

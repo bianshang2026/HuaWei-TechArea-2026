@@ -1,0 +1,27 @@
+{
+  "status": "loaded_as_default_unvalidated_model_execution",
+  "candidate": "<PROJECT>\\strategy_candidates\\v31-grounded-ownership-20261030",
+  "candidate_digest": "add556279a1735c201d3da3f05d257fd1b3a68f770d556511e4a3951b9785146",
+  "previous_default_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+  "related_offline_tests": 71,
+  "public_replay_cases": 6,
+  "candidate_real_execution": "not_tested",
+  "candidate_promotion_effect": "not_tested",
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\grounded-v31-20261030T142825Z",
+  "official_final_pending": [
+    "presentation.mp4"
+  ],
+  "default_and_install_unchanged": false,
+  "default_version": "v31",
+  "installed_verification": {
+    "verified": true,
+    "design_name": "CareerSurvivor v31: Grounded judgement, tact and project ownership",
+    "strategy_digest": "add556279a1735c201d3da3f05d257fd1b3a68f770d556511e4a3951b9785146",
+    "files_verified": 20,
+    "identity_verified": true,
+    "model_calls": 0
+  },
+  "activation_report": "<PROJECT>\\docs\\v31-activation-20261030\\activation.json"
+}

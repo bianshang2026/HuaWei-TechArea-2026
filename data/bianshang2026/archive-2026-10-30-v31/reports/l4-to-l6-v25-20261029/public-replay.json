@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "complete_original_main_menus_passed": 207,
+  "reconstructed_subsets_rejected": 8,
+  "consistent_count_not_authenticated": 6,
+  "rejected_source_lines": [
+    378,
+    436,
+    490,
+    590,
+    694,
+    748,
+    798,
+    856
+  ],
+  "model_calls": 0,
+  "game_calls": 0,
+  "generated_code_executed": false,
+  "strategic_effect_tested": false
+}

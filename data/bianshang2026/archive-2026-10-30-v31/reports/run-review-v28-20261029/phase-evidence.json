@@ -1,0 +1,155 @@
+{
+  "source": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T233301Z\\0d193766\\events-20261029T233301Z-2836fec3.jsonl",
+  "rows": [
+    {
+      "line": 94,
+      "event": {
+        "seq": 94,
+        "ts": "2026-10-29T23:40:14.303774+00:00",
+        "kind": "tool_result",
+        "payload": {
+          "event_type": "chat.tool_result",
+          "result": "{'result': '{\"current_state\":{\"time\":{\"current_month\":6,\"current_quarter\":2,\"current_year\":1},\"status\":{\"health\":7,\"dignity\":10,\"skill\":9,\"network\":3,\"level\":\"L1\",\"duration_in_level\":6,\"output\":0,\"wealth\":2,\"energy\":3},\"simulation_flags\":{\"alive\":true,\"failed\":false,\"failure_reason\":null},\"session_id\":\"c71f7c61e2b14d92a18d2a41072d1dfa\",\"available_choice_count\":8},\"current_event\":{\"title\":\"Quarterly energy allocation\",\"description\":\"A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.\",\"rules\":[\"Energy budget is 3 points; combinations over budget are invalid.\",\"The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.\",\"Unused Energy does not carry to the next quarter.\",\"Status updates stack from each selected action’s status_updates.\"],\"max_selections\":3,\"remaining_energy\":3,\"energy_budget\":3},\"choices\":[{\"choice\":1,\"action\":\"High-intensity work\",\"description\":\"Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.\",\"energy_cost\":2,\"status_updates\":{\"Output\":2,\"Health\":-1,\"Dignity\":-1,\"HiddenRisk\":1}},{\"choice\":2,\"action\":\"Skill learning\",\"description\":\"Spend time learning. Skill rises for the long run, but you are tired in the short term.\",\"energy_cost\":2,\"status_updates\":{\"Skill\":1,\"Health\":-1}},{\"choice\":3,\"action\":\"Network maintenance\",\"description\":\"Keep up relationships inside and outside the team. Network and Dignity rise slightly.\",\"energy_cost\":1,\"status_updates\":{\"Network\":1,\"Dignity\":1}},{\"choice\":4,\"action\":\"Defuse legacy risk\",\"description\":\"Clear up old problems before they bite. HiddenRisk goes down.\",\"energy_cost\":2,\"status_updates\":{\"HiddenRisk\":-1}},{\"choice\":5,\"action\":\"Mental recovery\",\"description\":\"Take time to reset. Dignity gets a solid boost.\",\"energy_cost\":1,\"status_updates\":{\"Dignity\":2}},{\"choice\":6,\"action\":\"Health recovery\",\"description\":\"Rest and recover. Health gets a solid boost.\",\"energy_cost\":1,\"status_updates\":{\"Health\":2}},{\"choice\":7,\"action\":\"Prepare report materials\",\"description\":\"Write up your visible wins early. Output and Dignity rise a little.\",\"energy_cost\":1,\"status_updates\":{\"Output\":1,\"Dignity\":1}},{\"choice\":8,\"action\":\"Reserve energy (no action)\",\"description\":\"Leave the rest of your Energy unused this quarter. It does not roll over.\",\"energy_cost\":0,\"status_updates\":{}}],\"events\":\"\"}'}",
+          "tool_name": "mcp_career-emulator-engine_observe",
+          "tool_call_id": "call_00_eoyg7ljk1y5xt9l1suo6q3rj",
+          "raw_output": {
+            "result": "{\"current_state\":{\"time\":{\"current_month\":6,\"current_quarter\":2,\"current_year\":1},\"status\":{\"health\":7,\"dignity\":10,\"skill\":9,\"network\":3,\"level\":\"L1\",\"duration_in_level\":6,\"output\":0,\"wealth\":2,\"energy\":3},\"simulation_flags\":{\"alive\":true,\"failed\":false,\"failure_reason\":null},\"session_id\":\"c71f7c61e2b14d92a18d2a41072d1dfa\",\"available_choice_count\":8},\"current_event\":{\"title\":\"Quarterly energy allocation\",\"description\":\"A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.\",\"rules\":[\"Energy budget is 3 points; combinations over budget are invalid.\",\"The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.\",\"Unused Energy does not carry to the next quarter.\",\"Status updates stack from each selected action’s status_updates.\"],\"max_selections\":3,\"remaining_energy\":3,\"energy_budget\":3},\"choices\":[{\"choice\":1,\"action\":\"High-intensity work\",\"description\":\"Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.\",\"energy_cost\":2,\"status_updates\":{\"Output\":2,\"Health\":-1,\"Dignity\":-1,\"HiddenRisk\":1}},{\"choice\":2,\"action\":\"Skill learning\",\"description\":\"Spend time learning. Skill rises for the long run, but you are tired in the short term.\",\"energy_cost\":2,\"status_updates\":{\"Skill\":1,\"Health\":-1}},{\"choice\":3,\"action\":\"Network maintenance\",\"description\":\"Keep up relationships inside and outside the team. Network and Dignity rise slightly.\",\"energy_cost\":1,\"status_updates\":{\"Network\":1,\"Dignity\":1}},{\"choice\":4,\"action\":\"Defuse legacy risk\",\"description\":\"Clear up old problems before they bite. HiddenRisk goes down.\",\"energy_cost\":2,\"status_updates\":{\"HiddenRisk\":-1}},{\"choice\":5,\"action\":\"Mental recovery\",\"description\":\"Take time to reset. Dignity gets a solid boost.\",\"energy_cost\":1,\"status_updates\":{\"Dignity\":2}},{\"choice\":6,\"action\":\"Health recovery\",\"description\":\"Rest and recover. Health gets a solid boost.\",\"energy_cost\":1,\"status_updates\":{\"Health\":2}},{\"choice\":7,\"action\":\"Prepare report materials\",\"description\":\"Write up your visible wins early. Output and Dignity rise a little.\",\"energy_cost\":1,\"status_updates\":{\"Output\":1,\"Dignity\":1}},{\"choice\":8,\"action\":\"Reserve energy (no action)\",\"description\":\"Leave the rest of your Energy unused this quarter. It does not roll over.\",\"energy_cost\":0,\"status_updates\":{}}],\"events\":\"\"}"
+          }
+        }
+      }
+    },
+    {
+      "line": 95,
+      "event": {
+        "seq": 95,
+        "ts": "2026-10-29T23:40:20.103639+00:00",
+        "kind": "tool_call",
+        "payload": {
+          "event_type": "chat.tool_call",
+          "tool_call": {
+            "name": "mcp_career-emulator-engine_take_action",
+            "arguments": "{\"choice\": 2, \"notes\": \"Q3 energy: Skill learning (Skill 9 -> 10, Health 7 -> 6). My output is thin and the half-year review was a C; Skill is the durable lever for L1->L2.\", \"session_id\": \"c71f7c61e2b14d92a18d2a41072d1dfa\"}",
+            "tool_call_id": "call_00_1cz9jtvvjuzisjb8grspmkcm"
+          }
+        }
+      }
+    },
+    {
+      "line": 96,
+      "event": {
+        "seq": 96,
+        "ts": "2026-10-29T23:40:20.161764+00:00",
+        "kind": "tool_result",
+        "payload": {
+          "event_type": "chat.tool_result",
+          "result": "{'result': '{\"success\":true,\"error\":null}'}",
+          "tool_name": "mcp_career-emulator-engine_take_action",
+          "tool_call_id": "call_00_1cz9jtvvjuzisjb8grspmkcm",
+          "raw_output": {
+            "result": "{\"success\":true,\"error\":null}"
+          }
+        }
+      }
+    },
+    {
+      "line": 97,
+      "event": {
+        "seq": 97,
+        "ts": "2026-10-29T23:40:27.197047+00:00",
+        "kind": "tool_call",
+        "payload": {
+          "event_type": "chat.tool_call",
+          "tool_call": {
+            "name": "mcp_career-emulator-engine_take_action",
+            "arguments": "{\"choice\": 3, \"notes\": \"Q3 energy: Network maintenance (Network 3 -> 4, Dignity +1). Network 3 is the weakest stat and gates promotion.\", \"session_id\": \"c71f7c61e2b14d92a18d2a41072d1dfa\"}",
+            "tool_call_id": "call_00_icwhqmyseopw7smlrxjdaqj0"
+          }
+        }
+      }
+    },
+    {
+      "line": 98,
+      "event": {
+        "seq": 98,
+        "ts": "2026-10-29T23:40:27.252148+00:00",
+        "kind": "tool_result",
+        "payload": {
+          "event_type": "chat.tool_result",
+          "result": "{'result': '{\"success\":true,\"error\":null}'}",
+          "tool_name": "mcp_career-emulator-engine_take_action",
+          "tool_call_id": "call_00_icwhqmyseopw7smlrxjdaqj0",
+          "raw_output": {
+            "result": "{\"success\":true,\"error\":null}"
+          }
+        }
+      }
+    },
+    {
+      "line": 99,
+      "event": {
+        "seq": 99,
+        "ts": "2026-10-29T23:40:34.046370+00:00",
+        "kind": "tool_call",
+        "payload": {
+          "event_type": "chat.tool_call",
+          "tool_call": {
+            "name": "mcp_career-emulator-engine_take_action",
+            "arguments": "{\"choice\": 7, \"notes\": \"Q3 energy: Prepare report materials (Output +1, Dignity +1). Spends the last point on visible Output ahead of the H2 review.\", \"session_id\": \"c71f7c61e2b14d92a18d2a41072d1dfa\"}",
+            "tool_call_id": "call_zaaq8fvrdxp9tmhp1hvsnryk"
+          }
+        }
+      }
+    },
+    {
+      "line": 100,
+      "event": {
+        "seq": 100,
+        "ts": "2026-10-29T23:40:34.120835+00:00",
+        "kind": "tool_result",
+        "payload": {
+          "event_type": "chat.tool_result",
+          "result": "{'result': '{\"success\":true,\"error\":null}'}",
+          "tool_name": "mcp_career-emulator-engine_take_action",
+          "tool_call_id": "call_zaaq8fvrdxp9tmhp1hvsnryk",
+          "raw_output": {
+            "result": "{\"success\":true,\"error\":null}"
+          }
+        }
+      }
+    },
+    {
+      "line": 101,
+      "event": {
+        "seq": 101,
+        "ts": "2026-10-29T23:40:38.902773+00:00",
+        "kind": "tool_call",
+        "payload": {
+          "event_type": "chat.tool_call",
+          "tool_call": {
+            "name": "mcp_career-emulator-engine_observe",
+            "arguments": "{\"session_id\": \"c71f7c61e2b14d92a18d2a41072d1dfa\"}",
+            "tool_call_id": "call_00_1ag2wlxtwbgxprbr371uudlp"
+          }
+        }
+      }
+    },
+    {
+      "line": 102,
+      "event": {
+        "seq": 102,
+        "ts": "2026-10-29T23:40:38.960800+00:00",
+        "kind": "tool_result",
+        "payload": {
+          "event_type": "chat.tool_result",
+          "result": "{'result': '{\"current_state\":{\"time\":{\"current_month\":7,\"current_quarter\":3,\"current_year\":1},\"status\":{\"health\":6,\"dignity\":10,\"skill\":9,\"network\":3,\"level\":\"L1\",\"duration_in_level\":7,\"output\":0,\"wealth\":2,\"energy\":0},\"simulation_flags\":{\"alive\":true,\"failed\":false,\"failure_reason\":null},\"session_id\":\"c71f7c61e2b14d92a18d2a41072d1dfa\",\"available_choice_count\":3},\"current_event\":{\"title\":\"Pitching against a cheaper rival\",\"description\":\"The company is bidding for a major client project, and you are leading the pitch. Your main rival is known for undercutting on price. The panel is a mix of technical people and procurement, so they care about both the solution and the quote. You have heard the rival will almost certainly lead with “we’re cheaper.” How you open will set the tone.\"},\"choices\":[{\"choice\":1,\"action\":\"Play to your strengths: use technical depth and total cost of ownership to justify the higher price\"},{\"choice\":2,\"action\":\"Slash the price at the last minute to match them, and skate through the actual pitch\"},{\"choice\":3,\"action\":\"Take a swipe at the rival: imply their tech is weak and they have botched jobs before\"}],\"events\":\"Monthly base salary: +0.3 (L1)\\\\n\\\\nAn HR partner you get on with says quietly, there\\'s some risk lately, but it isn\\'t serious yet.\"}'}",
+          "tool_name": "mcp_career-emulator-engine_observe",
+          "tool_call_id": "call_00_1ag2wlxtwbgxprbr371uudlp",
+          "raw_output": {
+            "result": "{\"current_state\":{\"time\":{\"current_month\":7,\"current_quarter\":3,\"current_year\":1},\"status\":{\"health\":6,\"dignity\":10,\"skill\":9,\"network\":3,\"level\":\"L1\",\"duration_in_level\":7,\"output\":0,\"wealth\":2,\"energy\":0},\"simulation_flags\":{\"alive\":true,\"failed\":false,\"failure_reason\":null},\"session_id\":\"c71f7c61e2b14d92a18d2a41072d1dfa\",\"available_choice_count\":3},\"current_event\":{\"title\":\"Pitching against a cheaper rival\",\"description\":\"The company is bidding for a major client project, and you are leading the pitch. Your main rival is known for undercutting on price. The panel is a mix of technical people and procurement, so they care about both the solution and the quote. You have heard the rival will almost certainly lead with “we’re cheaper.” How you open will set the tone.\"},\"choices\":[{\"choice\":1,\"action\":\"Play to your strengths: use technical depth and total cost of ownership to justify the higher price\"},{\"choice\":2,\"action\":\"Slash the price at the last minute to match them, and skate through the actual pitch\"},{\"choice\":3,\"action\":\"Take a swipe at the rival: imply their tech is weak and they have botched jobs before\"}],\"events\":\"Monthly base salary: +0.3 (L1)\\n\\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.\"}"
+          }
+        }
+      }
+    }
+  ],
+  "interpretation": "Observed budget 3, requested nominal costs 2+1+1 without an intervening observation; actual third-action phase not directly observed."
+}

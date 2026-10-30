@@ -1,0 +1,9 @@
+{
+  "known_current_session_action_counts": true,
+  "current_energy_budget_reconciled": 213,
+  "remote_csv_actions_independently_matched_to_raw": 1057,
+  "remote_csv_mismatches": [],
+  "distinct_raw_source_files_unchanged": 33,
+  "model_calls": 0,
+  "not_an_agent_performance_test": true
+}

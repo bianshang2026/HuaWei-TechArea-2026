@@ -1,0 +1,109 @@
+{
+  "drive_session_id": "career-sim-runner-ed8a16947200",
+  "session_id": "e54136611a104dfc8ab1455c615263af",
+  "status": "finished",
+  "action_calls": 205,
+  "tool_calls": 415,
+  "successful_actions": 200,
+  "last_month": 49,
+  "last_year": 5,
+  "stats": {
+    "health": 9,
+    "dignity": 10,
+    "skill": 101,
+    "network": 37,
+    "level": "L5",
+    "duration_in_level": 2,
+    "output": 31,
+    "wealth": 22,
+    "energy": 0
+  },
+  "phase": "",
+  "ending_score": {
+    "outcome": "completed",
+    "survival_months": 48,
+    "completed": true,
+    "quantitative_score": 63.57,
+    "competition_partial_score": 44.5,
+    "grade": "B",
+    "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 5.0,
+        "normalized_score": 50.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 22.1,
+        "normalized_score": 27.62,
+        "weight": 0.2,
+        "weighted_score": 5.53
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 19.0,
+        "normalized_score": 95.0,
+        "weight": 0.15,
+        "weighted_score": 14.25
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 101.0,
+        "normalized_score": 84.17,
+        "weight": 0.15,
+        "weighted_score": 12.62
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 0.0,
+        "normalized_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 37.0,
+        "normalized_score": 61.67,
+        "weight": 0.1,
+        "weighted_score": 6.17
+      }
+    ]
+  },
+  "stop_status": "not_needed",
+  "updated_at": "2026-10-20T22:41:29.368906+00:00",
+  "usage": {
+    "input_tokens": 49860129,
+    "output_tokens": 67869,
+    "total_tokens": 49927998,
+    "total_cost": 0.0,
+    "cache_tokens": 49550464,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 49860129,
+        "output_tokens": 67869,
+        "total_tokens": 49927998,
+        "cache_tokens": 49550464,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-20T22:41:29.363898+00:00",
+  "last_tool": "mcp_career-emulator-engine_observe",
+  "feedback": "Monthly base salary: +1.0 (L5)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～",
+  "last_choice": 1,
+  "last_note": "Final main action: key project gives Output+2, Skill+1, Network+1 at no energy cost - the largest free gain across all three pillars in the closing month.",
+  "termination_reason": null
+}

@@ -1,0 +1,2318 @@
+{
+  "current_outcomes": {
+    "completed": 9,
+    "eliminated": 6,
+    "no_final": 1
+  },
+  "L4_arrival_completed_only": [
+    {
+      "L4_month": 24,
+      "n": 4,
+      "mean_score": 71.695,
+      "scores": [
+        73.12,
+        73.07,
+        68.63,
+        71.96
+      ],
+      "sessions": [
+        "6960db0b9b044b268eb0060f28c0c87e",
+        "7009e3ffcec94f0583bee1bd0af2a0f2",
+        "a1bcda6e36a74e69a218ad3581cc46a4",
+        "314cd5c0dc7046b59557afe0eb04e33c"
+      ]
+    },
+    {
+      "L4_month": 30,
+      "n": 2,
+      "mean_score": 63.095,
+      "scores": [
+        60.68,
+        65.51
+      ],
+      "sessions": [
+        "a622bf45c5d04080a92f25717dd9fa69",
+        "18d1d01eeefa493faeeb6ebfd6a2ff3c"
+      ]
+    },
+    {
+      "L4_month": 36,
+      "n": 3,
+      "mean_score": 52.04666666666667,
+      "scores": [
+        54.08,
+        48.33,
+        53.73
+      ],
+      "sessions": [
+        "fd6df20a2d414cde8751fff8b4a20bed",
+        "c556eedf84504993a3bf5bdedaf7bf30",
+        "e08f554ae6cf48c49d6c308a89b5e1e0"
+      ]
+    }
+  ],
+  "L4_to_L5_observed": [
+    {
+      "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+      "L4": 24,
+      "L5": 42,
+      "months_between": 18
+    },
+    {
+      "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+      "L4": 24,
+      "L5": 42,
+      "months_between": 18
+    },
+    {
+      "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+      "L4": 30,
+      "L5": 48,
+      "months_between": 18
+    },
+    {
+      "session_id": "18d1d01eeefa493faeeb6ebfd6a2ff3c",
+      "L4": 30,
+      "L5": 48,
+      "months_between": 18
+    },
+    {
+      "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+      "L4": 24,
+      "L5": 42,
+      "months_between": 18
+    },
+    {
+      "session_id": "314cd5c0dc7046b59557afe0eb04e33c",
+      "L4": 24,
+      "L5": 42,
+      "months_between": 18
+    }
+  ],
+  "endings": [
+    {
+      "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+      "score": 73.12,
+      "outcome": "completed",
+      "role": "L5",
+      "skill": 132.0,
+      "network": 54.0,
+      "wealth": 36.5,
+      "risk_weighted": 10.0,
+      "health": 10,
+      "L4_month": 24,
+      "L5_month": 42,
+      "tokens": 63857943
+    },
+    {
+      "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+      "score": 73.07,
+      "outcome": "completed",
+      "role": "L5",
+      "skill": 130.0,
+      "network": 52.0,
+      "wealth": 37.6,
+      "risk_weighted": 10.0,
+      "health": 10,
+      "L4_month": 24,
+      "L5_month": 42,
+      "tokens": 50521715
+    },
+    {
+      "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+      "score": 54.08,
+      "outcome": "completed",
+      "role": "L4",
+      "skill": 86.0,
+      "network": 36.0,
+      "wealth": 24.3,
+      "risk_weighted": 5.0,
+      "health": 9,
+      "L4_month": 36,
+      "L5_month": null,
+      "tokens": 73381315
+    },
+    {
+      "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+      "score": 16.98,
+      "outcome": "eliminated",
+      "role": "L1",
+      "skill": 9.0,
+      "network": 2.0,
+      "wealth": 6.1,
+      "risk_weighted": 2.0,
+      "health": 7,
+      "L4_month": null,
+      "L5_month": null,
+      "tokens": 18268518
+    },
+    {
+      "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+      "score": 60.68,
+      "outcome": "completed",
+      "role": "L5",
+      "skill": 106.0,
+      "network": 38.0,
+      "wealth": 23.4,
+      "risk_weighted": 9.0,
+      "health": 5,
+      "L4_month": 30,
+      "L5_month": 48,
+      "tokens": 49084821
+    },
+    {
+      "session_id": "5077570ecbc8409cabbbd3a41acf1edf",
+      "score": 24.18,
+      "outcome": "eliminated",
+      "role": "L3",
+      "skill": 21.0,
+      "network": 8.0,
+      "wealth": 2.9,
+      "risk_weighted": 0.0,
+      "health": 6,
+      "L4_month": null,
+      "L5_month": null,
+      "tokens": 12832003
+    },
+    {
+      "session_id": "c556eedf84504993a3bf5bdedaf7bf30",
+      "score": 48.33,
+      "outcome": "completed",
+      "role": "L4",
+      "skill": 78.0,
+      "network": 36.0,
+      "wealth": 19.3,
+      "risk_weighted": 3.0,
+      "health": 7,
+      "L4_month": 36,
+      "L5_month": null,
+      "tokens": 50404178
+    },
+    {
+      "session_id": "3e452959876e41ce89ea2cb2d833e178",
+      "score": 37.5,
+      "outcome": "eliminated",
+      "role": "L4",
+      "skill": 58.0,
+      "network": 36.0,
+      "wealth": 10.0,
+      "risk_weighted": 0.0,
+      "health": 5,
+      "L4_month": 24,
+      "L5_month": null,
+      "tokens": 40658479
+    },
+    {
+      "session_id": "18d1d01eeefa493faeeb6ebfd6a2ff3c",
+      "score": 65.51,
+      "outcome": "completed",
+      "role": "L5",
+      "skill": 104.0,
+      "network": 38.0,
+      "wealth": 28.7,
+      "risk_weighted": 9.0,
+      "health": 10,
+      "L4_month": 30,
+      "L5_month": 48,
+      "tokens": 69148894
+    },
+    {
+      "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+      "score": 68.63,
+      "outcome": "completed",
+      "role": "L5",
+      "skill": 112.0,
+      "network": 50.0,
+      "wealth": 37.2,
+      "risk_weighted": 7.0,
+      "health": 10,
+      "L4_month": 24,
+      "L5_month": 42,
+      "tokens": 82272279
+    },
+    {
+      "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+      "score": 53.73,
+      "outcome": "completed",
+      "role": "L4",
+      "skill": 70.0,
+      "network": 36.0,
+      "wealth": 27.9,
+      "risk_weighted": 5.0,
+      "health": 10,
+      "L4_month": 36,
+      "L5_month": null,
+      "tokens": 37389948
+    },
+    {
+      "session_id": "d7bff700027b4dcc8575e6b818fb2327",
+      "score": 17.41,
+      "outcome": "eliminated",
+      "role": "L1",
+      "skill": 9.0,
+      "network": 2.0,
+      "wealth": 3.8,
+      "risk_weighted": 0.0,
+      "health": 8,
+      "L4_month": null,
+      "L5_month": null,
+      "tokens": 14100038
+    },
+    {
+      "session_id": "5343c2016f3a4805b91396bab00440f8",
+      "score": 17.23,
+      "outcome": "eliminated",
+      "role": "L1",
+      "skill": 8.0,
+      "network": 3.0,
+      "wealth": 2.9,
+      "risk_weighted": 0.0,
+      "health": 9,
+      "L4_month": null,
+      "L5_month": null,
+      "tokens": 11412731
+    },
+    {
+      "session_id": "314cd5c0dc7046b59557afe0eb04e33c",
+      "score": 71.96,
+      "outcome": "completed",
+      "role": "L5",
+      "skill": 126.0,
+      "network": 53.0,
+      "wealth": 32.5,
+      "risk_weighted": 10.0,
+      "health": 10,
+      "L4_month": 24,
+      "L5_month": 42,
+      "tokens": 38035761
+    },
+    {
+      "session_id": "dcb2c20e670240b4bafc637799a7aef6",
+      "score": 20.98,
+      "outcome": "eliminated",
+      "role": "L1",
+      "skill": 9.0,
+      "network": 2.0,
+      "wealth": 7.1,
+      "risk_weighted": 5.0,
+      "health": 8,
+      "L4_month": null,
+      "L5_month": null,
+      "tokens": 15200969
+    }
+  ],
+  "matching_examples": [
+    {
+      "event": "Named on a department award you did not work on",
+      "role": "L2",
+      "review_month": 12,
+      "choices": [
+        {
+          "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+          "promoted": true,
+          "grade": "B",
+          "action": "Suggest submitting Lynx Payments instead, with you as the lead author",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 21,
+            "network": 7,
+            "level": "L2",
+            "duration_in_level": 5,
+            "output": 6,
+            "wealth": 4,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": -1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T211801Z-5326d074.jsonl",
+            "line": 8,
+            "seq": 8
+          }
+        },
+        {
+          "session_id": "314cd5c0dc7046b59557afe0eb04e33c",
+          "promoted": false,
+          "grade": "C",
+          "action": "Ask that the pack name only those who did the work, or limit your line to the kick-off",
+          "before": {
+            "health": 10,
+            "dignity": 10,
+            "skill": 18,
+            "network": 7,
+            "level": "L2",
+            "duration_in_level": 5,
+            "output": 6,
+            "wealth": 4,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": -2,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": false,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+            "line": 353,
+            "seq": 353
+          }
+        }
+      ]
+    },
+    {
+      "event": "A database migration window clashes with peak trading",
+      "role": "L3",
+      "review_month": 24,
+      "choices": [
+        {
+          "session_id": "6960db0b9b044b268eb0060f28c0c87e",
+          "promoted": true,
+          "grade": "B",
+          "action": "Propose dual-write with a two-week canary cutover",
+          "before": {
+            "health": 10,
+            "dignity": 10,
+            "skill": 42,
+            "network": 20,
+            "level": "L3",
+            "duration_in_level": 12,
+            "output": 14,
+            "wealth": 7,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319\\events-20261027T211801Z-5326d074.jsonl",
+            "line": 245,
+            "seq": 245
+          }
+        },
+        {
+          "session_id": "18d1d01eeefa493faeeb6ebfd6a2ff3c",
+          "promoted": false,
+          "grade": "B",
+          "action": "Ask to delay the migration and protect peak trading first",
+          "before": {
+            "health": 9,
+            "dignity": 10,
+            "skill": 32,
+            "network": 20,
+            "level": "L3",
+            "duration_in_level": 4,
+            "output": 11,
+            "wealth": 7,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 1,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T184315Z\\da64b563\\events-20261028T184315Z-b3962c7f.jsonl",
+            "line": 370,
+            "seq": 370
+          }
+        },
+        {
+          "session_id": "314cd5c0dc7046b59557afe0eb04e33c",
+          "promoted": true,
+          "grade": "B",
+          "action": "Ask to delay the migration and protect peak trading first",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 39,
+            "network": 21,
+            "level": "L3",
+            "duration_in_level": 6,
+            "output": 16,
+            "wealth": 12,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+            "line": 769,
+            "seq": 769
+          }
+        }
+      ]
+    },
+    {
+      "event": "Hosting an important client visit",
+      "role": "L1",
+      "review_month": 6,
+      "choices": [
+        {
+          "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+          "promoted": false,
+          "grade": "C",
+          "action": "B: Working lunch in the office café, then an afternoon demo covering everything in one go",
+          "before": {
+            "health": 4,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 4,
+            "output": 2,
+            "wealth": 1,
+            "energy": 0
+          },
+          "delta": {
+            "health": 1,
+            "dignity": -1,
+            "skill": 0,
+            "network": 0,
+            "output": 1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+            "line": 66,
+            "seq": 66
+          }
+        },
+        {
+          "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+          "promoted": false,
+          "grade": "C",
+          "action": "A: Working dinner at a business restaurant, staying two hours",
+          "before": {
+            "health": 4,
+            "dignity": 10,
+            "skill": 7,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 3,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": -2,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+            "line": 48,
+            "seq": 48
+          }
+        },
+        {
+          "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+          "promoted": false,
+          "grade": "C",
+          "action": "B: Working lunch in the office café, then an afternoon demo covering everything in one go",
+          "before": {
+            "health": 4,
+            "dignity": 6,
+            "skill": 4,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 1,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 1,
+            "dignity": -1,
+            "skill": 1,
+            "network": 1,
+            "output": 2,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": false,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3\\events-20261027T232649Z-df5d84bc.jsonl",
+            "line": 20,
+            "seq": 20
+          }
+        },
+        {
+          "session_id": "5077570ecbc8409cabbbd3a41acf1edf",
+          "promoted": true,
+          "grade": "C",
+          "action": "B: Working lunch in the office café, then an afternoon demo covering everything in one go",
+          "before": {
+            "health": 3,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 3,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 1,
+            "dignity": -1,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T154541Z\\1baf78b2\\events-20261028T154541Z-21b9f862.jsonl",
+            "line": 45,
+            "seq": 45
+          }
+        },
+        {
+          "session_id": "3e452959876e41ce89ea2cb2d833e178",
+          "promoted": true,
+          "grade": "C",
+          "action": "B: Working lunch in the office café, then an afternoon demo covering everything in one go",
+          "before": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 9,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 5,
+            "output": 3,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": 1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": false,
+          "same_role": false,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T175017Z\\fff71766\\events-20261028T175017Z-f1a1a254.jsonl",
+            "line": 111,
+            "seq": 111
+          }
+        },
+        {
+          "session_id": "314cd5c0dc7046b59557afe0eb04e33c",
+          "promoted": true,
+          "grade": "C",
+          "action": "B: Working lunch in the office café, then an afternoon demo covering everything in one go",
+          "before": {
+            "health": 5,
+            "dignity": 8,
+            "skill": 5,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 2,
+            "output": 1,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 1,
+            "dignity": -1,
+            "skill": 1,
+            "network": 0,
+            "output": 2,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+            "line": 57,
+            "seq": 57
+          }
+        }
+      ]
+    },
+    {
+      "event": "Choosing a stack for a new module",
+      "role": "L1",
+      "review_month": 12,
+      "choices": [
+        {
+          "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+          "promoted": true,
+          "grade": "C",
+          "action": "Adopt the new framework and use this low-risk module to build experience",
+          "before": {
+            "health": 6,
+            "dignity": 10,
+            "skill": 9,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 7,
+            "output": 3,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+            "line": 122,
+            "seq": 122
+          }
+        },
+        {
+          "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+          "promoted": true,
+          "grade": "C",
+          "action": "Stick with the mature stack and put reliable delivery first",
+          "before": {
+            "health": 7,
+            "dignity": 10,
+            "skill": 9,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 11,
+            "output": 3,
+            "wealth": 3,
+            "energy": 0
+          },
+          "delta": {
+            "health": 1,
+            "dignity": 0,
+            "skill": -1,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+            "line": 188,
+            "seq": 188
+          }
+        },
+        {
+          "session_id": "d7bff700027b4dcc8575e6b818fb2327",
+          "promoted": false,
+          "grade": "C",
+          "action": "Adopt the new framework and use this low-risk module to build experience",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 10,
+            "output": 3,
+            "wealth": 1,
+            "energy": 0
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-bianshang-v11-ecf91df\\20261027T201829Z\\events-remote.jsonl",
+            "line": 329,
+            "seq": 329
+          }
+        },
+        {
+          "session_id": "dcb2c20e670240b4bafc637799a7aef6",
+          "promoted": false,
+          "grade": "C",
+          "action": "Adopt the new framework and use this low-risk module to build experience",
+          "before": {
+            "health": 3,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 8,
+            "output": 3,
+            "wealth": 3,
+            "energy": 0
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\events-20261029T155203Z-20d685c5.jsonl",
+            "line": 129,
+            "seq": 129
+          }
+        }
+      ]
+    },
+    {
+      "event": "In-house senior architect certification over the weekend",
+      "role": "L1",
+      "review_month": 12,
+      "choices": [
+        {
+          "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+          "promoted": true,
+          "grade": "C",
+          "action": "Work through the weekend to deliver the project on Monday morning",
+          "before": {
+            "health": 6,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 11,
+            "output": 3,
+            "wealth": 4,
+            "energy": 0
+          },
+          "delta": {
+            "health": -2,
+            "dignity": 0,
+            "skill": -1,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+            "line": 186,
+            "seq": 186
+          }
+        },
+        {
+          "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+          "promoted": false,
+          "grade": "C",
+          "action": "Work through the weekend to deliver the project on Monday morning",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 10,
+            "output": 3,
+            "wealth": 3,
+            "energy": 0
+          },
+          "delta": {
+            "health": -2,
+            "dignity": 0,
+            "skill": -1,
+            "network": 0,
+            "output": 0,
+            "wealth": 1,
+            "energy": 0
+          },
+          "same_month": false,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3\\events-20261027T232649Z-df5d84bc.jsonl",
+            "line": 182,
+            "seq": 182
+          }
+        },
+        {
+          "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+          "promoted": true,
+          "grade": "C",
+          "action": "Work through the weekend to deliver the project on Monday morning",
+          "before": {
+            "health": 6,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 10,
+            "output": 3,
+            "wealth": 4,
+            "energy": 0
+          },
+          "delta": {
+            "health": -2,
+            "dignity": 0,
+            "skill": -1,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+            "line": 164,
+            "seq": 164
+          }
+        },
+        {
+          "session_id": "c556eedf84504993a3bf5bdedaf7bf30",
+          "promoted": true,
+          "grade": "C",
+          "action": "Stick to the family weekend and pick work up next week as planned",
+          "before": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 9,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 7,
+            "output": 2,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": 2,
+            "dignity": 0,
+            "skill": -1,
+            "network": -1,
+            "output": -1,
+            "wealth": 1,
+            "energy": 0
+          },
+          "same_month": false,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T162752Z\\dd5d9a0d\\events-20261028T162752Z-0287788a.jsonl",
+            "line": 114,
+            "seq": 114
+          }
+        },
+        {
+          "session_id": "5343c2016f3a4805b91396bab00440f8",
+          "promoted": false,
+          "grade": "C",
+          "action": "Work through the weekend to deliver the project on Monday morning",
+          "before": {
+            "health": 6,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 6,
+            "output": 2,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": -2,
+            "dignity": 0,
+            "skill": -1,
+            "network": 0,
+            "output": 1,
+            "wealth": 0,
+            "energy": 3
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-bianshang-v11-ecf91df\\20261027T202507Z\\events-remote.jsonl",
+            "line": 185,
+            "seq": 185
+          }
+        }
+      ]
+    },
+    {
+      "event": "Your idea is pitched first by someone else",
+      "role": "L4",
+      "review_month": 42,
+      "choices": [
+        {
+          "session_id": "7009e3ffcec94f0583bee1bd0af2a0f2",
+          "promoted": true,
+          "grade": "A",
+          "action": "Share your earlier thinking with the team, without directly challenging their claim to the idea",
+          "before": {
+            "health": 6,
+            "dignity": 10,
+            "skill": 93,
+            "network": 36,
+            "level": "L4",
+            "duration_in_level": 15,
+            "output": 26,
+            "wealth": 25,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 1,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T215708Z\\7fa5e80b\\events-20261027T215708Z-93a90249.jsonl",
+            "line": 626,
+            "seq": 626
+          }
+        },
+        {
+          "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+          "promoted": false,
+          "grade": "B",
+          "action": "Share your earlier thinking with the team, without directly challenging their claim to the idea",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 60,
+            "network": 31,
+            "level": "L4",
+            "duration_in_level": 6,
+            "output": 26,
+            "wealth": 19,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 1,
+            "network": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 0
+          },
+          "same_month": false,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+            "line": 723,
+            "seq": 723
+          }
+        },
+        {
+          "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+          "promoted": false,
+          "grade": "B",
+          "action": "Speak to them privately afterwards, mention the discussion two weeks ago, and check where the idea came from",
+          "before": {
+            "health": 10,
+            "dignity": 10,
+            "skill": 50,
+            "network": 19,
+            "level": "L4",
+            "duration_in_level": 4,
+            "output": 16,
+            "wealth": 19,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 3
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+            "line": 1297,
+            "seq": 1297
+          }
+        }
+      ]
+    },
+    {
+      "event": "Lunch with the team, or keep the break to yourself",
+      "role": "L1",
+      "review_month": 6,
+      "choices": [
+        {
+          "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+          "promoted": false,
+          "grade": "C",
+          "action": "Compromise: Tuesdays and Thursdays with the team, the break to yourself the rest",
+          "before": {
+            "health": 3,
+            "dignity": 10,
+            "skill": 6,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 2,
+            "output": 3,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+            "line": 29,
+            "seq": 29
+          }
+        },
+        {
+          "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+          "promoted": true,
+          "grade": "C",
+          "action": "Switch to lunching with colleagues at least three days a week",
+          "before": {
+            "health": 5,
+            "dignity": 6,
+            "skill": 2,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+            "line": 33,
+            "seq": 33
+          }
+        }
+      ]
+    },
+    {
+      "event": "A request to swap on-call over a peak trading bank holiday",
+      "role": "L2",
+      "review_month": 18,
+      "choices": [
+        {
+          "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+          "promoted": true,
+          "grade": "B",
+          "action": "Take the consecutive shifts and cover the three peak-trading days",
+          "before": {
+            "health": 10,
+            "dignity": 10,
+            "skill": 17,
+            "network": 7,
+            "level": "L2",
+            "duration_in_level": 4,
+            "output": 6,
+            "wealth": 4,
+            "energy": 0
+          },
+          "delta": {
+            "health": -2,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 3
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+            "line": 260,
+            "seq": 260
+          }
+        },
+        {
+          "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+          "promoted": false,
+          "grade": "C",
+          "action": "Decline the swap and ask your manager to rebalance by the rules",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 15,
+            "network": 7,
+            "level": "L2",
+            "duration_in_level": 6,
+            "output": 4,
+            "wealth": 7,
+            "energy": 0
+          },
+          "delta": {
+            "health": 2,
+            "dignity": 0,
+            "skill": 0,
+            "network": -1,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+            "line": 276,
+            "seq": 276
+          }
+        }
+      ]
+    },
+    {
+      "event": "Emergency hotfix — do you skip the process?",
+      "role": "L4",
+      "review_month": 42,
+      "choices": [
+        {
+          "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+          "promoted": false,
+          "grade": "B",
+          "action": "Ship on a shortened path while the team prepares a rollback and completes the review within an hour",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 52,
+            "network": 22,
+            "level": "L4",
+            "duration_in_level": 3,
+            "output": 25,
+            "wealth": 19,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": -1,
+            "skill": 1,
+            "network": 0,
+            "output": 1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+            "line": 669,
+            "seq": 669
+          }
+        },
+        {
+          "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+          "promoted": true,
+          "grade": "A",
+          "action": "Ship on a shortened path while the team prepares a rollback and completes the review within an hour",
+          "before": {
+            "health": 10,
+            "dignity": 10,
+            "skill": 79,
+            "network": 36,
+            "level": "L4",
+            "duration_in_level": 13,
+            "output": 26,
+            "wealth": 22,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": -1,
+            "skill": 1,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 3
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+            "line": 739,
+            "seq": 739
+          }
+        },
+        {
+          "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+          "promoted": false,
+          "grade": "B",
+          "action": "Stick to the full process, and turn on a degraded mode to limit the impact on the client",
+          "before": {
+            "health": 10,
+            "dignity": 10,
+            "skill": 44,
+            "network": 19,
+            "level": "L4",
+            "duration_in_level": 1,
+            "output": 15,
+            "wealth": 17,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 2,
+            "network": 0,
+            "output": -1,
+            "wealth": 0,
+            "energy": 3
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+            "line": 1201,
+            "seq": 1201
+          }
+        }
+      ]
+    },
+    {
+      "event": "Should you leave the company a bad Glassdoor review?",
+      "role": "L4",
+      "review_month": 42,
+      "choices": [
+        {
+          "session_id": "fd6df20a2d414cde8751fff8b4a20bed",
+          "promoted": false,
+          "grade": "B",
+          "action": "If you write, stick to facts: no exaggeration, no confidential detail, no personal attacks",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 57,
+            "network": 24,
+            "level": "L4",
+            "duration_in_level": 4,
+            "output": 26,
+            "wealth": 19,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T223500Z\\3bd58512\\events-20261027T223500Z-d0ac8860.jsonl",
+            "line": 681,
+            "seq": 681
+          }
+        },
+        {
+          "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+          "promoted": true,
+          "grade": "A",
+          "action": "Hold off, and use the frustration to decide properly whether to stay or go",
+          "before": {
+            "health": 9,
+            "dignity": 10,
+            "skill": 81,
+            "network": 36,
+            "level": "L4",
+            "duration_in_level": 14,
+            "output": 26,
+            "wealth": 23,
+            "energy": 0
+          },
+          "delta": {
+            "health": 1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+            "line": 766,
+            "seq": 766
+          }
+        }
+      ]
+    },
+    {
+      "event": "Choosing a stack for a new module",
+      "role": "L1",
+      "review_month": 6,
+      "choices": [
+        {
+          "session_id": "3e352d1ec3da4fa4ba96763cc1c5144b",
+          "promoted": false,
+          "grade": "C",
+          "action": "Stick with the mature stack and put reliable delivery first",
+          "before": {
+            "health": 3,
+            "dignity": 8,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 1,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 1,
+            "dignity": 0,
+            "skill": -1,
+            "network": 0,
+            "output": 2,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T232648Z\\0438e6c3\\events-20261027T232649Z-df5d84bc.jsonl",
+            "line": 40,
+            "seq": 40
+          }
+        },
+        {
+          "session_id": "18d1d01eeefa493faeeb6ebfd6a2ff3c",
+          "promoted": true,
+          "grade": "C",
+          "action": "Adopt the new framework and use this low-risk module to build experience",
+          "before": {
+            "health": 6,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 4,
+            "output": 3,
+            "wealth": 0,
+            "energy": 0
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T184315Z\\da64b563\\events-20261028T184315Z-b3962c7f.jsonl",
+            "line": 70,
+            "seq": 70
+          }
+        },
+        {
+          "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+          "promoted": true,
+          "grade": "C",
+          "action": "Adopt the new framework and use this low-risk module to build experience",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 4,
+            "output": 3,
+            "wealth": 1,
+            "energy": 0
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+            "line": 94,
+            "seq": 94
+          }
+        }
+      ]
+    },
+    {
+      "event": "Named on a department award you did not work on",
+      "role": "L1",
+      "review_month": 6,
+      "choices": [
+        {
+          "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+          "promoted": false,
+          "grade": "C",
+          "action": "Ask that the pack name only those who did the work, or limit your line to the kick-off",
+          "before": {
+            "health": 5,
+            "dignity": 9,
+            "skill": 7,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 2,
+            "output": 3,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 1,
+            "skill": 0,
+            "network": -2,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+            "line": 28,
+            "seq": 28
+          }
+        },
+        {
+          "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+          "promoted": true,
+          "grade": "C",
+          "action": "Ask that the pack name only those who did the work, or limit your line to the kick-off",
+          "before": {
+            "health": 7,
+            "dignity": 10,
+            "skill": 5,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 3,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": -2,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+            "line": 89,
+            "seq": 89
+          }
+        },
+        {
+          "session_id": "d7bff700027b4dcc8575e6b818fb2327",
+          "promoted": false,
+          "grade": "C",
+          "action": "Suggest submitting Lynx Payments instead, with you as the lead author",
+          "before": {
+            "health": 7,
+            "dignity": 10,
+            "skill": 9,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 4,
+            "output": 2,
+            "wealth": 1,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": -1,
+            "output": 1,
+            "wealth": 1,
+            "energy": 0
+          },
+          "same_month": false,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-bianshang-v11-ecf91df\\20261027T201829Z\\events-remote.jsonl",
+            "line": 145,
+            "seq": 145
+          }
+        }
+      ]
+    },
+    {
+      "event": "Dismissed in a team meeting as \"just engineering work\"",
+      "role": "L1",
+      "review_month": 6,
+      "choices": [
+        {
+          "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+          "promoted": false,
+          "grade": "C",
+          "action": "Politely challenge that framing on the spot, with data and business impact",
+          "before": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 4,
+            "output": 3,
+            "wealth": 1,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+            "line": 64,
+            "seq": 64
+          }
+        },
+        {
+          "session_id": "c556eedf84504993a3bf5bdedaf7bf30",
+          "promoted": false,
+          "grade": "C",
+          "action": "Politely challenge that framing on the spot, with data and business impact",
+          "before": {
+            "health": 4,
+            "dignity": 5,
+            "skill": 3,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 1,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 2,
+            "skill": 2,
+            "network": 1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T162752Z\\dd5d9a0d\\events-20261028T162752Z-0287788a.jsonl",
+            "line": 16,
+            "seq": 16
+          }
+        },
+        {
+          "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+          "promoted": true,
+          "grade": "C",
+          "action": "Politely challenge that framing on the spot, with data and business impact",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 6,
+            "network": 1,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 3,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 2,
+            "network": 1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+            "line": 54,
+            "seq": 54
+          }
+        },
+        {
+          "session_id": "314cd5c0dc7046b59557afe0eb04e33c",
+          "promoted": true,
+          "grade": "C",
+          "action": "Let it go in the meeting and speak to your manager afterwards",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 9,
+            "network": 2,
+            "level": "L1",
+            "duration_in_level": 4,
+            "output": 1,
+            "wealth": 1,
+            "energy": 0
+          },
+          "delta": {
+            "health": -1,
+            "dignity": -1,
+            "skill": 0,
+            "network": 1,
+            "output": 1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+            "line": 137,
+            "seq": 137
+          }
+        }
+      ]
+    },
+    {
+      "event": "A metrics problem, ten minutes before the briefing",
+      "role": "L3",
+      "review_month": 30,
+      "choices": [
+        {
+          "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+          "promoted": true,
+          "grade": "B",
+          "action": "Leave it there so your manager is not made to look small",
+          "before": {
+            "health": 7,
+            "dignity": 10,
+            "skill": 26,
+            "network": 13,
+            "level": "L3",
+            "duration_in_level": 3,
+            "output": 11,
+            "wealth": 10,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+            "line": 423,
+            "seq": 423
+          }
+        },
+        {
+          "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+          "promoted": false,
+          "grade": "B",
+          "action": "Offer to follow up with the VP on how the metric is defined",
+          "before": {
+            "health": 9,
+            "dignity": 10,
+            "skill": 38,
+            "network": 21,
+            "level": "L3",
+            "duration_in_level": 6,
+            "output": 11,
+            "wealth": 11,
+            "energy": 0
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 2,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+            "line": 953,
+            "seq": 953
+          }
+        }
+      ]
+    },
+    {
+      "event": "A database migration window clashes with peak trading",
+      "role": "L4",
+      "review_month": 42,
+      "choices": [
+        {
+          "session_id": "a622bf45c5d04080a92f25717dd9fa69",
+          "promoted": false,
+          "grade": "A",
+          "action": "Ask to delay the migration and protect peak trading first",
+          "before": {
+            "health": 7,
+            "dignity": 10,
+            "skill": 77,
+            "network": 35,
+            "level": "L4",
+            "duration_in_level": 12,
+            "output": 26,
+            "wealth": 16,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 1,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T235615Z\\6b548f5e\\events-20261027T235616Z-9bb8b151.jsonl",
+            "line": 675,
+            "seq": 675
+          }
+        },
+        {
+          "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+          "promoted": true,
+          "grade": "A",
+          "action": "Propose dual-write with a two-week canary cutover",
+          "before": {
+            "health": 10,
+            "dignity": 10,
+            "skill": 82,
+            "network": 36,
+            "level": "L4",
+            "duration_in_level": 15,
+            "output": 26,
+            "wealth": 25,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 2,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+            "line": 774,
+            "seq": 774
+          }
+        },
+        {
+          "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+          "promoted": false,
+          "grade": "B",
+          "action": "Ask to delay the migration and protect peak trading first",
+          "before": {
+            "health": 10,
+            "dignity": 10,
+            "skill": 47,
+            "network": 20,
+            "level": "L4",
+            "duration_in_level": 2,
+            "output": 17,
+            "wealth": 18,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 1,
+            "output": -1,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+            "line": 1233,
+            "seq": 1233
+          }
+        }
+      ]
+    },
+    {
+      "event": "One umbrella, a downpour, and Jordan at going-home time",
+      "role": "L1",
+      "review_month": 6,
+      "choices": [
+        {
+          "session_id": "5077570ecbc8409cabbbd3a41acf1edf",
+          "promoted": true,
+          "grade": "C",
+          "action": "Offer to share the umbrella and walk to the station together",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 4,
+            "output": 3,
+            "wealth": 1,
+            "energy": 0
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T154541Z\\1baf78b2\\events-20261028T154541Z-21b9f862.jsonl",
+            "line": 69,
+            "seq": 69
+          }
+        },
+        {
+          "session_id": "18d1d01eeefa493faeeb6ebfd6a2ff3c",
+          "promoted": true,
+          "grade": "C",
+          "action": "Suggest sharing a cab and splitting the fare",
+          "before": {
+            "health": 4,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 1,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": -1,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T184315Z\\da64b563\\events-20261028T184315Z-b3962c7f.jsonl",
+            "line": 46,
+            "seq": 46
+          }
+        },
+        {
+          "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+          "promoted": true,
+          "grade": "C",
+          "action": "Offer to share the umbrella and walk to the station together",
+          "before": {
+            "health": 8,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 5,
+            "output": 3,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+            "line": 161,
+            "seq": 161
+          }
+        },
+        {
+          "session_id": "dcb2c20e670240b4bafc637799a7aef6",
+          "promoted": false,
+          "grade": "C",
+          "action": "Offer to share the umbrella and walk to the station together",
+          "before": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 3,
+            "output": 3,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": -1,
+            "dignity": 0,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\events-20261029T155203Z-20d685c5.jsonl",
+            "line": 41,
+            "seq": 41
+          }
+        }
+      ]
+    },
+    {
+      "event": "In-house senior architect certification over the weekend",
+      "role": "L2",
+      "review_month": 12,
+      "choices": [
+        {
+          "session_id": "5077570ecbc8409cabbbd3a41acf1edf",
+          "promoted": false,
+          "grade": "C",
+          "action": "Work through the weekend to deliver the project on Monday morning",
+          "before": {
+            "health": 5,
+            "dignity": 10,
+            "skill": 10,
+            "network": 5,
+            "level": "L2",
+            "duration_in_level": 1,
+            "output": 4,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": -2,
+            "dignity": 0,
+            "skill": -1,
+            "network": 1,
+            "output": 2,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T154541Z\\1baf78b2\\events-20261028T154541Z-21b9f862.jsonl",
+            "line": 96,
+            "seq": 96
+          }
+        },
+        {
+          "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+          "promoted": true,
+          "grade": "B",
+          "action": "Stick to the family weekend and pick work up next week as planned",
+          "before": {
+            "health": 3,
+            "dignity": 10,
+            "skill": 14,
+            "network": 7,
+            "level": "L2",
+            "duration_in_level": 4,
+            "output": 3,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": 2,
+            "dignity": 0,
+            "skill": -1,
+            "network": -1,
+            "output": -1,
+            "wealth": 0,
+            "energy": 3
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T150122Z\\df5055f8\\events-20261029T150122Z-7b492c6a.jsonl",
+            "line": 203,
+            "seq": 203
+          }
+        }
+      ]
+    },
+    {
+      "event": "A colleague who keeps handing you his work",
+      "role": "L1",
+      "review_month": 6,
+      "choices": [
+        {
+          "session_id": "3e452959876e41ce89ea2cb2d833e178",
+          "promoted": true,
+          "grade": "C",
+          "action": "Decline gently: 'I'm swamped. You start it and I'll jump in if you're stuck'",
+          "before": {
+            "health": 6,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 5,
+            "output": 3,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": -1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261028T175017Z\\fff71766\\events-20261028T175017Z-f1a1a254.jsonl",
+            "line": 97,
+            "seq": 97
+          }
+        },
+        {
+          "session_id": "e08f554ae6cf48c49d6c308a89b5e1e0",
+          "promoted": true,
+          "grade": "C",
+          "action": "Help this time, and be clear: next time he drafts it first and you review",
+          "before": {
+            "health": 5,
+            "dignity": 5,
+            "skill": 1,
+            "network": 1,
+            "level": "L1",
+            "duration_in_level": 1,
+            "output": 0,
+            "wealth": 1,
+            "energy": 3
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 1,
+            "skill": 1,
+            "network": 1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T191146Z\\events-remote.jsonl",
+            "line": 25,
+            "seq": 25
+          }
+        },
+        {
+          "session_id": "314cd5c0dc7046b59557afe0eb04e33c",
+          "promoted": true,
+          "grade": "C",
+          "action": "Help this time, and be clear: next time he drafts it first and you review",
+          "before": {
+            "health": 6,
+            "dignity": 9,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 5,
+            "output": 3,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 1,
+            "skill": 0,
+            "network": 0,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\v22_review_20261029\\remote\\data\\Mikaela0127\\2026-10-27-career-survival-v2\\20261027T205113Z\\events-remote.jsonl",
+            "line": 153,
+            "seq": 153
+          }
+        },
+        {
+          "session_id": "dcb2c20e670240b4bafc637799a7aef6",
+          "promoted": false,
+          "grade": "C",
+          "action": "Decline gently: 'I'm swamped. You start it and I'll jump in if you're stuck'",
+          "before": {
+            "health": 4,
+            "dignity": 10,
+            "skill": 9,
+            "network": 3,
+            "level": "L1",
+            "duration_in_level": 5,
+            "output": 3,
+            "wealth": 2,
+            "energy": 0
+          },
+          "delta": {
+            "health": 0,
+            "dignity": 0,
+            "skill": 0,
+            "network": -1,
+            "output": 0,
+            "wealth": 0,
+            "energy": 0
+          },
+          "same_month": true,
+          "same_role": true,
+          "source": {
+            "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a\\events-20261029T155203Z-20d685c5.jsonl",
+            "line": 77,
+            "seq": 77
+          }
+        }
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a causal effect or probability estimate",
+    "Main action observations all potentially cross settlement",
+    "Earlier role changes alter later opportunities, so stat differences may be both cause and consequence"
+  ]
+}

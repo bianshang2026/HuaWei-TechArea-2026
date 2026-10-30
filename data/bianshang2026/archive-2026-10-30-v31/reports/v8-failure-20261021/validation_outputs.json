@@ -1,0 +1,28 @@
+[
+  {
+    "check": 0,
+    "result": {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "ebe3dc",
+        "wall_time_seconds": 1.6940024999999999,
+        "exit_code": 0,
+        "original_token_count": 433,
+        "output": "<PROJECT>\\.venv311\\Lib\\site-packages\\fastmcp\\server\\auth\\providers\\jwt.py:10: AuthlibDeprecationWarning: authlib.jose module is deprecated, please use joserfc instead.\r\nIt will be compatible before version 2.0.0.\r\n  from authlib.jose import JsonWebKey, JsonWebToken\r\noverall_ok=True\r\n[OK] submission-layout: Submission layout valid: CareerSurvivor\r\n[OK] manifest-fields: manifest.json team and mode fields are valid\r\n[OK] skill-frontmatter: All 1 skill(s) have valid SKILL.md frontmatter\r\n[OK] career-emulator-engine-mcp: career-emulator-engine-mcp is available on PATH\r\n[OK] jiuwenswarm-start: jiuwenswarm-start is available on PATH\r\n[OK] career-emulator-engine-dataset: Installed career-emulator-engine dataset is available at <PROJECT>\\.venv311\\Lib\\site-packages\\career_emulator\\data\\dataset\\failure_conditions\r\n[OK] jiuwenswarm-instance: Found named instance career_emu at <USER_HOME>\\.jiuwenswarm-instances\\career_emu\r\n[OK] jiuwenswarm-config: Found JiuwenSwarm config at <USER_HOME>\\.jiuwenswarm-instances\\career_emu\\config\\config.yaml\r\n[OK] jiuwenswarm-env: Found JiuwenSwarm env at <USER_HOME>\\.jiuwenswarm-instances\\career_emu\\config\\.env\r\n[OK] mcp-server-configured: JiuwenSwarm config mentions the career-emulator-engine MCP server\r\n[OK] db-config-aligned: JiuwenSwarm config mentions <PROJECT>\\.career_sim_runner\\career_emu\\career_emulator.sqlite3\r\n[OK] db-writable: Writable DB parent directory: <PROJECT>\\.career_sim_runner\\career_emu\r\n[OK] skills-dir: JiuwenSwarm skill root is <USER_HOME>\\.jiuwenswarm-instances\\career_emu\\agent\\workspace\\skills\r\n[OK] backend-reachable: AgentServer reachable at ws://127.0.0.1:19092\r\n"
+      }
+    }
+  },
+  {
+    "check": 2,
+    "result": {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "44b56a",
+        "wall_time_seconds": 4.0501096,
+        "exit_code": 0,
+        "original_token_count": 5,
+        "output": "Skill is valid!\r\n"
+      }
+    }
+  }
+]

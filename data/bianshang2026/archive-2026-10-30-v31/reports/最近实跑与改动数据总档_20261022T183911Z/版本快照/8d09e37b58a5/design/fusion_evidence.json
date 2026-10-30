@@ -1,0 +1,47 @@
+{
+  "version": "fusion-v1",
+  "created_at_utc": "2026-10-20T19:17:03.056849+00:00",
+  "sources": [
+    {
+      "name": "historical-local-baseline",
+      "score": 70.16,
+      "level": 5,
+      "months": 48,
+      "strategy_snapshot_available": false
+    },
+    {
+      "name": "collaborator-A-risk-first",
+      "scores": [
+        72.46,
+        69.34
+      ],
+      "levels": [
+        6,
+        5
+      ],
+      "months": [
+        48,
+        48
+      ]
+    }
+  ],
+  "active_skills": [
+    "decision"
+  ],
+  "skill_sha256": "d0e6a303815e8b1e6a26b22f5def2eda497b8863acf40c3aba420484c1c77a75",
+  "model_calls_started": 0,
+  "new_version_game_scores": [],
+  "old_solution_backup": "<PROJECT>\\.career_sim_runner\\change_backups\\fusion-v1-20261020T191703Z",
+  "known_limits": [
+    "small samples",
+    "model/environment differences",
+    "no guaranteed survival or promotion"
+  ],
+  "validation": {
+    "tests_passed": 82,
+    "static_checks": "passed",
+    "official_validation": "passed",
+    "public_mcp_smoke": "passed (protocol policy, not strategy benchmark)",
+    "full_game_score": null
+  }
+}

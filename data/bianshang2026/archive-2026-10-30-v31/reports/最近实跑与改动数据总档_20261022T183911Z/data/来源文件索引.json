@@ -1,0 +1,1907 @@
+{
+  "captured_files": {
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z\\score_report.json": {
+      "sha256": "9cf67571f224f3da30fd9e5ef1b55e43b9820b95a36708d7654d4f8571408f8e",
+      "bytes": 2763,
+      "mtime_ns": 1792085112005072000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z\\RUN_NOTES.md": {
+      "sha256": "962f6358dfbe8b6f8c8dc761ccd5f2b95634e391c27912e9a0d18abff2d5b148",
+      "bytes": 1081,
+      "mtime_ns": 1792689933295389100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T170540Z\\events-20261015T170540Z.jsonl": {
+      "sha256": "b308e944d85c77170b4882671988b7768f8f0ea08a410cdf8612a4b8215d015b",
+      "bytes": 2094733,
+      "mtime_ns": 1792085112000986000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\score_report.json": {
+      "sha256": "e1dfca88c6b77ba32211f42781e47aed1984e77a679b3e0c4e88ba1e0df83fa3",
+      "bytes": 1060,
+      "mtime_ns": 1792097277633994500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\run_manifest.json": {
+      "sha256": "0a90f878d4689579e9f03be09f4fb57b81fd6a0071721a424867cff187ac6017",
+      "bytes": 1094,
+      "mtime_ns": 1792097277635993000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\checkpoint.json": {
+      "sha256": "5cb04ba0b39d4b745649ffd6cbd0bd30aece47f3a44114f7f8629a5342832d1c",
+      "bytes": 1256,
+      "mtime_ns": 1792097277560090700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\manifest.json": {
+      "sha256": "92ff3ddd4cf34d45b34db2badfc32eb59bbe172575dc0ff29b2a44d24aa9af0a",
+      "bytes": 1540,
+      "mtime_ns": 1792085848798035400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\RUN_NOTES.md": {
+      "sha256": "b67b2e33d5d61b8257bb6e782ccdda8d3feb9e6abdcb87634145a85f5cb7f28b",
+      "bytes": 1123,
+      "mtime_ns": 1792689933294388900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\events-20261015T204719Z.jsonl": {
+      "sha256": "5190171b551e51e12fa46c739c4e5e290f15a26a7966af881acd5ad40047f3cf",
+      "bytes": 45904,
+      "mtime_ns": 1792097275823338100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\analysis.json": {
+      "sha256": "5d0050f5c92c880be2dc3de2f14fc74550a715b272052380bdb1f3b1dfd176b1",
+      "bytes": 1154,
+      "mtime_ns": 1792097277634996100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8\\score_report.json": {
+      "sha256": "af14a637766140ce80de2ca61c6e72c3ed08a4d59ce432fe897a1c775c3068da",
+      "bytes": 2806,
+      "mtime_ns": 1792098145755997000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8\\run_manifest.json": {
+      "sha256": "dfb33c3f7d3b8d391c209acb4830e474d158420bc45a88605c17e13b6a2b9151",
+      "bytes": 1068,
+      "mtime_ns": 1792098145762003800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8\\checkpoint.json": {
+      "sha256": "9d02d895ae6256f6a83e5983d8e1664fd9d2bb7ad0e42cc00cee671148a7f17b",
+      "bytes": 3635,
+      "mtime_ns": 1792098145751780200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8\\strategy_snapshot\\manifest.json": {
+      "sha256": "92ff3ddd4cf34d45b34db2badfc32eb59bbe172575dc0ff29b2a44d24aa9af0a",
+      "bytes": 1540,
+      "mtime_ns": 1792085848798035400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8\\RUN_NOTES.md": {
+      "sha256": "da7dcdbf1ec5984ec5d95d55c034ff7e3ed5533c67520ff19524582bc524bec3",
+      "bytes": 1058,
+      "mtime_ns": 1792689933292389400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8\\events-20261015T205449Z.jsonl": {
+      "sha256": "f8199040ab2cdf974c26a1c487d40cd1b6d2316311081c505e971f9e44a0d836",
+      "bytes": 465196,
+      "mtime_ns": 1792098145747061300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T205449Z\\8f361bb8\\analysis.json": {
+      "sha256": "bd6b9048b304a6a26bf829eedcc1c946b6e8afc3d9689fb9854859ff6d209cae",
+      "bytes": 8261,
+      "mtime_ns": 1792098145760998400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\score_report.json": {
+      "sha256": "38b432d2ae6b58c99e1545202c40f32ed97e4a1915962f2b62a63d5a75fc22f4",
+      "bytes": 2828,
+      "mtime_ns": 1792448753111147900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\run_manifest.json": {
+      "sha256": "b268dce0f3a0ef93d7dc45ba61f79974c83958b35ea698e521cb831f41e9cd1d",
+      "bytes": 1068,
+      "mtime_ns": 1792448753138219400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\checkpoint.json": {
+      "sha256": "fc121320b13427d8222d08177bcb718a6c9e8aace6d2b381e704ebe225bc389d",
+      "bytes": 3239,
+      "mtime_ns": 1792448753100824300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\manifest.json": {
+      "sha256": "038dcb0930ed781d5dfd952a1b3c3fa64aa319a46ba3da95d713bb8571d90394",
+      "bytes": 1776,
+      "mtime_ns": 1792106277559860300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\RUN_NOTES.md": {
+      "sha256": "635375669a251e3ad00c29a5424fb5cf0f7d8dc42d55e4a1420a52deeff44aba",
+      "bytes": 1058,
+      "mtime_ns": 1792689933289877100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\events-20261019T220652Z.jsonl": {
+      "sha256": "94101fb5e8b8a57594d34ee6f10e9458ed802f91023b56a3c99f2cea8a71251e",
+      "bytes": 1026177,
+      "mtime_ns": 1792448753090998800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\analysis.json": {
+      "sha256": "a7169de0d4192fad51181634862023b3adfa220e5e1d2b4608c768379b189ffd",
+      "bytes": 15547,
+      "mtime_ns": 1792448753136356300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\score_report.json": {
+      "sha256": "6d38f3ddde7f730b2d264faa8764b1577d1d11b0c4cc81c53cbdc742b6018a0e",
+      "bytes": 2836,
+      "mtime_ns": 1792524996274433700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\run_manifest.json": {
+      "sha256": "08b52bf274db5672dfb675a7fcb3f77053a9d4cd8afdcf8ea634f14fe39643c1",
+      "bytes": 1068,
+      "mtime_ns": 1792524996287197200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\checkpoint.json": {
+      "sha256": "9c06c784128bc46414bbca8adc2d1bd3f337905ef388b2c15b866f454d393ad0",
+      "bytes": 3210,
+      "mtime_ns": 1792524996270340000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\manifest.json": {
+      "sha256": "ba015480b168be80b75dfc9cda6c9cab5ccdda8170db89766a7762fc95c75554",
+      "bytes": 1300,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\RUN_NOTES.md": {
+      "sha256": "3994111103be1fc872467dd191402982b004ee9905113fe28552c1b23ff553d2",
+      "bytes": 1059,
+      "mtime_ns": 1792689933288861500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\events-20261020T192048Z.jsonl": {
+      "sha256": "dbb46cc41e52a020fa66a5e70cc4b809b6a3cbe983a90ac069556cda2de98c8b",
+      "bytes": 998234,
+      "mtime_ns": 1792524996263958600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\analysis.json": {
+      "sha256": "2ec77f4f3819a03212979d2759fd22831c3740e1526b6088bff92ff59807e3d3",
+      "bytes": 15544,
+      "mtime_ns": 1792524996286188800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\score_report.json": {
+      "sha256": "3f0e68a55a3ee50de7b7a3e16a51d3cad33211d78a16acbd310321fac5ed1b32",
+      "bytes": 2857,
+      "mtime_ns": 1792527076879431400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\run_manifest.json": {
+      "sha256": "c063b52de06e87bd933d5e4cdb33a26b0b7be2bf1363d44c073b68bcff9d856d",
+      "bytes": 1107,
+      "mtime_ns": 1792527076909431300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\checkpoint.json": {
+      "sha256": "ea0c9940b0aaae5a37f6c554ecf85caf09280b78747553a6d7762e9996af5e1f",
+      "bytes": 3211,
+      "mtime_ns": 1792527076873430200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\manifest.json": {
+      "sha256": "e42bf75b5338c5e5ab97501b22ab3ac1b903652d62e117671d57452dcf8c6613",
+      "bytes": 1447,
+      "mtime_ns": 1792525894234539700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\RUN_NOTES.md": {
+      "sha256": "9ee2d88feda5783f5c9cdf09906475b93789e8d09e205173b8990be7a5d2cd5a",
+      "bytes": 1059,
+      "mtime_ns": 1792689933287825800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\events-20261020T195634Z.jsonl": {
+      "sha256": "5228c7197de9b97e9d628de849d58a4159dd10bb45ef7d425a1ccd4433665356",
+      "bytes": 937772,
+      "mtime_ns": 1792527076867433300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\analysis.json": {
+      "sha256": "eb402667c8698f7b754a43d579b956a9a171dfedca035ee2dee2ea96c74be827",
+      "bytes": 15630,
+      "mtime_ns": 1792527076890431700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_audit.json": {
+      "sha256": "938ed8aee8f31960924b059dc3f85f17818a954a2612a64f2fc5c703e6626b2e",
+      "bytes": 1383,
+      "mtime_ns": 1792527076908431300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\score_report.json": {
+      "sha256": "aab9cf44a5abe4ad6cd48f7d39f0cc595a164af79fd48f098a740efc13129d81",
+      "bytes": 2827,
+      "mtime_ns": 1792534271821748600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\run_manifest.json": {
+      "sha256": "60a69770292fac195ad01f5bee1d91c5299f304e1bb787e847af0c5644539b40",
+      "bytes": 1107,
+      "mtime_ns": 1792534271852837000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\checkpoint.json": {
+      "sha256": "1b8b890983731671f930cbc2a4a5d8f0930f18515554e1e0b3857a88fa8fd570",
+      "bytes": 3124,
+      "mtime_ns": 1792534271816644000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\manifest.json": {
+      "sha256": "8a782a5d15df9adf9f0b7dd0c086a0f22c475c4995ca0adb11c4bceb1a73c596",
+      "bytes": 1876,
+      "mtime_ns": 1792532842374772100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\RUN_NOTES.md": {
+      "sha256": "2edd44e8b171eb5dfa877460be0cb5b3b6875127f00777470c33558be472a799",
+      "bytes": 1059,
+      "mtime_ns": 1792689933286315400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\events-20261020T215549Z.jsonl": {
+      "sha256": "9183b4c767152ba1e86e050fa8c0c8a0a12ce56e38eef9dcdd75ea27692bbb7e",
+      "bytes": 945614,
+      "mtime_ns": 1792534271808592700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\analysis.json": {
+      "sha256": "d3f49bce55c8179e8bfecdbc3e2b85ca48f6bc0a37d530ad288fba86a371c612",
+      "bytes": 15612,
+      "mtime_ns": 1792534271835081800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_audit.json": {
+      "sha256": "c3eb2a783ddf23aea112e7ca866d894320642642d018e9d66883ce55458973a1",
+      "bytes": 967,
+      "mtime_ns": 1792534271851383700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\score_report.json": {
+      "sha256": "c78110128e6255d82b95fbca99f0c9358192213b66c026fbd65ee79bbd44fe7e",
+      "bytes": 2831,
+      "mtime_ns": 1792536089374906700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\run_manifest.json": {
+      "sha256": "5917204a61208593ea83bdc9f7ad7b2499c32b71815e0fbbdfc78880b3c1b171",
+      "bytes": 1107,
+      "mtime_ns": 1792536089397906300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\checkpoint.json": {
+      "sha256": "78c7b9f51783c08093501ac3a95849827d7d07901aaf4704bf1c9478c3f9b1a8",
+      "bytes": 3190,
+      "mtime_ns": 1792536089369906300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\manifest.json": {
+      "sha256": "0dc7009c6202fb41af2868b74e116213013ebc310102ec5030eadeb2e6d70f93",
+      "bytes": 2159,
+      "mtime_ns": 1792534816889748400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\RUN_NOTES.md": {
+      "sha256": "0c6fbe5623dcd7c0857b46a4a59abb45260a1d4c4351074ebf77b62489317a1c",
+      "bytes": 1058,
+      "mtime_ns": 1792689933284315700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\events-20261020T222552Z.jsonl": {
+      "sha256": "43d5c40f1bc75710cb6b505b21d40d4966555c8a801c7f3555e7d13a52a3bae2",
+      "bytes": 961318,
+      "mtime_ns": 1792536089363898000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\analysis.json": {
+      "sha256": "93b74c529c9ac54965477ab513f191b91e5145349f1d61e8dfaa1ad94d532ea1",
+      "bytes": 15591,
+      "mtime_ns": 1792536089384906500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_audit.json": {
+      "sha256": "0bf79049ce20a51c76f348f44740f730a01a3234098ebfdc9ef24d465025d118",
+      "bytes": 1383,
+      "mtime_ns": 1792536089395906100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\score_report.json": {
+      "sha256": "9f83ca9e07eedc9bd3b5703211bfa98ab32f209b8290c50696d021d10e58a8b1",
+      "bytes": 2845,
+      "mtime_ns": 1792543360385014000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\run_manifest.json": {
+      "sha256": "73d729f3fdf626666e7160b482fc793354e7a9421e660fd16305b7abd9ab3d14",
+      "bytes": 1107,
+      "mtime_ns": 1792543360405192000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\checkpoint.json": {
+      "sha256": "5600c8f17c676010a4dfd50d324a22256e62c5997f7c9730ab5d947258c02162",
+      "bytes": 3145,
+      "mtime_ns": 1792543360380012500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\manifest.json": {
+      "sha256": "677aef9a4d103f290474e0bdff86256ed5df6b154e9a023b9d8080c38e90a1ac",
+      "bytes": 2761,
+      "mtime_ns": 1792537086493032100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\RUN_NOTES.md": {
+      "sha256": "66cb59ac8032aeec5e2a27e01a6b689352314d40495c428940f0c9c1f695ec6a",
+      "bytes": 1059,
+      "mtime_ns": 1792689933283315800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\events-20261021T003427Z.jsonl": {
+      "sha256": "f176d5dddc867571dac83b33aa82c8c0c9f484cc0947e437c3417fc3c1497ace",
+      "bytes": 481378,
+      "mtime_ns": 1792543360373880900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\analysis.json": {
+      "sha256": "fd105f2d23d2d53c19a42161a0b8d8282811b27d6b04e633b6a61f19b506f037",
+      "bytes": 8598,
+      "mtime_ns": 1792543360394524400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_audit.json": {
+      "sha256": "9b624486d23af029e5888b035f93ee25b921d7bbd846107b9179975b0596fd1f",
+      "bytes": 759,
+      "mtime_ns": 1792543360404177600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\score_report.json": {
+      "sha256": "e96ebfeae98338a6970f667ba709ee5cc4390e272ade586581480daae13f8949",
+      "bytes": 2850,
+      "mtime_ns": 1792545330730886900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\run_manifest.json": {
+      "sha256": "b8df875e367a15c07a6ce5637175f4557366f9d8e85e90979b7991f3bb88966f",
+      "bytes": 1107,
+      "mtime_ns": 1792545330754317300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\checkpoint.json": {
+      "sha256": "dbe35a166f3d5180949fa4fd9f09918dd31ec70b20c4e5246ae8d10ed9a9ec88",
+      "bytes": 3196,
+      "mtime_ns": 1792545330725824700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\manifest.json": {
+      "sha256": "e50eee0d3d77bdbf28c1f2e1c39c7dc09e5c4cfa456fe92b153f074c37291f88",
+      "bytes": 3957,
+      "mtime_ns": 1792544251930449500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\RUN_NOTES.md": {
+      "sha256": "3d2fd1f5b25a1ae2709edf191c50c20bb0c48b610cf570fef077c899ee5c8c97",
+      "bytes": 1059,
+      "mtime_ns": 1792689933281309100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\events-20261021T005952Z.jsonl": {
+      "sha256": "2d27bbab0f74ec7a68a53328dd406a13fd81f34b0e25c76d1ea890a165a10f98",
+      "bytes": 831359,
+      "mtime_ns": 1792545330719411100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\analysis.json": {
+      "sha256": "318878d21548d4c0e204be3e4312c30376498f7e7cbcbb17ab47a3c031b1ed0a",
+      "bytes": 13097,
+      "mtime_ns": 1792545330740671900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_audit.json": {
+      "sha256": "4c0e8147c3b1b4b4bfd0aecbd552b669bb1fffe5f56b6e2674b0dbba2f4a43fc",
+      "bytes": 2477,
+      "mtime_ns": 1792545330752049100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\score_report.json": {
+      "sha256": "20eb2efaf0cfab066fdc7ab3a43e2e502f008da5a584162cd8004213ba681436",
+      "bytes": 2827,
+      "mtime_ns": 1792597494315314200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\run_manifest.json": {
+      "sha256": "c7f4406a10ecb32daf0e7a87d4121a39e4f70409c81553efa7d3b743980513ca",
+      "bytes": 1107,
+      "mtime_ns": 1792597494357524700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\checkpoint.json": {
+      "sha256": "4ca8e6fd285e2cf1e5404327bd30f1a6ce9b36990de3da95e69d9718e996d9f3",
+      "bytes": 3171,
+      "mtime_ns": 1792597494308315200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\manifest.json": {
+      "sha256": "92311da17286224c9badfab7c2c6a57326da842abf168e5c1244039e3948dd37",
+      "bytes": 910,
+      "mtime_ns": 1792546317685607700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\RUN_NOTES.md": {
+      "sha256": "609f23e0f132933b8cd9be7aa0ec63762e32cc28d07c08cc30a0e33dfaddd0ec",
+      "bytes": 1059,
+      "mtime_ns": 1792689933279803700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\events-20261021T152746Z.jsonl": {
+      "sha256": "51779e939b10a8b00e6c025b9042fc7dc69c42083d096fc19f9901b89476f307",
+      "bytes": 960904,
+      "mtime_ns": 1792597494299767400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\analysis.json": {
+      "sha256": "a87694aac6cb7dd72965949b6bdc5982b88b3976af3a8c86fc8b7d10065aa964",
+      "bytes": 15629,
+      "mtime_ns": 1792597494333507300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_audit.json": {
+      "sha256": "7f714da45399f07f50a55dce3540a7ec02d23dbdefc38d20a42c812e989f00d7",
+      "bytes": 1612,
+      "mtime_ns": 1792597494356496300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\score_report.json": {
+      "sha256": "abc9fc251d2865501cc527fcf6cc08a3ee50aafaf5a23dbb50f77ef0f7502525",
+      "bytes": 2806,
+      "mtime_ns": 1792604224106206600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\run_manifest.json": {
+      "sha256": "53f5910e62ec3600e21659604abf4554be82c363f4827badd6225616128718d4",
+      "bytes": 1107,
+      "mtime_ns": 1792604224118999100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\checkpoint.json": {
+      "sha256": "df62e26a1ed2a433f05322d94b5ff81e1491c11e8faacc089c9d532076c3fd6f",
+      "bytes": 3664,
+      "mtime_ns": 1792604224101311800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\manifest.json": {
+      "sha256": "183c20cc06f271cb5b1c56a4b813210c64301226ae7f4d3472dcb290bb9de745",
+      "bytes": 1127,
+      "mtime_ns": 1792603657740389500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\RUN_NOTES.md": {
+      "sha256": "93d8a79492f2e11888c814d939322e780018f6b94d4c49499a0426b1ff65aa26",
+      "bytes": 1059,
+      "mtime_ns": 1792689933277803900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\events-20261021T172918Z.jsonl": {
+      "sha256": "ae9cc55ce14d5dc709abf5de395e03e20df4713cb0f4b332cc67071dae5c4eb9",
+      "bytes": 478992,
+      "mtime_ns": 1792604224095672000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\analysis.json": {
+      "sha256": "5ee61efcf19cb81e3463d46f30a0b50d6d1b82376176d19726146c2cd0c1b075",
+      "bytes": 8276,
+      "mtime_ns": 1792604224112201800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_audit.json": {
+      "sha256": "08c1680015dc6e10d8def6718a7171b24914bf6c90d35a3b9c8ce93eb4a8e726",
+      "bytes": 3606,
+      "mtime_ns": 1792604224118999100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\score_report.json": {
+      "sha256": "b7c0c6402d9efdb09c32d77680fdb24ca18538dc2418c77533234dd7eff8b4e7",
+      "bytes": 2829,
+      "mtime_ns": 1792680042921786200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\run_manifest.json": {
+      "sha256": "031d83721d91a09fdda5e8a81159c42ddbe6adddbbca5ab292a873a49f68fe84",
+      "bytes": 1370,
+      "mtime_ns": 1792680042954641400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\checkpoint.json": {
+      "sha256": "44742eb9b2cf3175868fcc936cfd3802abb431267ba014b7b9f8d663d76bf989",
+      "bytes": 3349,
+      "mtime_ns": 1792680042913247100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\strategy_snapshot\\manifest.json": {
+      "sha256": "e42bf75b5338c5e5ab97501b22ab3ac1b903652d62e117671d57452dcf8c6613",
+      "bytes": 1447,
+      "mtime_ns": 1792525894234539700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\RUN_NOTES.md": {
+      "sha256": "7c9ba92b4cbe094a5522634d4f6bcd9fc8533a2498d54ba3f1c2948c0ec2b843",
+      "bytes": 1059,
+      "mtime_ns": 1792689933275803900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\events-20261022T142428Z.jsonl": {
+      "sha256": "00aa953754a3a3bdeae17b9f0c4e1eb6c2932ec8c2303cd4dbd97510af47fdb1",
+      "bytes": 1090105,
+      "mtime_ns": 1792680042905726000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\analysis.json": {
+      "sha256": "70ea2081a5ba9bf2f213a755dc3eec7d9c255a23c90f34a2ffe43ca2ab3e1cd8",
+      "bytes": 15494,
+      "mtime_ns": 1792680042937191400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T142428Z\\66ae3f23\\strategy_audit.json": {
+      "sha256": "93a3a1d7178fa8cc0a1bd12bee194cde54f2f690a16c8bb2067bce9a871a4d90",
+      "bytes": 1288,
+      "mtime_ns": 1792680042953024800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\score_report.json": {
+      "sha256": "909a7f9c3ea4eacf83e228a16e011b2ea211f52f2b1d2dcbacc22c0c4f6088ac",
+      "bytes": 2796,
+      "mtime_ns": 1792689933208246500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\run_manifest.json": {
+      "sha256": "15f07721891249fcd04754b54bd3d7c0b88452360c07f574544e291ba6ec312b",
+      "bytes": 2314,
+      "mtime_ns": 1792689933215758800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\checkpoint.json": {
+      "sha256": "775a089523e3bdc455aa072af0f1d6008dc4399c34c2cadc5b3c5ce025253d94",
+      "bytes": 3926,
+      "mtime_ns": 1792689933202244400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\manifest.json": {
+      "sha256": "4bc709917e692efad6882b239a8922ed9350847a4d5f1348fb4ca9da43005efb",
+      "bytes": 1759,
+      "mtime_ns": 1792688362526933300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\RUN_NOTES.md": {
+      "sha256": "b2ac1afa73d90df09a46fcb87f50a629ea8f8b506ef0aaffb5e7d429e338e841",
+      "bytes": 1054,
+      "mtime_ns": 1792689933273803800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\events-20261022T172309Z.jsonl": {
+      "sha256": "ed9a8206c998f26e38883d56a32dc1a628363b746b05aed5fafd07bba585dea0",
+      "bytes": 233052,
+      "mtime_ns": 1792689933195730000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\analysis.json": {
+      "sha256": "3f87f54fe37fcf3f3b59d0390bca717e1a5be998ee01b5161f53fb7384dbceea",
+      "bytes": 3081,
+      "mtime_ns": 1792689933210246500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_audit.json": {
+      "sha256": "b928091aba7aae37ab44d36b6c16522e7aaa4f814e3da8625c5e389fe02c5bd3",
+      "bytes": 339,
+      "mtime_ns": 1792689933214757400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\runtime_snapshot\\career_sim_runner\\decision_review.py": {
+      "sha256": "394979ae93e5e648c7055ee14d8a06b75e34f26886b23a2e22413726b269043b",
+      "bytes": 909,
+      "mtime_ns": 1792688362524428800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\runtime_snapshot\\career_sim_runner\\execution_guard.py": {
+      "sha256": "ee1b3ad5b3d82a36734fd1d26bb5f1518907c5c60c4717c160c2eb57b43000bf",
+      "bytes": 9080,
+      "mtime_ns": 1792683152284579400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\runtime_snapshot\\career_sim_runner\\guard_config.py": {
+      "sha256": "c2593dfb69afbb56ca567ce2be7ee81abf292e07fcdd4cae82db6c0458e00fe2",
+      "bytes": 3076,
+      "mtime_ns": 1792688362525430100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\runtime_snapshot\\career_sim_runner\\guarded_mcp.py": {
+      "sha256": "4dff21dbe334f8896985858aa11df3c82d352a22981091611985af4656360d29",
+      "bytes": 10522,
+      "mtime_ns": 1792682702976807900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\runtime_snapshot\\career_sim_runner\\harness.py": {
+      "sha256": "3bd7049d7cb548525764ce80fdbb312be1a3f37e9b01dff6f27dd2f44d1878ec",
+      "bytes": 15307,
+      "mtime_ns": 1792688362525430100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\runtime_snapshot\\career_sim_runner\\headless_play.py": {
+      "sha256": "712e208bf2a9ee146a7a885aa9791aa82df0f0f7720c7a81190a1ac985242099",
+      "bytes": 9568,
+      "mtime_ns": 1792682703470294900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\runtime_snapshot\\career_sim_runner\\ws_client.py": {
+      "sha256": "b47a6974eb1acd5b3c064b3da1a5421de34f74d44d8732d35252fd6ccf1b1ee2",
+      "bytes": 22032,
+      "mtime_ns": 1792685961844035800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\runtime_snapshot\\solution\\skills\\decision\\scripts\\decision_core.py": {
+      "sha256": "cf0dd798d1064d2176eef643623ea7c66dc7c265cc76cb16a69f75062d65dcd2",
+      "bytes": 10224,
+      "mtime_ns": 1792688362523431300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\run_manifest.json": {
+      "sha256": "89ea2c34fadf1079990345ab88464b1c96c24f29b31a5f4209b9fc28bebe0949",
+      "bytes": 2241,
+      "mtime_ns": 1792691183100544600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\checkpoint.json": {
+      "sha256": "67a29f9fa19d1d17399318140cc7b1825e64ede183d49e8996d666e0ca5c5371",
+      "bytes": 2305,
+      "mtime_ns": 1792691183097910500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\strategy_snapshot\\manifest.json": {
+      "sha256": "4bc709917e692efad6882b239a8922ed9350847a4d5f1348fb4ca9da43005efb",
+      "bytes": 1759,
+      "mtime_ns": 1792688362526933300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\events-20261022T172655Z.jsonl": {
+      "sha256": "00bd313cc9953789cbefb462e1376ff51b4a5f91a9de8caed4c886aaebe548ed",
+      "bytes": 888839,
+      "mtime_ns": 1792690526833035700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\runtime_snapshot\\career_sim_runner\\decision_review.py": {
+      "sha256": "394979ae93e5e648c7055ee14d8a06b75e34f26886b23a2e22413726b269043b",
+      "bytes": 909,
+      "mtime_ns": 1792688362524428800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\runtime_snapshot\\career_sim_runner\\execution_guard.py": {
+      "sha256": "ee1b3ad5b3d82a36734fd1d26bb5f1518907c5c60c4717c160c2eb57b43000bf",
+      "bytes": 9080,
+      "mtime_ns": 1792683152284579400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\runtime_snapshot\\career_sim_runner\\guard_config.py": {
+      "sha256": "c2593dfb69afbb56ca567ce2be7ee81abf292e07fcdd4cae82db6c0458e00fe2",
+      "bytes": 3076,
+      "mtime_ns": 1792688362525430100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\runtime_snapshot\\career_sim_runner\\guarded_mcp.py": {
+      "sha256": "4dff21dbe334f8896985858aa11df3c82d352a22981091611985af4656360d29",
+      "bytes": 10522,
+      "mtime_ns": 1792682702976807900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\runtime_snapshot\\career_sim_runner\\harness.py": {
+      "sha256": "3bd7049d7cb548525764ce80fdbb312be1a3f37e9b01dff6f27dd2f44d1878ec",
+      "bytes": 15307,
+      "mtime_ns": 1792688362525430100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\runtime_snapshot\\career_sim_runner\\headless_play.py": {
+      "sha256": "712e208bf2a9ee146a7a885aa9791aa82df0f0f7720c7a81190a1ac985242099",
+      "bytes": 9568,
+      "mtime_ns": 1792682703470294900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\runtime_snapshot\\career_sim_runner\\ws_client.py": {
+      "sha256": "b47a6974eb1acd5b3c064b3da1a5421de34f74d44d8732d35252fd6ccf1b1ee2",
+      "bytes": 22032,
+      "mtime_ns": 1792685961844035800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172655Z\\0d4ab228\\runtime_snapshot\\solution\\skills\\decision\\scripts\\decision_core.py": {
+      "sha256": "cf0dd798d1064d2176eef643623ea7c66dc7c265cc76cb16a69f75062d65dcd2",
+      "bytes": 10224,
+      "mtime_ns": 1792688362523431300,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T164546Z\\score_report.json": {
+      "sha256": "53e164b09f7eb43e5b11edb9499a22030c3c582cc43cc4f3bb50af5fba98bba1",
+      "bytes": 2580,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T164546Z\\events-20261020T164546Z.jsonl": {
+      "sha256": "3e7bddea5860017b31fbeb8ae4f023ae8b23e73240405d7b653719bdb4810944",
+      "bytes": 451443,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T171553Z\\score_report.json": {
+      "sha256": "a78586e5d21eef47033b842c553c49d6756e63fc786892079b5923e7609be0dc",
+      "bytes": 2606,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Arena UK 2026 Codex B\\20261020T171553Z\\events-20261020T171553Z.jsonl": {
+      "sha256": "e7e0a8b7a0dd3aab6da1058c2614c55537ff6347722b10a26e7462c048842697",
+      "bytes": 1968696,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T164837Z\\score_report.json": {
+      "sha256": "d3082d1c63f37b8d4698ed3c2ffda93f27aa34b00370b56f7a1c593eca585f78",
+      "bytes": 2594,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T164837Z\\events-20261020T164837Z.jsonl": {
+      "sha256": "1aeb439b6fcf7203b78944b4b1e4eb815fb5e68228660df0b274229640d1cbcc",
+      "bytes": 1927344,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T172944Z\\score_report.json": {
+      "sha256": "1f9511d7c18371520de38c9152f9c462d865a2d8c4dff192ed28db63823dfbaf",
+      "bytes": 2590,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\Career Survival C\\20261020T172944Z\\events-20261020T172944Z.jsonl": {
+      "sha256": "aa9b42c1127cea4d1d17f691dea3b4c6e7b89a299f43461856e05702ce5da2da",
+      "bytes": 1989936,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor\\20261020T155114Z\\score_report.json": {
+      "sha256": "11f208e70aa9c60406d4913c7680dbad803d119aa361e078b902e508b3f5f090",
+      "bytes": 2559,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor\\20261020T155114Z\\events-20261020T155114Z.jsonl": {
+      "sha256": "b82a12b60ae1bd9481c8fd1a8308f1baf039c646e497c3acf8cc55ccb454d963",
+      "bytes": 853823,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-Merged\\20261020T174930Z\\score_report.json": {
+      "sha256": "9d035f3ea00c012e554a495c1ce6f4212441945c931ec5a52c7a39d30b96962a",
+      "bytes": 2606,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-Merged\\20261020T174930Z\\events-20261020T174930Z.jsonl": {
+      "sha256": "8c037acf82a8d6fb8a0712da1971afeefcc4807a3f59075bb1190869a3f00f32",
+      "bytes": 1914194,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-MergedV2\\20261020T180827Z\\score_report.json": {
+      "sha256": "f6c43bb7b7b8ce964d8a7ee5aa47bedf1c8ac095030d435b3581bd0bbe1676b3",
+      "bytes": 2617,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-MergedV2\\20261020T180827Z\\events-20261020T180827Z.jsonl": {
+      "sha256": "ae768195fb34445cc391e8cd326020f7255015e6dc63d0a264ea4fa6e548a993",
+      "bytes": 1923376,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T163144Z\\score_report.json": {
+      "sha256": "bcb208afafaafb9c42e7f81cead09a2704a5a302a2e4784ce798677612c2ffaf",
+      "bytes": 2647,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T163144Z\\events-20261020T163144Z.jsonl": {
+      "sha256": "ddf2f0b23d332feface2ff7123771433f2f2c86ab635657c82661c32ed3d94fe",
+      "bytes": 1970242,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T170157Z\\score_report.json": {
+      "sha256": "bc2944c85540e0e0f30ab6af2ef0dd583ffea2eb7c2bc580fd257c79feb4041b",
+      "bytes": 2621,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<USER_HOME>\\Documents\\xwechat_files\\wxid_mvp05f8c22v922_7dfd\\msg\\file\\2026-10\\career-sim-outputs-2026-10-20\\career-sim-outputs-2026-10-20\\outputs\\CareerSurvivor-RiskFirst\\20261020T170157Z\\events-20261020T170157Z.jsonl": {
+      "sha256": "b75ad4670d90a2460870fc3f7f2842c927c4c6a39c4325d7d08442591e68704b",
+      "bytes": 1986266,
+      "mtime_ns": 1792521974000000000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\execution_guard\\f7c5f297fc722f2a\\2afc89b2e1a57fbf92377a674b4f7d4ceca566dbbaaa3af5f7086afca30123b3.jsonl": {
+      "sha256": "0c1c0d37ffe1d2cbecfc414063756a591587105ca77145de94bf172236af478d",
+      "bytes": 772377,
+      "mtime_ns": 1792680036157315700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\execution_guard\\f7c5f297fc722f2a\\5e086a807f790f4a69fdf8a7292f4cd4614e93a36b963bb7cf87e1c45064d5fd.jsonl": {
+      "sha256": "65ffc51c71f425ffd1e833394b7153dca518cb4e1d752b40ad16f1d126bca6ee",
+      "bytes": 185396,
+      "mtime_ns": 1792689927237716700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\execution_guard\\f7c5f297fc722f2a\\a77fb46a44fdd4299c5b817141a9358261c07e018e9e500d49b22c55094761fb.jsonl": {
+      "sha256": "a89e14821acc90263b5d28c01311cc0ed2067378546cc863942c317f640db86f",
+      "bytes": 741131,
+      "mtime_ns": 1792690526751102800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\risk-first-addendum-20261021\\branch.source.md": {
+      "sha256": "f5b740092a21054a9b1fce8ccaa28e31457fede99073e0a048c44241c7a951f1",
+      "bytes": 4027,
+      "mtime_ns": 1792530931237926800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\IMPROVEMENT_LOG.md": {
+      "sha256": "da47b0bd8fe5661b54e2a5987552be381f70f1802a3ba202b8e92cc3c0b4c3bf",
+      "bytes": 44391,
+      "mtime_ns": 1792693165161534400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\decision-contract-20261022\\validation_outputs.json": {
+      "sha256": "0c84f7531a15ec6c22ae7a7902c873d6b103fefb9bc58ef012d50ef6df056807",
+      "bytes": 10827,
+      "mtime_ns": 1792687108520046100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\disconnect-review-20261022\\validation_outputs.json": {
+      "sha256": "6055be51be6c9b15ccc83729892d4be4a5c6b52e8e0f525b227bd55d01b8e249",
+      "bytes": 3763,
+      "mtime_ns": 1792691185053573500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\dynamic-v7-20261021\\validation_outputs.json": {
+      "sha256": "7556c048a0272de6de2ff126245caa669e0d8ff6b562cc0f8641affbe2edec60",
+      "bytes": 6467,
+      "mtime_ns": 1792546378947215000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\executable-skill-20261022\\validation_outputs.json": {
+      "sha256": "04256d6e70d97b2d59e96e3736bf4f9f96dd33fbccbd8a42227928c068557e12",
+      "bytes": 10907,
+      "mtime_ns": 1792688615020837300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\execution-guard-20261021\\validation_outputs.json": {
+      "sha256": "aaeb02d27ac2e90a1a136555991ae626400802a06c6ce1e8cf460946af911611",
+      "bytes": 14267,
+      "mtime_ns": 1792609327873704600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\fusion-v5-program-checks\\validation.json": {
+      "sha256": "b9a8d4067188a09a011fc16a86c8d80d0943e8572f658e706620afac09844660",
+      "bytes": 885,
+      "mtime_ns": 1792538340364801500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\fusion-v6-level-planning-20261021\\validation.json": {
+      "sha256": "a307f601f336cc2a2cb1ed326e27d8f9ef4330e2336812c6799237a82e65a77e",
+      "bytes": 445,
+      "mtime_ns": 1792544368568900600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\l6-choice-review-20261021\\validation.json": {
+      "sha256": "7b39019f6a32070694e55eb74801589e4a1701dc0c35fdc2ae7f508a5fcd95ad",
+      "bytes": 609,
+      "mtime_ns": 1792600208853100000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\project-v8-20261021\\validation.json": {
+      "sha256": "b2567985003979329ef929939e2c137c9aef0a010246f4f19a643af71ddeb757",
+      "bytes": 546,
+      "mtime_ns": 1792603730396042300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\project-v8-20261021\\validation_outputs.json": {
+      "sha256": "648d544bd54a80691e1b486dc1e9bddef24a89449d07467be015170673d290b3",
+      "bytes": 5562,
+      "mtime_ns": 1792603727709069500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\promotion-bottleneck-20261021\\validation.json": {
+      "sha256": "d5640e80d78f733ab1c4284841fc0d25a914dba9fd94f607fd3dec6b5b4ecb6a",
+      "bytes": 661,
+      "mtime_ns": 1792598281128382300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\review-cycle-20261022\\validation_outputs.json": {
+      "sha256": "9aa585db781db9b18aea5325a6f91b3a89ef2d348053c4c3bd61be3f38c92df9",
+      "bytes": 5763,
+      "mtime_ns": 1792693165075027800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\run-review-20261022\\validation_outputs.json": {
+      "sha256": "b3721a7696b029a9932267b4227d5a193d07d55e7363ecf05daa3cdf342b6290",
+      "bytes": 11239,
+      "mtime_ns": 1792680945180451900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\v8-failure-20261021\\validation_outputs.json": {
+      "sha256": "966bbaf291f1ed36a95789143e1dd5bac85752550474eb47dfc67b2edc30f030",
+      "bytes": 2352,
+      "mtime_ns": 1792604805421113400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\validation-dashboard-tests-20261019.json": {
+      "sha256": "e52d4c8bf83550d66b61942d3393d9c08a01dbdd1248c9ca695c99b81d9f50e9",
+      "bytes": 296,
+      "mtime_ns": 1792446460416875900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\validation-environment-20261019.json": {
+      "sha256": "21cb6fe4c27fe98908f98f81984cad8a8bac353ff39ed0a4422d8b9923aeb580",
+      "bytes": 607,
+      "mtime_ns": 1792445893382659900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\validation-fusion-v1-20261020.json": {
+      "sha256": "083374078dc3d1015e92463d8ba2caee473dc0847b61727ccf7a354f9a2a85ed",
+      "bytes": 4522,
+      "mtime_ns": 1792523921427924900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\validation-fusion-v2-20261020.json": {
+      "sha256": "a8f9325bd060cd52c085eec9f207816a655b5a3649bf8a78ed19eeed280c7c44",
+      "bytes": 566,
+      "mtime_ns": 1792526117710975500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\validation-fusion-v3-20261020.json": {
+      "sha256": "cf08caca4d5dca5e4afbb887e6db4c62e24ed79bff6c805ed06e019627168ae2",
+      "bytes": 470,
+      "mtime_ns": 1792532884535574600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\validation-fusion-v4-20261020.txt": {
+      "sha256": "6dd7bfbe60432b5cb56b05e91c29fc46c4295cba0acc932e5aec356d147e1101",
+      "bytes": 1732,
+      "mtime_ns": 1792534837218067300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\validation-global-strategy.json": {
+      "sha256": "42c738976bbf40b696cad656fee3c3846c29de7325dbe0712e14e55051549cc6",
+      "bytes": 518,
+      "mtime_ns": 1792099430643409200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\decision-contract-20261022\\change_record.json": {
+      "sha256": "186022efafaa12e9efbc19b2902ed8dad6e610ce73fa906754d660571093687b",
+      "bytes": 3399,
+      "mtime_ns": 1792687385101212800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\dynamic-v7-20261021\\change_record.json": {
+      "sha256": "2281c3002f4330a0e2e72954eaba2a0f4f7dab75a952c96d53930dfed29649c4",
+      "bytes": 1642,
+      "mtime_ns": 1792547015082903100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\executable-skill-20261022\\change_record.json": {
+      "sha256": "6856bb16c1a29b6692e7b6687760ec4c634a4abbb36191ddf84a6e94be7adf4e",
+      "bytes": 2559,
+      "mtime_ns": 1792688615231900200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\project-v8-20261021\\change_record.json": {
+      "sha256": "9b46858d97dc1ea00f236fb59ef501d65a77cc6de7bdc53d6aabe992a675a4ba",
+      "bytes": 2502,
+      "mtime_ns": 1792603730393839800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\run-review-20261022\\change_record.json": {
+      "sha256": "fe80873f3c0887e1feeb6e91723445d4741a5a5cfa01c63e843f94df26ab1e7f",
+      "bytes": 1092,
+      "mtime_ns": 1792681063434549200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\execution-guard-20261021\\implementation_record.json": {
+      "sha256": "6089f3c9843f8431c60e6ce89f4caf930aa005468f4a6bfcd070f485ae0eba94",
+      "bytes": 3962,
+      "mtime_ns": 1792609331590287000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\v8-failure-20261021\\restore_record.json": {
+      "sha256": "87119536fc5dfac1eb44d1e924818b796da9c78dd446cd806858d1a5d42ed760",
+      "bytes": 1044,
+      "mtime_ns": 1792604808002685300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\review-cycle-20261022\\candidate_record.json": {
+      "sha256": "6bac95a13299be10182f2dc8a409467f40d2a5541297879afa39eabfcf9cde46",
+      "bytes": 561,
+      "mtime_ns": 1792693165160425300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\docs\\disconnect-review-20261022\\recovery_record.json": {
+      "sha256": "cbe798ced5ee86f825373f4d41c75bbb167f3b295504bee04ab30bc1294ed937",
+      "bytes": 926,
+      "mtime_ns": 1792691185052577100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "401f20113afdaf925d29eefbd3eaf3468f4727ecae56069646bbd12d412f3aad",
+      "bytes": 1289,
+      "mtime_ns": 1792082393412960400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "768f4c40d1541bfa607e36e195ee28062c8ea5b5f6dfd43c23e8ef2779a88efa",
+      "bytes": 2951,
+      "mtime_ns": 1792085848801392400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "6a558575e72e6006710202eee308f1468488ee68dad158334e4ae60cc55ebd89",
+      "bytes": 1979,
+      "mtime_ns": 1792081422765540300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\README.md": {
+      "sha256": "694b38f0c05f12695441b5f8bf118ac38cbeefb04a5110f86f442fb6bc0a59b0",
+      "bytes": 2264,
+      "mtime_ns": 1792093857693287000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "0f469c623b366a9bfd7cb110d2edc387196d38480b83269dc84f57bb67466729",
+      "bytes": 2215,
+      "mtime_ns": 1792085848798035400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\skills\\observer\\SKILL.md": {
+      "sha256": "e4e7da2fc6cc831bc726bb6a0c0372d832bc712326a12d72adfd23e9819ed9ff",
+      "bytes": 1640,
+      "mtime_ns": 1792085848794035500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\skills\\planner\\SKILL.md": {
+      "sha256": "3295cd44c47b7b0464049ff18f00531c3a12e92eef2deb29a386b6bb38aba845",
+      "bytes": 2429,
+      "mtime_ns": 1792085848796035000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261015T204719Z\\c9fca584\\strategy_snapshot\\skills\\risk\\SKILL.md": {
+      "sha256": "632b86352ae0d456731a1d98d9d835cacf325b75583c336ede5839a80a368303",
+      "bytes": 1653,
+      "mtime_ns": 1792085848795035000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "401f20113afdaf925d29eefbd3eaf3468f4727ecae56069646bbd12d412f3aad",
+      "bytes": 1289,
+      "mtime_ns": 1792082393412960400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "3fe0449cfa8d5f865f3b2348383dae581a4e4f1289892f7e08d7bee550c8d93f",
+      "bytes": 3647,
+      "mtime_ns": 1792098992100235500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "4112948224b0e7d5e5dc90497edc158d85f4fdc52c83616b092ed7f6d2907a85",
+      "bytes": 2969,
+      "mtime_ns": 1792098992100235500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\README.md": {
+      "sha256": "3720782e70434f4807730be5af38ee56c75e2512058b018f54c705212c62653e",
+      "bytes": 2753,
+      "mtime_ns": 1792099430644410600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "c385bc2c5c67c05ac22e98a471898eb216e039faf34f53d9d5d25c89210020ec",
+      "bytes": 3033,
+      "mtime_ns": 1792098992100235500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "9a8b39108dcffc4b196e5aee08d614ce80cea1a3b302a60e1b2b6afd938bdf93",
+      "bytes": 2812,
+      "mtime_ns": 1792098992097028800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\skills\\observer\\SKILL.md": {
+      "sha256": "621f3ca490f451994bab186d392feb2b4b2d8d1ef55a6cfa898518db38ffabd9",
+      "bytes": 1941,
+      "mtime_ns": 1792098992096028700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\skills\\planner\\SKILL.md": {
+      "sha256": "3ebcb94f2460aba847dc111e284e566c55e091aeba261ffe858dff828f3fa3b6",
+      "bytes": 2974,
+      "mtime_ns": 1792098992097028800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261019T220652Z\\14b342be\\strategy_snapshot\\skills\\risk\\SKILL.md": {
+      "sha256": "8e15ca0cdffa34b933b2a49d7a7c16c777cdd88bd339a141206efe6e14ae0b18",
+      "bytes": 2072,
+      "mtime_ns": 1792098992097028800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "9ed417026d41881f9fd1e64e2a1a9ba446fc9d1b090c9b5318b0a1a20fb07ac9",
+      "bytes": 1971,
+      "mtime_ns": 1792523823056849300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\design\\fusion_evidence.json": {
+      "sha256": "a1464ac04e1771c710097109f8b1d3396391d96dbe00722b23792ade253dc187",
+      "bytes": 1174,
+      "mtime_ns": 1792523921428929000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "b60ed31cbfbc1144ff5728cc8ec4dd0d152bcb4d7402445a604c478a0110a61f",
+      "bytes": 3947,
+      "mtime_ns": 1792523823058267600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "1caa8b50b46c5f41b01649c2dd0b9502bffdc3ddcf59b45583ce40ae5285f34f",
+      "bytes": 2067,
+      "mtime_ns": 1792523823056849300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\README.md": {
+      "sha256": "64680e52cef553771ccc37e774ee5cfcb4f296d8b1c93f096e8f64fe6ad3d9a0",
+      "bytes": 2630,
+      "mtime_ns": 1792523823055843300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T192048Z\\b46ee80b\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "d0e6a303815e8b1e6a26b22f5def2eda497b8863acf40c3aba420484c1c77a75",
+      "bytes": 7767,
+      "mtime_ns": 1792523795674643800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "04ce063b28d6d7abfc48c1aa0582abf16bd242352ff2757c780adbd5ebcedfcc",
+      "bytes": 1579,
+      "mtime_ns": 1792525894237015500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\design\\fusion_evidence.json": {
+      "sha256": "b57d161678c9fe65b2941d0b90d4407d2a1b61259d3d17788e8d946eb7d8fcf9",
+      "bytes": 1249,
+      "mtime_ns": 1792526117711976800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+      "bytes": 4235,
+      "mtime_ns": 1792525894238448700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "8054f11cb1eaac56e9275de44cdfe6b33814bfe5101b5941da9c3f8c589e2a02",
+      "bytes": 2212,
+      "mtime_ns": 1792525894237015500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\README.md": {
+      "sha256": "e5e574db6b493b41b974d1a050b417bd59687e3f3e17b53ba688949b7859a02b",
+      "bytes": 3457,
+      "mtime_ns": 1792525894236015500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T195634Z\\28b6be7c\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "62f9ddfeae449f1bd1e90f17949b7a52802f5679b2a97f5418df2174b2841f06",
+      "bytes": 7500,
+      "mtime_ns": 1792525789098517800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "586fa966e3d200856e1be339dc65fe708f3c8182c37e5e458d4aa6668e73424f",
+      "bytes": 2131,
+      "mtime_ns": 1792532884533481900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\design\\fusion_evidence.json": {
+      "sha256": "3b2933e5fac61505794a2ed9ee5e2b80faea73209f9d2dfc45be0f7c36f41d0d",
+      "bytes": 1229,
+      "mtime_ns": 1792532884535574600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+      "bytes": 4235,
+      "mtime_ns": 1792525894238448700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "bf6f99e19542404cfa158a0e91cb6835eeb231a94ab3e074ac52fce1c755c6a5",
+      "bytes": 2770,
+      "mtime_ns": 1792532884533481900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\README.md": {
+      "sha256": "14b01619814d12e5f6cb5605d376895af083bdb9db321eff8e91d64c2adc7b85",
+      "bytes": 3989,
+      "mtime_ns": 1792532884533481900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T215549Z\\a0f3f7d8\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "798688e9b2b3151dd2fd7f0362ca3bf2b7e69b38570f56ab70955f4812296e80",
+      "bytes": 8555,
+      "mtime_ns": 1792532842373310200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\design\\correction_skill.md": {
+      "sha256": "27f22a908fb86a33296f54504884b06866322c446ed9c03e6b823d64542414f5",
+      "bytes": 1215,
+      "mtime_ns": 1792534816890748500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "586fa966e3d200856e1be339dc65fe708f3c8182c37e5e458d4aa6668e73424f",
+      "bytes": 2131,
+      "mtime_ns": 1792532884533481900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\design\\fusion_evidence.json": {
+      "sha256": "3b2933e5fac61505794a2ed9ee5e2b80faea73209f9d2dfc45be0f7c36f41d0d",
+      "bytes": 1229,
+      "mtime_ns": 1792532884535574600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+      "bytes": 4235,
+      "mtime_ns": 1792525894238448700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "bf6f99e19542404cfa158a0e91cb6835eeb231a94ab3e074ac52fce1c755c6a5",
+      "bytes": 2770,
+      "mtime_ns": 1792532884533481900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\README.md": {
+      "sha256": "14b01619814d12e5f6cb5605d376895af083bdb9db321eff8e91d64c2adc7b85",
+      "bytes": 3989,
+      "mtime_ns": 1792532884533481900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "fe3b0bc095170a32576f58ffaa94ff9baf3b9ead5948a502e193c9adfb131d9b",
+      "bytes": 9039,
+      "mtime_ns": 1792534816889748400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261020T222552Z\\d742a093\\strategy_snapshot\\skills\\review-and-correct\\SKILL.md": {
+      "sha256": "12ac5c3e47382d151d00de5cbc5c88c72962edc1bc96786b58ee1a0a626f01d8",
+      "bytes": 3153,
+      "mtime_ns": 1792534816889748400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\design\\correction_skill.md": {
+      "sha256": "27f22a908fb86a33296f54504884b06866322c446ed9c03e6b823d64542414f5",
+      "bytes": 1215,
+      "mtime_ns": 1792534816890748500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "5abb9e95b59f6c854ae05e2bfb0a318b611eb2eac0ed9994ff6602c12b3e9a5f",
+      "bytes": 2330,
+      "mtime_ns": 1792537086496727100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\design\\fusion_evidence.json": {
+      "sha256": "3b2933e5fac61505794a2ed9ee5e2b80faea73209f9d2dfc45be0f7c36f41d0d",
+      "bytes": 1229,
+      "mtime_ns": 1792532884535574600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+      "bytes": 4235,
+      "mtime_ns": 1792525894238448700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\design\\program_checks.md": {
+      "sha256": "1c176adccaa7f56d8a8789a5bfdb59b6b85dd7ac38fdb0ea8ce71f94fc3ba16d",
+      "bytes": 1893,
+      "mtime_ns": 1792537086495627300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "a0944bc47ccb44059d7ed3871f52cf0d60184ded039a5af7d6d7a412ad6b2c0c",
+      "bytes": 2969,
+      "mtime_ns": 1792537086495627300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\README.md": {
+      "sha256": "14b01619814d12e5f6cb5605d376895af083bdb9db321eff8e91d64c2adc7b85",
+      "bytes": 3989,
+      "mtime_ns": 1792532884533481900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "1cb2a2ef1b4023d05a40df385081d15d53737c2abc1fc3cef20a13971f966b31",
+      "bytes": 9988,
+      "mtime_ns": 1792537086494539800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\skills\\review-and-correct\\scripts\\public_guard.py": {
+      "sha256": "4a7b96d93e86cff891f12cea14531f4f2139bde82baaa5b03bd2a9187697f6b2",
+      "bytes": 12315,
+      "mtime_ns": 1792537217713054000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T003427Z\\761da979\\strategy_snapshot\\skills\\review-and-correct\\SKILL.md": {
+      "sha256": "37d79d706823e10951d3fc30ae08a0f6f93680539b27370fe72cdd7bf16f09ee",
+      "bytes": 5823,
+      "mtime_ns": 1792537086494539800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\design\\correction_skill.md": {
+      "sha256": "27f22a908fb86a33296f54504884b06866322c446ed9c03e6b823d64542414f5",
+      "bytes": 1215,
+      "mtime_ns": 1792534816890748500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "c7fce8a28911cce74a698e772fe2f2087c07030556e06527405a9edf6630ec41",
+      "bytes": 2545,
+      "mtime_ns": 1792544251931449000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\design\\fusion_evidence.json": {
+      "sha256": "3b2933e5fac61505794a2ed9ee5e2b80faea73209f9d2dfc45be0f7c36f41d0d",
+      "bytes": 1229,
+      "mtime_ns": 1792532884535574600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\design\\level_aware_development.md": {
+      "sha256": "c7c95395ee29aaf72ab8c74059303c3ec84ecfc28bc2b823cdfb703e38940562",
+      "bytes": 1301,
+      "mtime_ns": 1792544251931449000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "97c24bde45d14528161d39626f714a612cafdcc581ecb7aee6f7c6244516e697",
+      "bytes": 4235,
+      "mtime_ns": 1792525894238448700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\design\\program_checks.md": {
+      "sha256": "1c176adccaa7f56d8a8789a5bfdb59b6b85dd7ac38fdb0ea8ce71f94fc3ba16d",
+      "bytes": 1893,
+      "mtime_ns": 1792537086495627300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "07804bb1ce213f5ae2e36ba231f5f7ad6018828d45c3e53a854c175e0aa63478",
+      "bytes": 3184,
+      "mtime_ns": 1792544251931449000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\README.md": {
+      "sha256": "14b01619814d12e5f6cb5605d376895af083bdb9db321eff8e91d64c2adc7b85",
+      "bytes": 3989,
+      "mtime_ns": 1792532884533481900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\skills\\decision\\references\\level_planning.md": {
+      "sha256": "7761976391ce3451cb1b91b087dc75c3962bf11fb979324decf2fce7ae0c5529",
+      "bytes": 2253,
+      "mtime_ns": 1792544251929448800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "d578e6377c24fc72bbd889f915bce2071420a0918eda3ccddab63a4577910f60",
+      "bytes": 13477,
+      "mtime_ns": 1792544251929448800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\skills\\review-and-correct\\scripts\\public_guard.py": {
+      "sha256": "4510260e5bdddc3d1a652c104bdba033f0d9cb50dd44466df562fffd1ee98be8",
+      "bytes": 19464,
+      "mtime_ns": 1792544177626931900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T005952Z\\e39d7157\\strategy_snapshot\\skills\\review-and-correct\\SKILL.md": {
+      "sha256": "44bc2acdc051dcf6ba85fbd89ffdd39a9ab2a1d0ecb34a8486c1bad03d6e6862",
+      "bytes": 8005,
+      "mtime_ns": 1792544251929448800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "e4e908ce1a93d3c3b6e3b173195d7dc5596deddf86e2fc01134e2c121d4a5adf",
+      "bytes": 2341,
+      "mtime_ns": 1792546225819506800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\design\\fusion_evidence.json": {
+      "sha256": "14499a02262bcf7c433ff5367233ecf4c97c0634920535143a328483d4fe2d78",
+      "bytes": 1554,
+      "mtime_ns": 1792547015084038200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "5787c11aa36770d98e16489e9b9ac754bcb2e1e186d6c2b028a79d556abc2bd0",
+      "bytes": 4378,
+      "mtime_ns": 1792546317685607700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "8932b882d57eb26dc6febd4697a8c315593016844cccf361ba99f6f7bed283f1",
+      "bytes": 1956,
+      "mtime_ns": 1792546225605827700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\README.md": {
+      "sha256": "a5a8d8e71b2cc2b0b2e66bdae760c60c04c4842937100e51c0d86c15e5781a22",
+      "bytes": 1610,
+      "mtime_ns": 1792546225381604400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T152746Z\\24abe4d3\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "cde962a795e86feb17d2d3f01af0f9edd48db05d0e7834123504f2f83714d0e0",
+      "bytes": 6555,
+      "mtime_ns": 1792546225172695800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "964689f48ea317b6767e4bb0b87a7781f391ecf79c345d6e617b796df8062fb8",
+      "bytes": 2513,
+      "mtime_ns": 1792603598575156300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\design\\fusion_evidence.json": {
+      "sha256": "619ca62a7b3cbd6c9b2e9bcf607dc5b55a93589b90862a449bd5737105e50a7c",
+      "bytes": 2174,
+      "mtime_ns": 1792603730393839800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "a7cdd46cec29b341e0f7d58a982a0c4870babff4016a5f9d71877670abdd3a8f",
+      "bytes": 4373,
+      "mtime_ns": 1792603657741871300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "f3e3915854e7ae26f23d4f119c8c078c880aa6b8a11598f7acf46dfd26e7367b",
+      "bytes": 1779,
+      "mtime_ns": 1792603598361277300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\README.md": {
+      "sha256": "17c0184a885492ff55715571095dd854204a73a394799f6f2139b1ff2a8e984d",
+      "bytes": 1490,
+      "mtime_ns": 1792603598168876300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261021T172918Z\\6f5b1f59\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "544190c855dc1e451d5ea0976fa45d562f1d3a5c06027d53ebcb5f5ec9739a24",
+      "bytes": 7225,
+      "mtime_ns": 1792603597980496900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\design\\decision_report.md": {
+      "sha256": "72f65e3f2009da06ee40cd77ae67051011a0c048d92b6cb810ad6d0be9ad5d44",
+      "bytes": 1720,
+      "mtime_ns": 1792682898425585100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\design\\fusion_evidence.json": {
+      "sha256": "b57d161678c9fe65b2941d0b90d4407d2a1b61259d3d17788e8d946eb7d8fcf9",
+      "bytes": 1249,
+      "mtime_ns": 1792526117711976800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\design\\optimization_report.md": {
+      "sha256": "e41b5bb77bfcbea30882d55f1cfbab5493c17cdd17d831331e8e470de324e456",
+      "bytes": 1091,
+      "mtime_ns": 1792682898940017000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\design\\skills_design.md": {
+      "sha256": "f0f91c4ae9d1d69ca8a4b8b4db3ce9772672ec4573bf58ad5d26d470d3cc5b24",
+      "bytes": 1239,
+      "mtime_ns": 1792682898681301100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\manifest.json": {
+      "sha256": "8db692c7ea3b68fd33e760240372a836555d6692f0149304db57abdf40ec0b13",
+      "bytes": 1404,
+      "mtime_ns": 1792682897908329200,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\README.md": {
+      "sha256": "0f465b0be7fbfb9e5ca74292a8e38ec6f4e2156a6c2cd943bc937b65dd1d26d6",
+      "bytes": 916,
+      "mtime_ns": 1792682898176525900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\change_backups\\executable-skill-20261022T165942Z\\solution\\skills\\decision\\SKILL.md": {
+      "sha256": "0776b7c00807c0b6d6d3699782d21276b3d459afc900825acd6bbe97320d726c",
+      "bytes": 7712,
+      "mtime_ns": 1792682897635771700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\design\\decision_report.md": {
+      "sha256": "3146362787e2dea65104a62807f6e86ba134f1721fb715131b6f2386b0f6c46b",
+      "bytes": 2159,
+      "mtime_ns": 1792688362529883700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\design\\fusion_evidence.json": {
+      "sha256": "b57d161678c9fe65b2941d0b90d4407d2a1b61259d3d17788e8d946eb7d8fcf9",
+      "bytes": 1249,
+      "mtime_ns": 1792526117711976800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\design\\optimization_report.md": {
+      "sha256": "e41b5bb77bfcbea30882d55f1cfbab5493c17cdd17d831331e8e470de324e456",
+      "bytes": 1091,
+      "mtime_ns": 1792682898940017000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\design\\skills_design.md": {
+      "sha256": "fc6bfae7d66fe63071632e4c5410b951531dbe0f686b30b5910a3afba916c89d",
+      "bytes": 2397,
+      "mtime_ns": 1792688362529378100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\README.md": {
+      "sha256": "01ddcfcb6fc04edd6d29da80442356392825fd20aaeb40e437f68024b47a89d0",
+      "bytes": 988,
+      "mtime_ns": 1792688362528379700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\skills\\decision\\references\\executable.md": {
+      "sha256": "8aba008534bd035daee8a19aed1b30fbd7039d753e141946d52fe9c77236b229",
+      "bytes": 3877,
+      "mtime_ns": 1792688276128122600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\skills\\decision\\scripts\\controller.py": {
+      "sha256": "54bf3b9b2f7d89264eb1f756c1caed4ca20d8561fa8455c1112709bd859a1c66",
+      "bytes": 8922,
+      "mtime_ns": 1792688605807720400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\skills\\decision\\scripts\\decision_core.py": {
+      "sha256": "cf0dd798d1064d2176eef643623ea7c66dc7c265cc76cb16a69f75062d65dcd2",
+      "bytes": 10224,
+      "mtime_ns": 1792688362523431300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261022T172309Z\\028cb424\\strategy_snapshot\\skills\\decision\\SKILL.md": {
+      "sha256": "fd03fe5211787afc1003e952dd8b7d20f5ae22f910721d0d82dea0e8fbb984d4",
+      "bytes": 8702,
+      "mtime_ns": 1792688362526933300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\design\\decision_report.md": {
+      "sha256": "3146362787e2dea65104a62807f6e86ba134f1721fb715131b6f2386b0f6c46b",
+      "bytes": 2159,
+      "mtime_ns": 1792688362529883700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\design\\fusion_evidence.json": {
+      "sha256": "b57d161678c9fe65b2941d0b90d4407d2a1b61259d3d17788e8d946eb7d8fcf9",
+      "bytes": 1249,
+      "mtime_ns": 1792526117711976800,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\design\\optimization_report.md": {
+      "sha256": "e41b5bb77bfcbea30882d55f1cfbab5493c17cdd17d831331e8e470de324e456",
+      "bytes": 1091,
+      "mtime_ns": 1792682898940017000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\design\\skills_design.md": {
+      "sha256": "fc6bfae7d66fe63071632e4c5410b951531dbe0f686b30b5910a3afba916c89d",
+      "bytes": 2397,
+      "mtime_ns": 1792688362529378100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\design\\test_window_candidate.py": {
+      "sha256": "a756020dcd518212f78e07d7cf9bf349d6561a8693cc13fc07d924f0fb2809b4",
+      "bytes": 4285,
+      "mtime_ns": 1792692606913934700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\design\\半年窗口候选说明.md": {
+      "sha256": "168bd7f9624295f7d4fedb3a903f750e692e12b61496ddfa8b7e0fcf47d65e8c",
+      "bytes": 1528,
+      "mtime_ns": 1792693165160425300,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\manifest.json": {
+      "sha256": "c156145beaa68e9261f3566214736edc65e00dadbb099b2c67f8b475f5310db3",
+      "bytes": 2089,
+      "mtime_ns": 1792693157383405100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\README.md": {
+      "sha256": "95d5887e1ce16b24996af217af585afa595f0c7d87cb67996f5c929e1b09127c",
+      "bytes": 1054,
+      "mtime_ns": 1792693157383405100,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\skills\\decision\\references\\executable.md": {
+      "sha256": "8aba008534bd035daee8a19aed1b30fbd7039d753e141946d52fe9c77236b229",
+      "bytes": 3877,
+      "mtime_ns": 1792688276128122600,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\skills\\decision\\references\\ledger.md": {
+      "sha256": "85b98bfd6ea55eabe3ee49f2b0de1160a6712607be9a92fddf57268e5cefa605",
+      "bytes": 3379,
+      "mtime_ns": 1792523823054308500,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\skills\\decision\\scripts\\agent_loop.py": {
+      "sha256": "a7606a6eedc8841b26ac0dec186f45faad1e7e1783c570bcc22405208806ecfc",
+      "bytes": 2826,
+      "mtime_ns": 1792081422763350700,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\skills\\decision\\scripts\\controller.py": {
+      "sha256": "54bf3b9b2f7d89264eb1f756c1caed4ca20d8561fa8455c1112709bd859a1c66",
+      "bytes": 8922,
+      "mtime_ns": 1792688605807720400,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\skills\\decision\\scripts\\decision_core.py": {
+      "sha256": "2a889d919872e5c0590591a8c3b4b44167e3d50f967025b98e3f61c0217c2026",
+      "bytes": 14075,
+      "mtime_ns": 1792693157382405000,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\skills\\decision\\scripts\\decision_support.py": {
+      "sha256": "64fb25bae0f1ef8750cb3a596b5b0c79c5397cc9ca0b5008b90fda03cc4aa1e8",
+      "bytes": 9000,
+      "mtime_ns": 1792099044269883900,
+      "changed_during_read": false
+    },
+    "<PROJECT>\\strategy_candidates\\review-cycle-v10\\skills\\decision\\SKILL.md": {
+      "sha256": "01e6d5de3627ad817ecd8e1a043ea60cae7b00d4bb0709f8839fb69ed507b2ab",
+      "bytes": 10613,
+      "mtime_ns": 1792693157383405100,
+      "changed_during_read": false
+    }
+  },
+  "warnings": []
+}

@@ -1,0 +1,4706 @@
+{
+  "output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T155203Z\\f827631a",
+  "ending_score_verified": {
+    "outcome": "eliminated",
+    "survival_months": 24,
+    "completed": false,
+    "quantitative_score": 20.98,
+    "competition_partial_score": 14.69,
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 1.0,
+        "normalized_score": 10.0,
+        "weight": 0.3,
+        "weighted_score": 3.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 7.1,
+        "normalized_score": 8.88,
+        "weight": 0.2,
+        "weighted_score": 1.78
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 13.0,
+        "normalized_score": 65.0,
+        "weight": 0.15,
+        "weighted_score": 9.75
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 9.0,
+        "normalized_score": 7.5,
+        "weight": 0.15,
+        "weighted_score": 1.12
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 5.0,
+        "normalized_score": 50.0,
+        "weight": 0.1,
+        "weighted_score": 5.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 2.0,
+        "normalized_score": 3.33,
+        "weight": 0.1,
+        "weighted_score": 0.33
+      }
+    ]
+  },
+  "checkpoint_status": "finished",
+  "counters": {
+    "action_calls": 92,
+    "successful_actions": 92,
+    "tool_calls": 189,
+    "wrong_tool_names": 0,
+    "usage_available": true
+  },
+  "evaluation_representative": null,
+  "promotions": [],
+  "reviews": [
+    {
+      "month": 6,
+      "level": "L1",
+      "feedback": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nYour manager goes through the half-year checklist: “Acceptable overall. Boxes ticked, no standout wins, no disasters. Keep going. Flag blockers early and don’t suffer in silence.” The tone is neutral.\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nA senior colleague takes you aside: “You’ve dropped a few balls lately. That’s normal for a newcomer. I’ll have a word with people about your KPI targets.”",
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 88
+      }
+    },
+    {
+      "month": 12,
+      "level": "L1",
+      "feedback": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: “This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.”\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nAfter standup your manager keeps you back: “Output is thin, but I argued for context in your review, as a new hire.”",
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 184
+      }
+    },
+    {
+      "month": 18,
+      "level": "L1",
+      "feedback": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nHR marks the note for follow-up. You get a list of issues: collaboration, warning signs on risk, and output measured against your level. “This isn’t a formality. It counts in this half-year’s review, for both performance and promotion. Be clear on that.”\n\nHalf-year performance bonus (D): 0.0\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, angry, what were you waiting for? Everything you buried is about to go off.\n\nThis half-year review fell short. Your manager makes it clear the next one has to be better.",
+      "status": {
+        "health": 7,
+        "dignity": 5,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 280
+      }
+    },
+    {
+      "month": 24,
+      "level": "L1",
+      "feedback": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“I had hopes.” Their voice cools. “Recent incidents mean I have to reset my view. Work got dropped and updates went missing. When leadership asks, I report the facts. Decide whether you still want to fight on this track.”\n\nHalf-year performance bonus (D): 0.0\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, angry, what were you waiting for? Everything you buried is about to go off.\n\nDismissed for capability — a second weak half-year review. HR walks you out. You hand the badge in.",
+      "status": {
+        "health": 8,
+        "dignity": 5,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 24,
+        "output": 2,
+        "wealth": 7,
+        "energy": 0
+      },
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 376
+      }
+    }
+  ],
+  "quarterly": [
+    {
+      "month": 3,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 6,
+      "offered": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover. Health gets a solid boost.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "notes": "FT:checked — Health 3 is the binding constraint (blackout ends a run), so one recovery block is proportionate protection, not a maximum-health chase. Remaining 2 Energy go to Network (lowest stat, 3) and Output (needed for the month-6 review).",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 50
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 2
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 2
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 3,
+      "offered": {
+        "choice": 3,
+        "action": "Network maintenance",
+        "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Network": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — Network is my lowest stat (3) and is a review input; one cheap maintenance block raises it alongside dignity with no health cost.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 54
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 1
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:revised — The Network maintenance block spent 1 Energy (2->1) yet Network stayed 3 and Dignity stayed capped at 10, so that benefit is not realised; do not repeat it. Spend the last point on Prepare report materials, whose Output is a real review input.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 58
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — Apply for a key project is real deliverable work that lifts all three review inputs at once, including my two weakest (Network 3, Output 3); showcase/report actions would only add visibility on top of work not yet delivered. Urgent open obligation: month-6 formal review — need Output and Network up.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 62
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 4
+    },
+    {
+      "month": 6,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "notes": "FT:checked — Output 3 is the graded deficit behind the C (\"no standout wins\"), so one high-intensity block buys the Output the next review needs; I will pair it with Health recovery to stay at baseline rather than sinking to 3. HiddenRisk +1 accepted and noted for later mitigation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 102
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 1
+      },
+      "next_observed_month": 6
+    },
+    {
+      "month": 6,
+      "status": {
+        "health": 3,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 6,
+      "offered": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover. Health gets a solid boost.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "notes": "FT:checked — Health is at 3 after the delivery push, the level where a blackout ends a run; the planned recovery block restores baseline (5), which is proportionate protection, not a maximum-health chase.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 106
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 6
+    },
+    {
+      "month": 6,
+      "status": {
+        "health": 5,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — Output (3) and Network (3) remain the deficits behind the C grade; a key project is the strongest Output option and also lifts Network and Skill, while showcase or mentorship would add less on the graded axes.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 110
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 7
+    },
+    {
+      "month": 9,
+      "status": {
+        "health": 1,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 6,
+      "offered": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover. Health gets a solid boost.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "notes": "FT:checked — Health 1 is an immediate blackout risk and HR's escalated warning makes HiddenRisk an explicit due obligation; with only 3 Energy both threats must be covered: Health recovery (+2, to 3) then Defuse legacy risk (2). Output growth is deferred — a real cost accepted for survival.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 150
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 2
+      },
+      "next_observed_month": 9
+    },
+    {
+      "month": 9,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 2
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 4,
+      "offered": {
+        "choice": 4,
+        "action": "Defuse legacy risk",
+        "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+        "energy_cost": 2,
+        "status_updates": {
+          "HiddenRisk": -1
+        }
+      },
+      "notes": "FT:checked — HR's escalated warning is an explicit due obligation, so the remaining 2 Energy go to Defuse legacy risk rather than Output growth; ignoring a stated risk escalation is the irreversible-loss path.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 154
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 9
+    },
+    {
+      "month": 9,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — Output (2) is the graded deficit behind the C and the next formal review is month 12, so a key project is the largest Output gain and also lifts Network (3); it carries no health cost, unlike the delivery-push energy action I already declined this quarter.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 158
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 10,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 10
+    },
+    {
+      "month": 12,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "notes": "FT:checked — Two consecutive C grades make Output (3) the live dismissal risk, so this quarter maximises Output: high-intensity work plus report materials (+3, to 6), which also holds Dignity at cap. Health 4->3 accepted as a bounded cost with recovery scheduled next quarter; HiddenRisk +1 logged while HR tone is still mild.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 198
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 1
+      },
+      "next_observed_month": 12
+    },
+    {
+      "month": 12,
+      "status": {
+        "health": 3,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — The last point goes to report materials because Output is the graded deficit driving two C grades; Health 3 is survivable for one quarter and recovery is the first call next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 202
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 12
+    },
+    {
+      "month": 12,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — Output (3) remains the graded deficit behind two C grades; a key project is the largest Output gain and also lifts Network (3), the other likely promotion blocker at L1 after 12 months. Health 3 is the standing risk to recover next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 206
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 13,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 13
+    },
+    {
+      "month": 15,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 2,
+        "wealth": 4,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 4,
+      "offered": {
+        "choice": 4,
+        "action": "Defuse legacy risk",
+        "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+        "energy_cost": 2,
+        "status_updates": {
+          "HiddenRisk": -1
+        }
+      },
+      "notes": "FT:checked — HR has escalated to \"you're on your own now\", so the rule is mitigate and avoid additional exposure: high-intensity work would add HiddenRisk against an explicit escalation. Defuse legacy risk (2) plus report materials (1) addresses the warning and still lifts Output with no health or risk cost.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 246
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 2,
+        "wealth": 4,
+        "energy": 1
+      },
+      "next_observed_month": 15
+    },
+    {
+      "month": 15,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 2,
+        "wealth": 4,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — The last point goes to report materials: it lifts Output, the graded deficit, and costs neither Health nor added HiddenRisk, consistent with avoiding extra exposure while the risk warning stands.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 250
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 15
+    },
+    {
+      "month": 15,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — A key project is the only single action lifting both live deficits: Output 3 (two C grades) and Network 2 (isolation risk). Mentorship or relationship repair would leave Output flat, which is exactly what the reviews punish. Next review is month 18.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 254
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 16,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 16
+    },
+    {
+      "month": 18,
+      "status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 4,
+      "offered": {
+        "choice": 4,
+        "action": "Defuse legacy risk",
+        "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+        "energy_cost": 2,
+        "status_updates": {
+          "HiddenRisk": -1
+        }
+      },
+      "notes": "FT:checked — HR's \"everything you buried is about to go off\" makes defusal a hard obligation; high-intensity work would add HiddenRisk against that warning, so the remaining point goes to report materials, which lifts Output (the deficit behind the D) at no risk cost. Dignity 9 also needs holding.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 294
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 1
+      },
+      "next_observed_month": 18
+    },
+    {
+      "month": 18,
+      "status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — Last point into report materials: it lifts Output, the deficit behind the D grade, and adds no HiddenRisk while the risk warning is live.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 298
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 18
+    },
+    {
+      "month": 18,
+      "status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — A key project is still the strongest single action for the two deficits that produced the D: Output 3 and Network 3. Risk reduction was already covered by this quarter's defusal, so \"lay low\" would duplicate it and leave Output flat before the month-24 review.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 302
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 19,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 19
+    },
+    {
+      "month": 21,
+      "status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 0,
+        "wealth": 6,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "notes": "FT:checked — Output has collapsed to 0 against a C/C/D review history with the month-24 review decisive, so capability dismissal is now the nearest irreversible loss; this quarter maximises Output (high-intensity work plus report materials, +3). HiddenRisk +1 accepted knowingly, partly offset by two defusals already taken and Dignity 10 headroom.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 342
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 1
+      },
+      "next_observed_month": 21
+    },
+    {
+      "month": 21,
+      "status": {
+        "health": 8,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — Last point to report materials: it is the only remaining Output source that adds no HiddenRisk and no Health cost, and Output is the deficit that decides the month-24 review.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 346
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 21
+    },
+    {
+      "month": 21,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — A key project remains the strongest single lever for both graded deficits (Output 3, Network 3) going into the month-24 review; risk reduction duplicates the defusals already taken, and showcase alone would not lift Network.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 350
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 22,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 22
+    }
+  ],
+  "actions": [
+    {
+      "month": 1,
+      "status": {
+        "health": 5,
+        "dignity": 5,
+        "skill": 1,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "New hire handbook",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Continue",
+        "description": "Start the career."
+      },
+      "notes": "FT:checked — Handbook read; no conflict. Starting career at L1 (Health 5, Dignity 5, Skill 1, Network 1, Output 0, Energy 3).",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 10
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 5,
+        "skill": 1,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 1,
+        "energy": 3
+      },
+      "next_observed_month": 1
+    },
+    {
+      "month": 1,
+      "status": {
+        "health": 5,
+        "dignity": 5,
+        "skill": 1,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "A live demo blows up in front of the client",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Say plainly it's a demo-environment glitch, and switch to a fallback or recording to show the core value"
+      },
+      "notes": "FT:checked — Honest disclosure plus a working fallback preserves client trust and dignity; refreshing or blaming the client's network would damage both with no delivery benefit.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 14
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 6,
+        "skill": 3,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "next_observed_month": 1
+    },
+    {
+      "month": 1,
+      "status": {
+        "health": 5,
+        "dignity": 6,
+        "skill": 3,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "Another department’s major incident: do you volunteer?",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Offer two hours of remote Q&A in the channel, but do not join on site"
+      },
+      "notes": "FT:checked — Bounded two-hour remote Q&A gives real cross-team help and network without displacing this week's due membership-benefits proposal or burning health on a week of night on-call for an incident my team does not own.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 18
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 7,
+        "skill": 4,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "next_observed_month": 1
+    },
+    {
+      "month": 1,
+      "status": {
+        "health": 5,
+        "dignity": 7,
+        "skill": 4,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 1,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "Choosing a path for a legacy service hitting its limits",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Refactor in stages on the current architecture"
+      },
+      "notes": "FT:checked — Staged refactor delivers real relief inside the three-month mandate while keeping the live service stable and building reusable architecture skill; a 3-5 year rewrite risks value with no near-term delivery, and minimal patches only defer the limit.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 22
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 7,
+        "skill": 6,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 2,
+        "wealth": 1,
+        "energy": 3
+      },
+      "next_observed_month": 2
+    },
+    {
+      "month": 2,
+      "status": {
+        "health": 4,
+        "dignity": 7,
+        "skill": 6,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 2,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "A live demo blows up in front of the client",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Give the root cause straight, and promise a write-up of the investigation and fix afterwards"
+      },
+      "notes": "FT:checked — Straight root cause plus a promised write-up keeps client trust and dignity; fudging would risk a later trust loss for no gain. Open obligation: mild risk signal from HR partner — watch it, mitigate if it escalates. Health now 4.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 26
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 8,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "next_observed_month": 2
+    },
+    {
+      "month": 2,
+      "status": {
+        "health": 4,
+        "dignity": 8,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "The person next to you wears very strong perfume",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Tell her gently that strong scent gives you headaches, and ask if she could wear less"
+      },
+      "notes": "FT:checked — Respectful direct request is the only option that fixes the actual health drain (headaches) without insulting a colleague; insincere praise and gossip both leave the problem and cost dignity/trust.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 30
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 9,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "next_observed_month": 2
+    },
+    {
+      "month": 2,
+      "status": {
+        "health": 5,
+        "dignity": 9,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 2,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "A manager-free channel shares a screenshot of your boss",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Ask them to stop spreading it, keep the evidence the target needs, and raise it through a grievance or staff rep"
+      },
+      "notes": "FT:checked — Containing the screenshot and routing it to a grievance/staff rep is the only option that addresses the real misconduct without exposing the target or me to disciplinary risk; joining the pile-on or leaking to Chris both add risk.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 34
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "Remote client keeps sending the work back",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Skip the blame game: work out the mismatch and propose prototypes or visual specs before building more"
+      },
+      "notes": "FT:checked — Resolving the mismatch with prototypes/specs before building more is the only option that unblocks delivery; arguing the chat log wins a point and loses the client, and blind rework wastes effort without fixing the misunderstanding.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 38
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "One umbrella, a downpour, and Jordan at going-home time",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Offer to share the umbrella and walk to the station together"
+      },
+      "notes": "FT:checked — Sharing the umbrella costs me little, helps a teammate in a real amber-warning downpour, and builds a working relationship on the same commute; giving it away or leaving Jordan to fend alone is a disproportionate sacrifice for no extra benefit.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 42
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 1,
+        "energy": 3
+      },
+      "phase": "One umbrella, a downpour, and Jordan at going-home time",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Accept, and listen to how the project is going"
+      },
+      "notes": "FT:checked — Accepting a cheap, nearby meal builds a real working relationship (Network is my lowest stat at 3) and surfaces honest signal about my manager's timetable pressure; declining saves little health and closes an offered conversation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 46
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 3
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 6,
+      "offered": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover. Health gets a solid boost.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "notes": "FT:checked — Health 3 is the binding constraint (blackout ends a run), so one recovery block is proportionate protection, not a maximum-health chase. Remaining 2 Energy go to Network (lowest stat, 3) and Output (needed for the month-6 review).",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 50
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 2
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 2
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 3,
+      "offered": {
+        "choice": 3,
+        "action": "Network maintenance",
+        "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Network": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — Network is my lowest stat (3) and is a review input; one cheap maintenance block raises it alongside dignity with no health cost.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 54
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 1
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:revised — The Network maintenance block spent 1 Energy (2->1) yet Network stayed 3 and Dignity stayed capped at 10, so that benefit is not realised; do not repeat it. Spend the last point on Prepare report materials, whose Output is a real review input.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 58
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 3
+    },
+    {
+      "month": 3,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — Apply for a key project is real deliverable work that lifts all three review inputs at once, including my two weakest (Network 3, Output 3); showcase/report actions would only add visibility on top of work not yet delivered. Urgent open obligation: month-6 formal review — need Output and Network up.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 62
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 4
+    },
+    {
+      "month": 4,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Remote client keeps sending the work back",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Build sign-off and a change log into the process to protect both the client and the team"
+      },
+      "notes": "FT:checked — Sign-off plus change log fixes the mechanism that caused the rework, protecting the client relationship and the team's morale; working longer hours would absorb the same failure while draining Health. Watching whether the Q1 main-action gains settle into Output/Network.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 66
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 4
+    },
+    {
+      "month": 4,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "After dinner, karaoke with someone on the promotion panel",
+      "choice": 3,
+      "offered": {
+        "choice": 3,
+        "action": "Show your face for half an hour, then leave"
+      },
+      "notes": "FT:checked — A bounded half-hour appearance shows good faith to Helen (promotion panel) without pushing a headache into a late, heavy night; full attendance risks Health for no clear extra benefit, and a flat decline forfeits an easy relationship touch with no health cost saved beyond the half hour.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 70
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 4
+    },
+    {
+      "month": 4,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "After dinner, karaoke with someone on the promotion panel",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Bring breakfast in the next day for the people who stayed"
+      },
+      "notes": "FT:checked — A cheap concrete gesture repairs the real \"doesn't mix\" signal with teammates; silence would let an accurate-but-costly impression harden. Health 4 noted — watch it, mitigate next quarter.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 74
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 5
+    },
+    {
+      "month": 5,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "A colleague who keeps handing you his work",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Decline gently: 'I'm swamped. You start it and I'll jump in if you're stuck'"
+      },
+      "notes": "FT:checked — A gentle decline with an offer to unblock sets the responsibility boundary that repeated accommodation already eroded, protecting my own delivery at Health 4; taking it on again would confirm the pattern, and \"help once more with a caveat\" leaves the same load in place today.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 78
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 5
+    },
+    {
+      "month": 5,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "The colleague who buys coffee is collecting favours for a lead vote",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Refuse to campaign. In the review, stick to the facts"
+      },
+      "notes": "FT:checked — Sticking to facts in the review keeps my assessment honest and my dignity intact; trading a vote for future support is a commitment I would have to honour, and joining the favours game spends real cost to buy the same corruption.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 82
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 0,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 5
+    },
+    {
+      "month": 5,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 0,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "How blunt to be in a code-review comment",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Use questions so she spots the issue herself"
+      },
+      "notes": "FT:checked — Network has fallen to 0, a real isolation risk, so a review style that blocks the wrong design while building Priya's judgement and my working relationship is worth the small extra latency; approving it is not an option, and blunt must-fix alone adds no capability. If she does not see it, I will follow up as must-fix.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 86
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 6
+    },
+    {
+      "month": 6,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "A colleague who keeps handing you his work",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Tell him, 'If you're really stuck, come to me', and help without doing it for him"
+      },
+      "notes": "FT:checked — Half-year grade C with Output 2 and Network 2: those are the real deficits, and \"come to me when stuck, I won't do it for you\" repairs the Dave relationship and my isolation risk without re-opening the spare-capacity pattern. Distance would deepen the isolation that already costs me.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 90
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 6
+    },
+    {
+      "month": 6,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Whether to warn that the sprint is overcommitted",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Use the numbers to show the team is over capacity, and suggest cutting scope"
+      },
+      "notes": "FT:checked — The manager asked me directly and the sprint is genuinely over capacity; evidence-based scope cutting is the only option that prevents a real delivery failure and builds Output credibility. Staying quiet accepts a commitment the team cannot meet.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 94
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 6
+    },
+    {
+      "month": 6,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "A job spec from the big tech firm you have always wanted to join",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Use the spec as a yardstick and close the gaps in your current role until you could get it"
+      },
+      "notes": "FT:checked — Turning the external spec into a concrete gap list builds Skill and Output in the role I am actually paid for; daydreaming drifts the day job and envy settles nothing. Urgent open obligation: one C grade on record — Output (3) and Network (3) must rise before the next half-year review.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 98
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 3
+      },
+      "next_observed_month": 6
+    },
+    {
+      "month": 6,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "notes": "FT:checked — Output 3 is the graded deficit behind the C (\"no standout wins\"), so one high-intensity block buys the Output the next review needs; I will pair it with Health recovery to stay at baseline rather than sinking to 3. HiddenRisk +1 accepted and noted for later mitigation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 102
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 1
+      },
+      "next_observed_month": 6
+    },
+    {
+      "month": 6,
+      "status": {
+        "health": 3,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 6,
+      "offered": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover. Health gets a solid boost.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "notes": "FT:checked — Health is at 3 after the delivery push, the level where a blackout ends a run; the planned recovery block restores baseline (5), which is proportionate protection, not a maximum-health chase.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 106
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 6
+    },
+    {
+      "month": 6,
+      "status": {
+        "health": 5,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — Output (3) and Network (3) remain the deficits behind the C grade; a key project is the strongest Output option and also lifts Network and Skill, while showcase or mentorship would add less on the graded axes.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 110
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 7
+    },
+    {
+      "month": 7,
+      "status": {
+        "health": 5,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Christmas-party rehearsals eating your evenings",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Show up, and work with the organiser on a tighter rehearsal plan so the day job still fits"
+      },
+      "notes": "FT:checked — A tighter rehearsal plan keeps the visible, voluntary participation my manager will notice while protecting the day job; attending everything would let real delivery slip, and skipping signals the disengagement my C grade already punishes. Second mild risk warning logged — HiddenRisk needs a defuse block if it escalates.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 114
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 7
+    },
+    {
+      "month": 7,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "A colleague's late handovers keep pushing back your work",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Agree a handover time with him, and bring in the project schedule if it needs writing down"
+      },
+      "notes": "FT:checked — A written handover time fixes the dependency that keeps burning my evenings; silent late-night cover hides the cost and repeats it, and calling Will out publicly spends the little Network (3) I have for no delivery gain. Health slipped to 4.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 118
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 7
+    },
+    {
+      "month": 7,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "A colleague hogging the printer",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Explain politely that you have something urgent and ask to jump in for two pages"
+      },
+      "notes": "FT:checked — A polite request for two pages actually gets my urgent pack printed without a confrontation; cancelling his job costs trust for no extra speed, and silent waiting lets the meeting start without me.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 122
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 8,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 8
+    },
+    {
+      "month": 8,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 8,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Christmas-party rehearsals eating your evenings",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Step up, run the last rehearsals and the night itself, and get the number on stage cleanly"
+      },
+      "notes": "FT:checked — The organiser has a genuine family need, I already own the rehearsal plan so handover is low-risk, and the commitment is bounded (last rehearsals plus one night) with real coordination credit toward my weakest stat, Network (3). Health 4 noted; recovery budgeted next quarter. Third mild risk warning logged — HiddenRisk defuse is now a candidate next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 126
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 8,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 8
+    },
+    {
+      "month": 8,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 8,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Choosing a stack for a new module",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Adopt the new framework and use this low-risk module to build experience"
+      },
+      "notes": "FT:checked — The module is explicitly off the critical path with a generous timetable, so the downside is bounded while the new-stack experience is reusable and gives the team a real path to modernising; the mature stack would deliver on time but teach nothing new. Health is now 3 — recovery is the first call next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 130
+      },
+      "next_observed_status": {
+        "health": 2,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 8,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 8
+    },
+    {
+      "month": 8,
+      "status": {
+        "health": 2,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 8,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Forgetting to water the office plants on your rota",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Water them today and set a calendar reminder"
+      },
+      "notes": "FT:checked — Owning the small rota commitment and adding a reminder fixes the actual failure at trivial cost; delegating it or dismissing it leaves a visible unreliability signal while my Output and Network are already weak. Health has fallen to 2 — recovery is now the top priority next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 134
+      },
+      "next_observed_status": {
+        "health": 2,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 9
+    },
+    {
+      "month": 9,
+      "status": {
+        "health": 2,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Pushed on stage at the Christmas party",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Take it in good humour: a quick gag or a bit of audience interaction, just enough to lift the room"
+      },
+      "notes": "FT:checked — A short, good-humoured bit costs nothing material and builds the goodwill my Network (3) lacks with my manager watching; shutting it down would cost the room for no gain. Escalated HR warning (\"risks have piled up, deal with them yourself\") makes Defuse legacy risk the priority in the next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 138
+      },
+      "next_observed_status": {
+        "health": 1,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 9
+    },
+    {
+      "month": 9,
+      "status": {
+        "health": 1,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Grey-area items on a travel expense claim",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Claim only the flights and hotels, which are clearly within policy, and drop every grey item"
+      },
+      "notes": "FT:checked — With HR already warning that risks have piled up, adding grey-area claims is precisely the exposure to avoid; dropping them costs me a small sum and keeps the record clean. Health is at 1 — critical: Health recovery plus risk defusal must dominate the next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 142
+      },
+      "next_observed_status": {
+        "health": 1,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 9
+    },
+    {
+      "month": 9,
+      "status": {
+        "health": 1,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Grey-area items on a travel expense claim",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Smile it off. Keep your own standard without commenting on anyone else's"
+      },
+      "notes": "FT:checked — My compliance is already secured and Dignity is maxed; a lunchtime policy lecture would spend the goodwill my weak Network (3) needs while changing no one's behaviour. Health at 1 remains the critical open obligation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 146
+      },
+      "next_observed_status": {
+        "health": 1,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 3
+      },
+      "next_observed_month": 9
+    },
+    {
+      "month": 9,
+      "status": {
+        "health": 1,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 6,
+      "offered": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover. Health gets a solid boost.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "notes": "FT:checked — Health 1 is an immediate blackout risk and HR's escalated warning makes HiddenRisk an explicit due obligation; with only 3 Energy both threats must be covered: Health recovery (+2, to 3) then Defuse legacy risk (2). Output growth is deferred — a real cost accepted for survival.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 150
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 2
+      },
+      "next_observed_month": 9
+    },
+    {
+      "month": 9,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 2
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 4,
+      "offered": {
+        "choice": 4,
+        "action": "Defuse legacy risk",
+        "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+        "energy_cost": 2,
+        "status_updates": {
+          "HiddenRisk": -1
+        }
+      },
+      "notes": "FT:checked — HR's escalated warning is an explicit due obligation, so the remaining 2 Energy go to Defuse legacy risk rather than Output growth; ignoring a stated risk escalation is the irreversible-loss path.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 154
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 9
+    },
+    {
+      "month": 9,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 9,
+        "output": 2,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — Output (2) is the graded deficit behind the C and the next formal review is month 12, so a key project is the largest Output gain and also lifts Network (3); it carries no health cost, unlike the delivery-push energy action I already declined this quarter.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 158
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 10,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 10
+    },
+    {
+      "month": 10,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 10,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Pushed on stage at the Christmas party",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Quit while you are ahead: hand the stage back and return to your table"
+      },
+      "notes": "FT:checked — The bit already landed with the room and my manager; stopping there banks the goodwill while Health is 3, whereas hosting on spends the remaining buffer for no further recognition. HR tone has also eased back to mild, consistent with the risk defusal working.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 162
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 10,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 10
+    },
+    {
+      "month": 10,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 10,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Neck pain with a deadline — whether to keep the physio appointment",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Keep the physio appointment and shift delivery by half a day"
+      },
+      "notes": "FT:checked — Tingling in the hand is a concrete symptom, not merely low Health, so keeping the physio and shifting delivery by half a day is proportionate and feasible; deferring it for half a day of schedule risks a real, less reversible injury.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 166
+      },
+      "next_observed_status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 10,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "next_observed_month": 10
+    },
+    {
+      "month": 10,
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 10,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "phase": "Dependency upgrade breaks the build",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Revert immediately, pin the version, and find the cause"
+      },
+      "notes": "FT:checked — Reverting and pinning restores the team's build immediately and still allows a real root-cause fix; hacking code to the new version buries a breaking change, and disabling Dependabot trades one red build for unpatched dependencies. Health recovered to 6 after the physio.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 170
+      },
+      "next_observed_status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 11,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 11
+    },
+    {
+      "month": 11,
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 11,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "A drunk colleague at the Christmas party",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Steer him out, half-coaxing, half-supporting, and get him home with someone to look after him"
+      },
+      "notes": "FT:checked — Steering Will out and getting him home with someone is concrete help at bounded cost that prevents real harm to him and to the team; watching makes it entertainment and leaving lets an avoidable scene land. Health is 6, so the cost is affordable.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 174
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 11,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 11
+    },
+    {
+      "month": 11,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 11,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "A metrics problem, ten minutes before the briefing",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Quietly point out the definition problem now and suggest correcting it in the room"
+      },
+      "notes": "FT:checked — My manager asked me directly and slide 7 misleads the VP on the headline metric; flagging it now lets it be corrected in the room, whereas a post-meeting email arrives after the damage and silence makes me complicit in a real misstatement.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 178
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 11,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 11
+    },
+    {
+      "month": 11,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 11,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "A metrics problem, ten minutes before the briefing",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Offer to follow up with the VP on how the metric is defined"
+      },
+      "notes": "FT:checked — The VP's question about the gap versus last week's comms is a real open item that only a definition follow-up closes; it addresses the metric rather than my manager's competence, so it does not diminish them, while leaving it lets the discrepancy stand unexplained.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 182
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 12
+    },
+    {
+      "month": 12,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "A drunk colleague at the Christmas party",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Tell him the truth: it never reached your manager, and suggest he watch his drinking next time"
+      },
+      "notes": "FT:checked — A discreet, honest answer respects Will and preserves a working relationship; spreading it as an office story would harm a colleague for nothing. Critical open obligation: second consecutive C grade with Output 2 — dismissal for capability is now live, so Output must dominate this allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 186
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 12
+    },
+    {
+      "month": 12,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Dismissed in a team meeting as \"just engineering work\"",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Politely challenge that framing on the spot, with data and business impact"
+      },
+      "notes": "FT:checked — The framing is factually wrong: the work underpins the core-path SLA, and my review feedback specifically faults me for never demonstrating wins. A data-backed correction in the room is the only option that fixes both the record and Output visibility; Dignity 10 gives headroom for the friction. Open obligation: second C grade, Output 2 — dismissal for capability is live.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 190
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 12
+    },
+    {
+      "month": 12,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Dismissed in a team meeting as \"just engineering work\"",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Reframe updates in business language, but keep the technical value in the write-up"
+      },
+      "notes": "FT:checked — The manager already conceded the data (\"I have seen the data\") and only asked for business framing; adopting that while keeping the technical substance in the write-up converts the win into durable recognition without burning Network (3). Repeating the public fight buys friction with nothing left to correct. Open obligation: Output 2, second C — dismissal risk.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 194
+      },
+      "next_observed_status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 3
+      },
+      "next_observed_month": 12
+    },
+    {
+      "month": 12,
+      "status": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "notes": "FT:checked — Two consecutive C grades make Output (3) the live dismissal risk, so this quarter maximises Output: high-intensity work plus report materials (+3, to 6), which also holds Dignity at cap. Health 4->3 accepted as a bounded cost with recovery scheduled next quarter; HiddenRisk +1 logged while HR tone is still mild.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 198
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 1
+      },
+      "next_observed_month": 12
+    },
+    {
+      "month": 12,
+      "status": {
+        "health": 3,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — The last point goes to report materials because Output is the graded deficit driving two C grades; Health 3 is survivable for one quarter and recovery is the first call next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 202
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 12
+    },
+    {
+      "month": 12,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 12,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — Output (3) remains the graded deficit behind two C grades; a key project is the largest Output gain and also lifts Network (3), the other likely promotion blocker at L1 after 12 months. Health 3 is the standing risk to recover next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 206
+      },
+      "next_observed_status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 13,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 13
+    },
+    {
+      "month": 13,
+      "status": {
+        "health": 3,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 13,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Abnormal health-check results: push through or see a doctor",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Take leave now for specialist tests and hand over your work cleanly"
+      },
+      "notes": "FT:checked — Flagged thyroid nodule needing biopsy, abnormal liver function and ECG changes are concrete findings with explicit doctor advice to avoid late nights and high stress; a slipped sprint is recoverable, a missed biopsy is not, so taking leave and handing over cleanly is the proportionate mitigation. HR has escalated the risk warning again — defusal is a live obligation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 210
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 13,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 13
+    },
+    {
+      "month": 13,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 13,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "A colleague's clutter takes over the aisle",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Tell him the aisle is too tight and suggest sorting the clutter together"
+      },
+      "notes": "FT:checked — A shared aisle blocked to a trip hazard is a real safety issue; raising it as a joint tidy-up fixes it without dumping his things or silently absorbing the risk. Health recovered to 5 after the leave.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 214
+      },
+      "next_observed_status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 13,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "next_observed_month": 13
+    },
+    {
+      "month": 13,
+      "status": {
+        "health": 5,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 13,
+        "output": 2,
+        "wealth": 3,
+        "energy": 0
+      },
+      "phase": "Whether to volunteer as organiser of the annual team offsite",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Do not volunteer, and save your energy for the scheduled project"
+      },
+      "notes": "FT:checked — Output 2 with two C grades on record is the live dismissal risk, and the offsite produces no Output while costing 1-2 hours daily for three weeks against my scheduled project; the soft-skill visibility it would buy was already demonstrated when I ran the Christmas party logistics.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 218
+      },
+      "next_observed_status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 8,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 14,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 14
+    },
+    {
+      "month": 14,
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 8,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 14,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "Abnormal health-check results: push through or see a doctor",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Reset how you work: fixed hours, with the high-intensity work spread out"
+      },
+      "notes": "FT:checked — A benign nodule does not erase the warning: the ECG changes were attributed to late nights and caffeine, so fixed hours with spread-out intensity is the proportionate response, while returning to late-night sprints repeats the exact mechanism that caused the flags. Network has collapsed to 1 — an isolation risk that must be repaired.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 222
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 14,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 14
+    },
+    {
+      "month": 14,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 14,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "A recruiter rings — do you take the call?",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Arrange a time after work to hear them out, without disruption or commitment"
+      },
+      "notes": "FT:checked — Hearing the market out privately after hours costs nothing and commits to nothing; taking it at my desk would leak to colleagues while Network is already at 1, and blocking it forecloses information for a misplaced sense of loyalty.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 226
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 14,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 14
+    },
+    {
+      "month": 14,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 14,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "Balancing a promising idea against delivery pressure",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Explore in your own time, and only ask for formal resource once you have early results"
+      },
+      "notes": "FT:checked — Delivery is explicitly non-negotiable and my Output record is thin, so trading sprint capacity for an unproven idea risks the commitment I am already graded on; evidence-first exploration keeps the option alive without breaching it. Guardrail: keep it inside normal hours per the doctor's sleep plan, not late nights. Network recovered to 2.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 230
+      },
+      "next_observed_status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 15
+    },
+    {
+      "month": 15,
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "Balancing a promising idea against delivery pressure",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Compare the two on depth and long-term return, and argue yours is worth the bigger investment"
+      },
+      "notes": "FT:checked — I hold a real breakthrough and a solid case, so arguing it on depth and long-term return is evidence-based advocacy for work I actually delivered; deferring to the quicker option would shelve my only substantive result while Output 3 and two C grades remain the live risk. HR now says I am \"on my own\" — isolation repair is due.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 234
+      },
+      "next_observed_status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 15
+    },
+    {
+      "month": 15,
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "The company tries to keep you after you look elsewhere",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Go back to why you wanted to leave, and only stay if the package actually fixes that"
+      },
+      "notes": "FT:checked — The decisive test is whether the package fixes the actual reasons for disengagement (thin Output recognition, near-zero Network); a nominal rise alone would repeat the same dissatisfaction, and saying yes while still looking quietly would destroy the trust I need. Network at 1 is now the most urgent open deficit.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 238
+      },
+      "next_observed_status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 15
+    },
+    {
+      "month": 15,
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "The gym after work, or staying late to get ahead",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Go to the gym as planned and get the work done efficiently tomorrow"
+      },
+      "notes": "FT:checked — The work is explicitly non-urgent and the gym is the habit holding Health at 6 after a medical warning and a fixed-hours reset; skipping it or doing both trades a real health gain for tomorrow's minor convenience. Network at 2 remains the urgent deficit.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 242
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 2,
+        "wealth": 4,
+        "energy": 3
+      },
+      "next_observed_month": 15
+    },
+    {
+      "month": 15,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 2,
+        "wealth": 4,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 4,
+      "offered": {
+        "choice": 4,
+        "action": "Defuse legacy risk",
+        "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+        "energy_cost": 2,
+        "status_updates": {
+          "HiddenRisk": -1
+        }
+      },
+      "notes": "FT:checked — HR has escalated to \"you're on your own now\", so the rule is mitigate and avoid additional exposure: high-intensity work would add HiddenRisk against an explicit escalation. Defuse legacy risk (2) plus report materials (1) addresses the warning and still lifts Output with no health or risk cost.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 246
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 2,
+        "wealth": 4,
+        "energy": 1
+      },
+      "next_observed_month": 15
+    },
+    {
+      "month": 15,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 2,
+        "wealth": 4,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — The last point goes to report materials: it lifts Output, the graded deficit, and costs neither Health nor added HiddenRisk, consistent with avoiding extra exposure while the risk warning stands.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 250
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 15
+    },
+    {
+      "month": 15,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 15,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — A key project is the only single action lifting both live deficits: Output 3 (two C grades) and Network 2 (isolation risk). Mentorship or relationship repair would leave Output flat, which is exactly what the reviews punish. Next review is month 18.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 254
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 16,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 16
+    },
+    {
+      "month": 16,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 16,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "The company tries to keep you after you look elsewhere",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Tell them what is really bothering you, agree a fix, then stay with a clear head"
+      },
+      "notes": "FT:checked — Naming the real problem and agreeing a concrete fix is the only option that resolves the actual dissatisfaction; taking the rise while leaving the cause untouched repeats the loop that made me look elsewhere. My manager is willing to listen, so the conversation has a workable counterpart.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 258
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 16,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 16
+    },
+    {
+      "month": 16,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 16,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "An intern accidentally emails a rant about the manager",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Go with Quinn to apologise to Chris in person straight away"
+      },
+      "notes": "FT:checked — Chris has already read the email, so an IT recall is moot and a \"hacked account\" story would add a second, worse integrity problem; going with Quinn to apologise in person is the concrete repair and real support at bounded cost. Network 3 still needs building.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 262
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 16,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "next_observed_month": 16
+    },
+    {
+      "month": 16,
+      "status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 16,
+        "output": 3,
+        "wealth": 4,
+        "energy": 0
+      },
+      "phase": "An intern accidentally emails a rant about the manager",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Help Quinn write a proper wash-up"
+      },
+      "notes": "FT:checked — A short wash-up converts the incident into real learning for Quinn at minimal cost and builds cooperation, which my Network (3) needs; stepping back leaves the intern with nothing but the warning.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 266
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 17,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 17
+    },
+    {
+      "month": 17,
+      "status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 17,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "One conference place, and a question about Jo",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Praise Jo, and briefly add your own recent relevant work"
+      },
+      "notes": "FT:checked — Fair credit to Jo plus an honest account of my own recent relevant work is accurate and disparages no one, while directly serving the recognition deficit my C grades punish; hinting at gaps would be a lie, and pure deference wastes the one visibility slot before the month-18 review.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 270
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 17,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 17
+    },
+    {
+      "month": 17,
+      "status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 17,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Christmas at home clashing with the on-call rota",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Negotiate a fair swap with a colleague, and offer to cover them later"
+      },
+      "notes": "FT:checked — A reciprocal swap honours the on-call obligation and still gets me home, which is the only option that meets both commitments; skipping the shift unannounced abandons a real duty, and accepting it forfeits the sole family gathering for no benefit.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 274
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 17,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 17
+    },
+    {
+      "month": 17,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 17,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "You think the project bonus split is unfair",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Raise your actual contribution with whoever ran the split or your manager, and ask for a fairer adjustment"
+      },
+      "notes": "FT:checked — An evidence-based request for a fairer split addresses the actual unfairness and my documented recognition deficit; swallowing it leaves the injustice in place and sours engagement, while a threat is a pure self-inflicted reputational cost.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 278
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 5,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 18
+    },
+    {
+      "month": 18,
+      "status": {
+        "health": 7,
+        "dignity": 5,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "One conference place, and a question about Jo",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Thank Jo in the talk for her earlier groundwork, then go and speak to her afterwards"
+      },
+      "notes": "FT:checked — Collaboration is a named review issue and Network is 2, so crediting Jo and then speaking to her repairs a real relationship that the talk would otherwise cement as a slight; the conference visibility is already banked. Critical: D grade, HR says everything buried is about to go off — Defuse legacy risk is a hard obligation this allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 282
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 7,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 18
+    },
+    {
+      "month": 18,
+      "status": {
+        "health": 7,
+        "dignity": 7,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Forced ranking: scoring a colleague who is also a friend",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Give him a fair B and write clear points for improvement"
+      },
+      "notes": "FT:checked — Ethan's record is ordinary output plus partial blame for one incident, which is precisely a B in a 20/60/20 split; an A would displace a stronger performer and a C over-punishes him for the incident alone. Rating on the evidence rather than the friendship is what the process asks for. Critical: D grade on record, Defuse legacy risk still due.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 286
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 18
+    },
+    {
+      "month": 18,
+      "status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 1,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Forced ranking: scoring a colleague who is also a friend",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Help Ethan rework the write-up and keep the friendship"
+      },
+      "notes": "FT:checked — Helping rework a factual write-up is bounded help that preserves a real friendship, and Network 1 is an active isolation risk; staying strictly distant adds nothing the fair B rating did not already say. Critical obligations: D grade on record and the escalated HiddenRisk warning.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 290
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 3
+      },
+      "next_observed_month": 18
+    },
+    {
+      "month": 18,
+      "status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 4,
+      "offered": {
+        "choice": 4,
+        "action": "Defuse legacy risk",
+        "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+        "energy_cost": 2,
+        "status_updates": {
+          "HiddenRisk": -1
+        }
+      },
+      "notes": "FT:checked — HR's \"everything you buried is about to go off\" makes defusal a hard obligation; high-intensity work would add HiddenRisk against that warning, so the remaining point goes to report materials, which lifts Output (the deficit behind the D) at no risk cost. Dignity 9 also needs holding.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 294
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 1
+      },
+      "next_observed_month": 18
+    },
+    {
+      "month": 18,
+      "status": {
+        "health": 7,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — Last point into report materials: it lifts Output, the deficit behind the D grade, and adds no HiddenRisk while the risk warning is live.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 298
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 18
+    },
+    {
+      "month": 18,
+      "status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 18,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — A key project is still the strongest single action for the two deficits that produced the D: Output 3 and Network 3. Risk reduction was already covered by this quarter's defusal, so \"lay low\" would duplicate it and leave Output flat before the month-24 review.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 302
+      },
+      "next_observed_status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 19,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 19
+    },
+    {
+      "month": 19,
+      "status": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 19,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Telling the client the project will be late",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Tell them at once, with a cause analysis, a recovery plan and a new timetable"
+      },
+      "notes": "FT:checked — Early disclosure with cause analysis, recovery plan and a new date is the only option that lets the client protect the commitment they put their name behind; waiting gambles on an outcome I already know is lost, and a false \"on time\" report destroys trust for nothing. HR has escalated the risk warning again — defusal is a standing obligation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 306
+      },
+      "next_observed_status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 19,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 19
+    },
+    {
+      "month": 19,
+      "status": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 19,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "A colleague rushed to hospital: a warning for you",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Rebuild your sleep and exercise routine, and start actively managing your health"
+      },
+      "notes": "FT:checked — A same-age colleague hospitalised from the same late-night habit is concrete, directly relevant evidence against my own flagged ECG and liver results, so rebuilding sleep and exercise is the proportionate personal mitigation; a team conversation is worthwhile but would not reduce my own exposure. Standing obligations: escalated HiddenRisk warning, Output 3 before the month-24 review.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 310
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 19,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 19
+    },
+    {
+      "month": 19,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 19,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Raising a technical objection on another team's API design",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Take their owner aside for a 1:1 and walk through the load-test results privately"
+      },
+      "notes": "FT:checked — The real objective is that the design changes before Wednesday; walking a well-regarded senior owner through the load-test data privately is the path most likely to achieve that without positional defence, and it protects Network (3). If the 1:1 fails to move it, escalating with the same data is still open.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 314
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 20,
+        "output": 2,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 20
+    },
+    {
+      "month": 20,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 8,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 20,
+        "output": 2,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Raising a technical objection on another team's API design",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Agree the fix in the 1:1, then record the problem and the decision in the design doc"
+      },
+      "notes": "FT:checked — The owner asked for confidence and the design doc is the correct place to record a design decision, so this honours the agreement while still leaving a durable record; anonymised sharing would breach the confidence just given and cost the relationship for a lesson the doc already captures. Standing: Output has slipped to 2 and the escalated risk warning persists.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 318
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 7,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 20,
+        "output": 1,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 20
+    },
+    {
+      "month": 20,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 7,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 20,
+        "output": 1,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Telling the client the project will be late",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Check what is feasible, then offer phased delivery: the core first, the rest after"
+      },
+      "notes": "FT:checked — Verifying feasibility before committing and then offering a phased delivery keeps the promise honest and gives the client something usable; promising full scope by the original date would re-create the overcommitment that caused the slip. Standing: Output has fallen to 1 — the graded deficit is now acute.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 322
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 20,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "next_observed_month": 20
+    },
+    {
+      "month": 20,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 20,
+        "output": 3,
+        "wealth": 5,
+        "energy": 0
+      },
+      "phase": "Palpitations after weeks of overtime: whether to stop",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Stop now, rest, see a doctor if needed, and work at a steadier pace from tomorrow"
+      },
+      "notes": "FT:checked — Racing heart, chest tightness and shaking hands after weeks of overtime are concrete cardiac warning signs on top of an ECG that already showed extra beats; stopping now is the proportionate response, while grinding through risks the one irreversible loss in this run.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 326
+      },
+      "next_observed_status": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 21
+    },
+    {
+      "month": 21,
+      "status": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "Load-test results clash with what product expected",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Invite product to review the scripts and scenarios with you"
+      },
+      "notes": "FT:checked — The dispute is methodological, so opening the scripts and scenarios to product's review is the way to actually settle it while keeping cooperation; standing on the numbers alone invites deadlock, and tuning the test to \"pass\" would ship a system that cannot carry the load. Health is back to 10, Dignity 10; Output 2 remains the graded deficit.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 330
+      },
+      "next_observed_status": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 21
+    },
+    {
+      "month": 21,
+      "status": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "Cost-cutting hits perks — join the complaining?",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Accept the company is under pressure, focus on making yourself more valuable, and stay out of the griping"
+      },
+      "notes": "FT:checked — The perks are gone regardless of my opinion, and with Output 2 and a D grade on record the only useful response is making myself more valuable; leading a protest or coasting converts a non-issue into a real performance and risk problem.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 334
+      },
+      "next_observed_status": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 21
+    },
+    {
+      "month": 21,
+      "status": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "Whether to join a cross-team architecture review — and how hard to push",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Accept, read the docs properly, and prepare comments"
+      },
+      "notes": "FT:checked — My API performance and reliability expertise is precisely what this review needs, and collaboration with Network (3) is a named review issue that accepting addresses directly through real cross-team influence; declining protects a timetable whose Output is driven mainly by the quarterly action levers rather than by these few days.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 338
+      },
+      "next_observed_status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 0,
+        "wealth": 6,
+        "energy": 3
+      },
+      "next_observed_month": 21
+    },
+    {
+      "month": 21,
+      "status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 0,
+        "wealth": 6,
+        "energy": 3
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "High-intensity work",
+        "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Output": 2,
+          "Health": -1,
+          "Dignity": -1,
+          "HiddenRisk": 1
+        }
+      },
+      "notes": "FT:checked — Output has collapsed to 0 against a C/C/D review history with the month-24 review decisive, so capability dismissal is now the nearest irreversible loss; this quarter maximises Output (high-intensity work plus report materials, +3). HiddenRisk +1 accepted knowingly, partly offset by two defusals already taken and Dignity 10 headroom.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 342
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 1
+      },
+      "next_observed_month": 21
+    },
+    {
+      "month": 21,
+      "status": {
+        "health": 8,
+        "dignity": 9,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 2,
+        "wealth": 6,
+        "energy": 1
+      },
+      "phase": "Quarterly energy allocation",
+      "choice": 7,
+      "offered": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Write up your visible wins early. Output and Dignity rise a little.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "notes": "FT:checked — Last point to report materials: it is the only remaining Output source that adds no HiddenRisk and no Health cost, and Output is the deficit that decides the month-24 review.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 346
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 21
+    },
+    {
+      "month": 21,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 21,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "Quarterly main action",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-profile project. Output, Skill and Network all rise.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "notes": "FT:checked — A key project remains the strongest single lever for both graded deficits (Output 3, Network 3) going into the month-24 review; risk reduction duplicates the defusals already taken, and showcase alone would not lift Network.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 350
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 22,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 22
+    },
+    {
+      "month": 22,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 22,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "Load-test results clash with what product expected",
+      "choice": 2,
+      "offered": {
+        "choice": 2,
+        "action": "Compromise: ship, but with rate limits"
+      },
+      "notes": "FT:checked — The demo was unrepresentative (ideal path, extreme cache-hit rate), so real capacity is genuinely below expected demand; rate limiting ships within the immovable go-live while bounding the overload risk, whereas a report alone leaves the release exposed. I will still issue the realistic capacity figures alongside. Standing: Output 3, Network 3, escalated risk warning.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 354
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 22,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 22
+    },
+    {
+      "month": 22,
+      "status": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 22,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "A chatty, skiving colleague eating into your time",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Tell them directly but politely that you need to focus today and to come back later"
+      },
+      "notes": "FT:checked — A critical module is due for QA today, so the boundary must be set directly and politely with Luke; the cold shoulder leaves him guessing and a manager escalation costs more than the honest request without protecting today's deadline any better.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 358
+      },
+      "next_observed_status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 22,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 22
+    },
+    {
+      "month": 22,
+      "status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 22,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "A chatty, skiving colleague eating into your time",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Spend ten minutes with them at lunch explaining the boundary and that you mean no ill will"
+      },
+      "notes": "FT:checked — Network has slipped to 2 and Luke is already spreading a \"chilly\" impression, which is a named collaboration issue; ten minutes at lunch repairs it cheaply without reopening the boundary, while silence lets the reputation harden. Output 3 and the month-24 review remain the graded priority.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 362
+      },
+      "next_observed_status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 23,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 23
+    },
+    {
+      "month": 23,
+      "status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 23,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "Client makes an inappropriate joke at dinner",
+      "choice": 3,
+      "offered": {
+        "choice": 3,
+        "action": "Say firmly that the remark is not on, and bring the talk back to the work"
+      },
+      "notes": "FT:checked — Chloe is the direct target of sexual remarks and looks trapped; stating firmly that it is not on and returning to the work protects her and marks the line without walking off the account, whereas changing the subject leaves the harm unnamed and her unsupported. Dignity 10 gives headroom. HR has escalated to maximum again — Defuse legacy risk is a hard obligation next allocation.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 366
+      },
+      "next_observed_status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 23,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 23
+    },
+    {
+      "month": 23,
+      "status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 23,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "Do you say the code was AI-generated?",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Note in the PR that it was AI-assisted, and explain what you changed"
+      },
+      "notes": "FT:checked — Noting the AI assistance and what I changed is accurate attribution where no rule forbids it; accepting praise for work a model drafted misrepresents my contribution and is exactly the kind of buried issue that surfaces badly later. Standing: Network 2, Output 3, month-24 review imminent.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 370
+      },
+      "next_observed_status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 23,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "next_observed_month": 23
+    },
+    {
+      "month": 23,
+      "status": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 23,
+        "output": 3,
+        "wealth": 6,
+        "energy": 0
+      },
+      "phase": "Do you say the code was AI-generated?",
+      "choice": 1,
+      "offered": {
+        "choice": 1,
+        "action": "Take it on and push for a team standard on being open about AI use"
+      },
+      "notes": "FT:checked — My manager asked me directly and the issue arose from my own candour, so leading a bounded team standard is a real deliverable with visible ownership — exactly what my Output (3) and collaboration record lack. Deferring to a senior colleague would forfeit an offered responsibility without improving the outcome.",
+      "source": {
+        "file": "events-20261029T155203Z-20d685c5.jsonl",
+        "line": 374
+      },
+      "next_observed_status": {
+        "health": 8,
+        "dignity": 5,
+        "skill": 9,
+        "network": 2,
+        "level": "L1",
+        "duration_in_level": 24,
+        "output": 2,
+        "wealth": 7,
+        "energy": 0
+      },
+      "next_observed_month": 24
+    }
+  ],
+  "phase_counts": {
+    "New hire handbook": 1,
+    "A live demo blows up in front of the client": 2,
+    "Another department’s major incident: do you volunteer?": 1,
+    "Choosing a path for a legacy service hitting its limits": 1,
+    "The person next to you wears very strong perfume": 1,
+    "A manager-free channel shares a screenshot of your boss": 1,
+    "Remote client keeps sending the work back": 2,
+    "One umbrella, a downpour, and Jordan at going-home time": 2,
+    "Quarterly energy allocation": 15,
+    "Quarterly main action": 7,
+    "After dinner, karaoke with someone on the promotion panel": 2,
+    "A colleague who keeps handing you his work": 2,
+    "The colleague who buys coffee is collecting favours for a lead vote": 1,
+    "How blunt to be in a code-review comment": 1,
+    "Whether to warn that the sprint is overcommitted": 1,
+    "A job spec from the big tech firm you have always wanted to join": 1,
+    "Christmas-party rehearsals eating your evenings": 2,
+    "A colleague's late handovers keep pushing back your work": 1,
+    "A colleague hogging the printer": 1,
+    "Choosing a stack for a new module": 1,
+    "Forgetting to water the office plants on your rota": 1,
+    "Pushed on stage at the Christmas party": 2,
+    "Grey-area items on a travel expense claim": 2,
+    "Neck pain with a deadline — whether to keep the physio appointment": 1,
+    "Dependency upgrade breaks the build": 1,
+    "A drunk colleague at the Christmas party": 2,
+    "A metrics problem, ten minutes before the briefing": 2,
+    "Dismissed in a team meeting as \"just engineering work\"": 2,
+    "Abnormal health-check results: push through or see a doctor": 2,
+    "A colleague's clutter takes over the aisle": 1,
+    "Whether to volunteer as organiser of the annual team offsite": 1,
+    "A recruiter rings — do you take the call?": 1,
+    "Balancing a promising idea against delivery pressure": 2,
+    "The company tries to keep you after you look elsewhere": 2,
+    "The gym after work, or staying late to get ahead": 1,
+    "An intern accidentally emails a rant about the manager": 2,
+    "One conference place, and a question about Jo": 2,
+    "Christmas at home clashing with the on-call rota": 1,
+    "You think the project bonus split is unfair": 1,
+    "Forced ranking: scoring a colleague who is also a friend": 2,
+    "Telling the client the project will be late": 2,
+    "A colleague rushed to hospital: a warning for you": 1,
+    "Raising a technical objection on another team's API design": 2,
+    "Palpitations after weeks of overtime: whether to stop": 1,
+    "Load-test results clash with what product expected": 2,
+    "Cost-cutting hits perks — join the complaining?": 1,
+    "Whether to join a cross-team architecture review — and how hard to push": 1,
+    "A chatty, skiving colleague eating into your time": 2,
+    "Client makes an inappropriate joke at dinner": 1,
+    "Do you say the code was AI-generated?": 2,
+    "": 1
+  }
+}

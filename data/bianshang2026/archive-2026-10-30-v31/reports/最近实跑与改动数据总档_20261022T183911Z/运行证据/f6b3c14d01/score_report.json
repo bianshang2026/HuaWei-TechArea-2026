@@ -1,0 +1,86 @@
+{
+  "submission_name": "CareerSurvivor-RiskFirst",
+  "submission_dir": "<project>/proposals/codex-A/solution",
+  "skill_name": "submission-skills",
+  "drive_session_id": "career-sim-runner-c7393376b238",
+  "session_id": "f8069e44e167467c89d6759189a97880",
+  "play_exit_code": 0,
+  "termination_reason": null,
+  "token_usage": {
+    "input_tokens": 38164932,
+    "output_tokens": 52990,
+    "total_tokens": 38217922,
+    "total_cost": 0.0,
+    "by_model": {
+      "deepseek-flash": {
+        "input_tokens": 38164932,
+        "output_tokens": 52990,
+        "total_tokens": 38217922,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "ending_score": {
+    "competition_partial_score": 48.54,
+    "completed": true,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 50.0,
+        "raw_value": 5.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 38.38,
+        "raw_value": 30.7,
+        "weight": 0.2,
+        "weighted_score": 7.68
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 100.0,
+        "raw_value": 20.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 90.0,
+        "raw_value": 108.0,
+        "weight": 0.15,
+        "weighted_score": 13.5
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 100.0,
+        "raw_value": 0.0,
+        "weight": 0.1,
+        "weighted_score": 10.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 81.67,
+        "raw_value": 49.0,
+        "weight": 0.1,
+        "weighted_score": 8.17
+      }
+    ],
+    "grade": "B",
+    "grade_meaning": "Above water — nothing flashy, but when the badge expires you are still here, ahead of half the floor.",
+    "outcome": "completed",
+    "quantitative_score": 69.34,
+    "survival_months": 48
+  },
+  "output_dir": "<project>/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor-RiskFirst/20261020T170157Z",
+  "events_log": "<project>/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor-RiskFirst/20261020T170157Z/events-20261020T170157Z.jsonl",
+  "transcript_log": "<project>/upstream/.career_sim_runner/career_emu/outputs/CareerSurvivor-RiskFirst/20261020T170157Z/transcript-20261020T170157Z.log",
+  "scored_at": "2026-10-20T17:15:51.664098+00:00"
+}

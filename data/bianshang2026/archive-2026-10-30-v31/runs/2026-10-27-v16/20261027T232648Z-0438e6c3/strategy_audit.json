@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 94,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 18,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L1",
+      "note": "Q6 energy, defensive rebalance after the D review: health recovery first. The D feedback cited dropped work and missing updates, so I am rebuilding the base rather than chasing Output, which has shortfallen across five different levers.",
+      "call_id": "call_00_1oI0dqeB7okk7KHw0F1K6971"
+    },
+    {
+      "month": 18,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L1",
+      "note": "Final energy point: health recovery to reach Health 10 (cap). Network maintenance has now shortfallen twice in a row while Dignity rose, so health is the reliable use of the last point for the remaining 30 months.",
+      "call_id": "call_00_J6Jo94ZXkRFi9v7E3wlM9025"
+    }
+  ],
+  "tool_name_mismatches": [
+    {
+      "month": 6,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_86nbK0AWy2QEiJEfBQRM5412"
+    },
+    {
+      "month": 6,
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_MJk7B88hvry8uscOjgux1645"
+    },
+    {
+      "month": 10,
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_SUKiD7ghI5mxtr4iOFpm6681"
+    },
+    {
+      "month": 12,
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_rJMmYdmArzzmfoMV1Bpm3740"
+    },
+    {
+      "month": 18,
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_o0G8tzlTdtCNS3Qg4Ylh1297"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

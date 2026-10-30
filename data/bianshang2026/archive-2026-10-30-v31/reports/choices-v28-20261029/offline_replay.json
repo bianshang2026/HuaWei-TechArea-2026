@@ -1,0 +1,160 @@
+{
+  "model_calls": 0,
+  "official_actions_executed": 0,
+  "new_game_calls": 0,
+  "source_unchanged": true,
+  "source_sha256": "71630ae482adec0113186717d7a61c2731d4c3a48c099b50e286d3f0bef3f1f9",
+  "source_path": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+  "original_inputs": {
+    "source_field": "original",
+    "record_type": "synthetic observer inputs, no tool dispatch",
+    "exact_covered": 3,
+    "core_covered": 3,
+    "main_request_fixtures": 3,
+    "with_prior_window_returns": 2,
+    "window_progress": [
+      {
+        "status": "unavailable",
+        "interval_only": true,
+        "single_action_effect_identified": false,
+        "independently_authenticated": false,
+        "net_changes": {},
+        "nonpositive_goals": [],
+        "reassessment_requested": false
+      },
+      {
+        "status": "same_role_interval",
+        "interval_only": true,
+        "single_action_effect_identified": false,
+        "independently_authenticated": false,
+        "net_changes": {
+          "health": -2,
+          "dignity": 1,
+          "skill": 0,
+          "network": -2,
+          "output": 0,
+          "wealth": 1,
+          "energy": 0
+        },
+        "nonpositive_goals": [
+          "output",
+          "network",
+          "skill"
+        ],
+        "reassessment_requested": true,
+        "from_month": 3,
+        "to_month": 6,
+        "month_span": 3,
+        "before_role": "L1",
+        "after_role": "L1",
+        "notice": "All intervening choices and settlements may contribute; compare another feasible mechanism or justify the current purpose. No action ban, role cap, hidden threshold, confirmed execution or risk clearance follows."
+      },
+      {
+        "status": "same_role_interval",
+        "interval_only": true,
+        "single_action_effect_identified": false,
+        "independently_authenticated": false,
+        "net_changes": {
+          "health": 2,
+          "dignity": -1,
+          "skill": 0,
+          "network": 2,
+          "output": -2,
+          "wealth": 0,
+          "energy": 0
+        },
+        "nonpositive_goals": [
+          "output",
+          "skill"
+        ],
+        "reassessment_requested": true,
+        "from_month": 6,
+        "to_month": 9,
+        "month_span": 3,
+        "before_role": "L1",
+        "after_role": "L1",
+        "notice": "All intervening choices and settlements may contribute; compare another feasible mechanism or justify the current purpose. No action ban, role cap, hidden threshold, confirmed execution or risk clearance follows."
+      }
+    ],
+    "snapshot_bytes": 200
+  },
+  "historically_rewritten_prose_inputs": {
+    "source_field": "supplied",
+    "record_type": "synthetic observer inputs, no tool dispatch",
+    "exact_covered": 0,
+    "core_covered": 3,
+    "main_request_fixtures": 3,
+    "with_prior_window_returns": 2,
+    "window_progress": [
+      {
+        "status": "unavailable",
+        "interval_only": true,
+        "single_action_effect_identified": false,
+        "independently_authenticated": false,
+        "net_changes": {},
+        "nonpositive_goals": [],
+        "reassessment_requested": false
+      },
+      {
+        "status": "same_role_interval",
+        "interval_only": true,
+        "single_action_effect_identified": false,
+        "independently_authenticated": false,
+        "net_changes": {
+          "health": -2,
+          "dignity": 1,
+          "skill": 0,
+          "network": -2,
+          "output": 0,
+          "wealth": 1,
+          "energy": 0
+        },
+        "nonpositive_goals": [
+          "output",
+          "network",
+          "skill"
+        ],
+        "reassessment_requested": true,
+        "from_month": 3,
+        "to_month": 6,
+        "month_span": 3,
+        "before_role": "L1",
+        "after_role": "L1",
+        "notice": "All intervening choices and settlements may contribute; compare another feasible mechanism or justify the current purpose. No action ban, role cap, hidden threshold, confirmed execution or risk clearance follows."
+      },
+      {
+        "status": "same_role_interval",
+        "interval_only": true,
+        "single_action_effect_identified": false,
+        "independently_authenticated": false,
+        "net_changes": {
+          "health": 2,
+          "dignity": -1,
+          "skill": 0,
+          "network": 2,
+          "output": -2,
+          "wealth": 0,
+          "energy": 0
+        },
+        "nonpositive_goals": [
+          "output",
+          "skill"
+        ],
+        "reassessment_requested": true,
+        "from_month": 6,
+        "to_month": 9,
+        "month_span": 3,
+        "before_role": "L1",
+        "after_role": "L1",
+        "notice": "All intervening choices and settlements may contribute; compare another feasible mechanism or justify the current purpose. No action ban, role cap, hidden threshold, confirmed execution or risk clearance follows."
+      }
+    ],
+    "snapshot_bytes": 200
+  },
+  "stdlib_cli": {
+    "exit_code": 0,
+    "site_packages_used": false,
+    "workdir_files_created": 0
+  },
+  "limit": "New helper/observer replay over historical public data; not a live v28 result or rewritten historical pass rate."
+}

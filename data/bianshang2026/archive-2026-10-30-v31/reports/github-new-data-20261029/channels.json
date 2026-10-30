@@ -1,0 +1,121 @@
+{
+  "v14": {
+    "channels": {
+      "story": {
+        "n": 113,
+        "positive_skill": 101,
+        "negative_skill": 2,
+        "positive_network": 50,
+        "negative_network": 18,
+        "positive_output": 22,
+        "negative_output": 13
+      },
+      "energy": {
+        "n": 38,
+        "positive_skill": 0,
+        "negative_skill": 0,
+        "positive_network": 5,
+        "negative_network": 0,
+        "positive_output": 5,
+        "negative_output": 0
+      },
+      "main": {
+        "n": 0,
+        "positive_skill": 0,
+        "negative_skill": 0,
+        "positive_network": 0,
+        "negative_network": 0,
+        "positive_output": 0,
+        "negative_output": 0
+      }
+    },
+    "excluded": {
+      "missing": 0,
+      "cross_month_or_role": 48
+    },
+    "all_main_action_counts": {
+      "Apply for a key project": 15,
+      "Build a mentorship": 1
+    },
+    "interpretation": "Same-month same-role observed net changes only. Positive and negative changes kept separately. Not causal attribution, marginal return, or optimal resource allocation."
+  },
+  "v22": {
+    "channels": {
+      "story": {
+        "n": 113,
+        "positive_skill": 101,
+        "negative_skill": 3,
+        "positive_network": 58,
+        "negative_network": 21,
+        "positive_output": 30,
+        "negative_output": 22
+      },
+      "energy": {
+        "n": 45,
+        "positive_skill": 0,
+        "negative_skill": 0,
+        "positive_network": 5,
+        "negative_network": 0,
+        "positive_output": 16,
+        "negative_output": 0
+      },
+      "main": {
+        "n": 0,
+        "positive_skill": 0,
+        "negative_skill": 0,
+        "positive_network": 0,
+        "negative_network": 0,
+        "positive_output": 0,
+        "negative_output": 0
+      }
+    },
+    "excluded": {
+      "missing": 0,
+      "cross_month_or_role": 48
+    },
+    "all_main_action_counts": {
+      "Apply for a key project": 1,
+      "Report results to your manager": 15
+    },
+    "interpretation": "Same-month same-role observed net changes only. Positive and negative changes kept separately. Not causal attribution, marginal return, or optimal resource allocation."
+  },
+  "v23": {
+    "channels": {
+      "story": {
+        "n": 54,
+        "positive_skill": 9,
+        "negative_skill": 1,
+        "positive_network": 10,
+        "negative_network": 9,
+        "positive_output": 6,
+        "negative_output": 6
+      },
+      "energy": {
+        "n": 15,
+        "positive_skill": 0,
+        "negative_skill": 0,
+        "positive_network": 0,
+        "negative_network": 0,
+        "positive_output": 4,
+        "negative_output": 0
+      },
+      "main": {
+        "n": 0,
+        "positive_skill": 0,
+        "negative_skill": 0,
+        "positive_network": 0,
+        "negative_network": 0,
+        "positive_output": 0,
+        "negative_output": 0
+      }
+    },
+    "excluded": {
+      "missing": 0,
+      "cross_month_or_role": 23
+    },
+    "all_main_action_counts": {
+      "Apply for a key project": 7
+    },
+    "interpretation": "Same-month same-role observed net changes only. Positive and negative changes kept separately. Not causal attribution, marginal return, or optimal resource allocation."
+  }
+}

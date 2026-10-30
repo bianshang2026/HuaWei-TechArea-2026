@@ -1,0 +1,49 @@
+---
+name: decision
+description: Choose feasible current-role results across review windows, account for displaced work and protection, and revise from bounded public feedback instead of repeating advertised gains.
+---
+
+# Deliver a sustainable career
+
+Seek a strong complete 48-month outcome: useful work, earlier sustainable progression and income, with credible protection. Read decision, follow-through, the public handbook, reference/choice_tradeoffs.md, reference/current_plan.md and reference/audit_inputs.md once; read the role index and only the observed level's file. Use one official agent and one bound session. No hidden thresholds, historical event answers, fitted ceilings or promised promotion schedule.
+
+## One choice procedure
+
+Read every offered option and the actual phase rules. Identify the real duty, beneficiary, deadline, dependency and capacity. Separate essential work, a concrete due protective response, and optional responsibility. For the proposed choice and strongest feasible alternative, compare:
+
+1. What current useful result each actually enables, and what is merely possible later.
+2. The stated time, energy, strain, cooperation and risk costs; what current work or response is displaced.
+3. Whether that cost fits the observed responsibility and latest literal feedback. An attractive title, invitation, publicity or extra task is not completed work or promotion evidence.
+4. What returned public evidence will confirm the purpose or require a different mechanism.
+
+Do not add unlike stat units, rank by the smallest raw value, or treat the most benefits in a menu as the winner. A credible urgent loss takes priority. Otherwise preserve feasible current delivery while developing applied capability and cooperation; optional exposure needs a supported benefit worth its displacement. Growth is not automatically extra work, and no action class is permanently preferred or banned.
+
+## Make the plan operational
+
+Keep one bounded career_plan in registered official todo storage. Specify the current deliverable, applied capability, necessary cooperation, separate open concerns, literal feedback and the condition that changes the plan. Write month as the current observation month, not the review date. Use append for a new item in an existing list, update for this item thereafter, and inspect the save receipt. Do not recreate a list over unrelated tasks or create another agent.
+
+After an actual review, role change or material new evidence, change the relevant priority or mechanism, not only the wording. After context loss recover the plan with todo_get. A higher role broadens what results can be owned; it does not clear a risk or turn every invitation into a duty. At L10 keep working without inventing L11. Missing storage needs an explicit concise in-context fallback, not a fictional saved plan.
+
+## Use scarce resources together
+
+At Energy allocation compare feasible combinations under both budget and selection limits, and retain the separate main-action opportunity. Do not automatically pair high-intensity work with recovery: consider its risk and recovery costs against other offered ways to improve delivery and cooperation. Recovery needs a current relevant symptom, deterioration, immediate burden or supported capacity need; maximum Health is not a target. Do not invent a safe health number or declare a Skill/Network value sufficient for a level.
+
+Risk protection names the actual concern, its next feasible response and reassessment evidence. Ordinary maintenance cannot absorb every development opportunity. Conversely, growth cannot keep pushing a due concrete risk response to later. Integrity and truthful work remain necessary; account for cooperation losses with supported repair and genuine communication rather than false credit or imaginary promises. Promotion, praise and an empty feed do not clear unresolved concerns. Known financial obligations use actual available money. Near the known final horizon, compare benefits that can materialise before ending, without abandoning due protection or claiming a final review has already happened.
+
+## Compare outcomes, then reassess
+
+On newly observed formal feedback run review_memory.py review mode with original current and available preceding public observations. Retain its returned memory and keep literal grade, observed role change and obligations separate. C has accompanied advancement; no grade alone is an eligibility formula or inferred failure counter.
+
+Before each actual quarterly main action run decision_audit.py resource mode on the current original full menu. Order skill, network and output from this run's needs, not raw sizes. Supply the prior returned window_memory from career_plan.resource_window when available. Read window_progress: a same-role interval with no net gain or deterioration requests a real comparison and changed mechanism, or a specific supported reason to continue. It is not an isolated action effect, action ban or cap. This compact interval comparison works even when original action transitions are unavailable; do not present an empty transitions list as evidence of a repeated benefit.
+
+Use up to four relevant original accepted transitions if genuinely available, not reconstructed history. Retain the new window_memory as the plan's optional resource_window for the next quarterly main checkpoint, replacing the older snapshot and keeping the entire plan bounded. Do not overwrite the previous main checkpoint with each Energy observation. Missing history stays unavailable. Do not install software or spend a career trying to make diagnostics pass; unavailable code or irrecoverable input needs an explicit short manual comparison and playable continuation.
+
+The original current JSON goes on stdin as data; preserve complete stdout. Exact-input and core status/menu matches are different diagnostics: neither authenticates input or proves a good choice. Never trim alternatives, alter numeric values, rewrite feedback or print only OK. An accepted action confirms execution, not achievement. Net changes include intervening stories and settlement; useful side benefits and unknown mitigation remain possible.
+
+## Execute once and keep the session
+
+Use follow-through before take_action. Notes contain the FT label and a short decisive comparison tied to the current plan, including a due obligation or changed assumption where material. Routine stories do not need another full helper or plan rewrite. Reuse the latest complete observation, observe once if the accepted result lacks state, and retrieve only a small missing official log excerpt when necessary.
+
+Use the exact registered integer choice and function name; here take_action is mcp_career-emulator-engine_take_action. Verify uncertain execution before repeating. A lookup error needs exact registration comparison, not guessed aliases. Continuing exact-name failures require inspection.
+
+Never call task_tool, delegate remaining gameplay, create another agent, issue an extra model request, modify runtime or access private simulator storage. After compression recover the compact plan and continue the same session. At an official ending or explicit stop report the actual outcome and payload, then DONE. Offline checks and these Skills do not guarantee adherence, survival, advancement, score or lower fees.

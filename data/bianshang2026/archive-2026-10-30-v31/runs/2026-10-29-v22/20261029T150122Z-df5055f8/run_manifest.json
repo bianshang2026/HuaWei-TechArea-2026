@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-29T15:01:22.445314+00:00",
+  "drive_session_id": "career-sim-runner-22806bbb117d",
+  "submission_dir": "<PROJECT>\\solution",
+  "strategy_digest": "1a40a4fbabb4ef88cc1eb83f05f696675dd60b33e48cc19f89c35bd59823e53e",
+  "submission_artifact_digest": "8806ae1b58b3151e1a184d70d3130d3534525ca4a12e3329f94bb6aa312e35bf",
+  "db_path": "<PROJECT>\\.career_sim_runner\\career_emu\\career_emulator_20261026.sqlite3",
+  "environment": {
+    "python": "3.11.9",
+    "packages": {
+      "jiuwenswarm": "0.2.4b3",
+      "career-emulator-engine": "1.0.6",
+      "career-emulator-techarena": "1.0.8",
+      "fastmcp": "2.14.7"
+    }
+  },
+  "limits": {
+    "max_actions": 300,
+    "max_tool_calls": 1000,
+    "max_reported_tokens": 0,
+    "max_stalled_turns": 3,
+    "idle_timeout_s": 180.0,
+    "no_progress_timeout_s": 600.0
+  },
+  "model": "deepseek-v4-flash",
+  "sampling_parameters_verified": false,
+  "random_seed_controlled": false,
+  "execution_guard": {
+    "enabled": false
+  },
+  "runner_revision": "ff0255df4802375aa58260a454601db531b71748fdfb49b06fa3e7379c3b6f5a",
+  "runner_source_hashes": {
+    "ws_client.py": "85ae2cc0e45c0159b1c57d218796ecdc3c7f497dc197d00e50ecf7ce7784adaa",
+    "agent_loop.py": "cfb07b5d8f48a5ac8eb4bf3d8fb4de6efc8c15d97c7cd14355532d2c0d0f29bd",
+    "harness.py": "cfe2837ae0f1bc6eeef69d1cc62764b417af5b0d0f87dd6d6908e9e458f1b98b",
+    "transcript.py": "8c8cabe534e15a7722f9331f3a3779a651cbebb8488e040bb861ef94c45ba9e4",
+    "execution_evidence.py": "a1ceb930b8fe787e9e47becf028b7b45079fd46d3798d3898c211faa86e85f33",
+    "headless_play.py": "b2ba59fc8ba3b8ac252f6c077ee737e235074d012dbc0b7f3d4ca8a6159f1b56",
+    "public_results.py": "766240b2e4d9134d793ec2201d87cd9dca5d9746fd30a0b29cd255720b97af4f",
+    "installed_policy.py": "d836e67ff761fc06583281ff9ca3876743d82c50ac55902898c16054fd8426f8",
+    "score.py": "23e2e035d347c2ad1d70e8d1740daf8ef5df3eb0a0a42e3b57e856e42dc1301c",
+    "constants.py": "7e6e93d43db0364e312580ec026b22d791dc781788fdc413cf12e58f7e29176a",
+    "models.py": "f0896b64773f558cb6d50ca6d08c7f14d1fa0d660d2511d8661f20e691b38672",
+    "prompts/identity.md": "247e0769f46a5d1c6f47bca35f4ca64fc88cb1794c7faf4a8a045f3326828f3c",
+    "prompts/play_headless.md": "68b1f9003391cf057227dd696de5f0024db0c7c70751fdb9e7b6a2dd8c8cce98",
+    "prompts/play_headless_continue.md": "2f746925f84bc4ffd064a170aefad30d186d1861295e5c9ce03930f1964e367b"
+  },
+  "installation_generation": 1793286082249322700,
+  "status": "finished",
+  "session_id": "a1bcda6e36a74e69a218ad3581cc46a4",
+  "termination_reason": null,
+  "strategy_audit_status": "written"
+}

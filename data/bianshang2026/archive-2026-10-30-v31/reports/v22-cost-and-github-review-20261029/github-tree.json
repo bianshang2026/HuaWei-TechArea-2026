@@ -1,0 +1,1570 @@
+{
+  "sha": "eca0a08d73e618874f63e66f4395ecf798e19ce9",
+  "truncated": false,
+  "tree": [
+    {
+      "path": "candidates/Mikaela0127",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9635538204391ff610d5caedb5282a8ce0a015a7",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/9635538204391ff610d5caedb5282a8ce0a015a7"
+    },
+    {
+      "path": "candidates/Mikaela0127/A-risk-first",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d5f9d852d4d94f29dbe17d420aa212dc4c619fca",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/d5f9d852d4d94f29dbe17d420aa212dc4c619fca"
+    },
+    {
+      "path": "candidates/Mikaela0127/A-risk-first/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b3c6be960ffed404580313e1174a3c87900a3cf",
+      "size": 884,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/5b3c6be960ffed404580313e1174a3c87900a3cf"
+    },
+    {
+      "path": "candidates/Mikaela0127/A-risk-first/design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a8385f6374e6adf1dae7f1cd45a32fac4ee58ee0",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/a8385f6374e6adf1dae7f1cd45a32fac4ee58ee0"
+    },
+    {
+      "path": "candidates/Mikaela0127/A-risk-first/design/decision_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ec28c2d5faf4815b10e0102186c93af22cb4882",
+      "size": 2432,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/5ec28c2d5faf4815b10e0102186c93af22cb4882"
+    },
+    {
+      "path": "candidates/Mikaela0127/A-risk-first/design/skills_design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3535c0a6fd754b1ca733bb610f7aecc5b6d8412c",
+      "size": 2327,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/3535c0a6fd754b1ca733bb610f7aecc5b6d8412c"
+    },
+    {
+      "path": "candidates/Mikaela0127/A-risk-first/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1206bd15fef4b47efb16a9156e7946f62e87186d",
+      "size": 753,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/1206bd15fef4b47efb16a9156e7946f62e87186d"
+    },
+    {
+      "path": "candidates/Mikaela0127/A-risk-first/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "443b6d04bbaaa246d3036d18faecb3919fe2f688",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/443b6d04bbaaa246d3036d18faecb3919fe2f688"
+    },
+    {
+      "path": "candidates/Mikaela0127/A-risk-first/skills/risk-first-play",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6ebe824d3ede06575093f8bb2137016e0efb9c63",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/6ebe824d3ede06575093f8bb2137016e0efb9c63"
+    },
+    {
+      "path": "candidates/Mikaela0127/A-risk-first/skills/risk-first-play/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c0cccc12c74d65c123fa184fa0d6a1ad23007ff",
+      "size": 5771,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/3c0cccc12c74d65c123fa184fa0d6a1ad23007ff"
+    },
+    {
+      "path": "candidates/Mikaela0127/HANDOVER-2026-10-20.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b05727625aa69ec59c48cac3b22674b311f71000",
+      "size": 6337,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/b05727625aa69ec59c48cac3b22674b311f71000"
+    },
+    {
+      "path": "candidates/Mikaela0127/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f9610921569f86e895ab1086e7ba607fdd01e66",
+      "size": 1235,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/7f9610921569f86e895ab1086e7ba607fdd01e66"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "caf435efc218e4b27f982b523f5f40dff0bf61b2",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/caf435efc218e4b27f982b523f5f40dff0bf61b2"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/BRIEF.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f1a3a210af11827ce7c914faba4d614ab176b68",
+      "size": 2923,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/6f1a3a210af11827ce7c914faba4d614ab176b68"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41cbb3a5391e20faa7bc19b80a42ae115bce99aa",
+      "size": 7865,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/41cbb3a5391e20faa7bc19b80a42ae115bce99aa"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/actions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d08cfb6c28f21e1b9436393be4eb3444959f8e2",
+      "size": 172934,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/8d08cfb6c28f21e1b9436393be4eb3444959f8e2"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/analyze.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "faf341ea553abd02d90af539990e55a15534bb51",
+      "size": 10857,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/faf341ea553abd02d90af539990e55a15534bb51"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efa6a2b2a03a9a739bc7ad32e4009bafc99b295d",
+      "size": 3481,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/efa6a2b2a03a9a739bc7ad32e4009bafc99b295d"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/evidence.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe7ab5d6951fbd7610091335c14ba9789d520116",
+      "size": 15947,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/fe7ab5d6951fbd7610091335c14ba9789d520116"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/maxima.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c546b618ee49e28ad71494a542098c53fb2ea61",
+      "size": 1942,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/5c546b618ee49e28ad71494a542098c53fb2ea61"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/monthly.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b81822ad02044a46d7c84ccf06a0990ca8f91a6",
+      "size": 10976,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/9b81822ad02044a46d7c84ccf06a0990ca8f91a6"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/plateaus.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20a090633c2fa366a38f2647c6fa131b61c50e81",
+      "size": 2491,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/20a090633c2fa366a38f2647c6fa131b61c50e81"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/reviews.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d32228257045015355fb0d3896c9b312207d6221",
+      "size": 10143,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d32228257045015355fb0d3896c9b312207d6221"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/risk_rises.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "336ddc1751093fb90acb0577dfddf71853244f9d",
+      "size": 32700,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/336ddc1751093fb90acb0577dfddf71853244f9d"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/rule_fit.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d770cf4f6d70c8d8274f73bbeaa25f3d4a31111",
+      "size": 2258,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/7d770cf4f6d70c8d8274f73bbeaa25f3d4a31111"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/wealth.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d241ad1c7ce652154b499a1be20eef57eb4148b6",
+      "size": 49016,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d241ad1c7ce652154b499a1be20eef57eb4148b6"
+    },
+    {
+      "path": "candidates/Mikaela0127/analysis/write_report.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9298121f6a08d41abb2e601f693c683c3b7c0dfc",
+      "size": 7062,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/9298121f6a08d41abb2e601f693c683c3b7c0dfc"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "95e7daf357f2b4cdfca91c253ee40aa5303086dc",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/95e7daf357f2b4cdfca91c253ee40aa5303086dc"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4a3eef7ef883e0e88d7036e6fa40b8e3fa9bc61",
+      "size": 1677,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d4a3eef7ef883e0e88d7036e6fa40b8e3fa9bc61"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/TESTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd04c0c6aef73e8e71f7b30b6f342ae8778ef89d",
+      "size": 763,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/bd04c0c6aef73e8e71f7b30b6f342ae8778ef89d"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3dfe728ae5b20f3ddda120ff4c6e41a4b4671489",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/3dfe728ae5b20f3ddda120ff4c6e41a4b4671489"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/design/decision_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95b2f464d3c52f380666162003665d834fe3512a",
+      "size": 5465,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/95b2f464d3c52f380666162003665d834fe3512a"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/design/skills_design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a05dee28330943765393521d74db911b0ee1856",
+      "size": 3772,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/6a05dee28330943765393521d74db911b0ee1856"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e378aa4539594c049acfc2a818a056e6b9a1a58",
+      "size": 748,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/2e378aa4539594c049acfc2a818a056e6b9a1a58"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b03ad4d80e6821b051f7dea341826a8e7a38b7c7",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/b03ad4d80e6821b051f7dea341826a8e7a38b7c7"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/skills/career-survival",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3483afa2d4150234a384cc564740a8d2f0cea64e",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/3483afa2d4150234a384cc564740a8d2f0cea64e"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v3/skills/career-survival/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a51f8b3bc039aa9a343af2b589992751ee21b8f",
+      "size": 9735,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/0a51f8b3bc039aa9a343af2b589992751ee21b8f"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "94c12f39a27ba139e94bcbbccaf19fc4571032f6",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/94c12f39a27ba139e94bcbbccaf19fc4571032f6"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4a3eef7ef883e0e88d7036e6fa40b8e3fa9bc61",
+      "size": 1677,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d4a3eef7ef883e0e88d7036e6fa40b8e3fa9bc61"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/TESTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc88f8dd2f6b83d63fc547dbb1c507ea86c2f787",
+      "size": 540,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/dc88f8dd2f6b83d63fc547dbb1c507ea86c2f787"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9a05052d3a7cb5d0f1a9e3b03f2519179f73d132",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/9a05052d3a7cb5d0f1a9e3b03f2519179f73d132"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/design/decision_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26fa71dd235c21117720b24e8042775d6c4f49a5",
+      "size": 5987,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/26fa71dd235c21117720b24e8042775d6c4f49a5"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/design/skills_design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1dabe946c5d1dc7405f4816984eb0a9002cf7468",
+      "size": 4038,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/1dabe946c5d1dc7405f4816984eb0a9002cf7468"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e378aa4539594c049acfc2a818a056e6b9a1a58",
+      "size": 748,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/2e378aa4539594c049acfc2a818a056e6b9a1a58"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f8f1fcf372cc183df40a56c2131b86aa0a0a4c71",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/f8f1fcf372cc183df40a56c2131b86aa0a0a4c71"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/skills/career-survival",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "33b302e7641b8635d0a15a9316455cb7391bc412",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/33b302e7641b8635d0a15a9316455cb7391bc412"
+    },
+    {
+      "path": "candidates/Mikaela0127/career-survival-v4/skills/career-survival/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41d47e1d3b41c89d41a49e287195244027aa7172",
+      "size": 10488,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/41d47e1d3b41c89d41a49e287195244027aa7172"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "140523d9808e72403389313a4c191b227bfb384c",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/140523d9808e72403389313a4c191b227bfb384c"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v1/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87ff62a2dc21d01562bdba38718ff5013fe5041c",
+      "size": 790,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/87ff62a2dc21d01562bdba38718ff5013fe5041c"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v1/design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4bb9737b66d9ecf523b6935042304ebb42321366",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/4bb9737b66d9ecf523b6935042304ebb42321366"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v1/design/decision_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b35221fbd05aa718b0d4d324b1c3666e5c0a92d2",
+      "size": 1843,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/b35221fbd05aa718b0d4d324b1c3666e5c0a92d2"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v1/design/skills_design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dd8dca3536c66e025e2688d23fd6c5fae336e19",
+      "size": 928,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/4dd8dca3536c66e025e2688d23fd6c5fae336e19"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v1/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa005590d0bcbc552589a4481832bce4f4ea8a83",
+      "size": 671,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/aa005590d0bcbc552589a4481832bce4f4ea8a83"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v1/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "24068b156e4c3469548ed1c6ca1d420662aaac08",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/24068b156e4c3469548ed1c6ca1d420662aaac08"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v1/skills/career-ladder",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9181ee566ad3c3b7e29ae3a6c737f5d064defea4",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/9181ee566ad3c3b7e29ae3a6c737f5d064defea4"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v1/skills/career-ladder/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd9ad852c01ab7c39a4a12e904f8225cd410e079",
+      "size": 3689,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/dd9ad852c01ab7c39a4a12e904f8225cd410e079"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "707ec27cae8ab32c77f62878e284c2902a638a9e",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/707ec27cae8ab32c77f62878e284c2902a638a9e"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v2/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "761af57753afcfd14fb2b628220a58c0c9e07b8c",
+      "size": 919,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/761af57753afcfd14fb2b628220a58c0c9e07b8c"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v2/design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6ee414d28ce2aad53af62e383e244f65cdf5a833",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/6ee414d28ce2aad53af62e383e244f65cdf5a833"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v2/design/decision_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc99d15761602061c4879dbae06e8476e869be67",
+      "size": 2235,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/fc99d15761602061c4879dbae06e8476e869be67"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v2/design/skills_design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dd8dca3536c66e025e2688d23fd6c5fae336e19",
+      "size": 928,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/4dd8dca3536c66e025e2688d23fd6c5fae336e19"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v2/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "606819041b585572bae4a101ba67aa547cc5cad7",
+      "size": 676,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/606819041b585572bae4a101ba67aa547cc5cad7"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v2/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "97eb7e1ebe80bf5a50fa3712c2f2d2ac58b6136a",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/97eb7e1ebe80bf5a50fa3712c2f2d2ac58b6136a"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v2/skills/career-ladder",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f2fdbc93540c06f41517d9f5b5fb7418d9ab9a8f",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/f2fdbc93540c06f41517d9f5b5fb7418d9ab9a8f"
+    },
+    {
+      "path": "candidates/Mikaela0127/merged-v2/skills/career-ladder/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58b42576984be3ba9a1207e2c0a514e502286528",
+      "size": 3728,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/58b42576984be3ba9a1207e2c0a514e502286528"
+    },
+    {
+      "path": "candidates/Mikaela0127/tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "183f5aad11ec45bd378be695841057ee57eaf691",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/183f5aad11ec45bd378be695841057ee57eaf691"
+    },
+    {
+      "path": "candidates/Mikaela0127/tools/quarterly.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cb63f3ba5f14f892c071e8632978694ed8f818d",
+      "size": 1320,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/3cb63f3ba5f14f892c071e8632978694ed8f818d"
+    },
+    {
+      "path": "candidates/Mikaela0127/tools/run_games.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54a1c7580c565e3032aa648dad33c04239d89c21",
+      "size": 2058,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/54a1c7580c565e3032aa648dad33c04239d89c21"
+    },
+    {
+      "path": "candidates/Mikaela0127/tools/timeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a254e087bccfea30c7a7b07f0ea6891594a40933",
+      "size": 1879,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/a254e087bccfea30c7a7b07f0ea6891594a40933"
+    },
+    {
+      "path": "candidates/Mikaela0127/tools/video",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cc3b2d2de7951145c08208e6981aa7c7ffae5641",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/cc3b2d2de7951145c08208e6981aa7c7ffae5641"
+    },
+    {
+      "path": "candidates/Mikaela0127/tools/video/compose.swift",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3deb1d1b1301a5f86ddd5603a62240000cd2908",
+      "size": 8816,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d3deb1d1b1301a5f86ddd5603a62240000cd2908"
+    },
+    {
+      "path": "candidates/Mikaela0127/tools/video/pauses.swift",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06faf447f9f82b0a947e0674106cc09bff9291df",
+      "size": 2379,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/06faf447f9f82b0a947e0674106cc09bff9291df"
+    },
+    {
+      "path": "candidates/bianshang2026",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4d8eb26860669e1616321071e635dc409d489ac1",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/4d8eb26860669e1616321071e635dc409d489ac1"
+    },
+    {
+      "path": "candidates/bianshang2026/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f9eccae4033edc33c8b9d632751d3be10d9a85e",
+      "size": 1025,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/9f9eccae4033edc33c8b9d632751d3be10d9a85e"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4ff6768552409505021a682b23f4859e079cd021",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/4ff6768552409505021a682b23f4859e079cd021"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9262cbd7c7d9df3c810e38a7b6584985dca0bd91",
+      "size": 3628,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/9262cbd7c7d9df3c810e38a7b6584985dca0bd91"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "76bacd935659532f315f57a6fb38136046d9ab47",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/76bacd935659532f315f57a6fb38136046d9ab47"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/design/decision_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "023916bba8456a70410f9ca3b96403bc153500e4",
+      "size": 3214,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/023916bba8456a70410f9ca3b96403bc153500e4"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/design/optimization_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a226a41a311f165d4a554bdd3021a54cef3483d",
+      "size": 4109,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/8a226a41a311f165d4a554bdd3021a54cef3483d"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/design/skills_design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6e5981c8f5cf6e7f45f9d2f463864a783db8131",
+      "size": 3798,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d6e5981c8f5cf6e7f45f9d2f463864a783db8131"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "723e921644cc3e113f2c4e0ba49f318d9612f1ca",
+      "size": 1775,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/723e921644cc3e113f2c4e0ba49f318d9612f1ca"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1741fbc8fd7083be7d14aa725f2bdd9d82e36134",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/1741fbc8fd7083be7d14aa725f2bdd9d82e36134"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/decision",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ce171a10f784ef3e38a5b3a3b246c37b28559081",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/ce171a10f784ef3e38a5b3a3b246c37b28559081"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/decision/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f02ce8c642621c584b44e7d17a556ecaa3adcb4a",
+      "size": 2719,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/f02ce8c642621c584b44e7d17a556ecaa3adcb4a"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/decision/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fd0ef52539e651c14347a1e5ef809afff723f03a",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/fd0ef52539e651c14347a1e5ef809afff723f03a"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/decision/references/ledger.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61c19dfc0f8028b09b3a070cee0049650e2e4ad8",
+      "size": 3033,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/61c19dfc0f8028b09b3a070cee0049650e2e4ad8"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/decision/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8dc984994ac139467296515e75381e04aae5731",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/e8dc984994ac139467296515e75381e04aae5731"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/decision/scripts/decision_support.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba53605c2cc1fb18e14fa86f1404d6cbd848a682",
+      "size": 9720,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/ba53605c2cc1fb18e14fa86f1404d6cbd848a682"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/observer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c51e10000002fc12b222d957bb27155d38632f9e",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/c51e10000002fc12b222d957bb27155d38632f9e"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/observer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4ad22902bae9a93bf2bb4feae3feb779bdf4f53",
+      "size": 1941,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d4ad22902bae9a93bf2bb4feae3feb779bdf4f53"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/planner",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e3e05dc7f8cd1dc2936e3d79cf4ad74d5f84a8fa",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/e3e05dc7f8cd1dc2936e3d79cf4ad74d5f84a8fa"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/planner/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41d8496de2562e87d2b13df71071eaa4c8787f3a",
+      "size": 3170,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/41d8496de2562e87d2b13df71071eaa4c8787f3a"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/risk",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bd12249eba188119cb84e10dc4144b601be11da1",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/bd12249eba188119cb84e10dc4144b601be11da1"
+    },
+    {
+      "path": "candidates/bianshang2026/collaborator-main-bba3f12b-before-v11/skills/risk/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e9422365e5fa7e12fa8f89154b540e8c945d939",
+      "size": 2132,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/6e9422365e5fa7e12fa8f89154b540e8c945d939"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "24491d24a8faa0a891593cfaa2874d51181df2f8",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/24491d24a8faa0a891593cfaa2874d51181df2f8"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b040e73b21133636bfa4ed141c82d4c757df141e",
+      "size": 1490,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/b040e73b21133636bfa4ed141c82d4c757df141e"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "71b3044c8d833c35c48dc95555f6b5785a546943",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/71b3044c8d833c35c48dc95555f6b5785a546943"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/design/decision_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f38a556079857b2e4a3b111f755e3ca59995e0f6",
+      "size": 2513,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/f38a556079857b2e4a3b111f755e3ca59995e0f6"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/design/fusion_evidence.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "010319085eb00184810488102b90648b7d2f7903",
+      "size": 2174,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/010319085eb00184810488102b90648b7d2f7903"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/design/optimization_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad0919d6dad326f6fda990a8ecfc9cf7c1ae82ee",
+      "size": 4373,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/ad0919d6dad326f6fda990a8ecfc9cf7c1ae82ee"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/design/skills_design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f33b29fbefc45ffc6599dd3333234bde6f024dd",
+      "size": 1779,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/5f33b29fbefc45ffc6599dd3333234bde6f024dd"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0c563cb18b370a5f705d12c0bd15777d2d6accf",
+      "size": 1127,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/f0c563cb18b370a5f705d12c0bd15777d2d6accf"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d9b022edf16ca9f9727b1ce11677bccd07210410",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/d9b022edf16ca9f9727b1ce11677bccd07210410"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/skills/decision",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dd8c9be1943ed1c4455fe430bc72c6c3f46b6244",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/dd8c9be1943ed1c4455fe430bc72c6c3f46b6244"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/skills/decision/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "791ade7c738b86aa2388f92d2ba79f7c03ad8e88",
+      "size": 7225,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/791ade7c738b86aa2388f92d2ba79f7c03ad8e88"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/skills/decision/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6a86defea05298ffbdc140925e97d7c3a7ddfad9",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/6a86defea05298ffbdc140925e97d7c3a7ddfad9"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/skills/decision/references/ledger.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea9fd8f60dbdb0ee72455c88257154b3ef01f85a",
+      "size": 3379,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/ea9fd8f60dbdb0ee72455c88257154b3ef01f85a"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/skills/decision/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc54c80d792e689e2f730f73d9bc7779b73ed643",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/bc54c80d792e689e2f730f73d9bc7779b73ed643"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/skills/decision/scripts/agent_loop.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89c0740f4f0b743d0a5663ba268d22f855218955",
+      "size": 2826,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/89c0740f4f0b743d0a5663ba268d22f855218955"
+    },
+    {
+      "path": "candidates/bianshang2026/project-v8-bcf17d6c-failed/skills/decision/scripts/decision_support.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3eb55a906a9cf5268f6d5b1b75851dfc2f05ab2d",
+      "size": 9000,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/3eb55a906a9cf5268f6d5b1b75851dfc2f05ab2d"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "35b01e3f1e59e118a27bea907c4e2cd49ac82cd2",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/35b01e3f1e59e118a27bea907c4e2cd49ac82cd2"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d6c141a21cfdf7b52bae10e21b7c40d60bdf2ab",
+      "size": 1054,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/6d6c141a21cfdf7b52bae10e21b7c40d60bdf2ab"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "53a502595dddd720232f17d2abaeb14c988cda95",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/53a502595dddd720232f17d2abaeb14c988cda95"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/design/decision_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad7491b74662fd8b50dbdbca205663e0e4dd11b6",
+      "size": 2159,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/ad7491b74662fd8b50dbdbca205663e0e4dd11b6"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/design/fusion_evidence.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "864dce26560679f6a4e6d249e5e2cf9292f10911",
+      "size": 1249,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/864dce26560679f6a4e6d249e5e2cf9292f10911"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/design/optimization_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99347c6c251e4df780605afa0e0c7a4a17ce81e2",
+      "size": 1091,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/99347c6c251e4df780605afa0e0c7a4a17ce81e2"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/design/skills_design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a72da13fdb82cd9fc4d6117433a948ed50c6a53",
+      "size": 2397,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/3a72da13fdb82cd9fc4d6117433a948ed50c6a53"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/design/test_window_candidate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74c9ca3ce2eb1baa200a502e5e29b1f363075458",
+      "size": 4285,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/74c9ca3ce2eb1baa200a502e5e29b1f363075458"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/design/半年窗口候选说明.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "466f9bdee4a9f6b6821f13393e701e1bea32af12",
+      "size": 1528,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/466f9bdee4a9f6b6821f13393e701e1bea32af12"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bd590471951142e3f63ec6d7a54937dc85fe215",
+      "size": 2089,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/2bd590471951142e3f63ec6d7a54937dc85fe215"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4a16fe62fd675dc7e1a5d657c6bb02017f46c5a6",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/4a16fe62fd675dc7e1a5d657c6bb02017f46c5a6"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0f10b1a8d16d9e467b1844a607e05779de96fc11",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/0f10b1a8d16d9e467b1844a607e05779de96fc11"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9f00ef4d11fd9453005d293a7bb72582dde80ed",
+      "size": 10613,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/b9f00ef4d11fd9453005d293a7bb72582dde80ed"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ce4152a7e93d6ff500de73fc3c978cf14d5a0f14",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/ce4152a7e93d6ff500de73fc3c978cf14d5a0f14"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision/references/executable.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a60ce817c00f2051e9707970da34f738eb87ad11",
+      "size": 3877,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/a60ce817c00f2051e9707970da34f738eb87ad11"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision/references/ledger.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea9fd8f60dbdb0ee72455c88257154b3ef01f85a",
+      "size": 3379,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/ea9fd8f60dbdb0ee72455c88257154b3ef01f85a"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "29b07b38cb15191559ba67cbeba4f5ce3e223706",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/29b07b38cb15191559ba67cbeba4f5ce3e223706"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision/scripts/agent_loop.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89c0740f4f0b743d0a5663ba268d22f855218955",
+      "size": 2826,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/89c0740f4f0b743d0a5663ba268d22f855218955"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision/scripts/controller.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3cfe03da83a85503be518fd3b4fd0a4b118235b",
+      "size": 8922,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/f3cfe03da83a85503be518fd3b4fd0a4b118235b"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision/scripts/decision_core.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "606f50ba303a41ec785de70970fe97ac6f2aaf1d",
+      "size": 14075,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/606f50ba303a41ec785de70970fe97ac6f2aaf1d"
+    },
+    {
+      "path": "candidates/bianshang2026/review-cycle-v10/skills/decision/scripts/decision_support.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3eb55a906a9cf5268f6d5b1b75851dfc2f05ab2d",
+      "size": 9000,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/3eb55a906a9cf5268f6d5b1b75851dfc2f05ab2d"
+    },
+    {
+      "path": "candidates/qyaomiuk-debug",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6adc2198d4c222fe45751499c84bd52cbf016edf",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/6adc2198d4c222fe45751499c84bd52cbf016edf"
+    },
+    {
+      "path": "candidates/qyaomiuk-debug/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b2e30cb1d36c857dbf4fbe5a73554a71c7f22d3",
+      "size": 378,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/1b2e30cb1d36c857dbf4fbe5a73554a71c7f22d3"
+    },
+    {
+      "path": "data/Mikaela0127",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "81eabea1f89024e1f291f3b8b6e43ac642cbdb00",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/81eabea1f89024e1f291f3b8b6e43ac642cbdb00"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-A-risk-first",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7d24d88c1127333f5e5e5d731c4cd609283ca93a",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/7d24d88c1127333f5e5e5d731c4cd609283ca93a"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-A-risk-first/20261020T163144Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "69ccfe57862aba653c1566d07fdb8026a8003ce8",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/69ccfe57862aba653c1566d07fdb8026a8003ce8"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-A-risk-first/20261020T163144Z/events.jsonl.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d97dd83facc05c1fb98ae0c3614e3470408af8fa",
+      "size": 130645,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d97dd83facc05c1fb98ae0c3614e3470408af8fa"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-A-risk-first/20261020T163144Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d84fb10dcfb967cd90e083d39e3a4dfdff50a925",
+      "size": 2808,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d84fb10dcfb967cd90e083d39e3a4dfdff50a925"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-A-risk-first/20261020T170157Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "44567f2ab9e235eeee606f825f3f6adf026bc214",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/44567f2ab9e235eeee606f825f3f6adf026bc214"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-A-risk-first/20261020T170157Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed778b909f739b87ead9561bfae0d1bc42d39979",
+      "size": 2782,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/ed778b909f739b87ead9561bfae0d1bc42d39979"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-bianshang-main-0b29c65",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ba989cafc10139bbf87d9496f0fe5bae29c3364c",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/ba989cafc10139bbf87d9496f0fe5bae29c3364c"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-bianshang-main-0b29c65/20261020T155114Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "beb33a6cdd41bd122271be09432ad57e49b7b7eb",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/beb33a6cdd41bd122271be09432ad57e49b7b7eb"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-bianshang-main-0b29c65/20261020T155114Z/events.jsonl.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a419896052ad2dd28bd0f093cb06ff553df28d8",
+      "size": 68604,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/7a419896052ad2dd28bd0f093cb06ff553df28d8"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-bianshang-main-0b29c65/20261020T155114Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "450fddb540cbc864d1f71a4e65b84a128e386950",
+      "size": 2720,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/450fddb540cbc864d1f71a4e65b84a128e386950"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-B",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3022978aafcb952672834801edb161c2cdf4c6d2",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/3022978aafcb952672834801edb161c2cdf4c6d2"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-B/20261020T164546Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "69dd39412e7c93fb9f872dc063a99ea912b07609",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/69dd39412e7c93fb9f872dc063a99ea912b07609"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-B/20261020T164546Z/events.jsonl.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93b9f2fa10e290a702bd561bce85cd6ce1702a3f",
+      "size": 36392,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/93b9f2fa10e290a702bd561bce85cd6ce1702a3f"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-B/20261020T164546Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a18006bf5ad6144cead183a4f95c5b38918752a",
+      "size": 2741,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/9a18006bf5ad6144cead183a4f95c5b38918752a"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-B/20261020T171553Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3749a0609c9e4d74c83fbbfcaa6fe8149eac5a53",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/3749a0609c9e4d74c83fbbfcaa6fe8149eac5a53"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-B/20261020T171553Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1efcfd8163b994eca4c96147dda898cdb749a8a1",
+      "size": 2767,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/1efcfd8163b994eca4c96147dda898cdb749a8a1"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-C",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "76c6c6a6369700e58d651c7862cbe24f0663145d",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/76c6c6a6369700e58d651c7862cbe24f0663145d"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-C/20261020T164837Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3d488c5ab1dd96f2403eb0850c38719a1e058cbc",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/3d488c5ab1dd96f2403eb0850c38719a1e058cbc"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-C/20261020T164837Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0bc7096649c51bd25ade3788460ca6e89a4ee63",
+      "size": 2755,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d0bc7096649c51bd25ade3788460ca6e89a4ee63"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-C/20261020T172944Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1387205ba3f13137bbca9a4f395b7cde8bb6547a",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/1387205ba3f13137bbca9a4f395b7cde8bb6547a"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-codex-C/20261020T172944Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80c779c987807e836e5772f9d04cb35523214553",
+      "size": 2751,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/80c779c987807e836e5772f9d04cb35523214553"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-merged-v1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8d30d05999bfc0d1244cee8767aae0e7d8088f6",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/e8d30d05999bfc0d1244cee8767aae0e7d8088f6"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-merged-v1/20261020T174930Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "db5744ae8aad65c19e90eed0013f4edbcb309ff3",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/db5744ae8aad65c19e90eed0013f4edbcb309ff3"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-merged-v1/20261020T174930Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0ee956e04b09e7d71a3bace2a6305d3d228797e",
+      "size": 2767,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d0ee956e04b09e7d71a3bace2a6305d3d228797e"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-merged-v2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2793ac45fea7cf37d236190d8d75a6336dc0f0b7",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/2793ac45fea7cf37d236190d8d75a6336dc0f0b7"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-merged-v2/20261020T180827Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "83da9a0c55462de1a95ae2f635b5454f20f9c796",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/83da9a0c55462de1a95ae2f635b5454f20f9c796"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-20-merged-v2/20261020T180827Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab1a2d4368df6b7d289fff03b2ea2790ddd393d8",
+      "size": 2778,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/ab1a2d4368df6b7d289fff03b2ea2790ddd393d8"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-bianshang-v11-ecf91df",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7f372de4f09398812a318533963d54e0cc1a7d45",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/7f372de4f09398812a318533963d54e0cc1a7d45"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-bianshang-v11-ecf91df/20261027T201829Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dc567f90994dda4b43fb9092f4073682e98165ca",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/dc567f90994dda4b43fb9092f4073682e98165ca"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-bianshang-v11-ecf91df/20261027T201829Z/events.jsonl.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7522e95d0636dfe22a8eb331c27d35908eafce4",
+      "size": 67585,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/d7522e95d0636dfe22a8eb331c27d35908eafce4"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-bianshang-v11-ecf91df/20261027T201829Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1108f793511fae77c73e5906b291063b4846102",
+      "size": 2588,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/a1108f793511fae77c73e5906b291063b4846102"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-bianshang-v11-ecf91df/20261027T202507Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a67e3a5015bb9edfe7595affcb6740b4200d6492",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/a67e3a5015bb9edfe7595affcb6740b4200d6492"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-bianshang-v11-ecf91df/20261027T202507Z/events.jsonl.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f31076b04d910483e538cfa0b1cebcf5557fd64",
+      "size": 60373,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/2f31076b04d910483e538cfa0b1cebcf5557fd64"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-bianshang-v11-ecf91df/20261027T202507Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7739b3c4b79a4bf4f27ce89a9e0f615446c79cfb",
+      "size": 2586,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/7739b3c4b79a4bf4f27ce89a9e0f615446c79cfb"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "739fbbbd82c49841f04571ed3a75743bfc6fec29",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/739fbbbd82c49841f04571ed3a75743bfc6fec29"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v1/20261027T132112Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4cb83f426ae2432856d5c55de7d8a7fea71811d4",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/4cb83f426ae2432856d5c55de7d8a7fea71811d4"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v1/20261027T132112Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3f724c20ec8fb981285e7a6db4bbe68d2448104",
+      "size": 2584,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/e3f724c20ec8fb981285e7a6db4bbe68d2448104"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v1/20261027T133007Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a846134a4c70767441f2e19b80fbea3cb5cb5afa",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/a846134a4c70767441f2e19b80fbea3cb5cb5afa"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v1/20261027T133007Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1eabebb29231025094740957b0b1c21d2279e61c",
+      "size": 2595,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/1eabebb29231025094740957b0b1c21d2279e61c"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2ac733aaf8f79248fe3f1848fef3ad37b65dc238",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/2ac733aaf8f79248fe3f1848fef3ad37b65dc238"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T134805Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "187a06fd8a9f1ecfe28a6716cefddfa7b00f58ca",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/187a06fd8a9f1ecfe28a6716cefddfa7b00f58ca"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T134805Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd2c29775f0255247ae327b381930ddcf46ab1bc",
+      "size": 2592,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/cd2c29775f0255247ae327b381930ddcf46ab1bc"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T140352Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d848a979af7e95384fbfee2c98e0c4f729086204",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/d848a979af7e95384fbfee2c98e0c4f729086204"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T140352Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc4668781397f5015e0b02ecfac419b46e0f43dd",
+      "size": 2592,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/bc4668781397f5015e0b02ecfac419b46e0f43dd"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T191146Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2cd76cec1d572f6528147a2c99130e8dd865f00d",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/2cd76cec1d572f6528147a2c99130e8dd865f00d"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T191146Z/events.jsonl.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c91bfb6213d27d7adab7ac03e1ece991ffbfe3d",
+      "size": 134153,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/8c91bfb6213d27d7adab7ac03e1ece991ffbfe3d"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T191146Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b54c5b4d33249465c05509606ff14041fe9200e0",
+      "size": 2517,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/b54c5b4d33249465c05509606ff14041fe9200e0"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T192624Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d828432f8d41bb474a8d49657363f13b19c2a89e",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/d828432f8d41bb474a8d49657363f13b19c2a89e"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T192624Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b2c19583e75eb568bb278abd48bd84689f45994",
+      "size": 2521,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/1b2c19583e75eb568bb278abd48bd84689f45994"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T205113Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dcf819230dc03701b6074e579f197d9f763c7c1e",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/dcf819230dc03701b6074e579f197d9f763c7c1e"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T205113Z/events.jsonl.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51493b46d6596ce44fd6d561a72d3d2ca47597f6",
+      "size": 133757,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/51493b46d6596ce44fd6d561a72d3d2ca47597f6"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T205113Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70493a519ef435835869365df5e68bdd6c153b64",
+      "size": 2522,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/70493a519ef435835869365df5e68bdd6c153b64"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T210518Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "980a77cc8b53813bf983b4c934c47429287bcc3f",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/980a77cc8b53813bf983b4c934c47429287bcc3f"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v2/20261027T210518Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d493cabe0de58b9dbf98c75cd1c7288af5b6466",
+      "size": 2519,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/3d493cabe0de58b9dbf98c75cd1c7288af5b6466"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dbb73c390cdb90da1dd9bd7378001461243546f4",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/dbb73c390cdb90da1dd9bd7378001461243546f4"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v3/20261027T175857Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2ddf5702523327b621a0dc12f48faf6e81abad78",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/2ddf5702523327b621a0dc12f48faf6e81abad78"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v3/20261027T175857Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a50ecb56406be1303b6a97d413694a80bfd31cf1",
+      "size": 2597,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/a50ecb56406be1303b6a97d413694a80bfd31cf1"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v3/20261027T181305Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f0547176f3a7cd8ff3dc81e36ba3fad68ae2e4c8",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/f0547176f3a7cd8ff3dc81e36ba3fad68ae2e4c8"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v3/20261027T181305Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c5a08c07dba7f127899e9204fe10731c1b2a30e",
+      "size": 2595,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/2c5a08c07dba7f127899e9204fe10731c1b2a30e"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "baf4dea2580ebfa3e1962f8fbcb78aa7847555d2",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/baf4dea2580ebfa3e1962f8fbcb78aa7847555d2"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v4/20261027T182929Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b30ee726a5486ac80557c8e0ba80edc61ee7ae1a",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/b30ee726a5486ac80557c8e0ba80edc61ee7ae1a"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v4/20261027T182929Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b0b00c36591cdd44163fe75ea1a61b007355f0a",
+      "size": 2597,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/6b0b00c36591cdd44163fe75ea1a61b007355f0a"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v4/20261027T184300Z",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3a90d781f2c30f2c1f8ea4b81fb1b36c66811f2f",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/3a90d781f2c30f2c1f8ea4b81fb1b36c66811f2f"
+    },
+    {
+      "path": "data/Mikaela0127/2026-10-27-career-survival-v4/20261027T184300Z/score_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e29977ec2984011c03467339d96ea7e3c28c3cc",
+      "size": 2596,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/2e29977ec2984011c03467339d96ea7e3c28c3cc"
+    },
+    {
+      "path": "data/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "214fd9c04cb9aee7e95b827084d36a694afe4260",
+      "size": 2860,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/214fd9c04cb9aee7e95b827084d36a694afe4260"
+    },
+    {
+      "path": "data/bianshang2026",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f353a869d1c918a08dd6ce77eb8d849b8d75de72",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/f353a869d1c918a08dd6ce77eb8d849b8d75de72"
+    },
+    {
+      "path": "data/bianshang2026/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8725fd33a98741c4fdd8767ac5bddbd1e2c4d621",
+      "size": 370,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/8725fd33a98741c4fdd8767ac5bddbd1e2c4d621"
+    },
+    {
+      "path": "data/games.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e228a4636964d4b5ab16f405f0726829bc8487e7",
+      "size": 4414,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/e228a4636964d4b5ab16f405f0726829bc8487e7"
+    },
+    {
+      "path": "data/ingest.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f2c4b8ee2583633ff529ffbc061ced735f057ac",
+      "size": 9320,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/7f2c4b8ee2583633ff529ffbc061ced735f057ac"
+    },
+    {
+      "path": "data/qyaomiuk-debug",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "66a18c0c400683ad4cf331efcde79cc15ff6553f",
+      "url": "https://api.github.com/repos/bianshang2026/222/git/trees/66a18c0c400683ad4cf331efcde79cc15ff6553f"
+    },
+    {
+      "path": "data/qyaomiuk-debug/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "716fb18c583c56cf5a861d767b64639026abc2e0",
+      "size": 373,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/716fb18c583c56cf5a861d767b64639026abc2e0"
+    },
+    {
+      "path": "official/TESTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "297c12784ed9635dd697b3e0a31d05b7cf1a2ec7",
+      "size": 1820,
+      "url": "https://api.github.com/repos/bianshang2026/222/git/blobs/297c12784ed9635dd697b3e0a31d05b7cf1a2ec7"
+    }
+  ]
+}

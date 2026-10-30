@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "session_id": "3b28ec7609cb436791fb2a522ed73224",
+  "revision": 103,
+  "month": 26,
+  "level": "L4",
+  "risk_evidence": "critical",
+  "event_title": null,
+  "next_review": null,
+  "expected_action_tool": "mcp_career-emulator-engine_take_action",
+  "pillars": {
+    "skill": 45,
+    "network": 20,
+    "output": 13
+  },
+  "candidate_checks": [],
+  "recent_warnings": [
+    {
+      "id": 1,
+      "code": "tool_name_mismatch",
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_0YV5Or3skOhZ48ltK7bt5034"
+    },
+    {
+      "id": 2,
+      "code": "review_without_promotion",
+      "month": 18,
+      "level": "L3",
+      "pillars": {
+        "skill": 38,
+        "network": 17,
+        "output": 16
+      }
+    },
+    {
+      "id": 3,
+      "code": "tool_name_mismatch",
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_kNaP9RTGTqz6FqCwf9XW4928"
+    }
+  ],
+  "warning_count": 3,
+  "feedback_read_requests": 8,
+  "unparseable_rows": 0,
+  "notice": "Public evidence/policy checks only. No hidden promotion formula; no action interception. Read requests and CORRECT text do not prove compliance."
+}

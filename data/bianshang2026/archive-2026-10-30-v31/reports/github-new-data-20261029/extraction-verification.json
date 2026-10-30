@@ -1,0 +1,8 @@
+{
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\strategy-extraction-20261029T173427Z",
+  "protected_files_unchanged": 743,
+  "policy_changed": false,
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "correction": "All compared main-action observations cross months; net deltas do not identify action effects."
+}

@@ -1,0 +1,13 @@
+{
+  "pinned_jiuwenswarm": "0.2.4b3",
+  "method": "read pinned platform tool source only",
+  "schema_reviewed": true,
+  "todo_tools_invoked": false,
+  "model_calls": 0,
+  "sources": {
+    "<PROJECT>\\.venv311\\Lib\\site-packages\\jiuwenswarm\\agents\\harness\\code\\tools\\code_todo_tools.py": "a75bb4bd6a8584183a06dae0e88b543df7cf229db91ff9905a1f2a2e7e5fe6b6",
+    "<PROJECT>\\.venv311\\Lib\\site-packages\\jiuwenswarm\\agents\\harness\\code\\prompt\\code_todo_tool_prompts.py": "77f7c49cfd77613d0317b9ec279b72a59ea21de6ef1bea1c1b605ef8624d9e2e",
+    "<PROJECT>\\.venv311\\Lib\\site-packages\\openjiuwen\\harness\\tools\\todo.py": "bd19540d054c13a8cef43a559d1d46831456e138b42755e996ceaf687146b005"
+  },
+  "limitation": "Skills guide registered tools; they cannot independently remove task_tool or enforce runtime adherence."
+}

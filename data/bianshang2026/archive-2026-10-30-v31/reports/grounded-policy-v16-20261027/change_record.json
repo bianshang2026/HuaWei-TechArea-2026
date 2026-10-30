@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\grounded-policy-v16-20261027T231839Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v16-v15-20261027T231839Z",
+  "active_version": "v16",
+  "tests": 361,
+  "new_tests": 19,
+  "completed_at_utc": "2026-10-27T23:18:50.611900+00:00",
+  "strategy_digest": "6dd5ade93f370b4f6b998ee26924e17e07cc7cbfaac6535045822cea4b527faf",
+  "runner_revision": "9b7b01e8cab362739d987f5f2f2c42d70bb64cf095ef9b2dbe55ec8aac011a0e",
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v16: Literal reviews and bounded interpretation",
+    "strategy_digest": "6dd5ade93f370b4f6b998ee26924e17e07cc7cbfaac6535045822cea4b527faf",
+    "files_verified": 5,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\grounded-policy-v16-20261027T231839Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "source_files": [
+    "solution/skills/decision/SKILL.md",
+    "solution/skills/decision/scripts/review_memory.py",
+    "solution/skills/decision/scripts/decision_audit.py",
+    "solution/skills/decision/reference/audit_inputs.md",
+    "solution/manifest.json",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md",
+    "career_sim_runner/execution_evidence.py",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "dashboard/index.html",
+    "tests/test_grounded_policy_v16.py",
+    "tests/fixtures/v15_month30_public_review.json"
+  ],
+  "original_run_files": 331,
+  "original_run_files_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "web_available": true,
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "policy_performance_measured": false,
+  "final_submission_validation": "missing_video",
+  "official_runtime_interception": false,
+  "source_of_main_changes": "submitted_manifest_skill_and_pure_helper",
+  "historical_review_replay": {
+    "months": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48
+    ],
+    "grades": [
+      "C",
+      "C",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    "month30_grade": "B"
+  },
+  "local_observer_does_not_intercept": true
+}

@@ -1,0 +1,17 @@
+{
+  "version": "fusion-v2",
+  "recorded_at": "2026-10-20T19:55:17.709976+00:00",
+  "strategy_digest": "c46f6bd69d811c7a7d30c77d764813eeb45ba3ac2a4eac591771e941084eee36",
+  "tests_passed": 89,
+  "static_checks": "passed",
+  "official_validation_overall_ok": true,
+  "historical_audit": {
+    "run": "20261020T192048Z/b46ee80b",
+    "high_buffer_recovery_candidates": 5,
+    "tool_name_mismatches": 10
+  },
+  "paid_runs_started": 0,
+  "new_version_game_score": null,
+  "model_and_credentials_changed": false,
+  "backend_strategy_hot_installed": false
+}

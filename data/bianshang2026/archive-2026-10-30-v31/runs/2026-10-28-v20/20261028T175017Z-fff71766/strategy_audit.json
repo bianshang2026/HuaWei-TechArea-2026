@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 118,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [],
+  "tool_name_mismatches": [
+    {
+      "month": 2,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_COKcQ9kCBpx0pYeQnHh04112"
+    },
+    {
+      "month": 2,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_7lbawJzJ99SIkYj5IvQk4869"
+    },
+    {
+      "month": 2,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_bN6Wold7eSsS6IQVR3CD1255"
+    },
+    {
+      "month": 3,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_BRaUxmULPhOn6F9ojdba8644"
+    },
+    {
+      "month": 4,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_d0PUW50lgAuuqKnHzgIY7412"
+    },
+    {
+      "month": 4,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_pjUEi2COworq2xaB4ZSz3294"
+    },
+    {
+      "month": 4,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_kFyrDZYPDTr8BjdWyFCJ9574"
+    },
+    {
+      "month": 5,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_EnHNjbwn7u9361QC8oCC1221"
+    },
+    {
+      "month": 5,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_71HlBr10Sz1ZdO1LIlYm0570"
+    },
+    {
+      "month": 5,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_balR4OsbsKX6tkOqnuDY5482"
+    },
+    {
+      "month": 6,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_vHdFXFnbajSgOJqBuyYp4749"
+    },
+    {
+      "month": 6,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_VJf13Z9spiHhIK0K5wUk4311"
+    },
+    {
+      "month": 6,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_iBQsd8nBoC3JTejCqaDa0293"
+    },
+    {
+      "month": 7,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_FzITDXPCKxxUjQjoNNUt0532"
+    },
+    {
+      "month": 7,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_l5gepP54NLlkxRr2nlyn6546"
+    },
+    {
+      "month": 8,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_qLGEz3tGqcNHa7njC82E4518"
+    },
+    {
+      "month": 8,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_QmS6NfrX48yzHaFtx1eW6546"
+    },
+    {
+      "month": 9,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_yFnOhtiOE54NiRIJ70BC2814"
+    },
+    {
+      "month": 9,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_daCs3eMD6EKuctvW0KxH7321"
+    },
+    {
+      "month": 9,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_sB5gQ7oZ9E5Lq2Xmo3b20435"
+    },
+    {
+      "month": 10,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_g8q1GQeIpEcMOBSYijb62450"
+    },
+    {
+      "month": 10,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_5B0iCvavLmcQgHGqWOyE1180"
+    },
+    {
+      "month": 11,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_xm9UlbMDdeido71PsqLz8365"
+    },
+    {
+      "month": 12,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_da84R2eMSUy6MB7qyJq95623"
+    },
+    {
+      "month": 12,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_ZYA6Uy41TuwQhqs6BbjW2535"
+    },
+    {
+      "month": 12,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_0ywSKAinPyNeME0437kj4364"
+    },
+    {
+      "month": 13,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_NK4RO3nZ2PRHS0hQnsFc6782"
+    },
+    {
+      "month": 14,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_ijJPgV9VMFhxL2uz7NKj4911"
+    },
+    {
+      "month": 14,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_j0yJOzdCqgDJF0XLEHGA6324"
+    },
+    {
+      "month": 14,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_En3tChufZHTE0qN3EROR0410"
+    },
+    {
+      "month": 15,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_wIbTn1hA4X1loajfXzjG2262"
+    },
+    {
+      "month": 15,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_EiSTRHa4gUEY3ZRHltWo2646"
+    },
+    {
+      "month": 15,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_xW1ej2PJZgVAlukQWmsK0382"
+    },
+    {
+      "month": 15,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_kwHti94s8iHj7fDZI3zE1638"
+    },
+    {
+      "month": 16,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_Noy6rSO7XWB3fvKDjdMF8023"
+    },
+    {
+      "month": 16,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_b7EODOXeQjyvUyH3lBUD7859"
+    },
+    {
+      "month": 17,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_5xCnsy8jK0TOuvBzVr4E7606"
+    },
+    {
+      "month": 18,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_cHrPH6AVfms2dufXmPPN5032"
+    },
+    {
+      "month": 18,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_VjE59lRYWkbLl4GlXJIW9333"
+    },
+    {
+      "month": 19,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_L49nMI2Uw5xQdI3Euvvl6074"
+    },
+    {
+      "month": 19,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_QlsbeVaRgfqimvPglSeH7409"
+    },
+    {
+      "month": 20,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_qov2izAj3eRF5ipXbEQO4973"
+    },
+    {
+      "month": 21,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_E5EaXFaYglUtkdOmxbdw3638"
+    },
+    {
+      "month": 21,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_9kkD6d8lYCreh6IJ0lLN2094"
+    },
+    {
+      "month": 22,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_zKJM1nFTSRCsxCN4bJfI3953"
+    },
+    {
+      "month": 25,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_KvzQ98UIr2notyVCBw5r4979"
+    },
+    {
+      "month": 25,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_nMD8RhHeIA9GKbpIyFVf9900"
+    },
+    {
+      "month": 27,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_BKq2GaNAQ83ZaKWNEj7Y2547"
+    },
+    {
+      "month": 28,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_UskfQ4kOvasxYMKllVvD7630"
+    },
+    {
+      "month": 29,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_7WpIkG9tJZpp962m3Ryi9967"
+    },
+    {
+      "month": 29,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_HxjX0u1a5LPwvEOcXNKp8412"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

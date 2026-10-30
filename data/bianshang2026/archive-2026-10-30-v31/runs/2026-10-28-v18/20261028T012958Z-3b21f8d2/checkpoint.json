@@ -1,0 +1,1636 @@
+{
+  "drive_session_id": "career-sim-runner-54de1e8c2bd1",
+  "session_id": "7c7bc7f73c0c4d54af7e854554eb155a",
+  "status": "stopped",
+  "action_calls": 84,
+  "tool_calls": 181,
+  "successful_actions": 82,
+  "last_month": 21,
+  "last_year": 2,
+  "stats": {
+    "health": 5,
+    "dignity": 10,
+    "skill": 21,
+    "network": 7,
+    "level": "L2",
+    "duration_in_level": 10,
+    "output": 6,
+    "wealth": 5,
+    "energy": 0
+  },
+  "phase": "In-house senior architect certification over the weekend",
+  "ending_score": null,
+  "stop_status": "acknowledged",
+  "updated_at": "2026-10-28T01:38:55.621332+00:00",
+  "usage": {
+    "input_tokens": 16764950,
+    "output_tokens": 47349,
+    "total_tokens": 16812299,
+    "total_cost": 0.0,
+    "cache_tokens": 16581248,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 16764950,
+        "output_tokens": 47349,
+        "total_tokens": 16812299,
+        "cache_tokens": 16581248,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "usage_available": true,
+  "cost_status": "unavailable",
+  "budget_notice": "Observed limits; in-flight calls and delayed usage can exceed them.",
+  "mode": "agent",
+  "last_activity_at": "2026-10-28T01:38:55.598658+00:00",
+  "last_tool": "mcp_career-emulator-engine_take_action",
+  "execution_evidence": {
+    "requests": {
+      "transition": 0,
+      "dispatch": 1,
+      "batch": 0,
+      "review": 3,
+      "compact": 0,
+      "resource": 1
+    },
+    "returns": {
+      "transition": 0,
+      "dispatch": 1,
+      "batch": 0,
+      "review": 2,
+      "compact": 0,
+      "resource": 0
+    },
+    "main_actions": 6,
+    "main_actions_after_batch": 0,
+    "main_actions_without_batch": 6,
+    "unclassified_helper_requests": 0,
+    "pending": {},
+    "verified_months": [],
+    "context": {
+      "session_id": "7c7bc7f73c0c4d54af7e854554eb155a",
+      "month": 21,
+      "role": "L2",
+      "phase": "In-house senior architect certification over the weekend"
+    },
+    "processed": [
+      [
+        "auxiliary_tool_result",
+        "call_00_0SS663zZiFARv1pxKyQC4913"
+      ],
+      [
+        "auxiliary_tool_result",
+        "call_00_J2GTyRZwQj2ZjsyUwPhV6536"
+      ],
+      [
+        "auxiliary_tool_result",
+        "call_00_PJlosy3Mcxyj8ZSN7Hid0410"
+      ],
+      [
+        "auxiliary_tool_result",
+        "call_00_kpEaWfcVmLEJcQfdRWpO4951"
+      ],
+      [
+        "auxiliary_tool_result",
+        "call_00_m7X6lTBTLlM5Kj7vZfgJ7428"
+      ],
+      [
+        "tool_call",
+        "call_00_027muIIB1LqVQ97CPtsC7843"
+      ],
+      [
+        "tool_call",
+        "call_00_0SS663zZiFARv1pxKyQC4913"
+      ],
+      [
+        "tool_call",
+        "call_00_0fefxV9JN3QmD5o5etmC8391"
+      ],
+      [
+        "tool_call",
+        "call_00_1FE2b6FpHwg0weBn3Vjd5828"
+      ],
+      [
+        "tool_call",
+        "call_00_1eCQjuRgNo3dIT2pYdGa5933"
+      ],
+      [
+        "tool_call",
+        "call_00_1pJobKpxfsoek6Sv3Q1w9842"
+      ],
+      [
+        "tool_call",
+        "call_00_2FPdEMBha7U1TkjDgEQT2434"
+      ],
+      [
+        "tool_call",
+        "call_00_2s6PWsIqlL9XrQmokILS6471"
+      ],
+      [
+        "tool_call",
+        "call_00_2uhFbR3h3vJiNrVcLEdm2918"
+      ],
+      [
+        "tool_call",
+        "call_00_34nlWtUi8bjTC7tVSYOs4688"
+      ],
+      [
+        "tool_call",
+        "call_00_3RNaGDe1LqQRstODJU5X6681"
+      ],
+      [
+        "tool_call",
+        "call_00_45WAMH5ZZqMHOWQSplCA1857"
+      ],
+      [
+        "tool_call",
+        "call_00_5HHfS51nDnsH3yJfRRpO8856"
+      ],
+      [
+        "tool_call",
+        "call_00_5vDVkWJ8nAzmED8s6jEz7538"
+      ],
+      [
+        "tool_call",
+        "call_00_6GzYqrMZiJ7hUxYKxWHV7893"
+      ],
+      [
+        "tool_call",
+        "call_00_7AVo9V6EySNHtNXC4ZE50580"
+      ],
+      [
+        "tool_call",
+        "call_00_8HSjAPohn6d5csyidaLQ6028"
+      ],
+      [
+        "tool_call",
+        "call_00_8pC5oTl52DXsBk7iTtaF2906"
+      ],
+      [
+        "tool_call",
+        "call_00_9Dff7hh4yGyK5j59KdXA5822"
+      ],
+      [
+        "tool_call",
+        "call_00_9HnQgACkI8WAFEbujfnn7800"
+      ],
+      [
+        "tool_call",
+        "call_00_AkWY0WwtT8RlyVjEaqCr7022"
+      ],
+      [
+        "tool_call",
+        "call_00_AlbHnqZXi17qX9TYwAqh5929"
+      ],
+      [
+        "tool_call",
+        "call_00_Aozzo0xnUdoMdKDGtbwX0494"
+      ],
+      [
+        "tool_call",
+        "call_00_BJCt1TR5XtmmY54rcpHn7287"
+      ],
+      [
+        "tool_call",
+        "call_00_BM6naYhErmGU5ToWLIBR2113"
+      ],
+      [
+        "tool_call",
+        "call_00_BarSCMnyDfqLEQlTCs7B2127"
+      ],
+      [
+        "tool_call",
+        "call_00_BjPz7IxuNrb927C6VFNw2891"
+      ],
+      [
+        "tool_call",
+        "call_00_BpjJQ4kR11EaFGsPOOua8211"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_2UzH9lOaZVIRxVtquZbO1931"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_31jDaQScPW5S3nulecKP8609"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_6Aj59INk5qtfzyymXB8U2778"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_6u4vJEHMWJfQGM5oLY2p8538"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_7oiBs2ZcQLUm9a7XkkfG6961"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_7zi0zZlA42PZHGsvXClf6771"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_9NoGmiZBFbM2JAUJblfn7051"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_9rDGwjhI49oRsm4wXRbe4194"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_AXZGXwTrluEaHCsI66nE7701"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_B0htCDGrHBmUHU7MwsaY1717"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_D7NiJ9ukcLq3eUYGE4dz8812"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_DTRB02hXNnTE9uXjFyIr6096"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_FZG8zlUN4iII6RxXPi4v2711"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_GYlopalKil0njhwftWNI2813"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_JbmPr5IubGwXgctM3yCk2775"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_N45qGK28g8bTcLYeAeph4206"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_OzJgI7PQiWloaVHJTBd84743"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_UKSpUWEKVAy3t921UoHC7951"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_V5xfGXcL6fUMu3qM7zxg7407"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_VNHipr3aCAiDr86xwrR81785"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_VxmBMsgoLh5pi2kwdYmc4180"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_XygB1FHCxjVUDpXUqc9r4036"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_Z5hTtTDS0wJxGJGODSof4578"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_g17m82Sg8hxhUNV5A2OC5557"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_gtVgrxuQyroDjidCj6AV1228"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_hwb583XFVMBWBMV3cOaL0534"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_jG7WNhssW4hqzA9n7pvL2980"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_jI2T5BxjBRZwyiXpDBke4519"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_rUkQ3mKlIdGVSNZp8ayE0373"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_tZATMjzb9BaOn4meLHjO1969"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_uuEtBY6lpLEpeAPsHGil4508"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_vkDsXDbszrtjOdsD4UUK5966"
+      ],
+      [
+        "tool_call",
+        "call_00_ET_voE1JA6umRSh0PBtZsqd6547"
+      ],
+      [
+        "tool_call",
+        "call_00_EjtyODtXjBGBjZa5du0A1306"
+      ],
+      [
+        "tool_call",
+        "call_00_EpSMhBkODKNaAMcCahaw6170"
+      ],
+      [
+        "tool_call",
+        "call_00_EuRy799egyYNWggFncRv2100"
+      ],
+      [
+        "tool_call",
+        "call_00_F7ku7lvrY7FOY15HsQSu7064"
+      ],
+      [
+        "tool_call",
+        "call_00_FAgtM6fRA5koFhMJgs264366"
+      ],
+      [
+        "tool_call",
+        "call_00_FCxCICRFjqMeFzmQeS0l4340"
+      ],
+      [
+        "tool_call",
+        "call_00_FKpBo4h9J4GYUnos6kvP2882"
+      ],
+      [
+        "tool_call",
+        "call_00_Fc2DSJlJPt2DNfyy33lG2114"
+      ],
+      [
+        "tool_call",
+        "call_00_FojvKLZjbkCnRROzo4Rr7666"
+      ],
+      [
+        "tool_call",
+        "call_00_G836jIbtHpXT0muEomCn2206"
+      ],
+      [
+        "tool_call",
+        "call_00_GG4JUyAk9BuCdiwA2XfV0020"
+      ],
+      [
+        "tool_call",
+        "call_00_GUMA7RvZAQvDSs5qvSSe4470"
+      ],
+      [
+        "tool_call",
+        "call_00_GqKamXu61bcCfXPfjDot7071"
+      ],
+      [
+        "tool_call",
+        "call_00_H9N8DoAaEWdzYxOsJ0JI2572"
+      ],
+      [
+        "tool_call",
+        "call_00_IgaBYxgq2Y5PMzMP5Jpf6003"
+      ],
+      [
+        "tool_call",
+        "call_00_J2GTyRZwQj2ZjsyUwPhV6536"
+      ],
+      [
+        "tool_call",
+        "call_00_JezSMKrWKsvO6DCO8HKX6333"
+      ],
+      [
+        "tool_call",
+        "call_00_JntWm2fdegLVSglwEbjZ5612"
+      ],
+      [
+        "tool_call",
+        "call_00_KH5MLFXD2apRLxI93YOf5856"
+      ],
+      [
+        "tool_call",
+        "call_00_KIAB35GGwfFDxsSyC1Yb9089"
+      ],
+      [
+        "tool_call",
+        "call_00_KWMinHzBoUyl3bHhS4Ek0414"
+      ],
+      [
+        "tool_call",
+        "call_00_LGiG0jDfu1t7vDQgJipO8445"
+      ],
+      [
+        "tool_call",
+        "call_00_LIhSQL8ECZor5jCDFPpv1009"
+      ],
+      [
+        "tool_call",
+        "call_00_LTsh0qmPhHG57DmifBUG9983"
+      ],
+      [
+        "tool_call",
+        "call_00_MDrRkwB3IHYTvxjJsv952185"
+      ],
+      [
+        "tool_call",
+        "call_00_MFPhb0LqRwJvtYOot6eu8598"
+      ],
+      [
+        "tool_call",
+        "call_00_MeqoRYAcb8WfWhviBmRr7594"
+      ],
+      [
+        "tool_call",
+        "call_00_Mezu05rhIgsyNIbsxT590471"
+      ],
+      [
+        "tool_call",
+        "call_00_P3Xif6FVkdxCiBFPjjiE0153"
+      ],
+      [
+        "tool_call",
+        "call_00_PCc6y4Hvd3IlyHgrqnhv5661"
+      ],
+      [
+        "tool_call",
+        "call_00_PJlosy3Mcxyj8ZSN7Hid0410"
+      ],
+      [
+        "tool_call",
+        "call_00_PTyuX9pegNzGYY5mdo8a9856"
+      ],
+      [
+        "tool_call",
+        "call_00_PVoTUj7zgE6dzeqxV7g94948"
+      ],
+      [
+        "tool_call",
+        "call_00_QE6TQUIaOLdAiAiQH9A03413"
+      ],
+      [
+        "tool_call",
+        "call_00_QgGWGNM0qopVUzBTPakw0529"
+      ],
+      [
+        "tool_call",
+        "call_00_SFuHNqxzZgJdvFsw3qoU5186"
+      ],
+      [
+        "tool_call",
+        "call_00_SOLPGVRRhZfZPxkNK5wY9770"
+      ],
+      [
+        "tool_call",
+        "call_00_SPusA56arNDLR9nG7M405309"
+      ],
+      [
+        "tool_call",
+        "call_00_SYUjrE2GBlLrSoi6FBA25496"
+      ],
+      [
+        "tool_call",
+        "call_00_SZtKovJpOHFOHbnWebIA1819"
+      ],
+      [
+        "tool_call",
+        "call_00_SiYeuRDjiyIkaRWxKaN12664"
+      ],
+      [
+        "tool_call",
+        "call_00_Sihf29bGCe2Z6mOFj6iI5355"
+      ],
+      [
+        "tool_call",
+        "call_00_T91V10X4e5aXV4d8H45G9207"
+      ],
+      [
+        "tool_call",
+        "call_00_TDiG9WMi7SJMGiFuuW6d8568"
+      ],
+      [
+        "tool_call",
+        "call_00_TY5TLGncxao6twx7flfV7332"
+      ],
+      [
+        "tool_call",
+        "call_00_UslFfktWMHKgqJCOtR9f9923"
+      ],
+      [
+        "tool_call",
+        "call_00_V5lGsyB86Cgb2RTscoaA5185"
+      ],
+      [
+        "tool_call",
+        "call_00_V5tvuyvZvEJM4Rp1lO9s8314"
+      ],
+      [
+        "tool_call",
+        "call_00_VhoOx4FHiiApTfl7n0U79190"
+      ],
+      [
+        "tool_call",
+        "call_00_VyIIPWwOHsOc14Vxc9Zu2710"
+      ],
+      [
+        "tool_call",
+        "call_00_WQbU7yVjqw3AiA018CnX1674"
+      ],
+      [
+        "tool_call",
+        "call_00_WfEOmF5sDHBmpo9okm3c8328"
+      ],
+      [
+        "tool_call",
+        "call_00_XZhIHo7QGiTQoeh03mXA6291"
+      ],
+      [
+        "tool_call",
+        "call_00_XfdHAbRwuUHIm9DsHGml1237"
+      ],
+      [
+        "tool_call",
+        "call_00_XyZpzNuUxdI0xLOlebFn4651"
+      ],
+      [
+        "tool_call",
+        "call_00_Y5hTNDGIz9Mqj9MVmDAj0059"
+      ],
+      [
+        "tool_call",
+        "call_00_YCuYA9jWM97XAWOD7Wkb1217"
+      ],
+      [
+        "tool_call",
+        "call_00_YfWXdnJDviIB05DrcoXW5361"
+      ],
+      [
+        "tool_call",
+        "call_00_ZLgPn4ta9RKugsTzd9zo7163"
+      ],
+      [
+        "tool_call",
+        "call_00_ZN2hV8JtykWsFjqK1HDF7689"
+      ],
+      [
+        "tool_call",
+        "call_00_ZPze0MEGcXSg2AWGbhlp9251"
+      ],
+      [
+        "tool_call",
+        "call_00_anKM8voTVsntE3ht3MPY8860"
+      ],
+      [
+        "tool_call",
+        "call_00_bhL6jH083YslZBNxplkW0432"
+      ],
+      [
+        "tool_call",
+        "call_00_bov3vbDzu4iY4S0EqZsu6793"
+      ],
+      [
+        "tool_call",
+        "call_00_cOQpcWB1VvcDCX8OgKKJ4522"
+      ],
+      [
+        "tool_call",
+        "call_00_cYVGRY18bFPYmQdOoDIC9352"
+      ],
+      [
+        "tool_call",
+        "call_00_d2ji4GH7FpcjE1mxR3ib4132"
+      ],
+      [
+        "tool_call",
+        "call_00_ddffVkIeHkGzvU0sEfMG6969"
+      ],
+      [
+        "tool_call",
+        "call_00_deGPuMjVBDFFEV4z6FMH0286"
+      ],
+      [
+        "tool_call",
+        "call_00_duY61GL9BiN19lQxxJcM2610"
+      ],
+      [
+        "tool_call",
+        "call_00_eBGYVgfV3FjFExDoByvM2546"
+      ],
+      [
+        "tool_call",
+        "call_00_exO4gvRi6cV6J5MlGLgT5969"
+      ],
+      [
+        "tool_call",
+        "call_00_gEZPV1HSvsq1rxFyDq8I6171"
+      ],
+      [
+        "tool_call",
+        "call_00_gTtyMaMDVbwGLcUmQ11I4046"
+      ],
+      [
+        "tool_call",
+        "call_00_gZkADbUFQo5msKeF0PWc8338"
+      ],
+      [
+        "tool_call",
+        "call_00_hb8aj2PXpcMGHrctLuDW3422"
+      ],
+      [
+        "tool_call",
+        "call_00_hwNAb9dvuDPgGsAUI79l4469"
+      ],
+      [
+        "tool_call",
+        "call_00_ivSwSB88HXQsCZb5rKuV0033"
+      ],
+      [
+        "tool_call",
+        "call_00_j2Fj2Obm06fodJJd0Dep7978"
+      ],
+      [
+        "tool_call",
+        "call_00_jNq1N2dxlO5mvS6oPGw60889"
+      ],
+      [
+        "tool_call",
+        "call_00_jp9heIVFKHNX6MkuDcvd2070"
+      ],
+      [
+        "tool_call",
+        "call_00_jy1XNYV9nfX3i9O9SqL46480"
+      ],
+      [
+        "tool_call",
+        "call_00_kUNelcY6lfTo7m15cy1g6778"
+      ],
+      [
+        "tool_call",
+        "call_00_kmBgxq8Pd2ywaIjFtNS96669"
+      ],
+      [
+        "tool_call",
+        "call_00_kpEaWfcVmLEJcQfdRWpO4951"
+      ],
+      [
+        "tool_call",
+        "call_00_ksnWP8bEutKDofgIZ5Hi6840"
+      ],
+      [
+        "tool_call",
+        "call_00_m7X6lTBTLlM5Kj7vZfgJ7428"
+      ],
+      [
+        "tool_call",
+        "call_00_mF4bqgfS9zPvnUcfVeLE6480"
+      ],
+      [
+        "tool_call",
+        "call_00_mjhJhAhXPHcNGYxhPQRy7006"
+      ],
+      [
+        "tool_call",
+        "call_00_n2TekqGMAHLbnP98diDt0700"
+      ],
+      [
+        "tool_call",
+        "call_00_n6HplRrAq5LEfhOmd8Q57983"
+      ],
+      [
+        "tool_call",
+        "call_00_n8hcTdYWI8dKyogdr8Qo1604"
+      ],
+      [
+        "tool_call",
+        "call_00_nr45iIEddyToFFUGdeA44910"
+      ],
+      [
+        "tool_call",
+        "call_00_nwdT1FnpEHjxwHxByjI86889"
+      ],
+      [
+        "tool_call",
+        "call_00_obT6d0Tlnx74lzjGaVCH9123"
+      ],
+      [
+        "tool_call",
+        "call_00_opiOpLRAC5cbF5cU8OmR4896"
+      ],
+      [
+        "tool_call",
+        "call_00_pUUoMRKHRb5E3WYAD0SX0556"
+      ],
+      [
+        "tool_call",
+        "call_00_qmrJV2hnmkcwdREEMz9o2185"
+      ],
+      [
+        "tool_call",
+        "call_00_rEQSe1ItbaG119XpOAKk8142"
+      ],
+      [
+        "tool_call",
+        "call_00_rMhITGLkf8cualtIKhkJ0440"
+      ],
+      [
+        "tool_call",
+        "call_00_rOmDmDxjQFoEEW1cbA175327"
+      ],
+      [
+        "tool_call",
+        "call_00_s03YTN6HUYOpPjh9sSYZ5946"
+      ],
+      [
+        "tool_call",
+        "call_00_t3W5sLwMALp1UBZNsrsN2850"
+      ],
+      [
+        "tool_call",
+        "call_00_tbAfReMERA309SyR4PSD9084"
+      ],
+      [
+        "tool_call",
+        "call_00_tuL40iLVqiOUKm4Sb3am2366"
+      ],
+      [
+        "tool_call",
+        "call_00_twTYXCjA5hqz8hYWomjQ8293"
+      ],
+      [
+        "tool_call",
+        "call_00_uD2qXxlfaznzmihoM8yF9151"
+      ],
+      [
+        "tool_call",
+        "call_00_uaqzb0suTCni1aj2FqQc3871"
+      ],
+      [
+        "tool_call",
+        "call_00_vKrgt45t4i0yezabHCmc2621"
+      ],
+      [
+        "tool_call",
+        "call_00_vjVHkXZF0h0bLaLFo6sH8527"
+      ],
+      [
+        "tool_call",
+        "call_00_vn3t2B95m07LHDBUniPy9150"
+      ],
+      [
+        "tool_call",
+        "call_00_vsxpAuCEEmjjUjzvBu2H0896"
+      ],
+      [
+        "tool_call",
+        "call_00_wJqI4TnEXyunmglZoC725072"
+      ],
+      [
+        "tool_call",
+        "call_00_wVQ4txjZCu6WzdzM6ZTi7376"
+      ],
+      [
+        "tool_call",
+        "call_00_xLv4RpxmkaiPc4bhUJYs5638"
+      ],
+      [
+        "tool_call",
+        "call_00_xVdpw8ubmweHTl4kmJNQ7715"
+      ],
+      [
+        "tool_call",
+        "call_00_ykRhdVugDeRJBaPxZ4GN4561"
+      ],
+      [
+        "tool_call",
+        "call_00_z45k2jgRuRscdje74FzC6263"
+      ],
+      [
+        "tool_call",
+        "call_01_ET_5ZDcDjpSuN42b1MxPXgj6707"
+      ],
+      [
+        "tool_call",
+        "call_01_ZZhWuaAmSfPXbkiT99jY2039"
+      ],
+      [
+        "tool_result",
+        "call_00_027muIIB1LqVQ97CPtsC7843"
+      ],
+      [
+        "tool_result",
+        "call_00_0fefxV9JN3QmD5o5etmC8391"
+      ],
+      [
+        "tool_result",
+        "call_00_1FE2b6FpHwg0weBn3Vjd5828"
+      ],
+      [
+        "tool_result",
+        "call_00_1eCQjuRgNo3dIT2pYdGa5933"
+      ],
+      [
+        "tool_result",
+        "call_00_1pJobKpxfsoek6Sv3Q1w9842"
+      ],
+      [
+        "tool_result",
+        "call_00_2s6PWsIqlL9XrQmokILS6471"
+      ],
+      [
+        "tool_result",
+        "call_00_2uhFbR3h3vJiNrVcLEdm2918"
+      ],
+      [
+        "tool_result",
+        "call_00_34nlWtUi8bjTC7tVSYOs4688"
+      ],
+      [
+        "tool_result",
+        "call_00_3RNaGDe1LqQRstODJU5X6681"
+      ],
+      [
+        "tool_result",
+        "call_00_45WAMH5ZZqMHOWQSplCA1857"
+      ],
+      [
+        "tool_result",
+        "call_00_5HHfS51nDnsH3yJfRRpO8856"
+      ],
+      [
+        "tool_result",
+        "call_00_5vDVkWJ8nAzmED8s6jEz7538"
+      ],
+      [
+        "tool_result",
+        "call_00_6GzYqrMZiJ7hUxYKxWHV7893"
+      ],
+      [
+        "tool_result",
+        "call_00_7AVo9V6EySNHtNXC4ZE50580"
+      ],
+      [
+        "tool_result",
+        "call_00_8HSjAPohn6d5csyidaLQ6028"
+      ],
+      [
+        "tool_result",
+        "call_00_8pC5oTl52DXsBk7iTtaF2906"
+      ],
+      [
+        "tool_result",
+        "call_00_9Dff7hh4yGyK5j59KdXA5822"
+      ],
+      [
+        "tool_result",
+        "call_00_9HnQgACkI8WAFEbujfnn7800"
+      ],
+      [
+        "tool_result",
+        "call_00_AkWY0WwtT8RlyVjEaqCr7022"
+      ],
+      [
+        "tool_result",
+        "call_00_AlbHnqZXi17qX9TYwAqh5929"
+      ],
+      [
+        "tool_result",
+        "call_00_Aozzo0xnUdoMdKDGtbwX0494"
+      ],
+      [
+        "tool_result",
+        "call_00_BJCt1TR5XtmmY54rcpHn7287"
+      ],
+      [
+        "tool_result",
+        "call_00_BM6naYhErmGU5ToWLIBR2113"
+      ],
+      [
+        "tool_result",
+        "call_00_BarSCMnyDfqLEQlTCs7B2127"
+      ],
+      [
+        "tool_result",
+        "call_00_BjPz7IxuNrb927C6VFNw2891"
+      ],
+      [
+        "tool_result",
+        "call_00_BpjJQ4kR11EaFGsPOOua8211"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_2UzH9lOaZVIRxVtquZbO1931"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_31jDaQScPW5S3nulecKP8609"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_6Aj59INk5qtfzyymXB8U2778"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_6u4vJEHMWJfQGM5oLY2p8538"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_7oiBs2ZcQLUm9a7XkkfG6961"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_7zi0zZlA42PZHGsvXClf6771"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_9NoGmiZBFbM2JAUJblfn7051"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_9rDGwjhI49oRsm4wXRbe4194"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_B0htCDGrHBmUHU7MwsaY1717"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_D7NiJ9ukcLq3eUYGE4dz8812"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_DTRB02hXNnTE9uXjFyIr6096"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_FZG8zlUN4iII6RxXPi4v2711"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_GYlopalKil0njhwftWNI2813"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_JbmPr5IubGwXgctM3yCk2775"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_N45qGK28g8bTcLYeAeph4206"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_OzJgI7PQiWloaVHJTBd84743"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_UKSpUWEKVAy3t921UoHC7951"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_V5xfGXcL6fUMu3qM7zxg7407"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_VNHipr3aCAiDr86xwrR81785"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_VxmBMsgoLh5pi2kwdYmc4180"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_XygB1FHCxjVUDpXUqc9r4036"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_Z5hTtTDS0wJxGJGODSof4578"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_g17m82Sg8hxhUNV5A2OC5557"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_gtVgrxuQyroDjidCj6AV1228"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_hwb583XFVMBWBMV3cOaL0534"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_jG7WNhssW4hqzA9n7pvL2980"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_jI2T5BxjBRZwyiXpDBke4519"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_rUkQ3mKlIdGVSNZp8ayE0373"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_tZATMjzb9BaOn4meLHjO1969"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_uuEtBY6lpLEpeAPsHGil4508"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_vkDsXDbszrtjOdsD4UUK5966"
+      ],
+      [
+        "tool_result",
+        "call_00_ET_voE1JA6umRSh0PBtZsqd6547"
+      ],
+      [
+        "tool_result",
+        "call_00_EjtyODtXjBGBjZa5du0A1306"
+      ],
+      [
+        "tool_result",
+        "call_00_EpSMhBkODKNaAMcCahaw6170"
+      ],
+      [
+        "tool_result",
+        "call_00_EuRy799egyYNWggFncRv2100"
+      ],
+      [
+        "tool_result",
+        "call_00_F7ku7lvrY7FOY15HsQSu7064"
+      ],
+      [
+        "tool_result",
+        "call_00_FAgtM6fRA5koFhMJgs264366"
+      ],
+      [
+        "tool_result",
+        "call_00_FCxCICRFjqMeFzmQeS0l4340"
+      ],
+      [
+        "tool_result",
+        "call_00_FKpBo4h9J4GYUnos6kvP2882"
+      ],
+      [
+        "tool_result",
+        "call_00_Fc2DSJlJPt2DNfyy33lG2114"
+      ],
+      [
+        "tool_result",
+        "call_00_FojvKLZjbkCnRROzo4Rr7666"
+      ],
+      [
+        "tool_result",
+        "call_00_G836jIbtHpXT0muEomCn2206"
+      ],
+      [
+        "tool_result",
+        "call_00_GG4JUyAk9BuCdiwA2XfV0020"
+      ],
+      [
+        "tool_result",
+        "call_00_GUMA7RvZAQvDSs5qvSSe4470"
+      ],
+      [
+        "tool_result",
+        "call_00_GqKamXu61bcCfXPfjDot7071"
+      ],
+      [
+        "tool_result",
+        "call_00_H9N8DoAaEWdzYxOsJ0JI2572"
+      ],
+      [
+        "tool_result",
+        "call_00_IgaBYxgq2Y5PMzMP5Jpf6003"
+      ],
+      [
+        "tool_result",
+        "call_00_JezSMKrWKsvO6DCO8HKX6333"
+      ],
+      [
+        "tool_result",
+        "call_00_JntWm2fdegLVSglwEbjZ5612"
+      ],
+      [
+        "tool_result",
+        "call_00_KH5MLFXD2apRLxI93YOf5856"
+      ],
+      [
+        "tool_result",
+        "call_00_KIAB35GGwfFDxsSyC1Yb9089"
+      ],
+      [
+        "tool_result",
+        "call_00_KWMinHzBoUyl3bHhS4Ek0414"
+      ],
+      [
+        "tool_result",
+        "call_00_LGiG0jDfu1t7vDQgJipO8445"
+      ],
+      [
+        "tool_result",
+        "call_00_LIhSQL8ECZor5jCDFPpv1009"
+      ],
+      [
+        "tool_result",
+        "call_00_LTsh0qmPhHG57DmifBUG9983"
+      ],
+      [
+        "tool_result",
+        "call_00_MDrRkwB3IHYTvxjJsv952185"
+      ],
+      [
+        "tool_result",
+        "call_00_MFPhb0LqRwJvtYOot6eu8598"
+      ],
+      [
+        "tool_result",
+        "call_00_MeqoRYAcb8WfWhviBmRr7594"
+      ],
+      [
+        "tool_result",
+        "call_00_Mezu05rhIgsyNIbsxT590471"
+      ],
+      [
+        "tool_result",
+        "call_00_P3Xif6FVkdxCiBFPjjiE0153"
+      ],
+      [
+        "tool_result",
+        "call_00_PCc6y4Hvd3IlyHgrqnhv5661"
+      ],
+      [
+        "tool_result",
+        "call_00_PTyuX9pegNzGYY5mdo8a9856"
+      ],
+      [
+        "tool_result",
+        "call_00_QE6TQUIaOLdAiAiQH9A03413"
+      ],
+      [
+        "tool_result",
+        "call_00_QgGWGNM0qopVUzBTPakw0529"
+      ],
+      [
+        "tool_result",
+        "call_00_SFuHNqxzZgJdvFsw3qoU5186"
+      ],
+      [
+        "tool_result",
+        "call_00_SOLPGVRRhZfZPxkNK5wY9770"
+      ],
+      [
+        "tool_result",
+        "call_00_SPusA56arNDLR9nG7M405309"
+      ],
+      [
+        "tool_result",
+        "call_00_SYUjrE2GBlLrSoi6FBA25496"
+      ],
+      [
+        "tool_result",
+        "call_00_SZtKovJpOHFOHbnWebIA1819"
+      ],
+      [
+        "tool_result",
+        "call_00_SiYeuRDjiyIkaRWxKaN12664"
+      ],
+      [
+        "tool_result",
+        "call_00_Sihf29bGCe2Z6mOFj6iI5355"
+      ],
+      [
+        "tool_result",
+        "call_00_T91V10X4e5aXV4d8H45G9207"
+      ],
+      [
+        "tool_result",
+        "call_00_TDiG9WMi7SJMGiFuuW6d8568"
+      ],
+      [
+        "tool_result",
+        "call_00_V5lGsyB86Cgb2RTscoaA5185"
+      ],
+      [
+        "tool_result",
+        "call_00_V5tvuyvZvEJM4Rp1lO9s8314"
+      ],
+      [
+        "tool_result",
+        "call_00_VhoOx4FHiiApTfl7n0U79190"
+      ],
+      [
+        "tool_result",
+        "call_00_VyIIPWwOHsOc14Vxc9Zu2710"
+      ],
+      [
+        "tool_result",
+        "call_00_WQbU7yVjqw3AiA018CnX1674"
+      ],
+      [
+        "tool_result",
+        "call_00_WfEOmF5sDHBmpo9okm3c8328"
+      ],
+      [
+        "tool_result",
+        "call_00_XZhIHo7QGiTQoeh03mXA6291"
+      ],
+      [
+        "tool_result",
+        "call_00_XfdHAbRwuUHIm9DsHGml1237"
+      ],
+      [
+        "tool_result",
+        "call_00_XyZpzNuUxdI0xLOlebFn4651"
+      ],
+      [
+        "tool_result",
+        "call_00_Y5hTNDGIz9Mqj9MVmDAj0059"
+      ],
+      [
+        "tool_result",
+        "call_00_YCuYA9jWM97XAWOD7Wkb1217"
+      ],
+      [
+        "tool_result",
+        "call_00_YfWXdnJDviIB05DrcoXW5361"
+      ],
+      [
+        "tool_result",
+        "call_00_ZLgPn4ta9RKugsTzd9zo7163"
+      ],
+      [
+        "tool_result",
+        "call_00_ZN2hV8JtykWsFjqK1HDF7689"
+      ],
+      [
+        "tool_result",
+        "call_00_ZPze0MEGcXSg2AWGbhlp9251"
+      ],
+      [
+        "tool_result",
+        "call_00_anKM8voTVsntE3ht3MPY8860"
+      ],
+      [
+        "tool_result",
+        "call_00_bhL6jH083YslZBNxplkW0432"
+      ],
+      [
+        "tool_result",
+        "call_00_bov3vbDzu4iY4S0EqZsu6793"
+      ],
+      [
+        "tool_result",
+        "call_00_cOQpcWB1VvcDCX8OgKKJ4522"
+      ],
+      [
+        "tool_result",
+        "call_00_cYVGRY18bFPYmQdOoDIC9352"
+      ],
+      [
+        "tool_result",
+        "call_00_d2ji4GH7FpcjE1mxR3ib4132"
+      ],
+      [
+        "tool_result",
+        "call_00_ddffVkIeHkGzvU0sEfMG6969"
+      ],
+      [
+        "tool_result",
+        "call_00_deGPuMjVBDFFEV4z6FMH0286"
+      ],
+      [
+        "tool_result",
+        "call_00_duY61GL9BiN19lQxxJcM2610"
+      ],
+      [
+        "tool_result",
+        "call_00_eBGYVgfV3FjFExDoByvM2546"
+      ],
+      [
+        "tool_result",
+        "call_00_exO4gvRi6cV6J5MlGLgT5969"
+      ],
+      [
+        "tool_result",
+        "call_00_gEZPV1HSvsq1rxFyDq8I6171"
+      ],
+      [
+        "tool_result",
+        "call_00_gTtyMaMDVbwGLcUmQ11I4046"
+      ],
+      [
+        "tool_result",
+        "call_00_gZkADbUFQo5msKeF0PWc8338"
+      ],
+      [
+        "tool_result",
+        "call_00_hb8aj2PXpcMGHrctLuDW3422"
+      ],
+      [
+        "tool_result",
+        "call_00_hwNAb9dvuDPgGsAUI79l4469"
+      ],
+      [
+        "tool_result",
+        "call_00_ivSwSB88HXQsCZb5rKuV0033"
+      ],
+      [
+        "tool_result",
+        "call_00_j2Fj2Obm06fodJJd0Dep7978"
+      ],
+      [
+        "tool_result",
+        "call_00_jNq1N2dxlO5mvS6oPGw60889"
+      ],
+      [
+        "tool_result",
+        "call_00_jp9heIVFKHNX6MkuDcvd2070"
+      ],
+      [
+        "tool_result",
+        "call_00_jy1XNYV9nfX3i9O9SqL46480"
+      ],
+      [
+        "tool_result",
+        "call_00_kUNelcY6lfTo7m15cy1g6778"
+      ],
+      [
+        "tool_result",
+        "call_00_ksnWP8bEutKDofgIZ5Hi6840"
+      ],
+      [
+        "tool_result",
+        "call_00_mF4bqgfS9zPvnUcfVeLE6480"
+      ],
+      [
+        "tool_result",
+        "call_00_mjhJhAhXPHcNGYxhPQRy7006"
+      ],
+      [
+        "tool_result",
+        "call_00_n2TekqGMAHLbnP98diDt0700"
+      ],
+      [
+        "tool_result",
+        "call_00_n6HplRrAq5LEfhOmd8Q57983"
+      ],
+      [
+        "tool_result",
+        "call_00_n8hcTdYWI8dKyogdr8Qo1604"
+      ],
+      [
+        "tool_result",
+        "call_00_nr45iIEddyToFFUGdeA44910"
+      ],
+      [
+        "tool_result",
+        "call_00_nwdT1FnpEHjxwHxByjI86889"
+      ],
+      [
+        "tool_result",
+        "call_00_obT6d0Tlnx74lzjGaVCH9123"
+      ],
+      [
+        "tool_result",
+        "call_00_opiOpLRAC5cbF5cU8OmR4896"
+      ],
+      [
+        "tool_result",
+        "call_00_pUUoMRKHRb5E3WYAD0SX0556"
+      ],
+      [
+        "tool_result",
+        "call_00_qmrJV2hnmkcwdREEMz9o2185"
+      ],
+      [
+        "tool_result",
+        "call_00_rEQSe1ItbaG119XpOAKk8142"
+      ],
+      [
+        "tool_result",
+        "call_00_rMhITGLkf8cualtIKhkJ0440"
+      ],
+      [
+        "tool_result",
+        "call_00_rOmDmDxjQFoEEW1cbA175327"
+      ],
+      [
+        "tool_result",
+        "call_00_s03YTN6HUYOpPjh9sSYZ5946"
+      ],
+      [
+        "tool_result",
+        "call_00_t3W5sLwMALp1UBZNsrsN2850"
+      ],
+      [
+        "tool_result",
+        "call_00_tbAfReMERA309SyR4PSD9084"
+      ],
+      [
+        "tool_result",
+        "call_00_tuL40iLVqiOUKm4Sb3am2366"
+      ],
+      [
+        "tool_result",
+        "call_00_twTYXCjA5hqz8hYWomjQ8293"
+      ],
+      [
+        "tool_result",
+        "call_00_uD2qXxlfaznzmihoM8yF9151"
+      ],
+      [
+        "tool_result",
+        "call_00_uaqzb0suTCni1aj2FqQc3871"
+      ],
+      [
+        "tool_result",
+        "call_00_vKrgt45t4i0yezabHCmc2621"
+      ],
+      [
+        "tool_result",
+        "call_00_vn3t2B95m07LHDBUniPy9150"
+      ],
+      [
+        "tool_result",
+        "call_00_vsxpAuCEEmjjUjzvBu2H0896"
+      ],
+      [
+        "tool_result",
+        "call_00_wJqI4TnEXyunmglZoC725072"
+      ],
+      [
+        "tool_result",
+        "call_00_wVQ4txjZCu6WzdzM6ZTi7376"
+      ],
+      [
+        "tool_result",
+        "call_00_xLv4RpxmkaiPc4bhUJYs5638"
+      ],
+      [
+        "tool_result",
+        "call_00_xVdpw8ubmweHTl4kmJNQ7715"
+      ],
+      [
+        "tool_result",
+        "call_00_ykRhdVugDeRJBaPxZ4GN4561"
+      ],
+      [
+        "tool_result",
+        "call_00_z45k2jgRuRscdje74FzC6263"
+      ],
+      [
+        "tool_result",
+        "call_01_ET_5ZDcDjpSuN42b1MxPXgj6707"
+      ],
+      [
+        "tool_result",
+        "call_01_ZZhWuaAmSfPXbkiT99jY2039"
+      ]
+    ],
+    "local_observer_only": true,
+    "notice": "Observed requests and structured outputs; not proof of all inputs, adherence or an official runtime interceptor"
+  },
+  "wrong_tool_names": 2,
+  "consecutive_wrong_tool_names": 0,
+  "feedback_is_fresh": false,
+  "public_memory": {
+    "baseline": {
+      "month": 12,
+      "role": "L2",
+      "stats": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 8,
+        "network": 3,
+        "output": 3,
+        "wealth": 3,
+        "energy": 0
+      }
+    },
+    "reviews": [
+      {
+        "observed_month": 6,
+        "grade": "C",
+        "status": "explicit",
+        "bonus_quote": "Half-year performance bonus (C): +0.075",
+        "source_sha256": "cb969976713817ff32445de39e12f4bf09b5255a238c665836dff0f320965e31"
+      },
+      {
+        "observed_month": 12,
+        "grade": "C",
+        "status": "explicit",
+        "bonus_quote": "Half-year performance bonus (C): +0.075",
+        "source_sha256": "2f4f7936f2fa0ee56d773ee97d9bc5aae7d0f63349833a7dc356059f40ed9783"
+      },
+      {
+        "observed_month": 18,
+        "grade": "D",
+        "status": "explicit",
+        "bonus_quote": "Half-year performance bonus (D): 0.0",
+        "source_sha256": "8be38b4dfd45c51d2351c67b5898d349b58ff571522e7e44bd902f96720bb257"
+      }
+    ],
+    "session_id": "7c7bc7f73c0c4d54af7e854554eb155a",
+    "month": 21,
+    "role": "L2",
+    "stats": {
+      "health": 5,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "output": 6,
+      "wealth": 5,
+      "energy": 0
+    },
+    "feedback": [
+      {
+        "month": 16,
+        "role": "L2",
+        "text": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 17,
+        "role": "L2",
+        "text": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 18,
+        "role": "L2",
+        "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nHR marks the note for follow-up. You get a list of issues: collaboration, warning signs on risk, and output measured against your level. “This isn’t a formality. It counts i",
+        "truncated": true
+      },
+      {
+        "month": 19,
+        "role": "L2",
+        "text": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 20,
+        "role": "L2",
+        "text": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      },
+      {
+        "month": 21,
+        "role": "L2",
+        "text": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+        "truncated": false
+      }
+    ],
+    "event": "In-house senior architect certification over the weekend",
+    "last_net_change": {
+      "wealth": 0,
+      "health": 1,
+      "skill": 0,
+      "dignity": 0,
+      "output": 0,
+      "network": 0,
+      "energy": 0
+    },
+    "month_changed": false,
+    "role_changed": false,
+    "attribution": "Net change only; action causation and review confirmation are unverified",
+    "decision_focus": {
+      "primary_objective": "performance_and_advancement",
+      "review_attention": "performance_recovery",
+      "last_verified_review": {
+        "observed_month": 18,
+        "grade": "D"
+      },
+      "health_objective": "adequate_working_buffer",
+      "health_recovery_proves_performance_repair": false,
+      "official_failure_count_inferred": false,
+      "promotion_readiness_proven": false,
+      "notice": "Agent policy attention only: link actions to exact feedback; assess physical threats separately; no health threshold or automatic action selection"
+    }
+  },
+  "last_action": {
+    "call_id": "call_00_XZhIHo7QGiTQoeh03mXA6291",
+    "choice": 2,
+    "notes": "Worked the weekend to ship the tooling project Monday morning: the D review specifically penalised output measured against level, the client saves a day of integration, and Skill i",
+    "pending": false,
+    "accepted": true
+  },
+  "last_choice": 2,
+  "last_note": "Worked the weekend to ship the tooling project Monday morning: the D review specifically penalised output measured against level, the client saves a day of integration, and Skill is already 21 so the certification adds less. Health 5 is an adequate buffer; watch it after this.",
+  "last_decision_review": null,
+  "feedback": "Monthly base salary: +0.4 (L2)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+  "loop": {
+    "turns_in_segment": 4,
+    "stalled_turns_in_segment": 3,
+    "ignored_frames": 3,
+    "local_operational_limits_not_simulator_rules": true
+  },
+  "termination_reason": "continuation_stalled"
+}

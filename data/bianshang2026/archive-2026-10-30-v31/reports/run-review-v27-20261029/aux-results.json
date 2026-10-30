@@ -1,0 +1,129 @@
+[
+  {
+    "line": 66,
+    "tool_name": "code",
+    "tool_call_id": "call_9d4112ad50ae40e9b20b09d0",
+    "audit_outputs": [
+      {
+        "audit_kind": "resource",
+        "official_action_executed": false,
+        "checkpoint": {
+          "session_id": "19a71e409d284dd6be71c07ea317cc1c",
+          "month": 3,
+          "role": "L1"
+        },
+        "inference_limits": {
+          "fixed_ceiling_established": false,
+          "promotion_readiness_established": false,
+          "risk_resolution_established": false,
+          "public_input_independently_verified": false,
+          "optimal_action_selected": false
+        },
+        "goals": [
+          "skill",
+          "output",
+          "network"
+        ],
+        "proposed_choice": null,
+        "proposed_goal_shortfalls": [],
+        "unique_evidence_used": 0,
+        "observation_fingerprint": "6fc85c811fa612eea8134562d2027c74554e482ea241c596860f91a7831b667b"
+      }
+    ],
+    "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+  },
+  {
+    "line": 96,
+    "tool_name": "code",
+    "tool_call_id": "call_5536dc67d94248a48e318f64",
+    "audit_outputs": [
+      {
+        "audit_kind": "review",
+        "official_action_executed": false,
+        "review_status": "explicit",
+        "latest_review": {
+          "observed_month": 6,
+          "grade": "C",
+          "status": "explicit",
+          "bonus_quote": "Half-year performance bonus (C): +0.075",
+          "source_sha256": "f9822b832b5b41ba413d839ddf26f4e22ba96180649d50e3d1aeca9bf29d3c7f",
+          "role_context": {
+            "before_role": "L1",
+            "after_role": "L1",
+            "before_month": 5,
+            "after_month": 6,
+            "change": "same_role",
+            "independently_authenticated": false
+          }
+        }
+      }
+    ],
+    "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+  },
+  {
+    "line": 116,
+    "tool_name": "code",
+    "tool_call_id": "call_f5b30d3105ce47d9b9201ca3",
+    "audit_outputs": [
+      {
+        "audit_kind": "resource",
+        "official_action_executed": false,
+        "checkpoint": {
+          "session_id": "19a71e409d284dd6be71c07ea317cc1c",
+          "month": 6,
+          "role": "L1"
+        },
+        "inference_limits": {
+          "fixed_ceiling_established": false,
+          "promotion_readiness_established": false,
+          "risk_resolution_established": false,
+          "public_input_independently_verified": false,
+          "optimal_action_selected": false
+        },
+        "goals": [
+          "output",
+          "network",
+          "skill"
+        ],
+        "proposed_choice": null,
+        "proposed_goal_shortfalls": [],
+        "unique_evidence_used": 0,
+        "observation_fingerprint": "a283994ba38bc3bbba5210ab514a2d8e149b10457c3899f8d2d6b9ca53bcacf4"
+      }
+    ],
+    "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+  },
+  {
+    "line": 166,
+    "tool_name": "code",
+    "tool_call_id": "call_aa6629faaa254635a78e18a6",
+    "audit_outputs": [
+      {
+        "audit_kind": "resource",
+        "official_action_executed": false,
+        "checkpoint": {
+          "session_id": "19a71e409d284dd6be71c07ea317cc1c",
+          "month": 9,
+          "role": "L1"
+        },
+        "inference_limits": {
+          "fixed_ceiling_established": false,
+          "promotion_readiness_established": false,
+          "risk_resolution_established": false,
+          "public_input_independently_verified": false,
+          "optimal_action_selected": false
+        },
+        "goals": [
+          "output",
+          "network",
+          "skill"
+        ],
+        "proposed_choice": null,
+        "proposed_goal_shortfalls": [],
+        "unique_evidence_used": 0,
+        "observation_fingerprint": "6fc41878b1a7f1530313aa91b46c01c1a9e88cf8ccf8b8731b051d953ecdb43d"
+      }
+    ],
+    "notice": "Recognised structured audit diagnostics only; arbitrary builtin output is not persisted"
+  }
+]

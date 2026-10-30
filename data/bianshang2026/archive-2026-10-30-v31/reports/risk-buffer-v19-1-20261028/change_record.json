@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\risk-buffer-v19-1-20261028T161322Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v19-1-v19-20261028T161322Z",
+  "active_version": "v19.1",
+  "tests": 392,
+  "new_tests": 0,
+  "completed_at_utc": "2026-10-28T16:13:35.467027+00:00",
+  "strategy_digest": "9fe1c2d964371f9c470bf5d4314fcdb2b788b09bb9104b458236cbc86c672286",
+  "runner_revision": "7c7aaae63e751949d80d9aef2cc4fc4c5b2cf23641779614237819c7b4c6c77d",
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v19.1: Growth with risk and health buffers",
+    "strategy_digest": "9fe1c2d964371f9c470bf5d4314fcdb2b788b09bb9104b458236cbc86c672286",
+    "files_verified": 5,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\risk-buffer-v19-1-20261028T161322Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "source_files": [
+    "solution/manifest.json",
+    "solution/skills/decision/SKILL.md",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md"
+  ],
+  "original_run_files": 403,
+  "original_run_files_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "web_available": true,
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "policy_performance_measured": false,
+  "final_submission_validation": "missing_video",
+  "official_runtime_interception": false,
+  "source_of_main_changes": "submitted_manifest_skill_and_consolidated_local_prompts",
+  "python_files_changed": false,
+  "helper_algorithms_unchanged": true,
+  "local_observer_does_not_intercept": true,
+  "original_game_resumed": false,
+  "test_count_increased": false,
+  "risk_values_inferred": false
+}

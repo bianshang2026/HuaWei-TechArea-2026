@@ -1,0 +1,46 @@
+{
+  "tools": {
+    "read_file": 2,
+    "mcp_career-emulator-engine_show_employee_handbook": 1,
+    "mcp_career-emulator-engine_new_game": 1,
+    "list_files": 1,
+    "mcp_career-emulator-engine_observe": 201,
+    "mcp_career-emulator-engine_take_action": 199,
+    "mcp-career-emulator-engine_take_action": 1,
+    "code": 1
+  },
+  "support": [
+    {
+      "name": "read_file",
+      "call_id": "call_00_ET_bikunJzQypJ8netNQ8jm1527",
+      "arguments": "{\"file_path\": \"<USER_HOME>\\\\.jiuwenswarm-instances\\\\career_emu\\\\agent\\\\workspace\\\\skills\\\\decision\\\\SKILL.md\"}",
+      "file": "events-20261027T215708Z-93a90249.jsonl",
+      "line": 1,
+      "result": null
+    },
+    {
+      "name": "list_files",
+      "call_id": "call_01_aIPQ1TyxqQW1KDW7gXUL5564",
+      "arguments": "{\"path\": \"<USER_HOME>\\\\.jiuwenswarm-instances\\\\career_emu\\\\agent\\\\workspace\\\\skills\\\\decision\"}",
+      "file": "events-20261027T215708Z-93a90249.jsonl",
+      "line": 5,
+      "result": null
+    },
+    {
+      "name": "read_file",
+      "call_id": "call_01_3iT3m4eekWgAdlNw9s9b7444",
+      "arguments": "{\"file_path\": \"<USER_HOME>\\\\.jiuwenswarm-instances\\\\career_emu\\\\agent\\\\workspace\\\\skills\\\\decision\\\\reference\\\\audit_inputs.md\"}",
+      "file": "events-20261027T215708Z-93a90249.jsonl",
+      "line": 8,
+      "result": null
+    },
+    {
+      "name": "code",
+      "call_id": "call_00_AJgs5Bd7R2WSSSv79YTr6978",
+      "arguments": "{\"language\": \"python\", \"code\": \"import json, subprocess, sys, os\\np = r\\\"<USER_HOME>\\\\.jiuwenswarm-instances\\\\career_emu\\\\agent\\\\workspace\\\\skills\\\\decision\\\\scripts\\\\decision_audit.py\\\"\\nprint(os.path.exists(p))\\npayload = {\\n  \\\"mode\\\": \\\"dispatch\\\",\\n  \\\"attempted_name\\\": \\\"mcp-career-emulator-engine_take_action\\\",\\n  \\\"operation\\\": \\\"take_action\\\",\\n  \\\"registered_names\\\": [\\n    \\\"mcp_career-emulator-engine_new_game\\\",\\n    \\\"mcp_career-emulator-engine_observe\\\",\\n    \\\"mcp_career-emulator-engine_take_action\\\",\\n    \\\"mcp_career-emulator-engine_check_latest_logs\\\",\\n    \\\"mcp_career-emulator-engine_show_employee_handbook\\\"\\n  ]\\n}\\nout = subprocess.run([sys.executable, p], input=json.dumps(payload), capture_output=True, text=True)\\nprint(out.returncode)\\nprint(out.stdout[:3000])\\nprint(\\\"ERR\\\", out.stderr[:1000])\\n\"}",
+      "file": "events-20261027T215708Z-93a90249.jsonl",
+      "line": 79,
+      "result": null
+    }
+  ]
+}

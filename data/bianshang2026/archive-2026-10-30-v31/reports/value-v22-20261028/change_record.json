@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "new_model_calls": 0,
+  "new_paid_runs": 0,
+  "github_updated": false,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\value-v22-20261028T202729Z",
+  "prior_strategy_archive": "<PROJECT>\\strategy_candidates\\pre-v22-v21-20261028T202729Z",
+  "active_version": "v22",
+  "tests": 392,
+  "new_tests": 0,
+  "completed_at_utc": "2026-10-28T20:27:33.536309+00:00",
+  "strategy_digest": "1a40a4fbabb4ef88cc1eb83f05f696675dd60b33e48cc19f89c35bd59823e53e",
+  "runner_revision": "ff0255df4802375aa58260a454601db531b71748fdfb49b06fa3e7379c3b6f5a",
+  "installed_policy": {
+    "verified": true,
+    "design_name": "CareerSurvivor v22: Useful contribution and follow-through",
+    "strategy_digest": "1a40a4fbabb4ef88cc1eb83f05f696675dd60b33e48cc19f89c35bd59823e53e",
+    "files_verified": 6,
+    "identity_verified": true,
+    "model_calls": 0,
+    "reloaded": true,
+    "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\value-v22-20261028T202729Z\\instance-agent",
+    "sessions_preserved": true
+  },
+  "source_files": [
+    "solution/skills/decision/SKILL.md",
+    "solution/skills/follow-through/SKILL.md",
+    "solution/manifest.json",
+    "career_sim_runner/prompts/identity.md",
+    "career_sim_runner/prompts/play_headless_continue.md",
+    "solution/README.md",
+    "solution/design/skills_design.md",
+    "solution/design/decision_report.md"
+  ],
+  "original_run_files": 458,
+  "original_run_files_unchanged": true,
+  "api_and_backend_config_unchanged": true,
+  "web_available": true,
+  "versions": {
+    "jiuwenswarm": "0.2.4b3",
+    "career-emulator-engine": "1.0.6",
+    "career-emulator-techarena": "1.0.8"
+  },
+  "policy_performance_measured": false,
+  "final_submission_validation": "missing_video",
+  "official_runtime_interception": false,
+  "source_of_main_changes": "submitted_manifest_skill_and_consolidated_local_prompts",
+  "registered_skills": [
+    "decision",
+    "follow-through"
+  ],
+  "submission_runtime_python_unchanged": true,
+  "helper_algorithms_unchanged": true,
+  "independent_interception": false,
+  "model_adherence_percentage": null,
+  "strategic_effect_measured": false
+}

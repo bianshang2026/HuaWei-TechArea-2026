@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-10-21T00:52:32.343203+00:00",
+  "version": "Fusion v5.1",
+  "strategy_digest": "be080d1a90678ab7b8a0e76905bf5acd3f06e6bb6cd743e98ea7b22503ff3f4d",
+  "pytest_passed": 112,
+  "pytest_failed": 0,
+  "ruff_passed": true,
+  "official_validation_overall_ok": true,
+  "ui_javascript_syntax": "passed",
+  "ui_outcome_label_checks": "passed",
+  "paid_runs_started": 0,
+  "model_compliance_verified": false,
+  "survival_improvement_verified": false
+}

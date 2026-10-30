@@ -49,5 +49,10 @@ python3 data/ingest.py --owner <GitHub name> --version <label> --kit <kit commit
 
 ## Current contents
 
-All 23 games so far were run on Mikaela0127's machine with DeepSeek V4.1 Flash through the team's
+The initial 23-game import was run on Mikaela0127's machine with DeepSeek V4.1 Flash through the team's
 own key: nine on 20 October (engine 1.0.5) and fourteen on 27 October (engine 1.0.6, dataset 1.0.8).
+
+
+### 2026-10-30: bianshang2026 archive
+
+Added 33 local session summaries, preserving all 35 saved run segments and the public manual logs in [the owner archive](bianshang2026/archive-2026-10-30-v31/README.md). The previous 23 rows are preserved. Interrupted observations and unknown fields remain distinct from terminal scores.

@@ -1,0 +1,33 @@
+{
+  "status": "waiting_model",
+  "last_month": 15,
+  "stats": {
+    "health": 10,
+    "dignity": 10,
+    "skill": 31,
+    "network": 8,
+    "level": "L3",
+    "duration_in_level": 4,
+    "output": 10,
+    "wealth": 2,
+    "energy": 0
+  },
+  "successful_actions": 59,
+  "action_calls": 88,
+  "tool_calls": 181,
+  "wrong_tool_names": 29,
+  "consecutive_wrong_tool_names": 0,
+  "termination_reason": null,
+  "stop_status": "not_requested",
+  "ending_score": null,
+  "usage_available": false,
+  "observed_at_utc": "2026-10-27T21:20:11.623679+00:00",
+  "job_id": "e6f03cc7a90c447da2353f5a4dddbd48",
+  "output": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261027T211800Z\\clean-context-d83c4319",
+  "simulator_session": "6960db0b9b044b268eb0060f28c0c87e",
+  "successful_actions_since_clean_context": 19,
+  "wrong_names_since_clean_context": 2,
+  "original_run_files_unchanged": true,
+  "fees": "provider_billing_unverified",
+  "remaining_limitation": "Model can still emit a wrong function name; no independent official-runtime interceptor"
+}

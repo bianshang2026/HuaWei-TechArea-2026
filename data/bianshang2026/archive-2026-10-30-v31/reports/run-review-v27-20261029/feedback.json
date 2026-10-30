@@ -1,0 +1,211 @@
+[
+  {
+    "month": 2,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+    "status": {
+      "health": 4,
+      "dignity": 8,
+      "skill": 4,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 2,
+      "output": 0,
+      "wealth": 1,
+      "energy": 3
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 34
+    }
+  },
+  {
+    "month": 3,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+    "status": {
+      "health": 3,
+      "dignity": 10,
+      "skill": 7,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 3,
+      "output": 2,
+      "wealth": 1,
+      "energy": 3
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 46
+    }
+  },
+  {
+    "month": 4,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+    "status": {
+      "health": 6,
+      "dignity": 9,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 4,
+      "output": 3,
+      "wealth": 1,
+      "energy": 0
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 70
+    }
+  },
+  {
+    "month": 5,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+    "status": {
+      "health": 5,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 5,
+      "output": 3,
+      "wealth": 2,
+      "energy": 0
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 82
+    }
+  },
+  {
+    "month": 6,
+    "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: “This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.”\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.\n\nA senior colleague takes you aside: “You’ve dropped a few balls lately. That’s normal for a newcomer. I’ll have a word with people about your KPI targets.”",
+    "status": {
+      "health": 5,
+      "dignity": 10,
+      "skill": 9,
+      "network": 0,
+      "level": "L1",
+      "duration_in_level": 6,
+      "output": 3,
+      "wealth": 2,
+      "energy": 0
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 94
+    }
+  },
+  {
+    "month": 7,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+    "status": {
+      "health": 4,
+      "dignity": 10,
+      "skill": 9,
+      "network": 2,
+      "level": "L1",
+      "duration_in_level": 7,
+      "output": 3,
+      "wealth": 2,
+      "energy": 0
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 120
+    }
+  },
+  {
+    "month": 8,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+    "status": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 8,
+      "output": 2,
+      "wealth": 3,
+      "energy": 0
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 134
+    }
+  },
+  {
+    "month": 9,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, smiling, you've been doing all right lately. Keep it up.",
+    "status": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 9,
+      "output": 1,
+      "wealth": 2,
+      "energy": 0
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 146
+    }
+  },
+  {
+    "month": 10,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.",
+    "status": {
+      "health": 6,
+      "dignity": 9,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 10,
+      "output": 3,
+      "wealth": 2,
+      "energy": 0
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 170
+    }
+  },
+  {
+    "month": 11,
+    "text": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, frowning, the risks have piled up. Deal with them yourself.",
+    "status": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 7,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 11,
+      "output": 1,
+      "wealth": 3,
+      "energy": 0
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 182
+    }
+  },
+  {
+    "month": 12,
+    "text": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\n“This half was neither good nor bad.” They spin a pen. “You can see the competition. Some people sprint, some coast. You are still on the watch list. Show clearer results next half so I can speak up for you in committee.”\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says, uneasy, you're on your own now.\n\nAfter standup your manager keeps you back: “Output is thin, but I argued for context in your review, as a new hire.”",
+    "status": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 12,
+      "output": 2,
+      "wealth": 3,
+      "energy": 0
+    },
+    "source": {
+      "file": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261029T225406Z\\e91e7d4a\\events-20261029T225406Z-18f8a2ee.jsonl",
+      "line": 195
+    }
+  }
+]

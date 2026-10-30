@@ -1,0 +1,82 @@
+{
+  "ruff": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "pytest": {
+    "exit_code": 0,
+    "output": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.0.3, pluggy-1.6.0\nrootdir: <USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\score_standard_20261026\\verification-project\nconfigfile: pyproject.toml\ntestpaths: tests\nplugins: anyio-4.13.0, asyncio-1.4.0, mock-3.15.1\nasyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function\ncollected 232 items\n\ntests\\test_agent_loop.py .....                                           [  2%]\ntests\\test_competition_scoring.py ..................................     [ 16%]\ntests\\test_dashboard.py ............                                     [ 21%]\ntests\\test_decision_review.py .............                              [ 27%]\ntests\\test_decision_support.py ............                              [ 32%]\ntests\\test_executable_skill.py ......................                    [ 42%]\ntests\\test_execution_guard.py ............................               [ 54%]\ntests\\test_guard_config.py ....                                          [ 56%]\ntests\\test_harness.py ..............                                     [ 62%]\ntests\\test_headless_play.py ...                                          [ 63%]\ntests\\test_install.py .                                                  [ 63%]\ntests\\test_level_planning.py ......                                      [ 66%]\ntests\\test_local_records.py ..                                           [ 67%]\ntests\\test_official_environment_upgrade.py ....                          [ 68%]\ntests\\test_public_guard.py .......................                       [ 78%]\ntests\\test_replay.py ..                                                  [ 79%]\ntests\\test_report.py ..                                                  [ 80%]\ntests\\test_runtime_evidence.py ...                                       [ 81%]\ntests\\test_runtime_pipeline.py .........                                 [ 85%]\ntests\\test_score.py .                                                    [ 86%]\ntests\\test_skill_contract.py ..................                          [ 93%]\ntests\\test_strategy_audit.py .......                                     [ 96%]\ntests\\test_transcript.py ..                                              [ 97%]\ntests\\test_usage_cache.py .                                              [ 98%]\ntests\\test_ws_client.py ....                                             [100%]\n\n============================== warnings summary ===============================\n<PROJECT>\\.venv311\\Lib\\site-packages\\fastapi\\testclient.py:1\n  <PROJECT>\\.venv311\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n<PROJECT>\\.venv311\\Lib\\site-packages\\opentelemetry\\util\\_importlib_metadata.py:32\n  <PROJECT>\\.venv311\\Lib\\site-packages\\opentelemetry\\util\\_importlib_metadata.py:32: DeprecationWarning: SelectableGroups dict interface is deprecated. Use select.\n    return EntryPoints(ep for group_eps in eps.values() for ep in group_eps)\n\n<PROJECT>\\.venv311\\Lib\\site-packages\\fastmcp\\server\\auth\\providers\\jwt.py:10\n  <PROJECT>\\.venv311\\Lib\\site-packages\\fastmcp\\server\\auth\\providers\\jwt.py:10: AuthlibDeprecationWarning: authlib.jose module is deprecated, please use joserfc instead.\n  It will be compatible before version 2.0.0.\n    from authlib.jose import JsonWebKey, JsonWebToken\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n======================= 232 passed, 3 warnings in 4.08s =======================\n"
+  },
+  "official_validator": {
+    "exit_code": 1,
+    "output": "overall_ok=False\n[FAIL] submission-structure: Missing required file: <USER_HOME>\\.codex\\.chatgpt-projects\\g-p-6ad0fb9c65b0819184bae5552dc14401\\score_standard_20261026\\verification-project\\solution\\presentation.mp4\n"
+  },
+  "helper_invalid_request": {
+    "exit_code": 2,
+    "output": "{\"error\": \"Expecting value: line 1 column 1 (char 0)\", \"official_action_executed\": false}\n"
+  },
+  "javascript_syntax": {
+    "exit_code": 0,
+    "output": ""
+  },
+  "submission_contents": {
+    "files": [
+      "manifest.json",
+      "README.md",
+      "design/decision_report.md",
+      "design/skills_design.md",
+      "skills/decision/SKILL.md",
+      "skills/decision/scripts/compare_public.py"
+    ],
+    "all_english_ascii": true,
+    "legacy_code_in_active_submission": false
+  },
+  "deployed_pytest": {
+    "exit_code": 0,
+    "output": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.0.3, pluggy-1.6.0\nrootdir: <PROJECT>\nconfigfile: pyproject.toml\ntestpaths: tests\nplugins: anyio-4.13.0, asyncio-1.4.0, mock-3.15.1\nasyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function\ncollected 232 items\n\ntests\\test_agent_loop.py .....                                           [  2%]\ntests\\test_competition_scoring.py ..................................     [ 16%]\ntests\\test_dashboard.py ............                                     [ 21%]\ntests\\test_decision_review.py .............                              [ 27%]\ntests\\test_decision_support.py ............                              [ 32%]\ntests\\test_executable_skill.py ......................                    [ 42%]\ntests\\test_execution_guard.py ............................               [ 54%]\ntests\\test_guard_config.py ....                                          [ 56%]\ntests\\test_harness.py ..............                                     [ 62%]\ntests\\test_headless_play.py ...                                          [ 63%]\ntests\\test_install.py .                                                  [ 63%]\ntests\\test_level_planning.py ......                                      [ 66%]\ntests\\test_local_records.py ..                                           [ 67%]\ntests\\test_official_environment_upgrade.py ....                          [ 68%]\ntests\\test_public_guard.py .......................                       [ 78%]\ntests\\test_replay.py ..                                                  [ 79%]\ntests\\test_report.py ..                                                  [ 80%]\ntests\\test_runtime_evidence.py ...                                       [ 81%]\ntests\\test_runtime_pipeline.py .........                                 [ 85%]\ntests\\test_score.py .                                                    [ 86%]\ntests\\test_skill_contract.py ..................                          [ 93%]\ntests\\test_strategy_audit.py .......                                     [ 96%]\ntests\\test_transcript.py ..                                              [ 97%]\ntests\\test_usage_cache.py .                                              [ 98%]\ntests\\test_ws_client.py ....                                             [100%]\n\n============================== warnings summary ===============================\n.venv311\\Lib\\site-packages\\fastapi\\testclient.py:1\n  <PROJECT>\\.venv311\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n.venv311\\Lib\\site-packages\\opentelemetry\\util\\_importlib_metadata.py:32\n  <PROJECT>\\.venv311\\Lib\\site-packages\\opentelemetry\\util\\_importlib_metadata.py:32: DeprecationWarning: SelectableGroups dict interface is deprecated. Use select.\n    return EntryPoints(ep for group_eps in eps.values() for ep in group_eps)\n\n.venv311\\Lib\\site-packages\\fastmcp\\server\\auth\\providers\\jwt.py:10\n  <PROJECT>\\.venv311\\Lib\\site-packages\\fastmcp\\server\\auth\\providers\\jwt.py:10: AuthlibDeprecationWarning: authlib.jose module is deprecated, please use joserfc instead.\n  It will be compatible before version 2.0.0.\n    from authlib.jose import JsonWebKey, JsonWebToken\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n======================= 232 passed, 3 warnings in 3.95s =======================\n"
+  },
+  "deployed_official_validator": {
+    "exit_code": 1,
+    "output": "overall_ok=False\n[FAIL] submission-structure: Missing required file: <PROJECT>\\solution\\presentation.mp4\n"
+  },
+  "official_local_run_structure": {
+    "exit_code": 0,
+    "report": {
+      "ok": true,
+      "checks": [
+        {
+          "name": "submission-structure",
+          "ok": true,
+          "detail": "Required local-run structure is present: manifest.json, README.md, design/skills_design.md, design/decision_report.md, and at least one skills/*/SKILL.md"
+        },
+        {
+          "name": "submission-layout",
+          "ok": true,
+          "detail": "Submission layout valid: CareerSurvivor"
+        },
+        {
+          "name": "manifest-fields",
+          "ok": true,
+          "detail": "manifest.json team and mode fields are valid"
+        },
+        {
+          "name": "skill-frontmatter",
+          "ok": true,
+          "detail": "All 1 skill(s) have valid SKILL.md frontmatter"
+        }
+      ]
+    },
+    "requires_presentation": false,
+    "final_submission_validation_passed": false
+  },
+  "final_web_health": {
+    "http_status": 200,
+    "new_weights": {
+      "live_play": 0.8,
+      "skill_quality": 0.1,
+      "token_efficiency": 0.1
+    },
+    "quality_score_not_fabricated": true,
+    "new_model_calls": 0
+  }
+}

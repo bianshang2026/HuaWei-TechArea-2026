@@ -1,0 +1,20 @@
+{
+  "raw_sessions": 40,
+  "paired_actions": 6152,
+  "observed_reviews": 236,
+  "source_files_verified": 45,
+  "sessions_and_call_ids_deduplicated": true,
+  "score_only_kept_separate": true,
+  "source_logs_unchanged": true,
+  "policy_unchanged": true,
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\joint-analysis-20261029T183604Z",
+  "model_calls": 0,
+  "paid_runs": 0,
+  "limitations": [
+    "Environment/model/strategy mixtures are not controlled experiments",
+    "Repeated windows are not independent trials",
+    "Completed-only arrival groups have survivor bias",
+    "Public pre-review observation may precede final action and settlement",
+    "No causal action returns inferred from cross-month net changes"
+  ]
+}

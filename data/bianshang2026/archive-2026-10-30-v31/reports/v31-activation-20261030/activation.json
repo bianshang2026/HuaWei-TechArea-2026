@@ -1,0 +1,38 @@
+{
+  "status": "loaded_unvalidated_model_execution",
+  "backup": "<PROJECT>\\.career_sim_runner\\change_backups\\activate-v31-20261030T142854Z",
+  "previous": {
+    "verified": true,
+    "design_name": "CareerSurvivor v30 candidate: Ownership, follow-through and review windows",
+    "strategy_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+    "files_verified": 20,
+    "identity_verified": true,
+    "model_calls": 0
+  },
+  "target_digest": "add556279a1735c201d3da3f05d257fd1b3a68f770d556511e4a3951b9785146",
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "installed": {
+    "verified": true,
+    "design_name": "CareerSurvivor v31: Grounded judgement, tact and project ownership",
+    "strategy_digest": "add556279a1735c201d3da3f05d257fd1b3a68f770d556511e4a3951b9785146",
+    "files_verified": 20,
+    "identity_verified": true,
+    "model_calls": 0
+  },
+  "reloaded": true,
+  "protected_files_verified": 45,
+  "deployed_checks_exit_code": 0,
+  "paid_run_started": false,
+  "web_installation": {
+    "verified": true,
+    "design_name": "CareerSurvivor v31: Grounded judgement, tact and project ownership",
+    "strategy_digest": "add556279a1735c201d3da3f05d257fd1b3a68f770d556511e4a3951b9785146",
+    "files_verified": 20,
+    "identity_verified": true,
+    "model_calls": 0,
+    "source_name": "CareerSurvivor v31: Grounded judgement, tact and project ownership",
+    "installed_name": "CareerSurvivor v31: Grounded judgement, tact and project ownership"
+  },
+  "completed_at": "2026-10-30T14:28:55.943369+00:00"
+}

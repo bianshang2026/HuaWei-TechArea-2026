@@ -1,0 +1,100 @@
+{
+  "run": "<PROJECT>\\.career_sim_runner\\career_emu\\outputs\\CareerSurvivor\\20261030T140119Z\\41d82845",
+  "strategy_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+  "version_confirmed": "v30",
+  "stop_status": "acknowledged",
+  "termination_reason": "user_stop",
+  "last_month": 6,
+  "first_review": {
+    "line": 97,
+    "observation": {
+      "current_state": {
+        "time": {
+          "current_month": 6,
+          "current_quarter": 2,
+          "current_year": 1
+        },
+        "status": {
+          "health": 5,
+          "dignity": 10,
+          "skill": 9,
+          "network": 2,
+          "level": "L1",
+          "duration_in_level": 6,
+          "output": 2,
+          "wealth": 2,
+          "energy": 0
+        },
+        "simulation_flags": {
+          "alive": true,
+          "failed": false,
+          "failure_reason": null
+        },
+        "session_id": "fa8d3bb15ad241c581ac67965c240458",
+        "available_choice_count": 2
+      },
+      "current_event": {
+        "title": "The client praises a feature you did not build",
+        "description": "The client is taken aback and asks for a contract annex stating that forecasting is not part of this phase. The remaining payment is delayed. Kim says you do not know how to talk to clients."
+      },
+      "choices": [
+        {
+          "choice": 1,
+          "action": "Help sales revise the annex and push a phase-two forecasting proof of concept"
+        },
+        {
+          "choice": 2,
+          "action": "Stick to the accurate scope and stay out of the wrangling with sales"
+        }
+      ],
+      "events": "[Half-year talk] Your line manager takes you into a meeting room for 1:1 feedback on the last six months:\n\nThe feedback covers schedule, collaboration and your sense of risk. The summary: “This isn’t a reprimand. But don’t look like someone who works hard and never wins. Same bar in six months.”\n\nHalf-year performance bonus (C): +0.075\n\nMonthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet.\n\nAt lunch a diligent peer whispers: “Rough quarter. I gave the boss the context.”"
+    }
+  },
+  "latest_stats": {
+    "health": 6,
+    "dignity": 10,
+    "skill": 9,
+    "network": 3,
+    "level": "L1",
+    "duration_in_level": 6,
+    "output": 3,
+    "wealth": 2,
+    "energy": 0
+  },
+  "usage": {
+    "input_tokens": 2676291,
+    "output_tokens": 23728,
+    "total_tokens": 2700019,
+    "total_cost": 0.081324,
+    "cache_tokens": 2287601,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 2676291,
+        "output_tokens": 23728,
+        "total_tokens": 2700019,
+        "cache_tokens": 2287601,
+        "total_cost": 0.081324
+      }
+    }
+  },
+  "billed_cost_verified": false,
+  "action_calls": 25,
+  "tool_calls": 67,
+  "execution_acceptance": "minimum_evidence_present",
+  "semantic_decision_quality": "issues_detected",
+  "first_review_promotion": false,
+  "current_install": {
+    "verified": true,
+    "design_name": "CareerSurvivor v30 candidate: Ownership, follow-through and review windows",
+    "strategy_digest": "b4ec0747415d0117d4b91ea52e21f762b285c10478852eea7f9629d8d77244f2",
+    "files_verified": 20,
+    "identity_verified": true,
+    "model_calls": 0
+  },
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "policy_changed": false,
+  "source_hashes": {
+    "events-20261030T140119Z-a9324947.jsonl": "fc772c1846332c85180f1a0df526c57179a1fe12df1abad67f8eff5eca6b992d"
+  }
+}

@@ -1,0 +1,3278 @@
+{
+  "submission": "CareerSurvivor",
+  "run": "e39d7157",
+  "score": {
+    "competition_partial_score": 27.03,
+    "completed": false,
+    "dimensions": [
+      {
+        "label": "Career level",
+        "name": "level",
+        "normalized_score": 40.0,
+        "raw_value": 4.0,
+        "weight": 0.3,
+        "weighted_score": 12.0
+      },
+      {
+        "label": "Total wealth",
+        "name": "wealth",
+        "normalized_score": 11.37,
+        "raw_value": 9.1,
+        "weight": 0.2,
+        "weighted_score": 2.27
+      },
+      {
+        "label": "Health & dignity",
+        "name": "resilience",
+        "normalized_score": 85.0,
+        "raw_value": 17.0,
+        "weight": 0.15,
+        "weighted_score": 12.75
+      },
+      {
+        "label": "Professional skill",
+        "name": "skill",
+        "normalized_score": 41.67,
+        "raw_value": 50.0,
+        "weight": 0.15,
+        "weighted_score": 6.25
+      },
+      {
+        "label": "Risk control",
+        "name": "risk_control",
+        "normalized_score": 0.0,
+        "raw_value": 10.0,
+        "weight": 0.1,
+        "weighted_score": 0.0
+      },
+      {
+        "label": "Workplace network",
+        "name": "network",
+        "normalized_score": 53.33,
+        "raw_value": 32.0,
+        "weight": 0.1,
+        "weighted_score": 5.33
+      }
+    ],
+    "grade": "D",
+    "grade_meaning": "Mid-course exit — your resume gains a chapter you would rather skip; in interviews you say the role was not the right fit.",
+    "outcome": "eliminated",
+    "quantitative_score": 38.61,
+    "survival_months": 41
+  },
+  "token_usage": {
+    "input_tokens": 45482495,
+    "output_tokens": 64010,
+    "total_tokens": 45546505,
+    "total_cost": 0.0,
+    "cache_tokens": 45182976,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 45482495,
+        "output_tokens": 64010,
+        "total_tokens": 45546505,
+        "cache_tokens": 45182976,
+        "total_cost": 0.0
+      }
+    }
+  },
+  "tools": {
+    "read_file": 15,
+    "mcp_career-emulator-engine_show_employee_handbook": 1,
+    "mcp_career-emulator-engine_new_game": 1,
+    "mcp_career-emulator-engine_observe": 175,
+    "mcp_career-emulator-engine_take_action": 171,
+    "mcp-career-emulator-engine_take_action": 3
+  },
+  "action_successes": 171,
+  "paired_actions": 174,
+  "duplicate_wrappers": 0,
+  "promotions": [
+    {
+      "month": 6,
+      "from": "L1",
+      "to": "L2"
+    },
+    {
+      "month": 24,
+      "from": "L2",
+      "to": "L3"
+    },
+    {
+      "month": 36,
+      "from": "L3",
+      "to": "L4"
+    }
+  ],
+  "monthly": {
+    "1": {
+      "health": 4,
+      "dignity": 5,
+      "skill": 5,
+      "network": 1,
+      "level": "L1",
+      "duration_in_level": 1,
+      "output": 0,
+      "wealth": 1,
+      "energy": 3
+    },
+    "2": {
+      "health": 6,
+      "dignity": 9,
+      "skill": 6,
+      "network": 0,
+      "level": "L1",
+      "duration_in_level": 2,
+      "output": 0,
+      "wealth": 1,
+      "energy": 3
+    },
+    "3": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 3,
+      "output": 2,
+      "wealth": 1,
+      "energy": 0
+    },
+    "4": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 9,
+      "network": 2,
+      "level": "L1",
+      "duration_in_level": 4,
+      "output": 3,
+      "wealth": 1,
+      "energy": 0
+    },
+    "5": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 9,
+      "network": 3,
+      "level": "L1",
+      "duration_in_level": 5,
+      "output": 3,
+      "wealth": 2,
+      "energy": 0
+    },
+    "6": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 12,
+      "network": 5,
+      "level": "L2",
+      "duration_in_level": 1,
+      "output": 6,
+      "wealth": 2,
+      "energy": 0
+    },
+    "7": {
+      "health": 8,
+      "dignity": 10,
+      "skill": 15,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 2,
+      "output": 6,
+      "wealth": 2,
+      "energy": 0
+    },
+    "8": {
+      "health": 8,
+      "dignity": 10,
+      "skill": 17,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 3,
+      "output": 6,
+      "wealth": 3,
+      "energy": 0
+    },
+    "9": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 4,
+      "output": 6,
+      "wealth": 3,
+      "energy": 0
+    },
+    "10": {
+      "health": 7,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 5,
+      "output": 3,
+      "wealth": 3,
+      "energy": 0
+    },
+    "11": {
+      "health": 7,
+      "dignity": 10,
+      "skill": 21,
+      "network": 6,
+      "level": "L2",
+      "duration_in_level": 6,
+      "output": 3,
+      "wealth": 1,
+      "energy": 0
+    },
+    "12": {
+      "health": 7,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 7,
+      "output": 6,
+      "wealth": 1,
+      "energy": 0
+    },
+    "13": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 21,
+      "network": 6,
+      "level": "L2",
+      "duration_in_level": 8,
+      "output": 6,
+      "wealth": 1,
+      "energy": 0
+    },
+    "14": {
+      "health": 8,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 9,
+      "output": 6,
+      "wealth": 2,
+      "energy": 0
+    },
+    "15": {
+      "health": 6,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 10,
+      "output": 6,
+      "wealth": 2,
+      "energy": 0
+    },
+    "16": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 11,
+      "output": 4,
+      "wealth": 1,
+      "energy": 0
+    },
+    "17": {
+      "health": 8,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 12,
+      "output": 5,
+      "wealth": 2,
+      "energy": 0
+    },
+    "18": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 13,
+      "output": 6,
+      "wealth": 2,
+      "energy": 0
+    },
+    "19": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 14,
+      "output": 6,
+      "wealth": 2,
+      "energy": 0
+    },
+    "20": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 15,
+      "output": 6,
+      "wealth": 4,
+      "energy": 0
+    },
+    "21": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 21,
+      "network": 7,
+      "level": "L2",
+      "duration_in_level": 16,
+      "output": 6,
+      "wealth": 4,
+      "energy": 0
+    },
+    "22": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 21,
+      "network": 5,
+      "level": "L2",
+      "duration_in_level": 17,
+      "output": 5,
+      "wealth": 4,
+      "energy": 0
+    },
+    "23": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 21,
+      "network": 6,
+      "level": "L2",
+      "duration_in_level": 18,
+      "output": 5,
+      "wealth": 5,
+      "energy": 0
+    },
+    "24": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 22,
+      "network": 10,
+      "level": "L3",
+      "duration_in_level": 1,
+      "output": 9,
+      "wealth": 5,
+      "energy": 0
+    },
+    "25": {
+      "health": 9,
+      "dignity": 10,
+      "skill": 25,
+      "network": 12,
+      "level": "L3",
+      "duration_in_level": 2,
+      "output": 9,
+      "wealth": 5,
+      "energy": 0
+    },
+    "26": {
+      "health": 8,
+      "dignity": 10,
+      "skill": 26,
+      "network": 14,
+      "level": "L3",
+      "duration_in_level": 3,
+      "output": 6,
+      "wealth": 6,
+      "energy": 0
+    },
+    "27": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 29,
+      "network": 15,
+      "level": "L3",
+      "duration_in_level": 4,
+      "output": 9,
+      "wealth": 4,
+      "energy": 0
+    },
+    "28": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 32,
+      "network": 17,
+      "level": "L3",
+      "duration_in_level": 5,
+      "output": 12,
+      "wealth": 5,
+      "energy": 0
+    },
+    "29": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 36,
+      "network": 18,
+      "level": "L3",
+      "duration_in_level": 6,
+      "output": 15,
+      "wealth": 6,
+      "energy": 0
+    },
+    "30": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 38,
+      "network": 21,
+      "level": "L3",
+      "duration_in_level": 7,
+      "output": 16,
+      "wealth": 7,
+      "energy": 0
+    },
+    "31": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 42,
+      "network": 21,
+      "level": "L3",
+      "duration_in_level": 8,
+      "output": 15,
+      "wealth": 7,
+      "energy": 0
+    },
+    "32": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 42,
+      "network": 21,
+      "level": "L3",
+      "duration_in_level": 9,
+      "output": 14,
+      "wealth": 8,
+      "energy": 0
+    },
+    "33": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 42,
+      "network": 21,
+      "level": "L3",
+      "duration_in_level": 10,
+      "output": 16,
+      "wealth": 8,
+      "energy": 0
+    },
+    "34": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 42,
+      "network": 21,
+      "level": "L3",
+      "duration_in_level": 11,
+      "output": 16,
+      "wealth": 9,
+      "energy": 0
+    },
+    "35": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 42,
+      "network": 21,
+      "level": "L3",
+      "duration_in_level": 12,
+      "output": 16,
+      "wealth": 5,
+      "energy": 0
+    },
+    "36": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 44,
+      "network": 18,
+      "level": "L4",
+      "duration_in_level": 1,
+      "output": 19,
+      "wealth": 7,
+      "energy": 0
+    },
+    "37": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 46,
+      "network": 21,
+      "level": "L4",
+      "duration_in_level": 2,
+      "output": 22,
+      "wealth": 8,
+      "energy": 0
+    },
+    "38": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 47,
+      "network": 25,
+      "level": "L4",
+      "duration_in_level": 3,
+      "output": 20,
+      "wealth": 9,
+      "energy": 0
+    },
+    "39": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 46,
+      "network": 29,
+      "level": "L4",
+      "duration_in_level": 4,
+      "output": 21,
+      "wealth": 9,
+      "energy": 0
+    },
+    "40": {
+      "health": 10,
+      "dignity": 10,
+      "skill": 48,
+      "network": 33,
+      "level": "L4",
+      "duration_in_level": 5,
+      "output": 23,
+      "wealth": 10,
+      "energy": 0
+    },
+    "41": {
+      "health": 9,
+      "dignity": 8,
+      "skill": 50,
+      "network": 32,
+      "level": "L4",
+      "duration_in_level": 6,
+      "output": 16,
+      "wealth": 9,
+      "energy": 0
+    }
+  },
+  "quarterly": [
+    {
+      "cid": "call_00_pFN2leJcMEzwl4s5dsYK3892",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Q1 plan: Output1 lowest + decayed repeatedly -> package visible wins. Then network maintenance, health recovery. High-intensity blocked (Health4).",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 3,
+      "level": "L1",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 1,
+        "wealth": 1,
+        "energy": 3
+      },
+      "after": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 2,
+        "wealth": 1,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_pd7xBANKzFmhTrpfVNLO7029",
+      "choice": 3,
+      "action": "Network maintenance",
+      "offer": {
+        "choice": 3,
+        "action": "Network maintenance",
+        "description": "Tend relationships inside and outside the team; Network and Dignity rise slightly.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Network": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Network 3 is the second weak pillar; maintenance adds Network+Dignity for 1 energy.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 3,
+      "level": "L1",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 2,
+        "wealth": 1,
+        "energy": 2
+      },
+      "after": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 2,
+        "wealth": 1,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_boL30fwueHrojWd7tGYl0597",
+      "choice": 6,
+      "action": "Health recovery",
+      "offer": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover; a solid Health refill.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "note": "Health4 is the survival constraint; +2 Health. Network maintenance showed no visible Network gain (dignity capped) - note as watch item.",
+      "same_month": true,
+      "delta": {
+        "health": 2,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 3,
+      "level": "L1",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 4,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 2,
+        "wealth": 1,
+        "energy": 1
+      },
+      "after": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 2,
+        "wealth": 1,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_BdymX6vfHcY2HWzXkaaN2591",
+      "choice": 1,
+      "action": "Apply for a key project",
+      "offer": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-visibility project; Output, Skill, and Network all move.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "note": "Joint-pillar move: Output2->4, Skill10, Network4. Best L1 path (reliable delivery + relationships) into month6 review.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 1,
+        "wealth": 0,
+        "energy": 0
+      },
+      "month": 3,
+      "level": "L1",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 3,
+        "output": 2,
+        "wealth": 1,
+        "energy": 0
+      },
+      "after": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 4,
+        "output": 3,
+        "wealth": 1,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_86Azs5kNBWCQZoTvqJw18491",
+      "choice": 4,
+      "action": "Defuse legacy risk",
+      "offer": {
+        "choice": 4,
+        "action": "Defuse legacy risk",
+        "description": "Clean up old messes proactively; lower HiddenRisk.",
+        "energy_cost": 2,
+        "status_updates": {
+          "HiddenRisk": -1
+        }
+      },
+      "note": "Q2: risk=some -> one mitigation route = Defuse (2E). Avoid high-intensity (flagged: risk not calm, Health6). Then report materials + development main action.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -2
+      },
+      "month": 6,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 12,
+        "network": 5,
+        "level": "L2",
+        "duration_in_level": 1,
+        "output": 5,
+        "wealth": 2,
+        "energy": 3
+      },
+      "after": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 12,
+        "network": 5,
+        "level": "L2",
+        "duration_in_level": 1,
+        "output": 5,
+        "wealth": 2,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_qW8syWwP7XxGhv9p7Tkr5018",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output is the manager-evidenced gap (C grade, \"Output is thin\"); package visible wins for +1 Output.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 6,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 12,
+        "network": 5,
+        "level": "L2",
+        "duration_in_level": 1,
+        "output": 5,
+        "wealth": 2,
+        "energy": 1
+      },
+      "after": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 12,
+        "network": 5,
+        "level": "L2",
+        "duration_in_level": 1,
+        "output": 6,
+        "wealth": 2,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_USiWcaOXUAakBQlP691H1764",
+      "choice": 1,
+      "action": "Apply for a key project",
+      "offer": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-visibility project; Output, Skill, and Network all move.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "note": "Mitigation already done (Defuse). Development main action: key project lifts Output+2, Skill+1, Network+1 toward month12 review.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 1,
+        "network": 1,
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "month": 6,
+      "level": "L2",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 12,
+        "network": 5,
+        "level": "L2",
+        "duration_in_level": 1,
+        "output": 6,
+        "wealth": 2,
+        "energy": 0
+      },
+      "after": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 13,
+        "network": 6,
+        "level": "L2",
+        "duration_in_level": 2,
+        "output": 6,
+        "wealth": 2,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_K1AEqQoqo88QSM5o0YPR0057",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Q3 targets review12: Output5 is the manager-evidenced gap (Skill21/Network7). Package visible wins; no high-intensity (risk=some).",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 9,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 4,
+        "output": 5,
+        "wealth": 3,
+        "energy": 3
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 4,
+        "output": 6,
+        "wealth": 3,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_bSXuUeB0LZvYk9ZlVUDq4228",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Second report package: Output confirmed +1 (5->6). Keep building the evidenced gap before review12.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 9,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 4,
+        "output": 6,
+        "wealth": 3,
+        "energy": 2
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 4,
+        "output": 6,
+        "wealth": 3,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_clFyGgWPBSvwjeGpNFcx1379",
+      "choice": 6,
+      "action": "Health recovery",
+      "offer": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover; a solid Health refill.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "note": "CORRECT evidence=2nd report materials gave Output 6->6 zero gain; revoke=reports keep stacking Output; change=Health+2 verifiable buffer instead.",
+      "same_month": true,
+      "delta": {
+        "health": 2,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 9,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 4,
+        "output": 6,
+        "wealth": 3,
+        "energy": 1
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 4,
+        "output": 6,
+        "wealth": 3,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_jNB8JUJBwQP9I9BELfI71276",
+      "choice": 1,
+      "action": "Apply for a key project",
+      "offer": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-visibility project; Output, Skill, and Network all move.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "note": "Joint value for review12: key project lifts Output+2, Skill+1, Network+1. Verify whether Output moves past 6 (cap test).",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "month": 9,
+      "level": "L2",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 4,
+        "output": 6,
+        "wealth": 3,
+        "energy": 0
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 5,
+        "output": 6,
+        "wealth": 3,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_vWTV1atFd4FKZgtzxPtW7280",
+      "choice": 4,
+      "action": "Defuse legacy risk",
+      "offer": {
+        "choice": 4,
+        "action": "Defuse legacy risk",
+        "description": "Clean up old messes proactively; lower HiddenRisk.",
+        "energy_cost": 2,
+        "status_updates": {
+          "HiddenRisk": -1
+        }
+      },
+      "note": "Post-blowup month11: incident_response_pending. Defuse first (2E), then Lay low as main. No high-intensity. Review12 missed at C/Output3.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -2
+      },
+      "month": 12,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 7,
+        "output": 5,
+        "wealth": 1,
+        "energy": 3
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 7,
+        "output": 5,
+        "wealth": 1,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_b4HhzHWZAqqW4SvQ0Pvq2698",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Defuse done; remaining 1E on report materials to slow Output decay (5->6) before month18 window. Lay low next as main.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 12,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 7,
+        "output": 5,
+        "wealth": 1,
+        "energy": 1
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 7,
+        "output": 6,
+        "wealth": 1,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_X0Kyq8MDKavdPyADVM4J8109",
+      "choice": 8,
+      "action": "Lay low and reduce risk",
+      "offer": {
+        "choice": 8,
+        "action": "Lay low and reduce risk",
+        "description": "Stay under the radar; recover Health and cut HiddenRisk.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Health": 1,
+          "HiddenRisk": -1
+        }
+      },
+      "note": "Complete the post-blowup mitigation pair: Lay low cuts HiddenRisk again and restores Health to 8. No optional positive-risk work this quarter.",
+      "same_month": false,
+      "delta": {
+        "health": 1,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "month": 12,
+      "level": "L2",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 7,
+        "output": 6,
+        "wealth": 1,
+        "energy": 0
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 8,
+        "output": 6,
+        "wealth": 1,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_nQnwSD4l2QSltt019OZJ0418",
+      "choice": 3,
+      "action": "Network maintenance",
+      "offer": {
+        "choice": 3,
+        "action": "Network maintenance",
+        "description": "Tend relationships inside and outside the team; Network and Dignity rise slightly.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Network": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "CORRECT evidence=review12 miss at Output3 while Skill21; Output now capped ~6, so test Network as the remaining lever. One Network block, verify actual gain.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 15,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 10,
+        "output": 6,
+        "wealth": 2,
+        "energy": 3
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 10,
+        "output": 6,
+        "wealth": 2,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_7faECfpwa5M74WNr1Ggm0318",
+      "choice": 2,
+      "action": "Skill learning",
+      "offer": {
+        "choice": 2,
+        "action": "Skill learning",
+        "description": "Invest time in capability; long-term Skill gain, short-term fatigue.",
+        "energy_cost": 2,
+        "status_updates": {
+          "Skill": 1,
+          "Health": -1
+        }
+      },
+      "note": "CORRECT evidence=Network maintenance 7->7 zero again; revoke=quarterly network route; change=Skill learning now, Network via main action mentorship; check next observe.",
+      "same_month": true,
+      "delta": {
+        "health": -1,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -2
+      },
+      "month": 15,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 10,
+        "output": 6,
+        "wealth": 2,
+        "energy": 2
+      },
+      "after": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 10,
+        "output": 6,
+        "wealth": 2,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_uIoo0X39wHU0hSM8OVlX9745",
+      "choice": 6,
+      "action": "Build a mentorship",
+      "offer": {
+        "choice": 6,
+        "action": "Build a mentorship",
+        "description": "Pair with a senior mentor; Network and Skill improve.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Skill": 1,
+          "Network": 2
+        }
+      },
+      "note": "Energy actions now return zero at L2 caps; main actions still move stats. Build mentorship: Network+2, Skill+1 - the only evidenced-working route.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "month": 15,
+      "level": "L2",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 10,
+        "output": 6,
+        "wealth": 2,
+        "energy": 0
+      },
+      "after": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 11,
+        "output": 6,
+        "wealth": 2,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_xeC7LP1hpQu4LIjOBe8Q9034",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Both misses had Output 3-4 while Skill21/Network7: Output is the evidenced gap. Rebuild Output 4->6 early in the month24 window.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 18,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 13,
+        "output": 4,
+        "wealth": 2,
+        "energy": 3
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 13,
+        "output": 5,
+        "wealth": 2,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_5IPfRcUAwEuGjqwYbfcN8139",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output confirmed 4->5 with report materials; second block to reach the observed ~6 ceiling before the month24 window.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 18,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 13,
+        "output": 5,
+        "wealth": 2,
+        "energy": 2
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 13,
+        "output": 6,
+        "wealth": 2,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_dLDmq2wgkqFhZOMYiD5E9877",
+      "choice": 6,
+      "action": "Health recovery",
+      "offer": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover; a solid Health refill.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "note": "Output now at the observed 6 ceiling; last energy on Health recovery (9->10) instead of a likely-zero report block.",
+      "same_month": true,
+      "delta": {
+        "health": 1,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 18,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 13,
+        "output": 6,
+        "wealth": 2,
+        "energy": 1
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 13,
+        "output": 6,
+        "wealth": 2,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_AfIJBdlFmGHJsgBlAD8i0133",
+      "choice": 6,
+      "action": "Build a mentorship",
+      "offer": {
+        "choice": 6,
+        "action": "Build a mentorship",
+        "description": "Pair with a senior mentor; Network and Skill improve.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Skill": 1,
+          "Network": 2
+        }
+      },
+      "note": "Output and Health are at ceiling; main action on Network (7) via mentorship, since Network only moves through main actions/stories, not quarterly energy.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "month": 18,
+      "level": "L2",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 13,
+        "output": 6,
+        "wealth": 2,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 14,
+        "output": 6,
+        "wealth": 2,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_DHtIBc7Ut6BgecPes1Cy0270",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Last allocation before review24: Output 4 is the recurring gap at both missed reviews. Rebuild to the 6 ceiling now, then health recovery.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 21,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 16,
+        "output": 4,
+        "wealth": 4,
+        "energy": 3
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 16,
+        "output": 5,
+        "wealth": 4,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_BMdXiOoWfNzS37XLwSjS5508",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output 4->5 confirmed; second block to reach the 6 ceiling immediately before the month24 review.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 21,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 16,
+        "output": 5,
+        "wealth": 4,
+        "energy": 2
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 16,
+        "output": 6,
+        "wealth": 4,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_2VPG9VcDkPyZAkB7gpDF2146",
+      "choice": 6,
+      "action": "Health recovery",
+      "offer": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover; a solid Health refill.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "note": "Output at 6 ceiling; last energy to Health 9->10 so the review month is entered with no survival risk.",
+      "same_month": true,
+      "delta": {
+        "health": 1,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 21,
+      "level": "L2",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 16,
+        "output": 6,
+        "wealth": 4,
+        "energy": 1
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 16,
+        "output": 6,
+        "wealth": 4,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_j567UfkKvgRKjQo9jn634165",
+      "choice": 2,
+      "action": "Report results to your manager",
+      "offer": {
+        "choice": 2,
+        "action": "Report results to your manager",
+        "description": "Surface wins to leadership; visibility and recognition up.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 1,
+          "Network": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "All pillars at their L2 ceiling; before review24 put the wins in front of my manager directly rather than chase capped stats.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "month": 21,
+      "level": "L2",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 16,
+        "output": 6,
+        "wealth": 4,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 17,
+        "output": 6,
+        "wealth": 4,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_WHvtJo2eVCKW5KbRNWBU2072",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "L3 caps reset higher (Output 7, Network 9). Output was the gap at both L2 misses; test report materials at L3 and rebuild early for review30.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 24,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 22,
+        "network": 9,
+        "level": "L3",
+        "duration_in_level": 1,
+        "output": 7,
+        "wealth": 5,
+        "energy": 3
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 22,
+        "network": 9,
+        "level": "L3",
+        "duration_in_level": 1,
+        "output": 8,
+        "wealth": 5,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_ugDtIfHBRxMm6tKeK3q77338",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output gain confirmed at L3 (7->8); second report block to keep the visible-delivery pillar rising toward review30.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 24,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 22,
+        "network": 9,
+        "level": "L3",
+        "duration_in_level": 1,
+        "output": 8,
+        "wealth": 5,
+        "energy": 2
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 22,
+        "network": 9,
+        "level": "L3",
+        "duration_in_level": 1,
+        "output": 9,
+        "wealth": 5,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_NMRKfRRRZXrDzXfdfYsP7197",
+      "choice": 3,
+      "action": "Network maintenance",
+      "offer": {
+        "choice": 3,
+        "action": "Network maintenance",
+        "description": "Tend relationships inside and outside the team; Network and Dignity rise slightly.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Network": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output 7->9 confirmed at L3; last energy tests Network maintenance at the new L3 ceiling (Network 9) since Health is already 10.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 1,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 24,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 22,
+        "network": 9,
+        "level": "L3",
+        "duration_in_level": 1,
+        "output": 9,
+        "wealth": 5,
+        "energy": 1
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 22,
+        "network": 10,
+        "level": "L3",
+        "duration_in_level": 1,
+        "output": 9,
+        "wealth": 5,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_Rmw1FKKKqDHdDLOLxSxL3692",
+      "choice": 1,
+      "action": "Apply for a key project",
+      "offer": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-visibility project; Output, Skill, and Network all move.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "note": "L3 caps are live (Network 9->10 worked). Key project moves all three pillars for the review30 window; best joint value.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 1,
+        "network": 1,
+        "duration_in_level": 1,
+        "output": 2,
+        "wealth": 0,
+        "energy": 0
+      },
+      "month": 24,
+      "level": "L3",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 22,
+        "network": 10,
+        "level": "L3",
+        "duration_in_level": 1,
+        "output": 9,
+        "wealth": 5,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 23,
+        "network": 11,
+        "level": "L3",
+        "duration_in_level": 2,
+        "output": 11,
+        "wealth": 5,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_fvvX368AULLG780EJInk3958",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Last allocation before review30: Output 7 is the pillar that trailed at both L2 misses. Build it now; Health 8 gets recovery after.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 27,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 29,
+        "network": 15,
+        "level": "L3",
+        "duration_in_level": 4,
+        "output": 7,
+        "wealth": 4,
+        "energy": 3
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 29,
+        "network": 15,
+        "level": "L3",
+        "duration_in_level": 4,
+        "output": 8,
+        "wealth": 4,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_YNjdGh7XAfN3ib7vpWGX7552",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output 7->8 confirmed; second block to push visible delivery higher into the review30 window.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 27,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 29,
+        "network": 15,
+        "level": "L3",
+        "duration_in_level": 4,
+        "output": 8,
+        "wealth": 4,
+        "energy": 2
+      },
+      "after": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 29,
+        "network": 15,
+        "level": "L3",
+        "duration_in_level": 4,
+        "output": 9,
+        "wealth": 4,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_SSca0QBDBrHYGh6XHkgZ4214",
+      "choice": 6,
+      "action": "Health recovery",
+      "offer": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover; a solid Health refill.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "note": "Output 7->9 confirmed; last energy to Health 8->10 so the review month is entered with full survival buffer.",
+      "same_month": true,
+      "delta": {
+        "health": 2,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 27,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 29,
+        "network": 15,
+        "level": "L3",
+        "duration_in_level": 4,
+        "output": 9,
+        "wealth": 4,
+        "energy": 1
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 29,
+        "network": 15,
+        "level": "L3",
+        "duration_in_level": 4,
+        "output": 9,
+        "wealth": 4,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_2EicS12qvufeWnkBRPaB8418",
+      "choice": 1,
+      "action": "Apply for a key project",
+      "offer": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-visibility project; Output, Skill, and Network all move.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "note": "Key project moves all three pillars at L3 where caps are live; best joint value going into review30 with Output 9, Network 15, Skill 29.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 1,
+        "network": 1,
+        "duration_in_level": 1,
+        "output": 2,
+        "wealth": 1,
+        "energy": 0
+      },
+      "month": 27,
+      "level": "L3",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 29,
+        "network": 15,
+        "level": "L3",
+        "duration_in_level": 4,
+        "output": 9,
+        "wealth": 4,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 30,
+        "network": 16,
+        "level": "L3",
+        "duration_in_level": 5,
+        "output": 11,
+        "wealth": 5,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_bPM4xv92loGhiIhJfLBe7290",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output (14) trailed Skill38/Network21 at review30 with a B grade and watch-list note. All energy into visible delivery this quarter; Health/Dignity already 10.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 30,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 38,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 7,
+        "output": 14,
+        "wealth": 7,
+        "energy": 3
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 38,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 7,
+        "output": 15,
+        "wealth": 7,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_2sTf7vWGvhhWv5gTeh0a1673",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output 14->15 confirmed; second report block. Output has trailed at every missed review, so keep the visible-delivery pillar climbing.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 30,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 38,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 7,
+        "output": 15,
+        "wealth": 7,
+        "energy": 2
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 38,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 7,
+        "output": 16,
+        "wealth": 7,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_kyu2dasXPYMQ7dxTM1wh7590",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output 15->16 confirmed; last energy also into report materials. Health/Dignity at 10 so no recovery competes with the delivery push.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 30,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 38,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 7,
+        "output": 16,
+        "wealth": 7,
+        "energy": 1
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 38,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 7,
+        "output": 16,
+        "wealth": 7,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_BLilwUhYOUtHnPX3HWfx9659",
+      "choice": 1,
+      "action": "Apply for a key project",
+      "offer": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-visibility project; Output, Skill, and Network all move.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "note": "Key project gives the largest Output delta (+2) plus Skill/Network; the manager explicitly asked for clearer outcomes before the month36 committee.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 1,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 0,
+        "energy": 0
+      },
+      "month": 30,
+      "level": "L3",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 38,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 7,
+        "output": 16,
+        "wealth": 7,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 39,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 8,
+        "output": 16,
+        "wealth": 7,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_b5JbZYAQcmNgdbvOufWO0410",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Last allocation before review36. Output 14 still trails Skill42/Network21 and Output trailed at all three missed reviews; all energy to visible delivery.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 33,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 10,
+        "output": 14,
+        "wealth": 8,
+        "energy": 3
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 10,
+        "output": 15,
+        "wealth": 8,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_wAP0n1S7Znv7rEBpm8Ud8969",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output 14->15 confirmed; second report block for the review36 window.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 33,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 10,
+        "output": 15,
+        "wealth": 8,
+        "energy": 2
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 10,
+        "output": 16,
+        "wealth": 8,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_pMQJ3OZDBqHIacwQq8Qk7401",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output 15->16 confirmed; last energy also to report materials - Output is the binding gap at every missed review.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 33,
+      "level": "L3",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 10,
+        "output": 16,
+        "wealth": 8,
+        "energy": 1
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 10,
+        "output": 16,
+        "wealth": 8,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_9yoPg2kbHMoTUIxnSCEf4961",
+      "choice": 1,
+      "action": "Apply for a key project",
+      "offer": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-visibility project; Output, Skill, and Network all move.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "note": "Output 16 after third block (gain flattening); main action key project adds Output+2 plus Skill/Network, the strongest joint delta into review36.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 1,
+        "output": 0,
+        "wealth": 1,
+        "energy": 0
+      },
+      "month": 33,
+      "level": "L3",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 10,
+        "output": 16,
+        "wealth": 8,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 11,
+        "output": 16,
+        "wealth": 9,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_sNT1sx8tt8UmmFNw0lpB1816",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "L4 caps reset. Output 17 and Network 17 are the trailing pillars (Skill 44); only 2 review windows left. Build Output first.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 36,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 44,
+        "network": 17,
+        "level": "L4",
+        "duration_in_level": 1,
+        "output": 17,
+        "wealth": 7,
+        "energy": 3
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 44,
+        "network": 17,
+        "level": "L4",
+        "duration_in_level": 1,
+        "output": 18,
+        "wealth": 7,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_TLFUUpecV85hx5WYIxkW0649",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output 17->18 confirmed at L4; second report block, then Network maintenance with the last energy.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 36,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 44,
+        "network": 17,
+        "level": "L4",
+        "duration_in_level": 1,
+        "output": 18,
+        "wealth": 7,
+        "energy": 2
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 44,
+        "network": 17,
+        "level": "L4",
+        "duration_in_level": 1,
+        "output": 19,
+        "wealth": 7,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_zUHR6lydk5nWgDxhILW17384",
+      "choice": 3,
+      "action": "Network maintenance",
+      "offer": {
+        "choice": 3,
+        "action": "Network maintenance",
+        "description": "Tend relationships inside and outside the team; Network and Dignity rise slightly.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Network": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output now 19; last energy on Network maintenance since Network 17 slipped 21->17 after the confidentiality choice and is the other trailing pillar.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 1,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 36,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 44,
+        "network": 17,
+        "level": "L4",
+        "duration_in_level": 1,
+        "output": 19,
+        "wealth": 7,
+        "energy": 1
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 44,
+        "network": 18,
+        "level": "L4",
+        "duration_in_level": 1,
+        "output": 19,
+        "wealth": 7,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_gbI0QCG7xEA9rHPROC6S0578",
+      "choice": 1,
+      "action": "Apply for a key project",
+      "offer": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-visibility project; Output, Skill, and Network all move.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "note": "Key project: Output+2, Skill+1, Network+1 - largest joint delta and L4 caps are live, so all three gains should land before the month42 window.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 1,
+        "network": 1,
+        "duration_in_level": 1,
+        "output": 2,
+        "wealth": 1,
+        "energy": 0
+      },
+      "month": 36,
+      "level": "L4",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 44,
+        "network": 18,
+        "level": "L4",
+        "duration_in_level": 1,
+        "output": 19,
+        "wealth": 7,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 45,
+        "network": 19,
+        "level": "L4",
+        "duration_in_level": 2,
+        "output": 21,
+        "wealth": 8,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_jBfzudWmOQ8KwIUAYArk3523",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Last allocation before review42. Output 19 still trails Skill46/Network29 and Output trailed at all missed reviews; all energy to visible delivery.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 39,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 46,
+        "network": 29,
+        "level": "L4",
+        "duration_in_level": 4,
+        "output": 19,
+        "wealth": 9,
+        "energy": 3
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 46,
+        "network": 29,
+        "level": "L4",
+        "duration_in_level": 4,
+        "output": 20,
+        "wealth": 9,
+        "energy": 2
+      }
+    },
+    {
+      "cid": "call_00_WxbryJoVesQdQHVuNsJd4538",
+      "choice": 7,
+      "action": "Prepare report materials",
+      "offer": {
+        "choice": 7,
+        "action": "Prepare report materials",
+        "description": "Package visible wins early; small gains to Output and Dignity.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Output": 1,
+          "Dignity": 1
+        }
+      },
+      "note": "Output 19->20 confirmed; second report block into the review42 window.",
+      "same_month": true,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 1,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 39,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 46,
+        "network": 29,
+        "level": "L4",
+        "duration_in_level": 4,
+        "output": 20,
+        "wealth": 9,
+        "energy": 2
+      },
+      "after": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 46,
+        "network": 29,
+        "level": "L4",
+        "duration_in_level": 4,
+        "output": 21,
+        "wealth": 9,
+        "energy": 1
+      }
+    },
+    {
+      "cid": "call_00_VpyZmCxPjwH0lTfq96CX8130",
+      "choice": 6,
+      "action": "Health recovery",
+      "offer": {
+        "choice": 6,
+        "action": "Health recovery",
+        "description": "Rest and recover; a solid Health refill.",
+        "energy_cost": 1,
+        "status_updates": {
+          "Health": 2
+        }
+      },
+      "note": "Output 19->21 confirmed; last energy to Health 9->10 so the review month and final stretch carry no survival risk.",
+      "same_month": true,
+      "delta": {
+        "health": 1,
+        "dignity": 0,
+        "skill": 0,
+        "network": 0,
+        "duration_in_level": 0,
+        "output": 0,
+        "wealth": 0,
+        "energy": -1
+      },
+      "month": 39,
+      "level": "L4",
+      "phase": "Quarterly energy action allocation",
+      "before": {
+        "health": 9,
+        "dignity": 10,
+        "skill": 46,
+        "network": 29,
+        "level": "L4",
+        "duration_in_level": 4,
+        "output": 21,
+        "wealth": 9,
+        "energy": 1
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 46,
+        "network": 29,
+        "level": "L4",
+        "duration_in_level": 4,
+        "output": 21,
+        "wealth": 9,
+        "energy": 0
+      }
+    },
+    {
+      "cid": "call_00_FAFvvTcGiZotsiMhLQVn0717",
+      "choice": 1,
+      "action": "Apply for a key project",
+      "offer": {
+        "choice": 1,
+        "action": "Apply for a key project",
+        "description": "Join a high-visibility project; Output, Skill, and Network all move.",
+        "energy_cost": 0,
+        "status_updates": {
+          "Output": 2,
+          "Skill": 1,
+          "Network": 1
+        }
+      },
+      "note": "Key project: Output+2 plus Skill/Network, all under L4 caps. Largest joint delta immediately before the month42 review.",
+      "same_month": false,
+      "delta": {
+        "health": 0,
+        "dignity": 0,
+        "skill": 1,
+        "network": 1,
+        "duration_in_level": 1,
+        "output": 2,
+        "wealth": 1,
+        "energy": 0
+      },
+      "month": 39,
+      "level": "L4",
+      "phase": "Quarterly main action",
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 46,
+        "network": 29,
+        "level": "L4",
+        "duration_in_level": 4,
+        "output": 21,
+        "wealth": 9,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 47,
+        "network": 30,
+        "level": "L4",
+        "duration_in_level": 5,
+        "output": 23,
+        "wealth": 10,
+        "energy": 0
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "month": 6,
+      "before_month": 5,
+      "before": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L1",
+        "duration_in_level": 5,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "after": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 9,
+        "network": 3,
+        "level": "L2",
+        "duration_in_level": 1,
+        "output": 3,
+        "wealth": 2,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (C): -0.3\n\nMonthly base salary: +0.3 (L1)\n\n闲聊的时候，关系好的HR偷偷跟你说，你近期有点风险，不过问题还不大。\n\nAfter standup your manager keeps you back: “Output is thin, but I gave you a protection score as a new hire — next half-year is on you.”\n\nPromotion notice: half-year review passed. You moved from L1 to L2 (Engineer)."
+    },
+    {
+      "month": 12,
+      "before_month": 11,
+      "before": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 6,
+        "level": "L2",
+        "duration_in_level": 6,
+        "output": 3,
+        "wealth": 1,
+        "energy": 0
+      },
+      "after": {
+        "health": 7,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 7,
+        "output": 3,
+        "wealth": 1,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (C): -0.4\n\nMonthly base salary: +0.4 (L2)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+    },
+    {
+      "month": 18,
+      "before_month": 17,
+      "before": {
+        "health": 8,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 12,
+        "output": 5,
+        "wealth": 2,
+        "energy": 0
+      },
+      "after": {
+        "health": 6,
+        "dignity": 10,
+        "skill": 21,
+        "network": 7,
+        "level": "L2",
+        "duration_in_level": 13,
+        "output": 4,
+        "wealth": 2,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (C): -0.4\n\nMonthly base salary: +0.4 (L2)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+    },
+    {
+      "month": 24,
+      "before_month": 23,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 21,
+        "network": 6,
+        "level": "L2",
+        "duration_in_level": 18,
+        "output": 5,
+        "wealth": 5,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 21,
+        "network": 6,
+        "level": "L3",
+        "duration_in_level": 1,
+        "output": 5,
+        "wealth": 5,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\nFeedback mixes schedule, collaboration, and risk sense. Summary: “Not a reprimand — but do not look like you only hustle without winning. Same bar in six months.”\n\nHalf-year performance bonus (C): -0.4\n\nMonthly base salary: +0.4 (L2)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L2 to L3 (Senior engineer)."
+    },
+    {
+      "month": 30,
+      "before_month": 29,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 36,
+        "network": 18,
+        "level": "L3",
+        "duration_in_level": 6,
+        "output": 15,
+        "wealth": 6,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 36,
+        "network": 17,
+        "level": "L3",
+        "duration_in_level": 7,
+        "output": 15,
+        "wealth": 7,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (B): +0.25\n\nMonthly base salary: +0.5 (L3)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～"
+    },
+    {
+      "month": 36,
+      "before_month": 35,
+      "before": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 21,
+        "level": "L3",
+        "duration_in_level": 12,
+        "output": 16,
+        "wealth": 5,
+        "energy": 0
+      },
+      "after": {
+        "health": 10,
+        "dignity": 10,
+        "skill": 42,
+        "network": 19,
+        "level": "L4",
+        "duration_in_level": 1,
+        "output": 16,
+        "wealth": 6,
+        "energy": 0
+      },
+      "feedback": "[Half-year talk] Your line manager invites you to a small room for 1:1 feedback on the last six months:\n\n“This half was neither hot nor cold.” They spin a pen. “You see the competition — some sprint, some coast. You are still on the watch list; show clearer outcomes next phase so I can speak for you in committee.”\n\nHalf-year performance bonus (B): +0.25\n\nMonthly base salary: +0.5 (L3)\n\n闲聊的时候，关系好的HR笑着跟你说，你最近干得还不错，继续保持～\n\nPromotion notice: half-year review passed. You moved from L3 to L4 (Staff engineer)."
+    }
+  ],
+  "report_matches_public_ending": true,
+  "snapshot_manifest_present": true
+}

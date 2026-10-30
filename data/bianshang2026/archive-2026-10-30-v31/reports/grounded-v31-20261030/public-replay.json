@@ -1,0 +1,1684 @@
+{
+  "cases": [
+    {
+      "source_line": 58,
+      "input": {
+        "mode": "compact",
+        "before": {
+          "current_state": {
+            "time": {
+              "current_month": 3,
+              "current_quarter": 1,
+              "current_year": 1
+            },
+            "status": {
+              "health": 6,
+              "dignity": 10,
+              "skill": 5,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 3,
+              "output": 1,
+              "wealth": 1,
+              "energy": 3
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 8
+          },
+          "current_event": {
+            "title": "Quarterly energy allocation",
+            "description": "A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.",
+            "rules": [
+              "Energy budget is 3 points; combinations over budget are invalid.",
+              "The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.",
+              "Unused Energy does not carry to the next quarter.",
+              "Status updates stack from each selected action’s status_updates."
+            ],
+            "max_selections": 3,
+            "remaining_energy": 3,
+            "energy_budget": 3
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "High-intensity work",
+              "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Output": 2,
+                "Health": -1,
+                "Dignity": -1,
+                "HiddenRisk": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Skill learning",
+              "description": "Spend time learning. Skill rises for the long run, but you are tired in the short term.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Skill": 1,
+                "Health": -1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Network maintenance",
+              "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Defuse legacy risk",
+              "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+              "energy_cost": 2,
+              "status_updates": {
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Mental recovery",
+              "description": "Take time to reset. Dignity gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Dignity": 2
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Health recovery",
+              "description": "Rest and recover. Health gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Health": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Prepare report materials",
+              "description": "Write up your visible wins early. Output and Dignity rise a little.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Reserve energy (no action)",
+              "description": "Leave the rest of your Energy unused this quarter. It does not roll over.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "after": {
+          "current_state": {
+            "time": {
+              "current_month": 3,
+              "current_quarter": 1,
+              "current_year": 1
+            },
+            "status": {
+              "health": 5,
+              "dignity": 9,
+              "skill": 5,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 3,
+              "output": 3,
+              "wealth": 1,
+              "energy": 1
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 8
+          },
+          "current_event": {
+            "title": "Quarterly energy allocation",
+            "description": "A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.",
+            "rules": [
+              "Energy budget is 3 points; combinations over budget are invalid.",
+              "The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.",
+              "Unused Energy does not carry to the next quarter.",
+              "Status updates stack from each selected action’s status_updates."
+            ],
+            "max_selections": 3,
+            "remaining_energy": 1,
+            "energy_budget": 3
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "High-intensity work",
+              "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Output": 2,
+                "Health": -1,
+                "Dignity": -1,
+                "HiddenRisk": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Skill learning",
+              "description": "Spend time learning. Skill rises for the long run, but you are tired in the short term.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Skill": 1,
+                "Health": -1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Network maintenance",
+              "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Defuse legacy risk",
+              "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+              "energy_cost": 2,
+              "status_updates": {
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Mental recovery",
+              "description": "Take time to reset. Dignity gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Dignity": 2
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Health recovery",
+              "description": "Rest and recover. Health gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Health": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Prepare report materials",
+              "description": "Write up your visible wins early. Output and Dignity rise a little.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Reserve energy (no action)",
+              "description": "Leave the rest of your Energy unused this quarter. It does not roll over.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "choice": 1,
+        "action_result": {
+          "success": true,
+          "error": null
+        }
+      },
+      "result": {
+        "audit_kind": "compact",
+        "net_changes": {
+          "health": -1,
+          "dignity": -1,
+          "skill": 0,
+          "network": 0,
+          "output": 2,
+          "wealth": 0,
+          "energy": -2
+        },
+        "gain_checks": {
+          "output": {
+            "advertised_gain": 2,
+            "observed_net_change": 2,
+            "assessment": "observed_gain_met",
+            "successive_observed_shortfalls": 0
+          }
+        },
+        "role_changed": false,
+        "month_changed": false,
+        "unobserved_effects": [
+          "HiddenRisk"
+        ],
+        "inference_limits": {
+          "fixed_ceiling_established": false,
+          "future_gains_ruled_out": false,
+          "promotion_readiness_established": false,
+          "risk_resolution_established": false,
+          "public_input_independently_verified": false
+        },
+        "notice": "A shortfall is uncertainty, not a cap or action prohibition. Consider all visible changes, qualitative value and actual public feedback; never add incompatible stat units",
+        "attribution": "Net observations include settlement and other changes; neither action causation nor a hidden ceiling is established",
+        "official_action_executed": false
+      }
+    },
+    {
+      "source_line": 62,
+      "input": {
+        "mode": "compact",
+        "before": {
+          "current_state": {
+            "time": {
+              "current_month": 3,
+              "current_quarter": 1,
+              "current_year": 1
+            },
+            "status": {
+              "health": 5,
+              "dignity": 9,
+              "skill": 5,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 3,
+              "output": 3,
+              "wealth": 1,
+              "energy": 1
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 8
+          },
+          "current_event": {
+            "title": "Quarterly energy allocation",
+            "description": "A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.",
+            "rules": [
+              "Energy budget is 3 points; combinations over budget are invalid.",
+              "The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.",
+              "Unused Energy does not carry to the next quarter.",
+              "Status updates stack from each selected action’s status_updates."
+            ],
+            "max_selections": 3,
+            "remaining_energy": 1,
+            "energy_budget": 3
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "High-intensity work",
+              "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Output": 2,
+                "Health": -1,
+                "Dignity": -1,
+                "HiddenRisk": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Skill learning",
+              "description": "Spend time learning. Skill rises for the long run, but you are tired in the short term.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Skill": 1,
+                "Health": -1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Network maintenance",
+              "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Defuse legacy risk",
+              "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+              "energy_cost": 2,
+              "status_updates": {
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Mental recovery",
+              "description": "Take time to reset. Dignity gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Dignity": 2
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Health recovery",
+              "description": "Rest and recover. Health gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Health": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Prepare report materials",
+              "description": "Write up your visible wins early. Output and Dignity rise a little.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Reserve energy (no action)",
+              "description": "Leave the rest of your Energy unused this quarter. It does not roll over.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "after": {
+          "current_state": {
+            "time": {
+              "current_month": 3,
+              "current_quarter": 1,
+              "current_year": 1
+            },
+            "status": {
+              "health": 5,
+              "dignity": 10,
+              "skill": 5,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 3,
+              "output": 3,
+              "wealth": 1,
+              "energy": 0
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 9
+          },
+          "current_event": {
+            "title": "Quarterly main action",
+            "description": "This quarter you may pick one main action towards your career goals, or none. Each main action changes your stats straight away. Choose based on your visible stats, the promotion windows and your long-term plan. The system applies the chosen action’s status_updates.",
+            "rules": [
+              "At most one main action per quarter.",
+              "You may choose no action (no stat changes).",
+              "Updates follow the selected action’s status_updates."
+            ],
+            "max_selections": 1
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "Apply for a key project",
+              "description": "Join a high-profile project. Output, Skill and Network all rise.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 2,
+                "Skill": 1,
+                "Network": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Report results to your manager",
+              "description": "Tell leadership about your wins. You become more visible and better recognised.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 1,
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Fight for resources",
+              "description": "Push for budget, headcount, or support for your work.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 1,
+                "Network": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Apply for rotation",
+              "description": "Rotate into another team to broaden your skills. Skill rises strongly.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Skill": 2,
+                "Network": 1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Showcase results",
+              "description": "Present your results to a wider audience. Output and Dignity rise.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Build a mentorship",
+              "description": "Work with a senior mentor. Network and Skill improve.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Skill": 1,
+                "Network": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Repair a key relationship",
+              "description": "Mend a strained relationship. Network and Dignity recover.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Lay low and reduce risk",
+              "description": "Keep your head down. Health recovers and HiddenRisk falls.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Health": 1,
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 9,
+              "action": "No action",
+              "description": "Skip the main action this quarter. Your stats do not change.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "choice": 3,
+        "action_result": {
+          "success": true,
+          "error": null
+        }
+      },
+      "result": {
+        "audit_kind": "compact",
+        "net_changes": {
+          "health": 0,
+          "dignity": 1,
+          "skill": 0,
+          "network": 0,
+          "output": 0,
+          "wealth": 0,
+          "energy": -1
+        },
+        "gain_checks": {
+          "dignity": {
+            "advertised_gain": 1,
+            "observed_net_change": 1,
+            "assessment": "observed_gain_met",
+            "successive_observed_shortfalls": 0
+          },
+          "network": {
+            "advertised_gain": 1,
+            "observed_net_change": 0,
+            "assessment": "shortfall",
+            "successive_observed_shortfalls": 1
+          }
+        },
+        "role_changed": false,
+        "month_changed": false,
+        "unobserved_effects": [],
+        "inference_limits": {
+          "fixed_ceiling_established": false,
+          "future_gains_ruled_out": false,
+          "promotion_readiness_established": false,
+          "risk_resolution_established": false,
+          "public_input_independently_verified": false
+        },
+        "notice": "A shortfall is uncertainty, not a cap or action prohibition. Consider all visible changes, qualitative value and actual public feedback; never add incompatible stat units",
+        "attribution": "Net observations include settlement and other changes; neither action causation nor a hidden ceiling is established",
+        "official_action_executed": false
+      }
+    },
+    {
+      "source_line": 68,
+      "input": {
+        "mode": "compact",
+        "before": {
+          "current_state": {
+            "time": {
+              "current_month": 3,
+              "current_quarter": 1,
+              "current_year": 1
+            },
+            "status": {
+              "health": 5,
+              "dignity": 10,
+              "skill": 5,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 3,
+              "output": 3,
+              "wealth": 1,
+              "energy": 0
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 9
+          },
+          "current_event": {
+            "title": "Quarterly main action",
+            "description": "This quarter you may pick one main action towards your career goals, or none. Each main action changes your stats straight away. Choose based on your visible stats, the promotion windows and your long-term plan. The system applies the chosen action’s status_updates.",
+            "rules": [
+              "At most one main action per quarter.",
+              "You may choose no action (no stat changes).",
+              "Updates follow the selected action’s status_updates."
+            ],
+            "max_selections": 1
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "Apply for a key project",
+              "description": "Join a high-profile project. Output, Skill and Network all rise.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 2,
+                "Skill": 1,
+                "Network": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Report results to your manager",
+              "description": "Tell leadership about your wins. You become more visible and better recognised.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 1,
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Fight for resources",
+              "description": "Push for budget, headcount, or support for your work.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 1,
+                "Network": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Apply for rotation",
+              "description": "Rotate into another team to broaden your skills. Skill rises strongly.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Skill": 2,
+                "Network": 1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Showcase results",
+              "description": "Present your results to a wider audience. Output and Dignity rise.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Build a mentorship",
+              "description": "Work with a senior mentor. Network and Skill improve.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Skill": 1,
+                "Network": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Repair a key relationship",
+              "description": "Mend a strained relationship. Network and Dignity recover.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Lay low and reduce risk",
+              "description": "Keep your head down. Health recovers and HiddenRisk falls.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Health": 1,
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 9,
+              "action": "No action",
+              "description": "Skip the main action this quarter. Your stats do not change.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "after": {
+          "current_state": {
+            "time": {
+              "current_month": 4,
+              "current_quarter": 2,
+              "current_year": 1
+            },
+            "status": {
+              "health": 5,
+              "dignity": 10,
+              "skill": 6,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 4,
+              "output": 3,
+              "wealth": 1,
+              "energy": 0
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 2
+          },
+          "current_event": {
+            "title": "Pushed on stage at the Christmas party",
+            "description": "You get up and run a quick game for the whole room. It goes down better than you expected. People are laughing, and your manager gives you a thumbs-up. Afterwards the host tries to keep you up there for the next part."
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "Quit while you are ahead: hand the stage back and return to your table"
+            },
+            {
+              "choice": 2,
+              "action": "Ride the moment and keep hosting, even as you start to run out of steam"
+            }
+          ],
+          "events": "Monthly base salary: +0.3 (L1)\n\nAn HR partner you get on with says quietly, there's some risk lately, but it isn't serious yet."
+        },
+        "choice": 1,
+        "action_result": {
+          "success": true,
+          "error": null
+        }
+      },
+      "result": {
+        "audit_kind": "compact",
+        "net_changes": {
+          "health": 0,
+          "dignity": 0,
+          "skill": 1,
+          "network": 0,
+          "output": 0,
+          "wealth": 0,
+          "energy": 0
+        },
+        "gain_checks": {
+          "skill": {
+            "advertised_gain": 1,
+            "observed_net_change": 1,
+            "assessment": "observed_gain_met",
+            "successive_observed_shortfalls": 0
+          },
+          "network": {
+            "advertised_gain": 1,
+            "observed_net_change": 0,
+            "assessment": "shortfall",
+            "successive_observed_shortfalls": 1
+          },
+          "output": {
+            "advertised_gain": 2,
+            "observed_net_change": 0,
+            "assessment": "shortfall",
+            "successive_observed_shortfalls": 1
+          }
+        },
+        "role_changed": false,
+        "month_changed": true,
+        "unobserved_effects": [],
+        "inference_limits": {
+          "fixed_ceiling_established": false,
+          "future_gains_ruled_out": false,
+          "promotion_readiness_established": false,
+          "risk_resolution_established": false,
+          "public_input_independently_verified": false
+        },
+        "notice": "A shortfall is uncertainty, not a cap or action prohibition. Consider all visible changes, qualitative value and actual public feedback; never add incompatible stat units",
+        "attribution": "Net observations include settlement and other changes; neither action causation nor a hidden ceiling is established",
+        "official_action_executed": false
+      }
+    },
+    {
+      "source_line": 116,
+      "input": {
+        "mode": "compact",
+        "before": {
+          "current_state": {
+            "time": {
+              "current_month": 6,
+              "current_quarter": 2,
+              "current_year": 1
+            },
+            "status": {
+              "health": 4,
+              "dignity": 10,
+              "skill": 9,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 6,
+              "output": 3,
+              "wealth": 2,
+              "energy": 3
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 8
+          },
+          "current_event": {
+            "title": "Quarterly energy allocation",
+            "description": "A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.",
+            "rules": [
+              "Energy budget is 3 points; combinations over budget are invalid.",
+              "The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.",
+              "Unused Energy does not carry to the next quarter.",
+              "Status updates stack from each selected action’s status_updates."
+            ],
+            "max_selections": 3,
+            "remaining_energy": 3,
+            "energy_budget": 3
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "High-intensity work",
+              "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Output": 2,
+                "Health": -1,
+                "Dignity": -1,
+                "HiddenRisk": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Skill learning",
+              "description": "Spend time learning. Skill rises for the long run, but you are tired in the short term.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Skill": 1,
+                "Health": -1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Network maintenance",
+              "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Defuse legacy risk",
+              "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+              "energy_cost": 2,
+              "status_updates": {
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Mental recovery",
+              "description": "Take time to reset. Dignity gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Dignity": 2
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Health recovery",
+              "description": "Rest and recover. Health gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Health": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Prepare report materials",
+              "description": "Write up your visible wins early. Output and Dignity rise a little.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Reserve energy (no action)",
+              "description": "Leave the rest of your Energy unused this quarter. It does not roll over.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "after": {
+          "current_state": {
+            "time": {
+              "current_month": 6,
+              "current_quarter": 2,
+              "current_year": 1
+            },
+            "status": {
+              "health": 4,
+              "dignity": 10,
+              "skill": 9,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 6,
+              "output": 3,
+              "wealth": 2,
+              "energy": 2
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 8
+          },
+          "current_event": {
+            "title": "Quarterly energy allocation",
+            "description": "A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.",
+            "rules": [
+              "Energy budget is 3 points; combinations over budget are invalid.",
+              "The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.",
+              "Unused Energy does not carry to the next quarter.",
+              "Status updates stack from each selected action’s status_updates."
+            ],
+            "max_selections": 3,
+            "remaining_energy": 2,
+            "energy_budget": 3
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "High-intensity work",
+              "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Output": 2,
+                "Health": -1,
+                "Dignity": -1,
+                "HiddenRisk": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Skill learning",
+              "description": "Spend time learning. Skill rises for the long run, but you are tired in the short term.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Skill": 1,
+                "Health": -1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Network maintenance",
+              "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Defuse legacy risk",
+              "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+              "energy_cost": 2,
+              "status_updates": {
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Mental recovery",
+              "description": "Take time to reset. Dignity gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Dignity": 2
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Health recovery",
+              "description": "Rest and recover. Health gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Health": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Prepare report materials",
+              "description": "Write up your visible wins early. Output and Dignity rise a little.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Reserve energy (no action)",
+              "description": "Leave the rest of your Energy unused this quarter. It does not roll over.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "choice": 7,
+        "action_result": {
+          "success": true,
+          "error": null
+        }
+      },
+      "result": {
+        "audit_kind": "compact",
+        "net_changes": {
+          "health": 0,
+          "dignity": 0,
+          "skill": 0,
+          "network": 0,
+          "output": 0,
+          "wealth": 0,
+          "energy": -1
+        },
+        "gain_checks": {
+          "dignity": {
+            "advertised_gain": 1,
+            "observed_net_change": 0,
+            "assessment": "shortfall",
+            "successive_observed_shortfalls": 1
+          },
+          "output": {
+            "advertised_gain": 1,
+            "observed_net_change": 0,
+            "assessment": "shortfall",
+            "successive_observed_shortfalls": 1
+          }
+        },
+        "role_changed": false,
+        "month_changed": false,
+        "unobserved_effects": [],
+        "inference_limits": {
+          "fixed_ceiling_established": false,
+          "future_gains_ruled_out": false,
+          "promotion_readiness_established": false,
+          "risk_resolution_established": false,
+          "public_input_independently_verified": false
+        },
+        "notice": "A shortfall is uncertainty, not a cap or action prohibition. Consider all visible changes, qualitative value and actual public feedback; never add incompatible stat units",
+        "attribution": "Net observations include settlement and other changes; neither action causation nor a hidden ceiling is established",
+        "official_action_executed": false
+      }
+    },
+    {
+      "source_line": 120,
+      "input": {
+        "mode": "compact",
+        "before": {
+          "current_state": {
+            "time": {
+              "current_month": 6,
+              "current_quarter": 2,
+              "current_year": 1
+            },
+            "status": {
+              "health": 4,
+              "dignity": 10,
+              "skill": 9,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 6,
+              "output": 3,
+              "wealth": 2,
+              "energy": 2
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 8
+          },
+          "current_event": {
+            "title": "Quarterly energy allocation",
+            "description": "A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.",
+            "rules": [
+              "Energy budget is 3 points; combinations over budget are invalid.",
+              "The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.",
+              "Unused Energy does not carry to the next quarter.",
+              "Status updates stack from each selected action’s status_updates."
+            ],
+            "max_selections": 3,
+            "remaining_energy": 2,
+            "energy_budget": 3
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "High-intensity work",
+              "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Output": 2,
+                "Health": -1,
+                "Dignity": -1,
+                "HiddenRisk": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Skill learning",
+              "description": "Spend time learning. Skill rises for the long run, but you are tired in the short term.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Skill": 1,
+                "Health": -1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Network maintenance",
+              "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Defuse legacy risk",
+              "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+              "energy_cost": 2,
+              "status_updates": {
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Mental recovery",
+              "description": "Take time to reset. Dignity gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Dignity": 2
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Health recovery",
+              "description": "Rest and recover. Health gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Health": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Prepare report materials",
+              "description": "Write up your visible wins early. Output and Dignity rise a little.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Reserve energy (no action)",
+              "description": "Leave the rest of your Energy unused this quarter. It does not roll over.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "after": {
+          "current_state": {
+            "time": {
+              "current_month": 6,
+              "current_quarter": 2,
+              "current_year": 1
+            },
+            "status": {
+              "health": 4,
+              "dignity": 10,
+              "skill": 9,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 6,
+              "output": 3,
+              "wealth": 2,
+              "energy": 1
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 8
+          },
+          "current_event": {
+            "title": "Quarterly energy allocation",
+            "description": "A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.",
+            "rules": [
+              "Energy budget is 3 points; combinations over budget are invalid.",
+              "The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.",
+              "Unused Energy does not carry to the next quarter.",
+              "Status updates stack from each selected action’s status_updates."
+            ],
+            "max_selections": 3,
+            "remaining_energy": 1,
+            "energy_budget": 3
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "High-intensity work",
+              "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Output": 2,
+                "Health": -1,
+                "Dignity": -1,
+                "HiddenRisk": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Skill learning",
+              "description": "Spend time learning. Skill rises for the long run, but you are tired in the short term.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Skill": 1,
+                "Health": -1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Network maintenance",
+              "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Defuse legacy risk",
+              "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+              "energy_cost": 2,
+              "status_updates": {
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Mental recovery",
+              "description": "Take time to reset. Dignity gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Dignity": 2
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Health recovery",
+              "description": "Rest and recover. Health gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Health": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Prepare report materials",
+              "description": "Write up your visible wins early. Output and Dignity rise a little.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Reserve energy (no action)",
+              "description": "Leave the rest of your Energy unused this quarter. It does not roll over.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "choice": 3,
+        "action_result": {
+          "success": true,
+          "error": null
+        }
+      },
+      "result": {
+        "audit_kind": "compact",
+        "net_changes": {
+          "health": 0,
+          "dignity": 0,
+          "skill": 0,
+          "network": 0,
+          "output": 0,
+          "wealth": 0,
+          "energy": -1
+        },
+        "gain_checks": {
+          "dignity": {
+            "advertised_gain": 1,
+            "observed_net_change": 0,
+            "assessment": "shortfall",
+            "successive_observed_shortfalls": 1
+          },
+          "network": {
+            "advertised_gain": 1,
+            "observed_net_change": 0,
+            "assessment": "shortfall",
+            "successive_observed_shortfalls": 1
+          }
+        },
+        "role_changed": false,
+        "month_changed": false,
+        "unobserved_effects": [],
+        "inference_limits": {
+          "fixed_ceiling_established": false,
+          "future_gains_ruled_out": false,
+          "promotion_readiness_established": false,
+          "risk_resolution_established": false,
+          "public_input_independently_verified": false
+        },
+        "notice": "A shortfall is uncertainty, not a cap or action prohibition. Consider all visible changes, qualitative value and actual public feedback; never add incompatible stat units",
+        "attribution": "Net observations include settlement and other changes; neither action causation nor a hidden ceiling is established",
+        "official_action_executed": false
+      }
+    },
+    {
+      "source_line": 124,
+      "input": {
+        "mode": "compact",
+        "before": {
+          "current_state": {
+            "time": {
+              "current_month": 6,
+              "current_quarter": 2,
+              "current_year": 1
+            },
+            "status": {
+              "health": 4,
+              "dignity": 10,
+              "skill": 9,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 6,
+              "output": 3,
+              "wealth": 2,
+              "energy": 1
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 8
+          },
+          "current_event": {
+            "title": "Quarterly energy allocation",
+            "description": "A new quarter begins and you have 3 Energy points. Unused Energy does not roll over. Plan your energy actions: you can combine several, as long as the total cost is no more than 3, and you can leave some or all of your Energy unused. The system applies each chosen action’s status_updates to your visible stats.",
+            "rules": [
+              "Energy budget is 3 points; combinations over budget are invalid.",
+              "The same action may be chosen more than once (e.g. two recovery blocks) if total Energy allows.",
+              "Unused Energy does not carry to the next quarter.",
+              "Status updates stack from each selected action’s status_updates."
+            ],
+            "max_selections": 3,
+            "remaining_energy": 1,
+            "energy_budget": 3
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "High-intensity work",
+              "description": "Push hard on delivery. Output rises, Health and Dignity fall, and HiddenRisk goes up.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Output": 2,
+                "Health": -1,
+                "Dignity": -1,
+                "HiddenRisk": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Skill learning",
+              "description": "Spend time learning. Skill rises for the long run, but you are tired in the short term.",
+              "energy_cost": 2,
+              "status_updates": {
+                "Skill": 1,
+                "Health": -1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Network maintenance",
+              "description": "Keep up relationships inside and outside the team. Network and Dignity rise slightly.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Defuse legacy risk",
+              "description": "Clear up old problems before they bite. HiddenRisk goes down.",
+              "energy_cost": 2,
+              "status_updates": {
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Mental recovery",
+              "description": "Take time to reset. Dignity gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Dignity": 2
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Health recovery",
+              "description": "Rest and recover. Health gets a solid boost.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Health": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Prepare report materials",
+              "description": "Write up your visible wins early. Output and Dignity rise a little.",
+              "energy_cost": 1,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Reserve energy (no action)",
+              "description": "Leave the rest of your Energy unused this quarter. It does not roll over.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "after": {
+          "current_state": {
+            "time": {
+              "current_month": 6,
+              "current_quarter": 2,
+              "current_year": 1
+            },
+            "status": {
+              "health": 6,
+              "dignity": 10,
+              "skill": 9,
+              "network": 3,
+              "level": "L1",
+              "duration_in_level": 6,
+              "output": 3,
+              "wealth": 2,
+              "energy": 0
+            },
+            "simulation_flags": {
+              "alive": true,
+              "failed": false,
+              "failure_reason": null
+            },
+            "session_id": "fa8d3bb15ad241c581ac67965c240458",
+            "available_choice_count": 9
+          },
+          "current_event": {
+            "title": "Quarterly main action",
+            "description": "This quarter you may pick one main action towards your career goals, or none. Each main action changes your stats straight away. Choose based on your visible stats, the promotion windows and your long-term plan. The system applies the chosen action’s status_updates.",
+            "rules": [
+              "At most one main action per quarter.",
+              "You may choose no action (no stat changes).",
+              "Updates follow the selected action’s status_updates."
+            ],
+            "max_selections": 1
+          },
+          "choices": [
+            {
+              "choice": 1,
+              "action": "Apply for a key project",
+              "description": "Join a high-profile project. Output, Skill and Network all rise.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 2,
+                "Skill": 1,
+                "Network": 1
+              }
+            },
+            {
+              "choice": 2,
+              "action": "Report results to your manager",
+              "description": "Tell leadership about your wins. You become more visible and better recognised.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 1,
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 3,
+              "action": "Fight for resources",
+              "description": "Push for budget, headcount, or support for your work.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 1,
+                "Network": 1
+              }
+            },
+            {
+              "choice": 4,
+              "action": "Apply for rotation",
+              "description": "Rotate into another team to broaden your skills. Skill rises strongly.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Skill": 2,
+                "Network": 1
+              }
+            },
+            {
+              "choice": 5,
+              "action": "Showcase results",
+              "description": "Present your results to a wider audience. Output and Dignity rise.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Output": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 6,
+              "action": "Build a mentorship",
+              "description": "Work with a senior mentor. Network and Skill improve.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Skill": 1,
+                "Network": 2
+              }
+            },
+            {
+              "choice": 7,
+              "action": "Repair a key relationship",
+              "description": "Mend a strained relationship. Network and Dignity recover.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Network": 1,
+                "Dignity": 1
+              }
+            },
+            {
+              "choice": 8,
+              "action": "Lay low and reduce risk",
+              "description": "Keep your head down. Health recovers and HiddenRisk falls.",
+              "energy_cost": 0,
+              "status_updates": {
+                "Health": 1,
+                "HiddenRisk": -1
+              }
+            },
+            {
+              "choice": 9,
+              "action": "No action",
+              "description": "Skip the main action this quarter. Your stats do not change.",
+              "energy_cost": 0,
+              "status_updates": {}
+            }
+          ],
+          "events": ""
+        },
+        "choice": 6,
+        "action_result": {
+          "success": true,
+          "error": null
+        }
+      },
+      "result": {
+        "audit_kind": "compact",
+        "net_changes": {
+          "health": 2,
+          "dignity": 0,
+          "skill": 0,
+          "network": 0,
+          "output": 0,
+          "wealth": 0,
+          "energy": -1
+        },
+        "gain_checks": {
+          "health": {
+            "advertised_gain": 2,
+            "observed_net_change": 2,
+            "assessment": "observed_gain_met",
+            "successive_observed_shortfalls": 0
+          }
+        },
+        "role_changed": false,
+        "month_changed": false,
+        "unobserved_effects": [],
+        "inference_limits": {
+          "fixed_ceiling_established": false,
+          "future_gains_ruled_out": false,
+          "promotion_readiness_established": false,
+          "risk_resolution_established": false,
+          "public_input_independently_verified": false
+        },
+        "notice": "A shortfall is uncertainty, not a cap or action prohibition. Consider all visible changes, qualitative value and actual public feedback; never add incompatible stat units",
+        "attribution": "Net observations include settlement and other changes; neither action causation nor a hidden ceiling is established",
+        "official_action_executed": false
+      }
+    }
+  ],
+  "new_model_calls": 0,
+  "new_simulator_actions": 0,
+  "candidate_model_used_helper": "not_tested"
+}

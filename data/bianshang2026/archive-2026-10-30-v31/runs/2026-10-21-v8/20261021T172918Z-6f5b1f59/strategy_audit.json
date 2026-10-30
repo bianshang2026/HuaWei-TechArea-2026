@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "source": "public_tool_events",
+  "model_calls": 0,
+  "accepted_action_results": 93,
+  "unparseable_rows": 0,
+  "high_buffer_recovery_candidates": [
+    {
+      "month": 15,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L1",
+      "note": "High-intensity again yielded zero Output at 3, confirming the L1 cap. Spend last Energy on Health buffer for the month-18 review.",
+      "call_id": "call_00_4fQ1yZGsF7A8JvpZC9yw7390"
+    },
+    {
+      "month": 18,
+      "action": "Mental recovery",
+      "before": 8,
+      "level": "L1",
+      "note": "D review and manager warning mean the next grade must lift: Dignity8 is the weakest driver, so refill it first.",
+      "call_id": "call_00_XoIKR22huegeaVbAq3Xi1420"
+    },
+    {
+      "month": 18,
+      "action": "Health recovery",
+      "before": 7,
+      "level": "L1",
+      "note": "Dignity now 10; D review plus manager warning makes Health buffer the priority for surviving to month 24.",
+      "call_id": "call_00_j9XKtRnEMAYrKrT98PPV6193"
+    },
+    {
+      "month": 18,
+      "action": "Health recovery",
+      "before": 9,
+      "level": "L1",
+      "note": "Dignity capped and Output/Network stuck at 3; last Energy to Health 10 for maximum survival buffer.",
+      "call_id": "call_00_d2srYtE0SlzV5tlrKwlJ7829"
+    }
+  ],
+  "tool_name_mismatches": [
+    {
+      "month": 5,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_C4pG9TQTwomWJIPHkbsX2402"
+    },
+    {
+      "month": 6,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_ElNOZb8g7RBrBUk0Jb6Z3526"
+    },
+    {
+      "month": 8,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_RdBnT9QVVrXZvxwnaHfQ9419"
+    },
+    {
+      "month": 9,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_LOyHZ6Cjr917fnK47CNE4881"
+    },
+    {
+      "month": 9,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_ERsR2yRraiJaCOHVYLw33977"
+    },
+    {
+      "month": 10,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_w5J35qTKD24amhPLv2ov8514"
+    },
+    {
+      "month": 12,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_fkdn9KvJ7XdlpXoDwGE86041"
+    },
+    {
+      "month": 14,
+      "actual": "mcp-career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_L8KqKI0GY0YnAoce1bs33758"
+    },
+    {
+      "month": 17,
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_EBJvHlFc4cSJ6pBkCGFh2225"
+    },
+    {
+      "month": 18,
+      "actual": "mcp__career-emulator-engine_take_action",
+      "expected": "mcp_career-emulator-engine_take_action",
+      "call_id": "call_00_vjGUno2x5HrfQUZz4i1d3270"
+    }
+  ],
+  "notice": "Candidates require contextual review; this audit neither proves waste nor invents a safe health threshold."
+}

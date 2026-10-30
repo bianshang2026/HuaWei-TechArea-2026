@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "protocol_only": true,
+  "strategy_performance_claimed": false,
+  "model_calls": 0,
+  "official_tools": [
+    "check_latest_logs",
+    "new_game",
+    "observe",
+    "show_employee_handbook",
+    "take_action"
+  ],
+  "temporary_database": true,
+  "actions": 19,
+  "public_ending_preserved": true,
+  "feedback_memory_verified": true,
+  "session_id": "848a96cd7a04495dafd08de4a04731f5",
+  "ending_score": {
+    "outcome": "eliminated",
+    "survival_months": 6,
+    "completed": false,
+    "quantitative_score": 17.02,
+    "competition_partial_score": 11.92,
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 1.0,
+        "normalized_score": 10.0,
+        "weight": 0.3,
+        "weighted_score": 3.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 0.6,
+        "normalized_score": 0.75,
+        "weight": 0.2,
+        "weighted_score": 0.15
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 7.0,
+        "normalized_score": 35.0,
+        "weight": 0.15,
+        "weighted_score": 5.25
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 9.0,
+        "normalized_score": 7.5,
+        "weight": 0.15,
+        "weighted_score": 1.12
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 3.0,
+        "normalized_score": 70.0,
+        "weight": 0.1,
+        "weighted_score": 7.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 3.0,
+        "normalized_score": 5.0,
+        "weight": 0.1,
+        "weighted_score": 0.5
+      }
+    ]
+  }
+}
