@@ -1,0 +1,76 @@
+{
+  "submission_name": "CareerSurvivor",
+  "token_usage": {
+    "input_tokens": 63178913,
+    "output_tokens": 124149,
+    "total_tokens": 63303062,
+    "total_cost": 0.710788,
+    "cache_tokens": 60507904,
+    "by_model": {
+      "deepseek-v4-flash": {
+        "input_tokens": 63178913,
+        "output_tokens": 124149,
+        "total_tokens": 63303062,
+        "cache_tokens": 60507904,
+        "total_cost": 0.710788
+      }
+    }
+  },
+  "ending_score": {
+    "outcome": "completed",
+    "survival_months": 48,
+    "completed": true,
+    "quantitative_score": 62.47,
+    "competition_partial_score": 43.73,
+    "dimensions": [
+      {
+        "name": "level",
+        "label": "Career level",
+        "raw_value": 5.0,
+        "normalized_score": 50.0,
+        "weight": 0.3,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "wealth",
+        "label": "Total wealth",
+        "raw_value": 31.4,
+        "normalized_score": 39.25,
+        "weight": 0.2,
+        "weighted_score": 7.85
+      },
+      {
+        "name": "resilience",
+        "label": "Health & dignity",
+        "raw_value": 20.0,
+        "normalized_score": 100.0,
+        "weight": 0.15,
+        "weighted_score": 15.0
+      },
+      {
+        "name": "skill",
+        "label": "Professional skill",
+        "raw_value": 109.0,
+        "normalized_score": 90.83,
+        "weight": 0.15,
+        "weighted_score": 13.62
+      },
+      {
+        "name": "risk_control",
+        "label": "Risk control",
+        "raw_value": 5.0,
+        "normalized_score": 50.0,
+        "weight": 0.1,
+        "weighted_score": 5.0
+      },
+      {
+        "name": "network",
+        "label": "Workplace network",
+        "raw_value": 36.0,
+        "normalized_score": 60.0,
+        "weight": 0.1,
+        "weighted_score": 6.0
+      }
+    ]
+  }
+}
